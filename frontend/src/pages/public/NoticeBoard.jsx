@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react"
+import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faMagnifyingGlass, faXmark } from "@fortawesome/free-solid-svg-icons"
+import { faCalculator, faMagnifyingGlass, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { EmptyState, NoticeCard } from "@/components/shared"
 import { Input } from "@/components/ui/input"
 import { notices } from "@/lib/data"
@@ -30,6 +31,15 @@ export default function NoticeBoard() {
               <FontAwesomeIcon icon={faXmark} />
             </button>
           )}
+        </div>
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-primary/20 bg-primary/5 px-3.5 py-2.5 text-xs">
+          <span className="text-muted-foreground">
+            {L("Not sure which open circulars you qualify for?", "কোন সার্কুলারে আপনার বয়স ও যোগ্যতা আছে বুঝতে পারছেন না?")}
+          </span>
+          <Link to="/age-calculator" className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
+            <FontAwesomeIcon icon={faCalculator} />
+            {L("Check age & eligibility", "বয়স ও যোগ্যতা যাচাই করুন")}
+          </Link>
         </div>
       </div>
       {found ? (

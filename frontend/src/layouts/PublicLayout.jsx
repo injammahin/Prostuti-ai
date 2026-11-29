@@ -129,56 +129,82 @@ export default function PublicLayout() {
         </div>
       </main>
 
-      <footer className="mt-16 border-t bg-white dark:bg-card">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-4">
-          <div className="md:col-span-2">
-            <Logo />
-            <p className="mt-4 max-w-sm text-sm text-muted-foreground">
-              {L(
-                "Prepare for BCS General, NTRCA, Primary Assistant Teacher, Combined Bank Jobs and Bangladesh Bank exams with adaptive practice, model tests and verified notices. Free.",
-                "বিসিএস সাধারণ, এনটিআরসিএ, প্রাথমিক সহকারী শিক্ষক, সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক পরীক্ষার প্রস্তুতি নিন অনুশীলন, মডেল টেস্ট ও যাচাইকৃত নোটিশের মাধ্যমে। সম্পূর্ণ ফ্রি।"
-              )}
-            </p>
-            <div className="mt-5 flex gap-2">
-              {socials.map(([label, ic, url]) => (
-                <a key={label} href={url} target="_blank" rel="noreferrer" aria-label={label} className="grid size-10 place-items-center rounded-full border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary">
-                  <FontAwesomeIcon icon={ic} />
-                </a>
-              ))}
+      <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
+        <div className="mx-auto max-w-6xl px-4 py-12">
+          <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <Logo />
+              <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
+                {L(
+                  "Prepare for Special BCS (Medical), BCS General, Petrobangla, NSI, NTRCA, Primary Assistant Teacher, and Bank jobs with adaptive practice, model tests, and verified notices. Free.",
+                  "স্পেশাল বিসিএস (মেডিকেল), বিসিএস সাধারণ, পেট্রোবাংলা, এনএসআই, এনটিআরসিএ, প্রাথমিক শিক্ষক ও ব্যাংক পরীক্ষার প্রস্তুতি নিন অনুশীলন, মডেল টেস্ট ও যাচাইকৃত নোটিশের মাধ্যমে। সম্পূর্ণ ফ্রি।"
+                )}
+              </p>
+              <div className="mt-5 flex items-center gap-3">
+                {socials.map(([label, ic, url]) => (
+                  <a
+                    key={label}
+                    href={url}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={label}
+                    className="grid size-9 place-items-center rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                  >
+                    <FontAwesomeIcon icon={ic} />
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div className="text-sm lg:col-span-2">
+              <p className="mb-3.5 font-semibold text-foreground">{L("Prepare", "প্রস্তুতি")}</p>
+              <ul className="space-y-2.5 text-muted-foreground">
+                <li><Link to="/bcs" className="transition-colors hover:text-primary">{L("BCS questions", "বিসিএস প্রশ্ন ও সমাধান")}</Link></li>
+                <li><Link to="/exams/bcs-medical" className="transition-colors hover:text-primary">{L("Special BCS (Medical)", "স্পেশাল বিসিএস (মেডিকেল)")}</Link></li>
+                <li><Link to="/exams/petrobangla" className="transition-colors hover:text-primary">{L("Petrobangla", "পেট্রোবাংলা")}</Link></li>
+                <li><Link to="/exams/nsi" className="transition-colors hover:text-primary">{L("NSI Recruitment", "এনএসআই নিয়োগ")}</Link></li>
+                <li><Link to="/ntrca" className="transition-colors hover:text-primary">{L("NTRCA", "এনটিআরসিএ")}</Link></li>
+                <li><Link to="/primary-teacher" className="transition-colors hover:text-primary">{L("Primary Teacher", "প্রাথমিক শিক্ষক")}</Link></li>
+                <li><Link to="/bank-jobs" className="transition-colors hover:text-primary">{L("Bank jobs", "ব্যাংক চাকরি")}</Link></li>
+              </ul>
+            </div>
+
+            <div className="text-sm lg:col-span-3">
+              <p className="mb-3.5 font-semibold text-foreground">{L("Tools & Practice", "টুলস ও অনুশীলন")}</p>
+              <ul className="space-y-2.5 text-muted-foreground">
+                <li><Link to="/model-tests" className="transition-colors hover:text-primary">{L("Model tests", "মডেল টেস্ট")}</Link></li>
+                <li><Link to="/live-exams" className="transition-colors hover:text-primary">{L("Weekly live exams", "সাপ্তাহিক লাইভ পরীক্ষা")}</Link></li>
+                <li><Link to="/daily" className="transition-colors hover:text-primary">{L("Daily quiz", "আজকের কুইজ")}</Link></li>
+                <li><Link to="/age-calculator" className="transition-colors hover:text-primary">{L("Age & eligibility calculator", "বয়স ও যোগ্যতা ক্যালকুলেটর")}</Link></li>
+                <li><Link to="/exams" className="transition-colors hover:text-primary">{L("Exam syllabus & marks", "সিলেবাস ও নম্বর বণ্টন")}</Link></li>
+                <li><Link to="/calendar" className="transition-colors hover:text-primary">{L("Exam calendar", "পরীক্ষার ক্যালেন্ডার")}</Link></li>
+              </ul>
+            </div>
+
+            <div className="text-sm lg:col-span-2">
+              <p className="mb-3.5 font-semibold text-foreground">{L("Stay updated", "আপডেট থাকুন")}</p>
+              <ul className="space-y-2.5 text-muted-foreground">
+                <li><Link to="/notices" className="transition-colors hover:text-primary">{L("Notice board", "নোটিশ বোর্ড")}</Link></li>
+                <li><Link to="/blog" className="transition-colors hover:text-primary">{t("blog")}</Link></li>
+                <li><Link to="/about" className="transition-colors hover:text-primary">{L("About bd3schools", "bd3schools সম্পর্কে")}</Link></li>
+                <li><Link to="/contact" className="transition-colors hover:text-primary">{L("Contact & report", "যোগাযোগ ও ভুল জানান")}</Link></li>
+                <li><Link to="/privacy" className="transition-colors hover:text-primary">{L("Privacy policy", "গোপনীয়তা নীতি")}</Link></li>
+                <li><Link to="/terms" className="transition-colors hover:text-primary">{L("Terms", "শর্তাবলি")}</Link></li>
+              </ul>
             </div>
           </div>
-          <div className="text-sm">
-            <p className="mb-3 font-semibold">{L("Prepare", "প্রস্তুতি")}</p>
-            <ul className="space-y-2.5 text-muted-foreground">
-              <li><Link to="/bcs" className="hover:text-primary">{L("BCS questions & solutions", "বিসিএস প্রশ্ন ও সমাধান")}</Link></li>
-              <li><Link to="/ntrca" className="hover:text-primary">{L("NTRCA", "এনটিআরসিএ শিক্ষক নিবন্ধন")}</Link></li>
-              <li><Link to="/primary-teacher" className="hover:text-primary">{L("Primary Teacher", "প্রাথমিক শিক্ষক")}</Link></li>
-              <li><Link to="/bank-jobs" className="hover:text-primary">{L("Bank jobs", "ব্যাংক চাকরি")}</Link></li>
-              <li><Link to="/model-tests" className="hover:text-primary">{L("Model tests", "মডেল টেস্ট")}</Link></li>
-              <li><Link to="/exams" className="hover:text-primary">{L("Exam syllabus & marks", "সিলেবাস ও নম্বর বণ্টন")}</Link></li>
-            </ul>
-          </div>
-          <div className="text-sm">
-            <p className="mb-3 font-semibold">{L("Stay updated", "আপডেট থাকুন")}</p>
-            <ul className="space-y-2.5 text-muted-foreground">
-              <li><Link to="/notices" className="hover:text-primary">{L("Notice board", "নোটিশ বোর্ড")}</Link></li>
-              <li><Link to="/calendar" className="hover:text-primary">{L("Exam calendar", "পরীক্ষার ক্যালেন্ডার")}</Link></li>
-              <li><Link to="/blog" className="hover:text-primary">{t("blog")}</Link></li>
-              <li><Link to="/about" className="hover:text-primary">{L("About bd3schools", "bd3schools সম্পর্কে")}</Link></li>
-              <li><Link to="/contact" className="hover:text-primary">{L("Contact & report a mistake", "যোগাযোগ ও ভুল জানান")}</Link></li>
-              <li><Link to="/privacy" className="hover:text-primary">{L("Privacy policy", "গোপনীয়তা নীতি")}</Link></li>
-              <li><Link to="/terms" className="hover:text-primary">{L("Terms", "শর্তাবলি")}</Link></li>
-            </ul>
-          </div>
         </div>
-        <div className="border-t border-border/70">
-          <p className="mx-auto max-w-6xl px-4 py-5 text-xs leading-relaxed text-muted-foreground">
-            {L(
-              "bd3schools is an independent preparation platform and is not affiliated with BPSC or any ministry. Always confirm dates on the official website and apply only through the official portal.",
-              "bd3schools একটি স্বাধীন প্রস্তুতি প্ল্যাটফর্ম; বিপিএসসি বা কোনো মন্ত্রণালয়ের সঙ্গে যুক্ত নয়। তারিখ সবসময় অফিসিয়াল ওয়েবসাইটে যাচাই করুন এবং শুধু অফিসিয়াল পোর্টালেই আবেদন করুন।"
-            )}{" "}
-            © {num("2026")} bd3schools.
-          </p>
+
+        <div className="border-t border-border/70 bg-muted/20">
+          <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs leading-relaxed text-muted-foreground md:flex-row md:items-center md:justify-between">
+            <p className="max-w-3xl">
+              {L(
+                "bd3schools is an independent preparation platform and is not affiliated with BPSC or any ministry. Always confirm dates on the official website and apply only through the official portal.",
+                "bd3schools একটি স্বাধীন প্রস্তুতি প্ল্যাটফর্ম; বিপিএসসি বা কোনো মন্ত্রণালয়ের সঙ্গে যুক্ত নয়। তারিখ সবসময় অফিসিয়াল ওয়েবসাইটে যাচাই করুন এবং শুধু অফিসিয়াল পোর্টালেই আবেদন করুন।"
+              )}
+            </p>
+            <p className="shrink-0 font-medium">© {num("2026")} bd3schools</p>
+          </div>
         </div>
       </footer>
     </div>

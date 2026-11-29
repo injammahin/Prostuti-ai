@@ -1,0 +1,54 @@
+<?php
+
+namespace App\Console\Commands;
+
+use App\Mail\LiveExamReminderMail;
+use App\Models\LiveExam;
+use Illuminate\Console\Command;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
+
+class SendLiveExamReminders extends Command
+{
+    protected $signature = 'live-exams:send-reminders';
+
+    protected $description = 'Send 1-hour reminder emails to registered participants for upcoming live exams';
+
+    public function handle(): int
+    {
+        $windowStart = now();
+        $windowEnd = now()->addMinutes(65);
+
+        $exams = LiveExam::query()
+            ->published()
+            ->whereNull('reminder_sent_at')
+            ->whereBetween('starts_at', [$windowStart, $windowEnd])
+            ->with('registrations')
+            ->get();
+
+        foreach ($exams as $exam) {
+            $sent = 0;
+            foreach ($exam->registrations as $registration) {
+                if ($registration->reminder_sent_at !== null) {
+                    continue;
+                }
+
+                try {
+                    Mail::to($registration->email)->send(new LiveExamReminderMail($exam, $registration));
+                    $registration->forceFill(['reminder_sent_at' => now()])->save();
+                    $sent++;
+                } catch (\Throwable $e) {
+                    Log::warning('Live exam reminder mail failed: ' . $e->getMessage(), [
+                        'live_exam_id' => $exam->id,
+                        'email' => $registration->email,
+                    ]);
+                }
+            }
+
+            $exam->forceFill(['reminder_sent_at' => now()])->save();
+            $this->info("Sent {$sent} reminder(s) for {$exam->title}");
+        }
+
+        return self::SUCCESS;
+    }
+}

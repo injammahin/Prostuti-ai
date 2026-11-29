@@ -63,6 +63,7 @@ class SitemapController extends Controller
             '/' => collect([$notices, $this->posts()->max()])->filter()->max(),
             '/blog' => Post::query()->published()->get(['updated_at'])->max('updated_at'),
             '/notices' => $notices,
+            '/age-calculator' => $notices,
             '/calendar' => $notices,
             '/daily' => null,
             '/exams' => null,

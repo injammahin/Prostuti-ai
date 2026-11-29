@@ -161,6 +161,7 @@ export const pastPapersApi = {
     const { papers } = await api(`/past-papers?exam=${encodeURIComponent(exam)}`)
     return { papers: papers.map((p) => ({ ...p, own: p.questions, questions: p.shown })) }
   },
+  topicFrequency: () => api("/topic-frequency"),
   /** One paper with every question, its answer and explanation, numbered 1 to N. */
   show: async (number, exam = "bcs-general") => {
     const { paper, questions, extra_questions: extra } = await api(`/past-papers/${encodeURIComponent(number)}?exam=${encodeURIComponent(exam)}`)
@@ -199,7 +200,18 @@ export const shareLinksApi = {
 }
 
 export const noticesApi = {
+  list: () => api("/notices"),
   show: (slug) => api(`/notices/${encodeURIComponent(slug)}`),
+}
+
+export const liveExamsApi = {
+  list: () => api("/live-exams"),
+  show: (slug, token) => api(`/live-exams/${encodeURIComponent(slug)}${token ? `?token=${encodeURIComponent(token)}` : ""}`),
+  register: (slug, payload) => api(`/live-exams/${encodeURIComponent(slug)}/register`, { method: "POST", body: payload }),
+  questions: (slug, token) => api(`/live-exams/${encodeURIComponent(slug)}/questions${token ? `?token=${encodeURIComponent(token)}` : ""}`),
+  submit: (slug, payload) => api(`/live-exams/${encodeURIComponent(slug)}/submit`, { method: "POST", body: payload }),
+  myHistory: () => api("/me/live-exams"),
+  rank: (slug) => api(`/live-exams/${encodeURIComponent(slug)}/rank`),
 }
 
 /** Pages made from the question bank (/bcs, /ntrca …): the same content as at their own address. */

@@ -47,6 +47,9 @@ const NoticeDetail = p(() => import("@/pages/public/NoticeDetail"))
 const Calendar = p(() => import("@/pages/public/Calendar"))
 const Exams = p(() => import("@/pages/public/Exams"))
 const ExamDetail = p(() => import("@/pages/public/ExamDetail"))
+const AgeCalculator = p(() => import("@/pages/public/AgeCalculator"))
+const LiveExams = p(() => import("@/pages/public/LiveExams"))
+const LiveExamDetail = p(() => import("@/pages/public/LiveExamDetail"))
 const ShareGate = p(() => import("@/pages/public/ShareGate"))
 const Blog = p(() => import("@/pages/public/Blog"))
 const BlogPost = p(() => import("@/pages/public/BlogPost"))
@@ -75,6 +78,8 @@ const Progress = a(() => import("@/pages/app/Progress"))
 const Notebook = a(() => import("@/pages/app/Notebook"))
 const Alerts = a(() => import("@/pages/app/Alerts"))
 const Settings = a(() => import("@/pages/app/Settings"))
+const LiveExamRank = a(() => import("@/pages/app/LiveExamRank"))
+const TopicMap = a(() => import("@/pages/app/TopicMap"))
 
 /** Small parts the visitor may open next (not needed for the first paint). */
 const siteParts = [() => import("@/components/MobileMenu"), () => import("@/components/SignupPrompt")]
@@ -217,6 +222,9 @@ function AppRoutes() {
           <Route path="notices" element={<NoticeBoard />} />
           <Route path="notices/category/:category" element={<NoticeBoard />} />
           <Route path="notices/:slug" element={<NoticePage />} />
+          <Route path="age-calculator" element={<AgeCalculator />} />
+          <Route path="live-exams" element={<LiveExams />} />
+          <Route path="live-exam/:slug" element={<LiveExamDetail />} />
           <Route path="contact" element={<ServerPage />} />
           <Route path="questions/*" element={<ServerPage />} />
           <Route path="calendar" element={<Calendar />} />
@@ -258,6 +266,7 @@ function AppRoutes() {
           <Route path="test/*" element={<Navigate to="/app/model-test" replace />} />
           <Route path="bcs-papers" element={<PastPapers />} />
           <Route path="bcs-papers/:number" element={<PaperSolutions />} />
+          <Route path="topic-map" element={<TopicMap />} />
           <Route path="written/*" element={<Navigate to="/app/practice" replace />} />
           <Route path="written" element={<Navigate to="/app/practice" replace />} />
           <Route path="medical" element={<Navigate to="/app/practice" replace />} />
@@ -272,6 +281,8 @@ function AppRoutes() {
           <Route path="viva" element={<Navigate to="/app" replace />} />
           <Route path="alerts" element={<MembersOnly><Alerts /></MembersOnly>} />
           <Route path="settings" element={<MembersOnly><Settings /></MembersOnly>} />
+          <Route path="live-exams" element={<MembersOnly><LiveExamRank /></MembersOnly>} />
+          <Route path="live-exams/:slug/rank" element={<MembersOnly><LiveExamRank /></MembersOnly>} />
         </Route>
 
         <Route path="admin/*" element={<GoToAdminPanel />} />

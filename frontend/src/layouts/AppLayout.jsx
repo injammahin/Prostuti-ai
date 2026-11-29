@@ -26,6 +26,8 @@ import {
   faBarsStaggered,
   faLock,
   faFileLines,
+  faTrophy,
+  faFire,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -55,6 +57,7 @@ const groups = [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
+      { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
@@ -66,6 +69,7 @@ const groups = [
       { to: "/app/progress", key: "progress", icon: faChartLine, locked: true },
       { to: "/app/plan", key: "planner", icon: faRoute, locked: true },
       { to: "/app/calendar", key: "calendar", icon: faCalendarDays },
+      { to: "/app/topic-map", key: "topicMap", icon: faFire },
       { to: "/app/exams", key: "exams", icon: faLayerGroup },
     ],
   },
@@ -90,8 +94,10 @@ const titles = {
   "/app": "dashboard",
   "/app/practice": "practice",
   "/app/model-test": "tests",
+  "/app/live-exams": "liveExams",
   "/app/test": "tests",
   "/app/bcs-papers": "papers",
+  "/app/topic-map": "topicMap",
   "/app/notices": "notices",
   "/app/progress": "progress",
   "/app/plan": "planner",

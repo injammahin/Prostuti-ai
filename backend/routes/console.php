@@ -13,3 +13,7 @@ Schedule::command('notices:close-expired')->dailyAt('00:05')->timezone('Asia/Dha
 
 // New Teletalk circulars arrive as drafts every morning (review and publish them in the admin panel).
 Schedule::command('notices:sync-teletalk')->dailyAt('08:00')->timezone('Asia/Dhaka')->withoutOverlapping();
+
+// Weekly Live Exam automation: 1-hour reminder & 30-min post-exam national rank emails.
+Schedule::command('live-exams:send-reminders')->everyFiveMinutes()->withoutOverlapping();
+Schedule::command('live-exams:send-results')->everyFiveMinutes()->withoutOverlapping();

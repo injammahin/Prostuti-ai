@@ -160,6 +160,15 @@ class AuthController extends Controller
             'email_verified_at' => $user->email_verified_at ?? now(),
         ])->save();
 
+        \App\Models\LiveExamRegistration::query()
+            ->where('email', $email)
+            ->whereNull('user_id')
+            ->update(['user_id' => $user->id]);
+        \App\Models\LiveExamSubmission::query()
+            ->where('email', $email)
+            ->whereNull('user_id')
+            ->update(['user_id' => $user->id]);
+
         ActivityLog::record(
             $isNewUser ? 'auth.registered' : 'auth.google',
             $isNewUser ? "{$user->name} created an account with Google" : "{$user->name} signed in with Google",

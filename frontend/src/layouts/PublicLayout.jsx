@@ -177,6 +177,7 @@ export default function PublicLayout() {
                 <li><Link to="/live-exams" className="transition-colors hover:text-primary">{L("Weekly live exams", "সাপ্তাহিক লাইভ পরীক্ষা")}</Link></li>
                 <li><Link to="/daily" className="transition-colors hover:text-primary">{L("Daily quiz", "আজকের কুইজ")}</Link></li>
                 <li><Link to="/age-calculator" className="transition-colors hover:text-primary">{L("Age & eligibility calculator", "বয়স ও যোগ্যতা ক্যালকুলেটর")}</Link></li>
+                <li><Link to="/bcs-topic-map" className="transition-colors hover:text-primary">{L("BCS topic frequency map", "বিসিএস টপিক ম্যাপ")}</Link></li>
                 <li><Link to="/exams" className="transition-colors hover:text-primary">{L("Exam syllabus & marks", "সিলেবাস ও নম্বর বণ্টন")}</Link></li>
                 <li><Link to="/calendar" className="transition-colors hover:text-primary">{L("Exam calendar", "পরীক্ষার ক্যালেন্ডার")}</Link></li>
               </ul>

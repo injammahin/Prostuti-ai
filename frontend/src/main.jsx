@@ -4,11 +4,35 @@ import "./index.css"
 import App from "./App.jsx"
 import { listenForPageActions } from "@/lib/page-actions"
 import { serverPage } from "@/lib/server-page"
+import AppErrorBoundary, { reloadForUpdate } from "@/components/AppErrorBoundary"
+
+// Browser page translation (common for Bangla pages in Chrome) swaps text nodes React still owns; React's next
+// update (e.g. a ticking timer) then throws "removeChild/insertBefore: not a child" and the whole app goes blank.
+// Ignoring those stale moves keeps the page working.
+if (typeof Node === "function" && Node.prototype) {
+  const removeChild = Node.prototype.removeChild
+  Node.prototype.removeChild = function (child) {
+    if (child.parentNode !== this) return child
+    return removeChild.call(this, child)
+  }
+  const insertBefore = Node.prototype.insertBefore
+  Node.prototype.insertBefore = function (node, reference) {
+    if (reference && reference.parentNode !== this) return node
+    return insertBefore.call(this, node, reference)
+  }
+}
+
+// The site was updated while this tab was open and a page file is gone: load the new version.
+window.addEventListener("vite:preloadError", (event) => {
+  if (reloadForUpdate()) event.preventDefault()
+})
 
 function start() {
   createRoot(document.getElementById("root")).render(
     <StrictMode>
-      <App />
+      <AppErrorBoundary>
+        <App />
+      </AppErrorBoundary>
     </StrictMode>
   )
 }

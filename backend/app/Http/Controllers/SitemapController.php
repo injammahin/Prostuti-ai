@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\LiveExam;
 use App\Models\Notice;
 use App\Models\Post;
 use App\Services\ExamPages;
@@ -59,15 +60,20 @@ class SitemapController extends Controller
         $content = PageShell::content();
         $legal = isset($content['legal']['updated']) ? Carbon::parse($content['legal']['updated']) : null;
 
+        $latestLive = LiveExam::query()->published()->max('updated_at');
+
         return collect([
             '/' => collect([$notices, $this->posts()->max()])->filter()->max(),
             '/blog' => Post::query()->published()->get(['updated_at'])->max('updated_at'),
             '/notices' => $notices,
             '/age-calculator' => $notices,
+            '/bcs-topic-map' => null,
+            '/live-exams' => $latestLive ? Carbon::parse($latestLive) : null,
             '/calendar' => $notices,
             '/daily' => null,
             '/exams' => null,
             '/contact' => null,
+            ...LiveExam::query()->published()->orderByDesc('starts_at')->get(['slug', 'updated_at'])->mapWithKeys(fn (LiveExam $e): array => ["/live-exam/{$e->slug}" => $e->updated_at]),
             ...collect($content['exams'] ?? [])->mapWithKeys(fn (array $exam): array => ["/exams/{$exam['slug']}" => null]),
             ...ExamPages::paths()->reject(fn (Carbon $changed, string $path): bool => $path === '/bcs' || str_starts_with($path, '/bcs/')),
             ...collect($content['legal']['pages'] ?? [])->map(fn (): ?Carbon => $legal)->mapWithKeys(fn (?Carbon $changed, string $key): array => ["/{$key}" => $changed]),

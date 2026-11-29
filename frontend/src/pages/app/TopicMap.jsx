@@ -1,13 +1,15 @@
 import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faFire, faMagnifyingGlass, faArrowRight, faLayerGroup, faChartBar, faFileLines, faListCheck, faBookOpen, faChevronRight } from "@fortawesome/free-solid-svg-icons"
+import { faFire, faMagnifyingGlass, faArrowRight, faLayerGroup, faChartBar, faFileLines, faListCheck, faBookOpen, faChevronRight, faShareNodes } from "@fortawesome/free-solid-svg-icons"
+import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { PageHeader } from "@/components/shared"
+import { Crumbs, PageHeader } from "@/components/shared"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
+import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
 /** One blue scale (the site's primary colour) for every heat level. */
@@ -36,11 +38,24 @@ const LEGEND = [
 
 const PAGE = 20
 
-export default function TopicMap() {
+export default function TopicMap({ publicView = false }) {
   const { L, num, mainExam } = useApp()
-  const { data, loading } = useApi(() => pastPapersApi.topicFrequency(mainExam || "bcs-general"), [mainExam], {
-    key: `topic-frequency-${mainExam || "bcs-general"}`,
+  const targetExam = publicView ? "bcs-general" : (mainExam || "bcs-general")
+  const { data, loading } = useApi(() => pastPapersApi.topicFrequency(targetExam), [targetExam], {
+    key: `topic-frequency-${targetExam}`,
   })
+
+  useSeo(
+    publicView
+      ? {
+          title: "BCS Topic Frequency Map (10th – 50th BCS Analysis) | বিসিএস টপিক ম্যাপ — bd3schools",
+          description:
+            "Interactive heatmap & data analysis of 5,300+ real BCS preliminary questions (10th to 50th BCS) by subject, year, and high-yield topics.",
+          keywords:
+            "bcs topic frequency map, bcs question analysis 10th to 50th, bcs subject wise marks distribution, বিসিএস প্রশ্ন বিশ্লেষণ, bd3schools",
+        }
+      : undefined
+  )
   const [selectedSubject, setSelectedSubject] = useState("all")
   const [search, setSearch] = useState("")
   const [order, setOrder] = useState("newest")
@@ -88,16 +103,31 @@ export default function TopicMap() {
   ]
 
   return (
-    <div className="space-y-6">
+    <div className={cn("space-y-6", publicView && "mx-auto max-w-6xl px-4 py-8")}>
+      {publicView && <Crumbs items={[[L("BCS Topic Map", "বিসিএস টপিক ম্যাপ")]]} />}
       <PageHeader
         title={L(`${examLabel} topic frequency map`, `${examLabel} টপিক ফ্রিকোয়েন্সি ম্যাপ`)}
         subtitle={L(`Which subjects and topics come up most in ${examLabel}, so you study what matters first.`, `${examLabel} পরীক্ষায় কোন বিষয় ও টপিক থেকে সবচেয়ে বেশি প্রশ্ন আসে—গুরুত্বপূর্ণগুলো আগে পড়ুন।`)}
         action={
-          <Button asChild size="sm" className="rounded-full">
-            <Link to="/app/practice">
-              {L("Start practice", "অনুশীলন শুরু করুন")} <FontAwesomeIcon icon={faArrowRight} />
-            </Link>
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="rounded-full"
+              onClick={() => {
+                navigator.clipboard?.writeText(`${window.location.origin}/bcs-topic-map`)
+                toast.success(L("Share link copied!", "শেয়ার লিংক কপি হয়েছে!"))
+              }}
+            >
+              <FontAwesomeIcon icon={faShareNodes} /> {L("Share", "শেয়ার")}
+            </Button>
+            <Button asChild size="sm" className="rounded-full">
+              <Link to="/app/practice">
+                {L("Start practice", "অনুশীলন শুরু করুন")} <FontAwesomeIcon icon={faArrowRight} />
+              </Link>
+            </Button>
+          </div>
         }
       />
 

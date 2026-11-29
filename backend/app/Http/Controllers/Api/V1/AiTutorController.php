@@ -14,6 +14,9 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
+use Psr\Http\Message\StreamInterface;
+use RuntimeException;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
  * "Ask AI why": explains a question's verified answer in clear Bangla or English.
@@ -55,7 +58,46 @@ PROMPT;
         'simple' => ['bn' => 'খুব সহজ ভাষায় ব্যাখ্যাটা বুঝিয়ে দাও।', 'en' => 'Explain this in very simple words.'],
     ];
 
+    /** Gemini thinking levels to try, lightest (fastest) first; null sends no thinking setting. */
+    private const THINKING_LEVELS = ['minimal', 'low', null];
+
+    /** How long a model that timed out or errored is skipped, so one slow model can't hold up every student. */
+    private const SKIP_SLOW_MODEL_MINUTES = 10;
+
     public function ask(AskTutorRequest $request): JsonResponse
+    {
+        ['reply' => $reply, 'source' => $source] = $this->answer($request, fn (string $chunk) => null);
+
+        return response()->json(['reply' => $reply, 'source' => $source]);
+    }
+
+    /**
+     * Same answer as ask(), sent as plain text while it is being written, so the first words show in about a second.
+     */
+    public function stream(AskTutorRequest $request): StreamedResponse
+    {
+        return response()->stream(function () use ($request): void {
+            $this->answer($request, function (string $chunk): void {
+                echo $chunk;
+                if (ob_get_level() > 0) {
+                    @ob_flush();
+                }
+                flush();
+            });
+        }, 200, [
+            'Content-Type' => 'text/plain; charset=UTF-8',
+            'Cache-Control' => 'no-cache, no-transform',
+            'X-Accel-Buffering' => 'no', // nginx: pass each chunk on at once
+        ]);
+    }
+
+    /**
+     * Writes the reply through $emit as it arrives and returns it in full.
+     *
+     * @param  callable(string): void  $emit
+     * @return array{reply: string, source: string}
+     */
+    private function answer(AskTutorRequest $request, callable $emit): array
     {
         $question = Question::query()->with('subject')->findOrFail($request->validated('question_id'));
         $lang = $request->validated('lang');
@@ -69,21 +111,31 @@ PROMPT;
             : null;
 
         if ($cacheKey && ($cached = Cache::get($cacheKey))) {
-            return response()->json(['reply' => $cached, 'source' => 'ai']);
+            $emit($cached);
+
+            return ['reply' => $cached, 'source' => 'ai'];
         }
 
-        $reply = $this->askClaude($question, $lang, $intent, $studentMessage, $history)
-            ?? $this->askGemini($question, $lang, $intent, $studentMessage, $history);
+        $reply = $this->askClaude($question, $lang, $intent, $studentMessage, $history);
+
+        if ($reply !== null) {
+            $emit($reply);
+        } else {
+            $reply = $this->askGemini($question, $lang, $intent, $studentMessage, $history, $emit);
+        }
 
         if ($reply === null) {
-            return response()->json(['reply' => $this->builtInReply($question, $lang, $intent), 'source' => 'built_in']);
+            $builtIn = $this->builtInReply($question, $lang, $intent);
+            $emit($builtIn);
+
+            return ['reply' => $builtIn, 'source' => 'built_in'];
         }
 
         if ($cacheKey) {
             Cache::put($cacheKey, $reply, now()->addDays(30));
         }
 
-        return response()->json(['reply' => $reply, 'source' => 'ai']);
+        return ['reply' => $reply, 'source' => 'ai'];
     }
 
     /**
@@ -141,10 +193,12 @@ PROMPT;
 
     /**
      * Google Gemini, used when GEMINI_API_KEY is set (and Claude is not configured or unavailable).
+     * Streams the reply through $emit; a model that recently timed out or failed is tried last.
      *
      * @param  list<array{role: string, text: string}>  $history
+     * @param  callable(string): void  $emit
      */
-    private function askGemini(Question $question, string $lang, string $intent, string $studentMessage, array $history): ?string
+    private function askGemini(Question $question, string $lang, string $intent, string $studentMessage, array $history, callable $emit): ?string
     {
         $apiKey = config('services.gemini.key');
 
@@ -165,7 +219,6 @@ PROMPT;
             'parts' => [['text' => $turn['content']]],
         ], $this->mergeConsecutiveRoles($turns));
 
-        // Try the main model first, then the fallbacks: a busy (503) or retired (404) model is skipped quickly.
         $models = collect([config('services.gemini.model')])
             ->merge(explode(',', (string) config('services.gemini.fallback_models')))
             ->map(fn (?string $model): string => trim((string) $model))
@@ -173,8 +226,11 @@ PROMPT;
             ->unique()
             ->values();
 
-        foreach ($models as $model) {
-            $text = $this->callGemini($apiKey, $model, $contents);
+        // Models that answered lately go first; one that just timed out waits at the back (still tried if all else fails).
+        [$healthy, $resting] = $models->partition(fn (string $model): bool => ! Cache::has("tutor:gemini-resting:{$model}"));
+
+        foreach ($healthy->merge($resting) as $model) {
+            $text = $this->streamGeminiModel($apiKey, $model, $contents, $emit);
 
             if ($text !== null) {
                 return $text;
@@ -185,39 +241,127 @@ PROMPT;
     }
 
     /**
-     * One generateContent call to a single Gemini model; null when it fails or returns no text.
+     * One streamed call to a single Gemini model, with the lightest thinking level it accepts (remembered per model).
+     * Returns the full text, or null when it failed before writing anything.
      *
      * @param  list<array{role: string, parts: list<array{text: string}>}>  $contents
+     * @param  callable(string): void  $emit
      */
-    private function callGemini(string $apiKey, string $model, array $contents): ?string
+    private function streamGeminiModel(string $apiKey, string $model, array $contents, callable $emit): ?string
     {
+        $levelKey = "tutor:gemini-thinking:{$model}";
+        $levels = Cache::has($levelKey) ? [Cache::get($levelKey)] : self::THINKING_LEVELS;
+
+        foreach ($levels as $level) {
+            $generationConfig = ['maxOutputTokens' => 2048, 'temperature' => 0.4];
+            if ($level !== null) {
+                $generationConfig['thinkingConfig'] = ['thinkingLevel' => $level];
+            }
+
+            try {
+                $response = Http::connectTimeout(4)
+                    ->timeout(25)
+                    ->withOptions(['stream' => true, 'read_timeout' => 10])
+                    ->withHeaders(['x-goog-api-key' => $apiKey])
+                    ->post("https://generativelanguage.googleapis.com/v1beta/models/{$model}:streamGenerateContent?alt=sse", [
+                        'systemInstruction' => ['parts' => [['text' => self::SYSTEM_PROMPT]]],
+                        'contents' => $contents,
+                        'generationConfig' => $generationConfig,
+                    ]);
+            } catch (ConnectionException $exception) {
+                $this->restModel($model, 'timed out', $exception->getMessage());
+
+                return null;
+            }
+
+            // This model doesn't take this thinking level: try the next one.
+            if ($response->status() === 400 && str_contains(strtolower($response->body()), 'thinking')) {
+                continue;
+            }
+
+            if (! $response->successful()) {
+                $this->restModel($model, 'failed', $response->status().' '.str($response->body())->limit(300));
+
+                return null;
+            }
+
+            $text = $this->readGeminiStream($response->toPsrResponse()->getBody(), $emit);
+
+            if ($text === '') {
+                $this->restModel($model, 'sent no text', '');
+
+                return null;
+            }
+
+            Cache::put($levelKey, $level, now()->addDays(7));
+
+            return $text;
+        }
+
+        return null;
+    }
+
+    /**
+     * Reads Gemini's server-sent events, passing each piece of answer text on as soon as it arrives.
+     *
+     * @param  callable(string): void  $emit
+     */
+    private function readGeminiStream(StreamInterface $body, callable $emit): string
+    {
+        $full = '';
+        $buffer = '';
+        $sawEvents = false;
+
+        $takeParts = function (?array $chunk) use (&$full, $emit): void {
+            foreach ($chunk['candidates'][0]['content']['parts'] ?? [] as $part) {
+                $piece = ($part['thought'] ?? false) ? '' : (string) ($part['text'] ?? '');
+                if ($full === '') {
+                    $piece = ltrim($piece);
+                }
+                if ($piece === '') {
+                    continue;
+                }
+                $full .= $piece;
+                $emit($piece);
+            }
+        };
+
         try {
-            $response = Http::timeout(30)
-                ->withHeaders(['x-goog-api-key' => $apiKey])
-                ->post("https://generativelanguage.googleapis.com/v1beta/models/{$model}:generateContent", [
-                    'systemInstruction' => ['parts' => [['text' => self::SYSTEM_PROMPT]]],
-                    'contents' => $contents,
-                    'generationConfig' => ['maxOutputTokens' => 2048, 'temperature' => 0.4],
-                ]);
-        } catch (ConnectionException $exception) {
-            Log::warning('Gemini tutor request timed out', ['model' => $model, 'message' => $exception->getMessage()]);
+            while (! $body->eof()) {
+                $buffer .= $body->read(2048);
 
-            return null;
+                while (($end = strpos($buffer, "\n")) !== false) {
+                    $line = trim(substr($buffer, 0, $end));
+                    $buffer = substr($buffer, $end + 1);
+
+                    if (str_starts_with($line, 'data:')) {
+                        $sawEvents = true;
+                        $takeParts(json_decode(trim(substr($line, 5)), true));
+                    }
+                }
+            }
+        } catch (RuntimeException $exception) {
+            // The connection stalled mid-answer: keep what already arrived.
+            Log::warning('Gemini tutor stream stalled', ['message' => $exception->getMessage()]);
         }
 
-        if (! $response->successful()) {
-            Log::warning('Gemini tutor request failed', ['model' => $model, 'status' => $response->status(), 'body' => str($response->body())->limit(300)->toString()]);
-
-            return null;
+        $rest = trim($buffer);
+        if (str_starts_with($rest, 'data:')) {
+            $takeParts(json_decode(trim(substr($rest, 5)), true));
+        } elseif (! $sawEvents && ($decoded = json_decode($rest, true)) !== null) {
+            // A plain JSON body: one response object, or a list of them.
+            foreach (array_is_list($decoded) ? $decoded : [$decoded] as $chunk) {
+                $takeParts(is_array($chunk) ? $chunk : null);
+            }
         }
 
-        $text = collect($response->json('candidates.0.content.parts', []))
-            ->reject(fn (array $part): bool => (bool) ($part['thought'] ?? false))
-            ->pluck('text')
-            ->filter()
-            ->implode('');
+        return rtrim($full);
+    }
 
-        return trim($text) !== '' ? trim($text) : null;
+    private function restModel(string $model, string $what, string $detail): void
+    {
+        Cache::put("tutor:gemini-resting:{$model}", true, now()->addMinutes(self::SKIP_SLOW_MODEL_MINUTES));
+        Log::warning("Gemini tutor model {$what}; trying it last for a while", ['model' => $model, 'detail' => $detail]);
     }
 
     /**

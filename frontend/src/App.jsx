@@ -223,6 +223,7 @@ function AppRoutes() {
           <Route path="notices/category/:category" element={<NoticeBoard />} />
           <Route path="notices/:slug" element={<NoticePage />} />
           <Route path="age-calculator" element={<AgeCalculator />} />
+          <Route path="bcs-topic-map" element={<TopicMap publicView />} />
           <Route path="live-exams" element={<LiveExams />} />
           <Route path="live-exam/:slug" element={<LiveExamDetail />} />
           <Route path="contact" element={<ServerPage />} />

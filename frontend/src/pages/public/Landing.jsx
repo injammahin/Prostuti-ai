@@ -62,7 +62,7 @@ export default function Landing() {
   useSeo({
     title: "Free BCS & Govt Job Exam Preparation | বিসিএস প্রস্তুতি – bd3schools",
     description: "Free BCS, NTRCA, Primary & bank job exam prep in Bangladesh. বিসিএস প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।",
-    keywords: "14 bcs question with solution, bcs question solution, 10th to 48th bcs question solution, বিসিএস প্রশ্ন সমাধান, bcs question bank, bcs preliminary question with answer, bcs model test online, govt job exam bangladesh, bd3schools",
+    keywords: "bcs question solution, 10th to 50th bcs question solution, বিসিএস প্রশ্ন সমাধান, bcs question bank, bcs preliminary question with answer, bcs model test online, govt job exam bangladesh, bd3schools",
     image: "/icon-512.png",
   })
 
@@ -101,8 +101,8 @@ export default function Landing() {
             <p className="mt-4 max-w-lg text-lg font-semibold md:text-xl">{L("Prepare smarter for BCS & every govt job exam.", "বিসিএস ও সব সরকারি চাকরির প্রস্তুতি এখন আরও স্মার্ট।")}</p>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">
               {L(
-                "Every BCS question solution from the 10th to the 48th, timed model tests, a daily quiz and verified exam dates in one simple app. বিসিএস প্রস্তুতি for your phone, free.",
-                "বিসিএস প্রস্তুতি এক অ্যাপে: ১০ম থেকে ৪৮তম বিসিএস প্রশ্ন সমাধান (BCS question solution), সময় ধরে মডেল টেস্ট, প্রতিদিনের কুইজ ও যাচাইকৃত পরীক্ষার তারিখ। সম্পূর্ণ ফ্রি।"
+                "Every BCS question solution from the 10th to the 50th, timed model tests, a daily quiz and verified exam dates in one simple app. বিসিএস প্রস্তুতি for your phone, free.",
+                "বিসিএস প্রস্তুতি এক অ্যাপে: ১০ম থেকে ৫০তম বিসিএস প্রশ্ন সমাধান (BCS question solution), সময় ধরে মডেল টেস্ট, প্রতিদিনের কুইজ ও যাচাইকৃত পরীক্ষার তারিখ। সম্পূর্ণ ফ্রি।"
               )}
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -209,7 +209,7 @@ export default function Landing() {
           <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-                <FontAwesomeIcon icon={faBookOpen} /> {L("10th–48th BCS", "১০ম–৪৮তম বিসিএস")}
+                <FontAwesomeIcon icon={faBookOpen} /> {L("10th–50th BCS", "১০ম–৫০তম বিসিএস")}
               </span>
               <h2 className="mt-3 text-2xl font-bold md:text-3xl">{L("Previous BCS questions & solutions", "বিগত বিসিএস প্রশ্ন ও সমাধান")}</h2>
               <p className="mt-1.5 text-sm text-muted-foreground md:text-base">
@@ -350,19 +350,19 @@ export default function Landing() {
         <div className="card grid items-center gap-6 overflow-hidden p-6 md:grid-cols-[1fr_auto] md:p-10">
           <div>
             <Pill tone="primary" className="px-3 py-1">
-              <FontAwesomeIcon icon={faBuildingColumns} /> {L("5 Major Government Exam Tracks", "৫টি প্রধান সরকারি পরীক্ষা")}
+              <FontAwesomeIcon icon={faBuildingColumns} /> {L("8 Major Government Exam Tracks", "৮টি প্রধান সরকারি পরীক্ষা")}
             </Pill>
-            <h2 className="mt-3 text-2xl font-extrabold md:text-3xl">{L("Comprehensive Preparation for Top 5 Exams", "সেরা ৫ পরীক্ষার পূর্ণাঙ্গ প্রস্তুতি")}</h2>
+            <h2 className="mt-3 text-2xl font-extrabold md:text-3xl">{L("Comprehensive Preparation for All 8 Exams", "সব ৮টি পরীক্ষার পূর্ণাঙ্গ প্রস্তুতি")}</h2>
             <p className="mt-2 max-w-xl text-muted-foreground">
               {L(
-                "BCS General, NTRCA Teacher Registration, Primary Assistant Teacher, Combined Bank Jobs and Bangladesh Bank. Full model tests, authentic question banks, and detailed explanations.",
-                "বিসিএস সাধারণ, এনটিআরসিএ শিক্ষক নিবন্ধন, প্রাথমিক সহকারী শিক্ষক, সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক। পূর্ণাঙ্গ মডেল টেস্ট, নির্ভরযোগ্য প্রশ্নব্যাংক ও বিস্তারিত ব্যাখ্যা।"
+                "Special BCS (Medical), BCS General, Petrobangla, NSI, NTRCA Teacher Registration, Primary Assistant Teacher, Combined Bank Jobs and Bangladesh Bank. Full model tests, authentic question banks, and detailed explanations.",
+                "স্পেশাল বিসিএস (মেডিকেল), বিসিএস সাধারণ, পেট্রোবাংলা, এনএসআই, এনটিআরসিএ শিক্ষক নিবন্ধন, প্রাথমিক সহকারী শিক্ষক, সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক। পূর্ণাঙ্গ মডেল টেস্ট, নির্ভরযোগ্য প্রশ্নব্যাংক ও বিস্তারিত ব্যাখ্যা।"
               )}
             </p>
           </div>
           <Button asChild className="h-12 bg-primary px-6 text-base text-white shadow-primary/25 hover:bg-primary/90">
             <Link to="/exams">
-              {L("Explore All 5 Exams", "৫টি পরীক্ষাই দেখুন")} <FontAwesomeIcon icon={faArrowRight} />
+              {L("Explore All 8 Exams", "৮টি পরীক্ষাই দেখুন")} <FontAwesomeIcon icon={faArrowRight} />
             </Link>
           </Button>
         </div>
@@ -371,7 +371,7 @@ export default function Landing() {
       {/* From the blog — internal links help search engines find the articles */}
       {latestPosts.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 pt-16 md:pt-24">
-          <SectionTitle title={L("From the blog", "ব্লগ থেকে")} to="/blog" linkLabel={L("All articles", "সব লেখা")} />
+          <SectionTitle title={L("Guides, circulars & study tips", "প্রস্তুতি গাইড ও সার্কুলার")} to="/blog" linkLabel={L("All articles", "সব লেখা")} />
           <div className="stagger grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {latestPosts.map((p) => (
               <PostCard key={p.slug} post={p} L={L} />

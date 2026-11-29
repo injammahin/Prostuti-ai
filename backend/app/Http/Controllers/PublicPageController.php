@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Http\Controllers\Api\V1\PostController;
+use App\Http\Controllers\Api\V1\TopicFrequencyController;
+use App\Models\LiveExam;
 use App\Models\Post;
 use App\Services\ExamPages;
 use App\Services\NoticePages;
@@ -38,8 +40,8 @@ class PublicPageController extends Controller
 
             return new PublicPage(
                 path: '/',
-                title: 'Free BCS & Govt Job Exam Preparation | বিসিএস প্রস্তুতি – bd3schools',
-                description: 'Free BCS, NTRCA, Primary & bank job exam prep in Bangladesh. বিসিএস প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।',
+                title: 'Free BCS, Special Medical BCS, NSI, Petrobangla & Govt Job Prep | bd3schools',
+                description: 'Free BCS General, Special BCS (Medical), Petrobangla, NSI, NTRCA, Primary & Bank job exam prep in Bangladesh. বিসিএস প্রশ্ন সমাধান, সাপ্তাহিক লাইভ পরীক্ষা, বয়স ক্যালকুলেটর ও চাকরির নোটিশ।',
                 view: 'seo.home',
                 viewData: [
                     'content' => $content,
@@ -157,6 +159,98 @@ class PublicPageController extends Controller
             viewData: ['daily' => PageShell::content()['daily'] ?? []],
             crumbs: ['Home' => '/', 'Daily quiz' => '/daily'],
         ));
+    }
+
+    public function ageCalculator(Request $request): Response|RedirectResponse
+    {
+        return $this->page($request, fn (): PublicPage => new PublicPage(
+            path: '/age-calculator',
+            title: 'সরকারি চাকরির বয়স ক্যালকুলেটর ২০২৬ | Govt Job Age Calculator BD — bd3schools',
+            description: 'সরকারি চাকরির বয়স ক্যালকুলেটর (Govt Job Age Calculator Bangladesh): জন্ম তারিখ, ডিগ্রি ও জেলা দিয়ে সঠিক বয়স (বছর, মাস, দিন) হিসাব করুন এবং চলমান কোন কোন সরকারি নিয়োগ বিজ্ঞপ্তিতে আবেদন করতে পারবেন তা দেখুন।',
+            view: 'seo.age-calculator',
+            viewData: ['notices' => $this->notices()->take(12)],
+            crumbs: ['Home' => '/', 'Age calculator' => '/age-calculator'],
+            jsonLd: [
+                '@context' => 'https://schema.org',
+                '@type' => 'WebApplication',
+                'name' => 'সরকারি চাকরির বয়স ক্যালকুলেটর | Govt Job Age Calculator BD',
+                'url' => PublicPage::absolute('/age-calculator'),
+                'applicationCategory' => 'UtilitiesApplication',
+                'operatingSystem' => 'Any',
+                'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'BDT'],
+            ],
+        ));
+    }
+
+    public function liveExams(Request $request): Response|RedirectResponse
+    {
+        return $this->page($request, function (): PublicPage {
+            $exams = LiveExam::query()->published()->orderByDesc('starts_at')->limit(12)->get();
+
+            return new PublicPage(
+                path: '/live-exams',
+                title: 'Weekly Free Live Exams & National Rank | সাপ্তাহিক লাইভ পরীক্ষা — bd3schools',
+                description: 'Register free for bd3schools weekly BCS, Bank, NSI, Petrobangla & Primary live exams. Get 1-hour reminder emails, national rank, and a shareable rank card.',
+                view: 'seo.live-exams',
+                viewData: ['liveExams' => $exams],
+                crumbs: ['Home' => '/', 'Live exams' => '/live-exams'],
+            );
+        });
+    }
+
+    public function liveExam(Request $request, string $slug): Response|RedirectResponse
+    {
+        return $this->page($request, function () use ($slug): ?PublicPage {
+            $exam = LiveExam::query()->published()->with('modelTest')->where('slug', $slug)->first();
+            if (! $exam) {
+                return null;
+            }
+            $starts = $exam->starts_at?->copy()->timezone('Asia/Dhaka')->format('D, d M Y · g:i A') . ' (BD Time)';
+
+            return new PublicPage(
+                path: "/live-exam/{$slug}",
+                title: "{$exam->title} | Weekly Live Exam — bd3schools",
+                description: $exam->description ?: "Register free for {$exam->title} on {$starts}. Compete nationwide and get your national rank card on bd3schools.",
+                view: 'seo.live-exam',
+                viewData: ['exam' => $exam],
+                crumbs: ['Home' => '/', 'Live exams' => '/live-exams', $exam->title => "/live-exam/{$slug}"],
+                jsonLd: [
+                    '@context' => 'https://schema.org',
+                    '@type' => 'EducationEvent',
+                    'name' => $exam->title,
+                    'startDate' => $exam->starts_at?->toIso8601String(),
+                    'endDate' => $exam->ends_at?->toIso8601String(),
+                    'eventAttendanceMode' => 'https://schema.org/OnlineEventAttendanceMode',
+                    'location' => ['@type' => 'VirtualLocation', 'url' => PublicPage::absolute("/live-exam/{$slug}")],
+                    'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'BDT'],
+                ],
+            );
+        });
+    }
+
+    public function topicMap(Request $request): Response|RedirectResponse
+    {
+        return $this->page($request, function () use ($request): PublicPage {
+            $data = (new TopicFrequencyController)->index($request)->getData(true);
+            $summary = $data['summary'] ?? [];
+
+            return new PublicPage(
+                path: '/bcs-topic-map',
+                title: 'BCS Topic Frequency Map (10th – 50th BCS Analysis) — bd3schools',
+                description: 'Data analysis & heatmap of 5,300+ real BCS preliminary questions (10th to 50th BCS) by subject, year, and most frequent topics.',
+                view: 'seo.topic-map',
+                viewData: ['summary' => $summary],
+                crumbs: ['Home' => '/', 'BCS Topic Map' => '/bcs-topic-map'],
+                jsonLd: [
+                    '@context' => 'https://schema.org',
+                    '@type' => 'Dataset',
+                    'name' => 'BCS Preliminary Topic Frequency Map (10th to 50th BCS)',
+                    'description' => 'Subject and topic frequency analysis across 41 BCS preliminary examinations in Bangladesh.',
+                    'url' => PublicPage::absolute('/bcs-topic-map'),
+                    'creator' => ['@type' => 'Organization', 'name' => 'bd3schools'],
+                ],
+            );
+        });
     }
 
     /**

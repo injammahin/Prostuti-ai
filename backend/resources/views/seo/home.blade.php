@@ -1,7 +1,7 @@
 <section class="mx-auto max-w-6xl px-4 pt-8 pb-14 md:pt-14">
     <h1 class="mt-6 max-w-2xl text-[2.2rem] leading-[1.12] font-semibold tracking-[-0.03em] text-balance sm:text-[3.1rem] lg:text-[3.5rem]">Free <span class="text-primary">BCS</span> &amp; Govt Job Exam Preparation in Bangladesh</h1>
     <p class="mt-4 max-w-lg text-lg font-semibold md:text-xl">Prepare smarter for BCS &amp; every govt job exam.</p>
-    <p class="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">Every BCS question solution from the 10th to the 48th, timed model tests, a daily quiz and verified exam dates in one simple app. <span class="bn" lang="bn">বিসিএস প্রস্তুতি</span> for your phone, free.</p>
+    <p class="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">Every BCS question solution from the 10th to the 50th, timed model tests, a daily quiz and verified exam dates in one simple app. <span class="bn" lang="bn">বিসিএস প্রস্তুতি</span> for your phone, free.</p>
     <p class="mt-8"><a href="/bcs" class="text-sm font-semibold text-primary">Previous BCS questions &amp; solutions — free</a></p>
     <div class="relative mx-auto mt-8 w-full max-w-[26.5rem]"><img src="/illustrations/study-desk.webp" srcset="/illustrations/study-desk-480.webp 480w, /illustrations/study-desk.webp 900w" sizes="(min-width: 448px) 424px, 92vw" alt="Student preparing at a desk" width="900" height="900" fetchpriority="high" class="aspect-square w-full object-contain"></div>
 </section>
@@ -48,7 +48,7 @@
     </ul>
 </section>
 <section class="mx-auto max-w-6xl px-4 pt-16">
-    <h2 class="text-[1.05rem] font-bold">From the blog</h2>
+    <h2 class="text-[1.05rem] font-bold">Guides, circulars &amp; study tips</h2>
     <ul class="mt-3 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         @foreach ($posts as $post)
             <li class="card p-5"><a href="{{ $post['url'] }}" class="bn font-bold" lang="{{ $post['lang'] }}">{{ $post['title'] }}</a><p class="bn mt-1 text-sm text-muted-foreground">{{ $post['excerpt'] }}</p></li>

@@ -111,34 +111,115 @@ export default function AskAiSheet({ open, onOpenChange, question }) {
   const [lang, setLang] = useState(question?.lang === "en" ? "en" : "bn")
   const [msgs, setMsgs] = useState([]) // { role: "user"|"assistant", text, error? }
   const [text, setText] = useState("")
-  const [typing, setTyping] = useState(false)
+  const [typing, setTyping] = useState(false) // waiting for the first words
+  const [replying, setReplying] = useState(false) // from sending until the reply is complete
   const [lastRequest, setLastRequest] = useState(null)
-  const end = useRef(null)
+  const [dragY, setDragY] = useState(0)
+  const list = useRef(null)
+  const content = useRef(null)
+  const request = useRef(null) // the reply being written, so closing the panel stops it
+  const outsideTouch = useRef(null)
+  const dragStart = useRef(null)
   const t = copy[lang]
 
   useEffect(() => {
     if (open) {
       setMsgs([])
+      setDragY(0)
       setLang(question?.lang === "en" ? "en" : "bn")
     }
+    return () => request.current?.abort()
   }, [open, question?.id, question?.lang])
-  useEffect(() => end.current?.scrollIntoView({ behavior: "smooth" }), [msgs, typing])
+
+  const startDrag = (y) => {
+    dragStart.current = { y, at: Date.now() }
+  }
+  const moveDrag = (y) => {
+    if (!dragStart.current) return
+    const delta = Math.max(0, y - dragStart.current.y)
+    setDragY(delta)
+  }
+  const endDrag = (y) => {
+    if (!dragStart.current) return
+    const delta = Math.max(0, y - dragStart.current.y)
+    const elapsed = Date.now() - dragStart.current.at
+    dragStart.current = null
+    if (delta > 85 || (delta > 45 && elapsed < 260)) {
+      setDragY(0)
+      onOpenChange(false)
+    } else {
+      setDragY(0)
+    }
+  }
+  // Keep the newest words in view (scrolls only the chat list, never the page behind it).
+  useEffect(() => {
+    const el = list.current
+    if (el) el.scrollTop = el.scrollHeight
+  }, [msgs, typing])
+
+  // Phones: a swipe that starts on the dimmed area must not close the panel; only a plain tap there does.
+  useEffect(() => {
+    if (!open) return
+    const onUp = (e) => {
+      const start = outsideTouch.current
+      outsideTouch.current = null
+      if (!start || content.current?.contains(e.target)) return
+      const moved = Math.hypot(e.clientX - start.x, e.clientY - start.y)
+      if (moved < 10 && Date.now() - start.at < 500) onOpenChange(false)
+    }
+    document.addEventListener("pointerup", onUp)
+    return () => document.removeEventListener("pointerup", onUp)
+  }, [open, onOpenChange])
 
   const send = async ({ intent, label, message, replyLang }) => {
-    if (!question?.id || typing) return
-    const history = msgs.filter((m) => !m.error).map((m) => ({ role: m.role, text: m.text })).slice(-8)
+    if (!question?.id || replying) return
+    const history = msgs.filter((m) => !m.error && m.text).map((m) => ({ role: m.role, text: m.text })).slice(-8)
     setMsgs((m) => [...m, { role: "user", text: label }])
     setText("")
     setTyping(true)
+    setReplying(true)
     setLastRequest({ intent, label, message, replyLang })
+
+    request.current?.abort()
+    const controller = new AbortController()
+    request.current = controller
+    let started = false
+    let frame = 0
+    let latest = ""
+    // Show the reply as it is written; at most one screen update per frame keeps phones smooth.
+    const show = (value) => {
+      latest = value
+      if (frame) return
+      frame = requestAnimationFrame(() => {
+        frame = 0
+        if (controller.signal.aborted || !latest.trim()) return
+        if (!started) {
+          started = true
+          setTyping(false)
+          setMsgs((m) => [...m, { role: "assistant", text: latest }])
+        } else {
+          setMsgs((m) => [...m.slice(0, -1), { role: "assistant", text: latest }])
+        }
+      })
+    }
+
     try {
-      const res = await aiApi.explain({ questionId: question.id, intent, message, lang: replyLang, history })
-      const reply = typeof res?.reply === "string" ? res.reply.trim() : ""
-      setMsgs((m) => [...m, reply ? { role: "assistant", text: reply } : { role: "assistant", text: t.empty, error: true }])
+      const reply = (await aiApi.explainStream({ questionId: question.id, intent, message, lang: replyLang, history, onText: show, signal: controller.signal })).trim()
+      cancelAnimationFrame(frame)
+      if (controller.signal.aborted) return
+      const final = reply ? { role: "assistant", text: reply } : { role: "assistant", text: t.empty, error: true }
+      setMsgs((m) => (started ? [...m.slice(0, -1), final] : [...m, final]))
     } catch (e) {
-      setMsgs((m) => [...m, { role: "assistant", text: String(e?.message || t.empty), error: true }])
+      cancelAnimationFrame(frame)
+      if (controller.signal.aborted || e?.name === "AbortError") return
+      const failed = { role: "assistant", text: String(e?.message || t.empty), error: true }
+      setMsgs((m) => (started ? [...m.slice(0, -1), failed] : [...m, failed]))
     } finally {
-      setTyping(false)
+      if (request.current === controller) {
+        request.current = null
+        setTyping(false)
+        setReplying(false)
+      }
     }
   }
 
@@ -157,8 +238,45 @@ export default function AskAiSheet({ open, onOpenChange, question }) {
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange}>
-      <SheetContent side="bottom" className="mx-auto flex h-[82dvh] max-w-lg flex-col gap-0 rounded-t-3xl p-0">
-        <SheetHeader className="border-b pr-12">
+      <SheetContent
+        ref={content}
+        side="bottom"
+        style={{ transform: dragY > 0 ? `translateY(${dragY}px)` : undefined, transition: dragY > 0 ? "none" : "transform 0.2s ease" }}
+        className="mx-auto flex h-[90dvh] max-w-lg flex-col gap-0 overscroll-none rounded-t-3xl p-0 sm:h-[82dvh]"
+        onPointerDownOutside={(e) => {
+          const p = e.detail?.originalEvent
+          // Touch: Radix only reports it once it ended as a tap (a swipe never gets here), so let it close.
+          if (p?.pointerType === "touch") return
+          // Mouse or pen (also phone emulators): decide on pointer-up, so a drag doesn't close it.
+          e.preventDefault()
+          outsideTouch.current = p ? { x: p.clientX, y: p.clientY, at: Date.now() } : null
+        }}
+      >
+        <div
+          className="flex cursor-grab touch-none justify-center pt-2.5 pb-1 active:cursor-grabbing"
+          onTouchStart={(e) => startDrag(e.touches[0].clientY)}
+          onTouchMove={(e) => moveDrag(e.touches[0].clientY)}
+          onTouchEnd={(e) => endDrag(e.changedTouches[0].clientY)}
+          onMouseDown={(e) => {
+            startDrag(e.clientY)
+            const onMove = (ev) => moveDrag(ev.clientY)
+            const onUp = (ev) => {
+              endDrag(ev.clientY)
+              window.removeEventListener("mousemove", onMove)
+              window.removeEventListener("mouseup", onUp)
+            }
+            window.addEventListener("mousemove", onMove)
+            window.addEventListener("mouseup", onUp)
+          }}
+        >
+          <span className="h-1.5 w-11 rounded-full bg-muted-foreground/30" aria-hidden="true" />
+        </div>
+        <SheetHeader
+          className="border-b pt-1.5 pr-12 touch-none"
+          onTouchStart={(e) => startDrag(e.touches[0].clientY)}
+          onTouchMove={(e) => moveDrag(e.touches[0].clientY)}
+          onTouchEnd={(e) => endDrag(e.changedTouches[0].clientY)}
+        >
           <div className="flex items-center justify-between gap-3">
             <SheetTitle className={cn("flex items-center gap-2", lang === "bn" && "bn")}>
               <FontAwesomeIcon icon={faWandMagicSparkles} className="text-primary" /> <span>{t.title}</span>
@@ -184,7 +302,7 @@ export default function AskAiSheet({ open, onOpenChange, question }) {
         </SheetHeader>
 
         <AiErrorBoundary key={question?.id} message={t.crashed} retry={t.retry}>
-        <div className="flex-1 space-y-3 overflow-y-auto p-4">
+        <div ref={list} className="flex-1 space-y-3 overflow-y-auto overscroll-contain p-4">
           {msgs.length === 0 && (
             <div className="space-y-2">
               {t.suggestions.map(([intent, label]) => (
@@ -227,7 +345,6 @@ export default function AskAiSheet({ open, onOpenChange, question }) {
               <span className={cn(lang === "bn" && "bn")}>{t.thinking}</span>
             </div>
           )}
-          <div ref={end} />
         </div>
         </AiErrorBoundary>
 
@@ -248,7 +365,7 @@ export default function AskAiSheet({ open, onOpenChange, question }) {
             maxLength={500}
             className={cn("h-11 flex-1 rounded-full border bg-card px-4 text-base outline-none focus:border-primary md:text-sm", lang === "bn" && "bn")}
           />
-          <button type="submit" className="grid size-11 place-items-center rounded-full bg-primary text-primary-foreground disabled:opacity-50" disabled={!text.trim() || typing} aria-label="Send">
+          <button type="submit" className="grid size-11 place-items-center rounded-full bg-primary text-primary-foreground disabled:opacity-50" disabled={!text.trim() || replying} aria-label="Send">
             <FontAwesomeIcon icon={faPaperPlane} />
           </button>
         </form>

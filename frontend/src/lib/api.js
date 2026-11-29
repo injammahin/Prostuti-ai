@@ -272,6 +272,49 @@ export const aiApi = {
   /** intent: "why_others" | "trick" | "simple" | "free"; history: [{ role: "user"|"assistant", text }] */
   explain: ({ questionId, intent, message, lang, history }) =>
     api("/ai/explain", { method: "POST", body: { question_id: questionId, intent, message: message || undefined, lang, history } }),
+  /**
+   * Same as explain, but calls onText(textSoFar) as the answer is written, so the first words show in about a second.
+   * Resolves with the full reply. Falls back to the one-shot request if streaming isn't available.
+   */
+  explainStream: async ({ questionId, intent, message, lang, history, onText, signal }) => {
+    const body = { question_id: questionId, intent, message: message || undefined, lang, history }
+    const token = tokenStore.get()
+    let res
+    try {
+      res = await fetch(`${API_URL}/ai/explain/stream`, {
+        method: "POST",
+        signal,
+        headers: {
+          Accept: "text/plain",
+          "Content-Type": "application/json",
+          "X-Visitor-Id": visitorId(),
+          ...(token ? { Authorization: `Bearer ${token}` } : {}),
+        },
+        body: JSON.stringify(body),
+      })
+    } catch (e) {
+      if (e?.name === "AbortError") throw e
+      throw new ApiError("Can't reach the server. Check your internet connection and try again.", 0)
+    }
+    if (res.status === 429) throw new ApiError("Too many tries. Please wait a minute and try again.", 429)
+    if (!res.ok || !res.body) {
+      const data = await api("/ai/explain", { method: "POST", body, silent: true })
+      onText?.(data.reply ?? "")
+      return data.reply ?? ""
+    }
+    const reader = res.body.getReader()
+    const decoder = new TextDecoder()
+    let text = ""
+    for (;;) {
+      const { done, value } = await reader.read()
+      if (done) break
+      text += decoder.decode(value, { stream: true })
+      onText?.(text)
+    }
+    text += decoder.decode()
+    onText?.(text)
+    return text
+  },
   chat: ({ message, lang, history }) =>
     api("/ai/chat", { method: "POST", body: { message, lang, history } }),
 }

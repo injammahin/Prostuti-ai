@@ -201,7 +201,7 @@ export default function Onboarding() {
           <p className="mt-4 text-lg font-bold">{exams.find((e) => e.slug === form.main)?.name || "BCS"} Preparation</p>
           <p className="mt-1 text-sm text-muted-foreground">Your personalized dashboard, question bank, and daily routine are configured.</p>
           <ul className="mx-auto mt-4 max-w-xs space-y-2 text-left text-sm text-muted-foreground">
-            <li>✓ Full access to 10th–48th BCS question bank</li>
+            <li>✓ Full access to 10th–50th BCS question bank</li>
             <li>✓ Unlimited model tests with instant analysis</li>
             <li>✓ Daily streak & subject progress tracking</li>
           </ul>

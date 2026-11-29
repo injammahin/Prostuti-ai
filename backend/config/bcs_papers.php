@@ -15,10 +15,10 @@
 return [
     'first' => (int) env('BCS_PAPERS_FIRST', 10),
 
-    'latest' => (int) env('BCS_PAPERS_LATEST', 48),
+    'latest' => (int) env('BCS_PAPERS_LATEST', 50),
 
     // Special BCS (held for particular cadres, e.g. health). Shown with a "Special" tag.
-    'special' => [32, 39, 42, 48],
+    'special' => [32, 39, 42, 48, 49],
 
     // Papers had 200 questions from the 35th BCS on and 100 before that. Seed files pad the older papers to 200 with
     // practice questions; those are not part of the paper and never shown as such.
@@ -40,5 +40,6 @@ return [
         35 => '2015-03-06', 36 => '2016-01-08', 37 => '2016-09-30', 38 => '2017-12-29', 39 => '2018-08-03',
         40 => '2019-05-03', 41 => '2021-03-19', 42 => '2021-02-26', 43 => '2021-10-29', 44 => '2022-05-27',
         45 => '2023-05-19', 46 => '2024-04-26', 47 => '2025-09-19', 48 => '2025-07-18',
+        49 => '2025-10-10', 50 => '2026-01-30',
     ],
 ];

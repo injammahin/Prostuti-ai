@@ -5,6 +5,7 @@ namespace App\Filament\Resources\Notices\Tables;
 use App\Filament\Resources\Notices\NoticeResource;
 use App\Models\Notice;
 use Filament\Actions\Action;
+use Filament\Actions\BulkAction;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
@@ -18,6 +19,7 @@ use Filament\Tables\Columns\ToggleColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Collection;
 
 class NoticesTable
 {
@@ -105,6 +107,16 @@ class NoticesTable
                 NoticeResource::duplicateAction(),
             ])
             ->toolbarActions([
+                BulkAction::make('publishSelected')
+                    ->label('Publish selected')
+                    ->icon(Heroicon::OutlinedRocketLaunch)
+                    ->color('success')
+                    ->requiresConfirmation()
+                    ->modalDescription('The selected drafts go live on the website now, dated today.')
+                    ->deselectRecordsAfterCompletion()
+                    ->action(function (Collection $records): void {
+                        $records->reject->is_published->each(fn (Notice $notice) => $notice->forceFill(['is_published' => true, 'published_on' => today()])->save());
+                    }),
                 BulkActionGroup::make([
                     DeleteBulkAction::make(),
                 ]),

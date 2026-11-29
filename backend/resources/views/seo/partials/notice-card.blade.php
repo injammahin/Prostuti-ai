@@ -41,8 +41,9 @@
                     <span class="{{ $pill }} bg-success/12 text-success-ink">New</span>
                 @endif
             </span>
-            <span class="bn line-clamp-2 block text-[0.95rem] leading-snug font-bold transition-colors group-hover:text-primary">{{ $notice['heading'] ?? $notice['title'] }}</span>
-            <span class="mt-1 line-clamp-1 block text-sm text-muted-foreground">{{ $notice['heading'] ? $notice['title'] : $notice['summary'] }}</span>
+            {{-- line-clamp sets its own display; adding "block" here would switch the clamping off. --}}
+            <span class="bn line-clamp-2 text-[0.95rem] leading-snug font-bold transition-colors group-hover:text-primary">{{ $notice['heading'] ?? $notice['title'] }}</span>
+            <span class="mt-1 line-clamp-1 text-sm text-muted-foreground">{{ $notice['heading'] ? $notice['title'] : $notice['summary'] }}</span>
             <span class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
                 <span class="font-semibold text-foreground/80">{{ $notice['org'] }}</span>
                 <span>Published <time datetime="{{ $notice['published'] }}">{{ $day($notice['published']) }}</time></span>

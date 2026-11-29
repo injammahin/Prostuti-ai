@@ -17,9 +17,9 @@ export default function PastPapers() {
   const [query, setQuery] = useState("")
 
   useSeo({
-    title: "Previous BCS Questions & Full Solutions (10th to 48th BCS) | বিগত বিসিএস প্রশ্ন সমাধান — bd3schools",
-    description: "১০ম থেকে ৪৮তম বিসিএস প্রিলিমিনারি পরীক্ষার ৩৯টি আসল প্রশ্নপত্র, ২০০টি প্রশ্ন ও পূর্ণাঙ্গ নির্ভুল সমাধান। অনলাইনে পরীক্ষা দিন বা বিনামূল্যে PDF সংগ্রহ করুন।",
-    keywords: "10th to 48th bcs question solution, 14 bcs question with solution, bcs question bank, bcs preliminary question with answer, বিগত বিসিএস প্রশ্ন সমাধান, bcs previous year question, bd3schools",
+    title: "Previous BCS Questions & Full Solutions (10th to 50th BCS) | বিগত বিসিএস প্রশ্ন সমাধান — bd3schools",
+    description: "১০ম থেকে ৫০তম বিসিএস প্রিলিমিনারি পরীক্ষার ৪১টি আসল প্রশ্নপত্র, ২০০টি প্রশ্ন ও পূর্ণাঙ্গ নির্ভুল সমাধান। অনলাইনে পরীক্ষা দিন বা বিনামূল্যে PDF সংগ্রহ করুন।",
+    keywords: "10th to 50th bcs question solution, 14 bcs question with solution, bcs question bank, bcs preliminary question with answer, বিগত বিসিএস প্রশ্ন সমাধান, bcs previous year question, bd3schools",
   })
 
   const papers = useMemo(() => {
@@ -98,8 +98,8 @@ export default function PastPapers() {
           ) : (
             <div className="grid gap-3 sm:grid-cols-2 md:gap-4 xl:grid-cols-3">
               {papers.map((paper) => {
-                const is48th = paper.number === 48
-                const is47th = paper.number === 47
+                const isLatestSpecial = paper.number === 49
+                const isLatestGeneral = paper.number === 50
                 const isHighlight = true
                 return (
                   <div
@@ -121,12 +121,12 @@ export default function PastPapers() {
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5 flex-wrap">
                           <h3 className="leading-snug font-bold">{L(paper.name, paper.name_bn)}</h3>
-                          {is48th && (
+                          {isLatestSpecial && (
                             <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 text-[0.65rem] font-bold text-emerald-600 dark:text-emerald-400">
                               {L("Latest Special", "সর্বশেষ বিশেষ")}
                             </span>
                           )}
-                          {is47th && (
+                          {isLatestGeneral && (
                             <span className="rounded-full bg-blue-500/15 px-2 py-0.5 text-[0.65rem] font-bold text-blue-600 dark:text-blue-400">
                               {L("Latest General", "সর্বশেষ সাধারণ")}
                             </span>

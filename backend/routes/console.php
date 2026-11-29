@@ -10,3 +10,6 @@ Artisan::command('inspire', function () {
 
 // Needs the server cron: * * * * * php artisan schedule:run
 Schedule::command('notices:close-expired')->dailyAt('00:05')->timezone('Asia/Dhaka');
+
+// New Teletalk circulars arrive as drafts every morning (review and publish them in the admin panel).
+Schedule::command('notices:sync-teletalk')->dailyAt('08:00')->timezone('Asia/Dhaka')->withoutOverlapping();

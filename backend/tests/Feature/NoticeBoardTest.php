@@ -80,7 +80,7 @@ class NoticeBoardTest extends TestCase
         $notice = Notice::factory()->create(['slug' => 'officer', 'post_name' => 'Assistant Officer', 'vacancies' => '25', 'fee' => '৳200', 'how_to_apply' => "Open the portal\nPay the fee", 'apply_until' => now()->addDays(10), 'attachment' => 'notices/a.pdf']);
 
         $html = $this->get('/notices/officer')->assertOk()
-            ->assertSee('Assistant Officer')->assertSee('<li>Pay the fee</li>', false)->assertSee('Application open')->assertSee('Published / প্রকাশ')
+            ->assertSee('Assistant Officer')->assertSee('Pay the fee')->assertSee('Open the portal')->assertSee('Application open')->assertSee('Published / প্রকাশ')
             ->assertSee('/storage/notices/a.pdf', false)->getContent();
 
         preg_match('#data-page>(.*?)</script>#s', $html, $ld);

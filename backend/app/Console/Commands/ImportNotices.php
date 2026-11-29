@@ -104,12 +104,13 @@ class ImportNotices extends Command
 
         $notice = new Notice($this->attributes($item));
         $notice->forceFill([
-            'is_published' => (bool) $this->option('publish'),
+            // A notice in the file may say "publish": true/false; otherwise the --publish option decides.
+            'is_published' => (bool) ($item['publish'] ?? $this->option('publish')),
             'published_on' => $item['published_on'] ?? today()->toDateString(),
             'verified_on' => $item['verified_on'] ?? today()->toDateString(),
         ])->save();
 
-        return [$this->option('publish') ? 'PUBLISHED' : 'DRAFT', $notice->slug, $notice->title];
+        return [$notice->is_published ? 'PUBLISHED' : 'DRAFT', $notice->slug, $notice->title];
     }
 
     /**
@@ -163,6 +164,7 @@ class ImportNotices extends Command
             'apply_from' => ['nullable', 'date'],
             'apply_until' => ['nullable', 'date'],
             'exam_date' => ['nullable', 'date'],
+            'publish' => ['nullable', 'boolean'],
         ])->errors()->all();
     }
 

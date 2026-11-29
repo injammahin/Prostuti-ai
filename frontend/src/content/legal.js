@@ -60,7 +60,7 @@ const about = [
     ["It is a website, not a school or a school district, and has no connection with schools in other countries.", "এটি একটি ওয়েবসাইট, কোনো স্কুল বা স্কুল ডিস্ট্রিক্ট নয়; অন্য কোনো দেশের স্কুলের সঙ্গে এর সম্পর্ক নেই।"],
   ]],
   ["What you will find here", "এখানে যা পাবেন", [
-    ["Previous BCS questions from the 10th to the 48th BCS with answers and explanations.", "১০ম থেকে ৪৮তম বিসিএসের প্রশ্ন, উত্তর ও ব্যাখ্যাসহ।"],
+    ["Previous BCS questions from the 10th to the 50th BCS with answers and explanations.", "১০ম থেকে ৫০তম বিসিএসের প্রশ্ন, উত্তর ও ব্যাখ্যাসহ।"],
     ["Model tests with a real timer and negative marking, and a daily quiz.", "আসল সময় ও নেগেটিভ মার্কিংসহ মডেল টেস্ট এবং প্রতিদিনের কুইজ।"],
     ["Job notices and exam dates with links to the official source.", "অফিসিয়াল সূত্রের লিংকসহ চাকরির নোটিশ ও পরীক্ষার তারিখ।"],
     ["Everything in Bangla and English.", "সবকিছু বাংলা ও ইংরেজিতে।"],

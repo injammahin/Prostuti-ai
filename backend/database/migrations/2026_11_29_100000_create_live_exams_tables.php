@@ -15,9 +15,9 @@ return new class extends Migration
             $table->string('title_bn', 200)->nullable();
             $table->text('description')->nullable();
             $table->foreignId('model_test_id')->constrained('model_tests')->cascadeOnDelete();
-            $table->timestamp('starts_at');
-            $table->timestamp('ends_at');
-            $table->timestamp('results_at');
+            $table->dateTime('starts_at');
+            $table->dateTime('ends_at');
+            $table->dateTime('results_at');
             $table->boolean('is_published')->default(true);
             $table->boolean('registration_open')->default(true);
             $table->string('custom_email_subject', 240)->nullable();
@@ -35,7 +35,7 @@ return new class extends Migration
             $table->string('email', 190);
             $table->string('phone', 40)->nullable();
             $table->string('token', 64)->unique();
-            $table->timestamp('registered_at');
+            $table->dateTime('registered_at');
             $table->timestamp('confirmation_sent_at')->nullable();
             $table->timestamp('reminder_sent_at')->nullable();
             $table->timestamps();
@@ -58,7 +58,7 @@ return new class extends Migration
             $table->unsignedInteger('used_seconds')->default(0);
             $table->unsignedInteger('rank')->nullable();
             $table->timestamp('result_sent_at')->nullable();
-            $table->timestamp('submitted_at');
+            $table->dateTime('submitted_at');
             $table->timestamps();
 
             $table->unique(['live_exam_id', 'email']);

@@ -102,20 +102,38 @@ const titles = {
   "/app/settings": "settings",
 }
 
+const PAPER_NAV_LABELS = {
+  nsi: ["Previous NSI questions", "বিগত এনএসআই প্রশ্ন"],
+  petrobangla: ["Previous Petrobangla questions", "বিগত পেট্রোবাংলা প্রশ্ন"],
+  ntrca: ["Previous NTRCA questions", "বিগত এনটিআরসিএ প্রশ্ন"],
+  "primary-teacher": ["Previous Primary questions", "বিগত প্রাথমিক শিক্ষক প্রশ্ন"],
+  "combined-bank": ["Previous Bank questions", "বিগত ব্যাংক প্রশ্ন"],
+  "bangladesh-bank": ["Previous BB questions", "বিগত বাংলাদেশ ব্যাংক প্রশ্ন"],
+}
+
+function navLabel(itemKey, t, mainExam, L) {
+  if (itemKey === "papers" && PAPER_NAV_LABELS[mainExam]) {
+    const [en, bn] = PAPER_NAV_LABELS[mainExam]
+    return L(en, bn)
+  }
+  return t("n_" + itemKey)
+}
+
 function SideLink({ item, t, collapsed, tooltip = true }) {
-  const { isGuest, L } = useApp()
+  const { isGuest, L, mainExam } = useApp()
+  const label = navLabel(item.key, t, mainExam, L)
   if (isGuest && item.locked) {
     const locked = (
       <Link
         to="/login"
         state={{ from: item.to }}
-        aria-label={`${t("n_" + item.key)} (log in to use)`}
+        aria-label={`${label} (log in to use)`}
         className="group relative flex h-11 items-center gap-3 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-muted-foreground/70 transition-colors hover:bg-muted"
       >
         <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/50">
           <FontAwesomeIcon icon={item.icon} className="text-[0.9rem] opacity-60" />
         </span>
-        <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{t("n_" + item.key)}</span>
+        <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{label}</span>
         <FontAwesomeIcon icon={faLock} className={cn("text-[0.7rem] transition-opacity duration-200", collapsed && "opacity-0")} />
       </Link>
     )
@@ -126,7 +144,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
           <div>{locked}</div>
         </TooltipTrigger>
         <TooltipContent side="right" sideOffset={10} className="rounded-lg px-3 py-1.5 text-xs">
-          {L(`Log in to use ${t("n_" + item.key)}`, `${t("n_" + item.key)} ব্যবহার করতে লগ ইন করুন`)}
+          {L(`Log in to use ${label}`, `${label} ব্যবহার করতে লগ ইন করুন`)}
         </TooltipContent>
       </Tooltip>
     )
@@ -135,7 +153,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
     <NavLink
       to={item.to}
       end={item.end}
-      aria-label={t("n_" + item.key)}
+      aria-label={label}
       className={({ isActive }) =>
         cn(
           "group relative flex h-11 items-center gap-3 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-foreground/80 transition-colors hover:bg-muted hover:text-foreground",
@@ -146,7 +164,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
       <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/70 transition-colors group-[.active]:bg-primary group-[.active]:text-primary-foreground">
         <FontAwesomeIcon icon={item.icon} className="text-[0.9rem]" />
       </span>
-      <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{t("n_" + item.key)}</span>
+      <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{label}</span>
       {item.soon && <Pill className={cn("text-[0.6rem] transition-opacity duration-200", collapsed && "opacity-0")}>{L("Soon", "শীঘ্রই")}</Pill>}
       {item.soon && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-warning transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
     </NavLink>
@@ -391,7 +409,7 @@ function AppFrame() {
               </TooltipContent>
             </Tooltip>
             <div className="hidden min-w-0 lg:ml-1 lg:block">
-              <p className="text-lg leading-tight font-semibold">{t("n_" + title)}</p>
+              <p className="text-lg leading-tight font-semibold">{navLabel(title, t, mainExam, L)}</p>
               <p className="text-xs text-muted-foreground">{today}</p>
             </div>
             <ExamSwitcher className="max-w-[46vw] sm:max-w-none lg:ml-5" />

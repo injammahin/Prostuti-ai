@@ -13,7 +13,8 @@ export const tr = (en, bn) => (isBangla() ? bn || en : en)
 export const td = (text) => tr(text, dataBn[text])
 export const examName = (e) => (e ? tr(e.name, e.nameBn) : "")
 /** Notices use the admin's Bangla text when there is one. */
-export const noticeTitle = (n) => tr(n.title, n.title_bn || dataBn[n.title])
+// A job circular's heading names the organisation in both languages ("<Org BN> নিয়োগ বিজ্ঞপ্তি ২০২৬ | <Org> Job Circular 2026").
+export const noticeTitle = (n) => n.heading || tr(n.title, n.title_bn || dataBn[n.title])
 export const noticeSummary = (n) => tr(n.summary, n.summary_bn || dataBn[n.summary])
 export const dateLocale = () => (isBangla() ? "bn-BD" : "en-GB")
 const toBnDigits = (text) => String(text).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d])

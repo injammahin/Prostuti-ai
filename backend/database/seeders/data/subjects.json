@@ -10,7 +10,9 @@
    "ntrca",
    "primary-teacher",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 0
  },
@@ -25,7 +27,9 @@
    "ntrca",
    "primary-teacher",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 1
  },
@@ -40,7 +44,9 @@
    "ntrca",
    "primary-teacher",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 2
  },
@@ -55,7 +61,9 @@
    "ntrca",
    "primary-teacher",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 3
  },
@@ -69,7 +77,9 @@
    "bcs-general",
    "ntrca",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 4
  },
@@ -82,7 +92,9 @@
   "exams": [
    "bcs-general",
    "combined-bank",
-   "bangladesh-bank"
+   "bangladesh-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 5
  },
@@ -94,7 +106,9 @@
   "image": "/subjects/science.jpg",
   "exams": [
    "bcs-general",
-   "primary-teacher"
+   "primary-teacher",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 6
  },
@@ -107,7 +121,9 @@
   "exams": [
    "bcs-general",
    "bangladesh-bank",
-   "combined-bank"
+   "combined-bank",
+   "nsi",
+   "petrobangla"
   ],
   "sort": 7
  },

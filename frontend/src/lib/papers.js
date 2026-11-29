@@ -11,8 +11,8 @@ export function paperStatus(paper) {
   return own > 0 ? "partial" : "soon"
 }
 
-/** Link that opens a previous BCS paper as a timed exam (answers shown at the end). */
-export function examLink(paper) {
+/** Link that opens a previous paper as a timed exam (answers shown at the end). */
+export function examLink(paper, examSlug = "bcs-general") {
   const count = Math.max(5, Math.min(paper.questions || 200, 200))
-  return `/app/practice/session?mode=past_exam&exam=bcs-general&paper=${encodeURIComponent(paper.source)}&n=${count}`
+  return `/app/practice/session?mode=past_exam&exam=${encodeURIComponent(examSlug)}&paper=${encodeURIComponent(paper.source)}&n=${count}`
 }

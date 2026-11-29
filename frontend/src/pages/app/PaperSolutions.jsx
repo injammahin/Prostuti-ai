@@ -27,16 +27,16 @@ import { COMPLETE_SHARE, examLink } from "@/lib/papers"
 import { cn } from "@/lib/utils"
 
 /** Printed BCS papers label options ক খ গ ঘ, even for English questions. */
-const LETTERS = ["ক", "খ", "গ", "ঘ"]
+const LETTERS = ["ক", "খ", "গ", "ঘ", "ঙ"]
 
 /**
- * A previous BCS paper laid out like the printed question sheet: two columns,
+ * A previous paper laid out like the printed question sheet: two columns,
  * ক/খ/গ/ঘ options and "উত্তর" beside every question, explanations on tap.
  */
 export default function PaperSolutions() {
   const { number } = useParams()
-  const { L, num, fmtDate, isGuest, requireAccount } = useApp()
-  const { data, error, loading, reload } = useApi(() => pastPapersApi.show(number), [number], { key: `past-paper-${number}` })
+  const { L, num, fmtDate, isGuest, requireAccount, mainExam } = useApp()
+  const { data, error, loading, reload } = useApi(() => pastPapersApi.show(number, mainExam), [number, mainExam], { key: `past-paper-${mainExam}-${number}` })
 
   const [showAnswers, setShowAnswers] = useState(true)
   const [allExplanations, setAllExplanations] = useState(false)
@@ -189,7 +189,7 @@ export default function PaperSolutions() {
               {showAnswers ? L("Hide answers (self-test)", "উত্তর লুকান (নিজে যাচাই)") : L("Show all answers", "সব উত্তর দেখান")}
             </Button>
             <Button asChild className="h-9 rounded-full px-4 text-xs font-semibold">
-              <Link to={examLink(paper)}>
+              <Link to={examLink(paper, mainExam)}>
                 <FontAwesomeIcon icon={faStopwatch} /> {L("Take as timed exam", "পরীক্ষা হিসেবে দিন")}
               </Link>
             </Button>

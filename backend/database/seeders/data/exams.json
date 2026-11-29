@@ -38,5 +38,21 @@
   "summary": "Recruitment for Assistant Director (General), Officer (General) and Cash Officer posts at the Central Bank of Bangladesh.",
   "coming_soon": false,
   "sort": 0
+ },
+ {
+  "slug": "nsi",
+  "name": "NSI",
+  "name_bn": "এনএসআই নিয়োগ",
+  "summary": "Recruitment for Assistant Director, Field Officer, Computer Operator and other posts at National Security Intelligence (NSI).",
+  "coming_soon": false,
+  "sort": 0
+ },
+ {
+  "slug": "petrobangla",
+  "name": "Petrobangla",
+  "name_bn": "পেট্রোবাংলা নিয়োগ",
+  "summary": "Recruitment for Assistant Manager, Assistant Officer and Sub-Assistant Engineer posts at Petrobangla and its 12 subsidiary companies.",
+  "coming_soon": false,
+  "sort": 0
  }
 ]

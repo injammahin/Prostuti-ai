@@ -89,6 +89,23 @@ class NoticeTemplateTest extends TestCase
         $this->assertSame('https://bd3schools.com/notices/category/bank', $graph[1]['itemListElement'][2]['item']);
     }
 
+    public function test_each_notice_offers_free_preparation_for_its_exam(): void
+    {
+        $petrobangla = $this->circular(['org' => 'Petrobangla', 'org_bn' => 'পেট্রোবাংলা', 'posts' => [['name' => 'Assistant Manager (Administration)', 'grade' => '9th', 'vacancies' => '97']]]);
+        $dcOffice = $this->circular(['org' => 'DC Office Jashore', 'org_bn' => null, 'category' => 'govt', 'posts' => [['name' => 'Office Assistant', 'vacancies' => '5']]]);
+
+        $this->get("/notices/{$petrobangla->slug}")->assertOk()
+            ->assertSee('Free Petrobangla Assistant Manager preparation')
+            ->assertSee('href="/prepare/petrobangla?from='.$petrobangla->slug.'&amp;post=Assistant+Manager"', false);
+
+        $this->get("/notices/{$dcOffice->slug}")->assertOk()
+            ->assertSee('Free govt job exam preparation')
+            ->assertSee('href="/prepare/bcs-general?', false);
+
+        // The sign-in page itself is never indexed.
+        $this->get('/prepare/petrobangla')->assertOk()->assertHeader('X-Robots-Tag', 'noindex');
+    }
+
     public function test_status_follows_the_deadline(): void
     {
         $this->assertSame('open', $this->circular()->currentStatus());

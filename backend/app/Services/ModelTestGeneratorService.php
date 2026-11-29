@@ -110,6 +110,23 @@ class ModelTestGeneratorService
         ['slug' => 'bd-affairs', 'name' => 'General Knowledge', 'name_bn' => 'সাধারণ জ্ঞান', 'count' => 25, 'file' => 'questions-bd-affairs.json'],
     ];
 
+    public const NSI_SYLLABUS = [
+        ['slug' => 'bangla', 'name' => 'Bangla', 'name_bn' => 'বাংলা ভাষা ও সাহিত্য', 'count' => 15, 'file' => 'questions-bangla.json'],
+        ['slug' => 'english', 'name' => 'English', 'name_bn' => 'English Language & Grammar', 'count' => 20, 'file' => 'questions-english.json'],
+        ['slug' => 'math', 'name' => 'Mathematics & Reasoning', 'name_bn' => 'গণিত ও মানসিক দক্ষতা', 'count' => 15, 'file' => 'questions-math.json'],
+        ['slug' => 'bd-affairs', 'name' => 'Bangladesh Affairs', 'name_bn' => 'বাংলাদেশ বিষয়াবলি', 'count' => 15, 'file' => 'questions-bd-affairs.json'],
+        ['slug' => 'intl-affairs', 'name' => 'International Affairs', 'name_bn' => 'আন্তর্জাতিক বিষয়াবলি', 'count' => 10, 'file' => 'questions-intl-affairs.json'],
+        ['slug' => 'ict', 'name' => 'Computer & ICT', 'name_bn' => 'কম্পিউটার ও আইসিটি', 'count' => 5, 'file' => 'questions-ict.json'],
+    ];
+
+    public const PETROBANGLA_SYLLABUS = [
+        ['slug' => 'bangla', 'name' => 'Bangla', 'name_bn' => 'বাংলা ভাষা ও ব্যাকরণ', 'count' => 15, 'file' => 'questions-bangla.json'],
+        ['slug' => 'english', 'name' => 'English', 'name_bn' => 'English Language & Grammar', 'count' => 20, 'file' => 'questions-english.json'],
+        ['slug' => 'math', 'name' => 'Mathematics & Reasoning', 'name_bn' => 'গণিত ও যুক্তি', 'count' => 15, 'file' => 'questions-math.json'],
+        ['slug' => 'bd-affairs', 'name' => 'Bangladesh Affairs', 'name_bn' => 'সাধারণ জ্ঞান ও জ্বালানি খাত', 'count' => 10, 'file' => 'questions-bd-affairs.json'],
+        ['slug' => 'ict', 'name' => 'Computer & ICT', 'name_bn' => 'কম্পিউটার ও আইসিটি', 'count' => 10, 'file' => 'questions-ict.json'],
+    ];
+
     /**
      * Deep algorithm to generate balanced questions for any target examination.
      */
@@ -119,6 +136,8 @@ class ModelTestGeneratorService
             'bank' => self::BANK_SYLLABUS,
             'primary' => self::PRIMARY_SYLLABUS,
             'ntrca' => self::NTRCA_SYLLABUS,
+            'nsi' => self::NSI_SYLLABUS,
+            'petrobangla' => self::PETROBANGLA_SYLLABUS,
             default => self::BCS_SYLLABUS,
         };
 
@@ -128,7 +147,7 @@ class ModelTestGeneratorService
     /** Marks lost for a wrong answer in the real exam. */
     public static function negativeMark(string $examSlug): float
     {
-        return in_array($examSlug, ['bank', 'primary', 'ntrca'], true) ? 0.25 : 0.50;
+        return in_array($examSlug, ['bank', 'primary', 'ntrca', 'nsi', 'petrobangla'], true) ? 0.25 : 0.50;
     }
 
     /**
@@ -170,20 +189,31 @@ class ModelTestGeneratorService
             $targetCount = $subject['count'];
             $subjectPool = [];
 
-            // 1. Load standalone subject pool file
+            // 1. Load exam-specific questions first (e.g., questions-nsi.json, questions-petrobangla.json)
+            $examFilePath = $dataPath."/questions-{$examSlug}.json";
+            if (file_exists($examFilePath)) {
+                $examPool = json_decode(file_get_contents($examFilePath), true) ?: [];
+                $examMatches = array_values(array_filter($examPool, function (array $q) use ($slug): bool {
+                    return self::detectSubjectSlug($q['subject'] ?? '', $q['body'] ?? '') === $slug;
+                }));
+                shuffle($examMatches);
+                $subjectPool = array_merge($subjectPool, $examMatches);
+            }
+
+            // 2. Load standalone subject pool file
             $subjectFilePath = $dataPath.'/'.$subject['file'];
             if (file_exists($subjectFilePath)) {
                 $poolData = json_decode(file_get_contents($subjectFilePath), true) ?: [];
+                shuffle($poolData);
                 $subjectPool = array_merge($subjectPool, $poolData);
             }
 
-            // 2. Mix with historical BCS questions
+            // 3. Mix with historical BCS questions
             if (! empty($pastBcsBySubject[$slug])) {
-                $subjectPool = array_merge($subjectPool, $pastBcsBySubject[$slug]);
+                $bcsMatches = $pastBcsBySubject[$slug];
+                shuffle($bcsMatches);
+                $subjectPool = array_merge($subjectPool, $bcsMatches);
             }
-
-            // Shuffle
-            shuffle($subjectPool);
 
             // Filter valid questions
             $validQuestions = [];

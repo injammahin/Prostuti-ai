@@ -87,7 +87,7 @@ export function useSeo({ title, description, image, type = "website", keywords, 
   }, [title, description, image, type, keywords, author, ld])
 }
 
-const PRIVATE = /^\/(app|login|signup|onboarding|bcs-papers)(\/|$)/
+const PRIVATE = /^\/(app|login|signup|onboarding|prepare|bcs-papers)(\/|$)/
 
 /** Pages of the app itself are not for search results. */
 export function useNoIndex(pathname) {

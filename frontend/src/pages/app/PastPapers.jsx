@@ -12,23 +12,34 @@ import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
 
 export default function PastPapers() {
-  const { L, num } = useApp()
-  const { data, error, loading, reload } = useApi(() => pastPapersApi.list(), [], { key: "past-papers" })
+  const { L, num, mainExam } = useApp()
+  const { data, error, loading, reload } = useApi(() => pastPapersApi.list(mainExam), [mainExam], { key: `past-papers-${mainExam}` })
   const [query, setQuery] = useState("")
 
+  const isBcs = !mainExam || mainExam === "bcs-general"
+  const PAPER_TITLES = {
+    nsi: ["Previous NSI questions", "বিগত এনএসআই প্রশ্ন ও সমাধান"],
+    petrobangla: ["Previous Petrobangla questions", "বিগত পেট্রোবাংলা প্রশ্ন ও সমাধান"],
+    ntrca: ["Previous NTRCA questions", "বিগত এনটিআরসিএ প্রশ্ন ও সমাধান"],
+    "primary-teacher": ["Previous Primary questions", "বিগত প্রাথমিক শিক্ষক প্রশ্ন ও সমাধান"],
+    "combined-bank": ["Previous Bank questions", "বিগত ব্যাংক প্রশ্ন ও সমাধান"],
+    "bangladesh-bank": ["Previous Bangladesh Bank questions", "বিগত বাংলাদেশ ব্যাংক প্রশ্ন ও সমাধান"],
+  }
+  const [pageTitleEn, pageTitleBn] = PAPER_TITLES[mainExam] || ["Previous BCS questions", "বিগত বিসিএস প্রশ্ন ও সমাধান"]
+
   useSeo({
-    title: "Previous BCS Questions & Full Solutions (10th to 50th BCS) | বিগত বিসিএস প্রশ্ন সমাধান — bd3schools",
-    description: "১০ম থেকে ৫০তম বিসিএস প্রিলিমিনারি পরীক্ষার ৪১টি আসল প্রশ্নপত্র, ২০০টি প্রশ্ন ও পূর্ণাঙ্গ নির্ভুল সমাধান। অনলাইনে পরীক্ষা দিন বা বিনামূল্যে PDF সংগ্রহ করুন।",
-    keywords: "10th to 50th bcs question solution, 14 bcs question with solution, bcs question bank, bcs preliminary question with answer, বিগত বিসিএস প্রশ্ন সমাধান, bcs previous year question, bd3schools",
+    title: `${pageTitleEn} | ${pageTitleBn} — bd3schools`,
+    description: "১০ম থেকে ৫০তম বিসিএস, এনটিআরসিএ, প্রাথমিক শিক্ষক, ব্যাংক, এনএসআই ও পেট্রোবাংলা বিগত পরীক্ষার প্রশ্ন ও পূর্ণাঙ্গ নির্ভুল সমাধান।",
+    keywords: "10th to 50th bcs question solution, ntrca question solution, primary teacher question solution, bank job question solution, nsi question solution, petrobangla question solution, bd3schools",
   })
 
   const papers = useMemo(() => {
     const all = data?.papers ?? []
-    const q = query.trim().replace(/[^0-9০-৯]/g, "")
+    const q = query.trim().toLowerCase()
     if (!q) return all
-    // Accept Bangla or English digits, e.g. "47" or "৪৭".
+    // Accept Bangla or English digits, e.g. "47" or "৪৭", or text match for non-BCS papers.
     const digits = q.replace(/[০-৯]/g, (d) => "০১২৩৪৫৬৭৮৯".indexOf(d))
-    return all.filter((p) => String(p.number).includes(digits))
+    return all.filter((p) => String(p.number).includes(digits) || `${p.name} ${p.name_bn} ${p.source}`.toLowerCase().includes(q))
   }, [data, query])
 
   const ready = (data?.papers ?? []).length
@@ -37,11 +48,18 @@ export default function PastPapers() {
   return (
     <div className="space-y-5 md:space-y-6">
       <PageHeader
-        title={L("Previous BCS questions", "বিগত বিসিএস প্রশ্ন ও সমাধান")}
-        subtitle={L(
-          "Every BCS preliminary paper, newest first. Solve a paper and see the right answer with an explanation after each question.",
-          "সব বিসিএস প্রিলিমিনারি প্রশ্ন, সর্বশেষটি আগে। প্রশ্ন সমাধান করুন—প্রতিটি উত্তরের পর সঠিক উত্তর ও ব্যাখ্যা দেখুন।"
-        )}
+        title={L(pageTitleEn, pageTitleBn)}
+        subtitle={
+          !isBcs
+            ? L(
+                "Previous recruitment papers, newest first. Solve a paper and see the right answer with an explanation after each question.",
+                "বিগত নিয়োগ পরীক্ষার প্রশ্নপত্র, সর্বশেষটি আগে। প্রতিটি উত্তরের পর সঠিক উত্তর ও ব্যাখ্যা দেখুন।"
+              )
+            : L(
+                "Every BCS preliminary paper, newest first. Solve a paper and see the right answer with an explanation after each question.",
+                "সব বিসিএস প্রিলিমিনারি প্রশ্ন, সর্বশেষটি আগে। প্রশ্ন সমাধান করুন—প্রতিটি উত্তরের পর সঠিক উত্তর ও ব্যাখ্যা দেখুন।"
+              )
+        }
         className="mb-0 md:mb-0"
       />
 
@@ -58,7 +76,7 @@ export default function PastPapers() {
                 {L(`${num(data.papers.length)} papers in total · ${num(ready)} ready to solve`, `মোট ${num(data.papers.length)}টি বিসিএস · ${num(ready)}টি সমাধানের জন্য প্রস্তুত`)}
               </p>
             </div>
-            <PaperAction paper={latest} L={L} onHero />
+            <PaperAction paper={latest} L={L} mainExam={mainExam} onHero />
           </div>
         </HeroCard>
       )}
@@ -68,8 +86,12 @@ export default function PastPapers() {
         <input
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          inputMode="numeric"
-          placeholder={L("Find a BCS, e.g. 44", "বিসিএস খুঁজুন, যেমন ৪৪")}
+          inputMode={!isBcs ? "text" : "numeric"}
+          placeholder={
+            !isBcs
+              ? L("Find a paper, e.g. 2024", "প্রশ্ন খুঁজুন, যেমন ২০২৪")
+              : L("Find a BCS, e.g. 44", "বিসিএস খুঁজুন, যেমন ৪৪")
+          }
           className="h-11 w-full rounded-full border bg-card pr-4 pl-10 text-base outline-none focus:border-primary md:text-sm"
         />
       </div>
@@ -98,8 +120,8 @@ export default function PastPapers() {
           ) : (
             <div className="grid gap-3 sm:grid-cols-2 md:gap-4 xl:grid-cols-3">
               {papers.map((paper) => {
-                const isLatestSpecial = paper.number === 49
-                const isLatestGeneral = paper.number === 50
+                const isLatestSpecial = isBcs && paper.number === 49
+                const isLatestGeneral = isBcs && paper.number === 50
                 const isHighlight = true
                 return (
                   <div
@@ -160,7 +182,7 @@ export default function PastPapers() {
                     </p>
 
                     <div className="mt-4">
-                      <PaperAction paper={paper} L={L} />
+                      <PaperAction paper={paper} L={L} mainExam={mainExam} />
                     </div>
                   </div>
                 )
@@ -171,10 +193,15 @@ export default function PastPapers() {
           <p className="flex items-start gap-2 text-xs text-muted-foreground">
             <FontAwesomeIcon icon={faCircleInfo} className="mt-0.5" />
             <span>
-              {L(
-                "Open “Questions & solutions” to read every question with its answer and explanation, or “Take as exam” to sit the paper with the real time limit and −0.5 negative marking.",
-                "“প্রশ্ন ও সমাধান”-এ সব প্রশ্ন উত্তর ও ব্যাখ্যাসহ পড়ুন, অথবা “পরীক্ষা দিন”-এ আসল সময়সীমা ও −০.৫ নেগেটিভ মার্কিংসহ পরীক্ষা দিন।"
-              )}
+              {!isBcs
+                ? L(
+                    "Open “Questions & solutions” to read every question with its answer and explanation, or “Take as exam” to sit the paper with the real time limit and −0.25 negative marking.",
+                    "“প্রশ্ন ও সমাধান”-এ সব প্রশ্ন উত্তর ও ব্যাখ্যাসহ পড়ুন, অথবা “পরীক্ষা দিন”-এ আসল সময়সীমা ও −০.২৫ নেগেটিভ মার্কিংসহ পরীক্ষা দিন।"
+                  )
+                : L(
+                    "Open “Questions & solutions” to read every question with its answer and explanation, or “Take as exam” to sit the paper with the real time limit and −0.5 negative marking.",
+                    "“প্রশ্ন ও সমাধান”-এ সব প্রশ্ন উত্তর ও ব্যাখ্যাসহ পড়ুন, অথবা “পরীক্ষা দিন”-এ আসল সময়সীমা ও −০.৫ নেগেটিভ মার্কিংসহ পরীক্ষা দিন।"
+                  )}
             </span>
           </p>
         </>
@@ -184,7 +211,7 @@ export default function PastPapers() {
 }
 
 /** Two ways into a paper: read every question with its solution, or take it as a timed exam. */
-function PaperAction({ paper, L, onHero = false }) {
+function PaperAction({ paper, L, mainExam = "bcs-general", onHero = false }) {
   return (
     <div className="flex flex-wrap gap-2">
       <Button
@@ -200,7 +227,7 @@ function PaperAction({ paper, L, onHero = false }) {
         variant="outline"
         className={cn("h-10 flex-1 rounded-full font-semibold sm:flex-none sm:px-5", onHero && "border-white/40 bg-white/10 text-white hover:bg-white/20 hover:text-white")}
       >
-        <Link to={examLink(paper)}>
+        <Link to={examLink(paper, mainExam)}>
           <FontAwesomeIcon icon={faStopwatch} className="text-xs" /> {L("Take as exam", "পরীক্ষা দিন")}
         </Link>
       </Button>

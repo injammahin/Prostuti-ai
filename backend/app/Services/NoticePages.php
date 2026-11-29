@@ -18,6 +18,53 @@ class NoticePages
     /** How many of the newest notices React keeps for search, the calendar and the app. */
     public const PRELOADED = 150;
 
+    /** Exams prepared for in the app: slug => [English, Bangla]. */
+    private const PREP_EXAMS = [
+        'bcs-general' => ['BCS', 'বিসিএস'],
+        'ntrca' => ['NTRCA', 'এনটিআরসিএ'],
+        'primary-teacher' => ['Primary Teacher', 'প্রাথমিক শিক্ষক'],
+        'combined-bank' => ['Bank Job', 'ব্যাংক জব'],
+        'bangladesh-bank' => ['Bangladesh Bank', 'বাংলাদেশ ব্যাংক'],
+        'nsi' => ['NSI', 'এনএসআই'],
+        'petrobangla' => ['Petrobangla', 'পেট্রোবাংলা'],
+    ];
+
+    /**
+     * The free preparation offered on a notice: its own exam, else the organisation's, else its section's; any other
+     * government job gets the general (BCS preliminary) preparation, which covers the same subjects.
+     *
+     * @param  array<string, mixed>  $details
+     * @return array{slug: string, title: string, title_bn: string, post: ?string}
+     */
+    public static function preparation(array $details): array
+    {
+        $org = (string) $details['org'];
+        $slug = match (true) {
+            isset(self::PREP_EXAMS[$details['exam'] ?? '']) => $details['exam'],
+            (bool) preg_match('/petrobangla|bogmc|পেট্রোবাংলা/iu', $org) => 'petrobangla',
+            (bool) preg_match('/^nsi$|national security intelligence|নিরাপত্তা গোয়েন্দা/iu', $org) => 'nsi',
+            (bool) preg_match('/^bangladesh bank$/i', trim($org)) => 'bangladesh-bank',
+            default => self::SECTION_EXAMS[$details['category']] ?? null,
+        };
+
+        // The first post, without its discipline list: "Assistant Manager (Administration)" → "Assistant Manager".
+        $post = collect($details['posts'] ?? [])->pluck('name')->first();
+        $post = $post ? trim((string) preg_split('/\s*[(:]/', $post)[0]) : null;
+
+        if ($slug === null) {
+            return ['slug' => 'bcs-general', 'title' => 'Free govt job exam preparation', 'title_bn' => 'ফ্রি সরকারি চাকরির প্রস্তুতি', 'post' => $post];
+        }
+
+        [$name, $nameBn] = self::PREP_EXAMS[$slug];
+
+        return [
+            'slug' => $slug,
+            'title' => 'Free '.$name.($post && in_array($slug, ['nsi', 'petrobangla', 'bangladesh-bank'], true) ? " {$post}" : '').' preparation',
+            'title_bn' => "ফ্রি {$nameBn} প্রস্তুতি",
+            'post' => $post,
+        ];
+    }
+
     /** The exam whose guide, past questions and model tests suit a notice of each section. */
     private const SECTION_EXAMS = [
         'bcs' => 'bcs-general',
@@ -111,6 +158,7 @@ class NoticePages
                 'related' => $related,
                 'typeLabel' => Notice::TYPES[$notice->type] ?? 'Notice',
                 'study' => self::studyLinks($details['exam'] ?? null, $details['category']),
+                'prep' => self::preparation($details),
                 'preview' => $preview,
             ],
             type: 'article',

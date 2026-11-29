@@ -100,7 +100,7 @@ class PracticeSession extends Model
             ->limit($count)
             ->pluck('id');
 
-        $fillers = $fullSet ? PastPapers::fillers((int) $paper) : collect();
+        $fillers = ($fullSet && (int) $paper > 0) ? PastPapers::fillers((int) $paper) : collect();
 
         return $own->concat($fillers)->take($count)->values()->all();
     }

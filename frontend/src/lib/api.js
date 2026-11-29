@@ -157,13 +157,13 @@ export const authApi = {
  * from other papers (`added`) to make a full set; `total` is how many the real paper had.
  */
 export const pastPapersApi = {
-  list: async () => {
-    const { papers } = await api("/past-papers")
+  list: async (exam = "bcs-general") => {
+    const { papers } = await api(`/past-papers?exam=${encodeURIComponent(exam)}`)
     return { papers: papers.map((p) => ({ ...p, own: p.questions, questions: p.shown })) }
   },
-  /** One paper with every question, its answer and explanation, numbered 1 to 200. */
-  show: async (number) => {
-    const { paper, questions, extra_questions: extra } = await api(`/past-papers/${number}`)
+  /** One paper with every question, its answer and explanation, numbered 1 to N. */
+  show: async (number, exam = "bcs-general") => {
+    const { paper, questions, extra_questions: extra } = await api(`/past-papers/${encodeURIComponent(number)}?exam=${encodeURIComponent(exam)}`)
     // The paper's own questions keep their printed numbers; the others take the free ones.
     const used = new Set(questions.map((q) => q.number).filter(Boolean))
     let next = 1

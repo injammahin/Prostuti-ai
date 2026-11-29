@@ -22,10 +22,10 @@ import { authApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 
 const educations = [
-  { id: "honours", label: "Bachelor's / Honours (4 years)", hint: "Eligible for BCS, Banks & NTRCA College", icon: faGraduationCap, suggest: ["bcs-general", "combined-bank"] },
-  { id: "masters", label: "Master's Degree", hint: "Post-graduate candidates", icon: faGraduationCap, suggest: ["bcs-general", "bangladesh-bank"] },
-  { id: "degree_pass", label: "Degree (Pass Course)", hint: "Eligible for Primary Teacher & NTRCA School", icon: faChalkboardUser, suggest: ["primary-teacher", "ntrca"] },
-  { id: "other", label: "HSC or Diploma", hint: "Higher Secondary or Technical", icon: faUser, suggest: ["primary-teacher"] },
+  { id: "honours", label: "Bachelor's / Honours (4 years)", hint: "Eligible for BCS, Banks, NSI, Petrobangla & NTRCA College", icon: faGraduationCap, suggest: ["bcs-general", "combined-bank", "nsi", "petrobangla"] },
+  { id: "masters", label: "Master's Degree", hint: "Post-graduate candidates (BCS, BB, NSI, Petrobangla)", icon: faGraduationCap, suggest: ["bcs-general", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "degree_pass", label: "Degree (Pass Course)", hint: "Eligible for Primary Teacher, NSI & NTRCA School", icon: faChalkboardUser, suggest: ["primary-teacher", "ntrca", "nsi"] },
+  { id: "other", label: "HSC or Diploma", hint: "Higher Secondary or Technical (Primary, Petrobangla SAE, NSI)", icon: faUser, suggest: ["primary-teacher", "petrobangla", "nsi"] },
 ]
 
 const AUTO_NEXT_MS = 350

@@ -15,6 +15,8 @@ import {
   faCalculator,
   faBrain,
   faScaleBalanced,
+  faShieldHalved,
+  faIndustry,
   faCircle,
 } from "@fortawesome/free-solid-svg-icons"
 
@@ -34,6 +36,8 @@ const map = {
   calculator: faCalculator,
   brain: faBrain,
   "scale-balanced": faScaleBalanced,
+  "shield-halved": faShieldHalved,
+  industry: faIndustry,
 }
 
 /** Icon by name (for data-driven icons) or by FA icon object. */

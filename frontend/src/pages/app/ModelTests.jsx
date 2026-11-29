@@ -44,6 +44,8 @@ const iconMap = {
   primary: faChalkboardUser,
   bank: faBuildingColumns,
   ntrca: faUserGraduate,
+  nsi: faLandmark,
+  petrobangla: faFlask,
   math: faCalculator,
 }
 

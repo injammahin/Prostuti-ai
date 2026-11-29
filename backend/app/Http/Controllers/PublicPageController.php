@@ -22,7 +22,7 @@ use Illuminate\Support\Collection;
 class PublicPageController extends Controller
 {
     /** Pages of the app itself: served as they are, never shown in search results. */
-    private const PRIVATE_PATHS = ['app', 'app/*', 'login', 'signup', 'onboarding', 'bcs-papers', 'bcs-papers/*'];
+    private const PRIVATE_PATHS = ['app', 'app/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*'];
 
     /** Never answered with a web page. */
     private const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];
@@ -121,11 +121,12 @@ class PublicPageController extends Controller
     {
         return $this->page($request, fn (): ?PublicPage => ($exams = PageShell::content()['exams'] ?? null) ? new PublicPage(
             path: '/exams',
-            title: 'Govt Job Exam Syllabus & Marks | সরকারি চাকরির পরীক্ষা | bd3schools',
-            description: 'Exam format, marks and syllabus for BCS, NTRCA, Primary, Combined Bank and Bangladesh Bank. পরীক্ষার ধরন, নম্বর বণ্টন ও সিলেবাস — বিনামূল্যে।',
+            title: 'Govt Job Exams & Open Circulars | সরকারি চাকরির পরীক্ষা ও বিজ্ঞপ্তি | bd3schools',
+            description: 'Open govt, autonomous and bank job circulars by type, deadlines closing soon, and exam format, marks and syllabus for BCS, NTRCA, Primary and bank jobs.',
             view: 'seo.exams',
-            viewData: ['exams' => $exams],
+            viewData: ['exams' => $exams, 'notices' => $this->notices()],
             crumbs: ['Home' => '/', 'Exams' => '/exams'],
+            data: ['notices' => $this->notices()],
         ) : null);
     }
 

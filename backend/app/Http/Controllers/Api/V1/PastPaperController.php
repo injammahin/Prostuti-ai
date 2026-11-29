@@ -7,15 +7,43 @@ use App\Http\Resources\QuestionResource;
 use App\Models\Question;
 use App\Services\PastPapers;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
 
 /**
- * Previous BCS preliminary papers, newest first.
+ * Previous exam preliminary papers, newest first.
  */
 class PastPaperController extends Controller
 {
-    public function index(): JsonResponse
+    /**
+     * @var array<string, array<int, array{source: string, name: string, name_bn: string, exam_date: string, total: int, full_marks: int}>>
+     */
+    private const EXAM_PAPERS = [
+        'nsi' => [
+            1 => ['source' => 'NSI AD 2025', 'name' => 'NSI Assistant Director (2025)', 'name_bn' => 'এনএসআই সহকারী পরিচালক (২০২৫)', 'exam_date' => '2025-05-23', 'total' => 80, 'full_marks' => 80],
+            2 => ['source' => 'NSI FO 2023', 'name' => 'NSI Field Officer (2023)', 'name_bn' => 'এনএসআই ফিল্ড অফিসার (২০২৩)', 'exam_date' => '2023-06-23', 'total' => 74, 'full_marks' => 80],
+            3 => ['source' => 'NSI AD 2021', 'name' => 'NSI Assistant Director (2021)', 'name_bn' => 'এনএসআই সহকারী পরিচালক (২০২১)', 'exam_date' => '2021-10-08', 'total' => 80, 'full_marks' => 80],
+            4 => ['source' => 'NSI AD 2019', 'name' => 'NSI Assistant Director (2019)', 'name_bn' => 'এনএসআই সহকারী পরিচালক (২০১৯)', 'exam_date' => '2019-12-04', 'total' => 80, 'full_marks' => 80],
+            5 => ['source' => 'NSI FO 2019', 'name' => 'NSI Field Officer (2019)', 'name_bn' => 'এনএসআই ফিল্ড অফিসার (২০১৯)', 'exam_date' => '2019-12-04', 'total' => 80, 'full_marks' => 80],
+        ],
+        'petrobangla' => [
+            1 => ['source' => 'Petrobangla AM 2024', 'name' => 'Petrobangla Assistant Manager (2024)', 'name_bn' => 'পেট্রোবাংলা সহকারী ব্যবস্থাপক (২০২৪)', 'exam_date' => '2024-11-22', 'total' => 70, 'full_marks' => 70],
+            2 => ['source' => 'BAPEX AM 2023', 'name' => 'BAPEX Assistant Manager (2023)', 'name_bn' => 'বাপেক্স সহকারী ব্যবস্থাপক (২০২৩)', 'exam_date' => '2023-09-15', 'total' => 60, 'full_marks' => 60],
+        ],
+    ];
+
+    public function index(Request $request): JsonResponse
     {
+        $exam = (string) $request->query('exam', 'bcs-general');
+
+        if ($exam !== 'bcs-general') {
+            $papers = self::papersForExam($exam);
+
+            return response()->json([
+                'papers' => $papers->values(),
+            ]);
+        }
+
         $ready = PastPapers::index()->countBy('paper');
         $all = $ready->sum();
 
@@ -30,27 +58,137 @@ class PastPaperController extends Controller
      * One paper with every question, its correct answer and explanation (the "solutions" view), plus the questions
      * from other papers that complete it to a full set.
      */
-    public function show(int $number): JsonResponse
+    public function show(Request $request, string $number): JsonResponse
     {
-        abort_unless($number >= (int) config('bcs_papers.first') && $number <= (int) config('bcs_papers.latest'), 404);
+        $exam = (string) $request->query('exam', 'bcs-general');
+        $num = (int) $number;
+
+        if ($exam !== 'bcs-general') {
+            $meta = self::papersForExam($exam)->firstWhere('number', $num);
+            abort_if($meta === null, 404);
+
+            $questions = Question::query()
+                ->live()
+                ->with('subject')
+                ->whereHas('exam', fn ($q) => $q->where('slug', $exam))
+                ->onPaper($meta['source'])
+                ->orderBy('id')
+                ->get()
+                ->values();
+
+            return response()->json([
+                'paper' => $meta,
+                'questions' => $questions->map(function (Question $question, int $index): array {
+                    return [
+                        ...(new QuestionResource($question))->revealAnswer()->resolve(),
+                        'number' => $index + 1,
+                        'from' => null,
+                        'also_in' => [],
+                    ];
+                }),
+                'extra_questions' => [],
+            ]);
+        }
+
+        abort_unless($num >= (int) config('bcs_papers.first') && $num <= (int) config('bcs_papers.latest'), 404);
 
         $questions = Question::query()
             ->live()
             ->with('subject')
-            ->onPaper(PastPapers::source($number))
+            ->onPaper(PastPapers::source($num))
             ->orderBy('id')
             ->get()
             ->sortBy(fn (Question $question): int => $question->numberOnPaper() ?? PHP_INT_MAX)
             ->values();
 
-        $fillers = Question::query()->live()->with('subject')->whereIn('id', PastPapers::fillers($number))->orderBy('id')->get();
+        $fillers = Question::query()->live()->with('subject')->whereIn('id', PastPapers::fillers($num))->orderBy('id')->get();
         $repeats = PastPapers::repeats();
 
         return response()->json([
-            'paper' => self::paper($number, $questions->count(), $fillers->count()),
-            'questions' => $questions->map(fn (Question $question): array => self::question($question, $number, $repeats)),
-            'extra_questions' => $fillers->map(fn (Question $question): array => self::question($question, $number, $repeats)),
+            'paper' => self::paper($num, $questions->count(), $fillers->count()),
+            'questions' => $questions->map(fn (Question $question): array => self::question($question, $num, $repeats)),
+            'extra_questions' => $fillers->map(fn (Question $question): array => self::question($question, $num, $repeats)),
         ]);
+    }
+
+    /**
+     * Build the ordered list of previous papers for any non-BCS exam.
+     *
+     * @return Collection<int, array<string, mixed>>
+     */
+    private static function papersForExam(string $exam): Collection
+    {
+        $counts = Question::query()
+            ->live()
+            ->whereHas('exam', fn ($q) => $q->where('slug', $exam))
+            ->whereNotNull('source')
+            ->where('source', '!=', '')
+            ->selectRaw('source, COUNT(*) as cnt')
+            ->groupBy('source')
+            ->pluck('cnt', 'source');
+
+        if (isset(self::EXAM_PAPERS[$exam])) {
+            return collect(self::EXAM_PAPERS[$exam])
+                ->map(function (array $meta, int $number) use ($counts): array {
+                    $own = (int) ($counts[$meta['source']] ?? 0);
+
+                    return [
+                        'number' => $number,
+                        'source' => $meta['source'],
+                        'name' => $meta['name'],
+                        'name_bn' => $meta['name_bn'],
+                        'special' => false,
+                        'questions' => $own,
+                        'added' => 0,
+                        'shown' => $own,
+                        'total' => $meta['total'],
+                        'full_marks' => $meta['full_marks'],
+                        'exam_date' => $meta['exam_date'],
+                    ];
+                })
+                ->values();
+        }
+
+        // Dynamic grouping for NTRCA, Primary Teacher, Combined Bank, Bangladesh Bank, etc.
+        return $counts
+            ->sortKeysUsing(function (string $a, string $b): int {
+                $score = static function (string $s): int {
+                    if (preg_match('/(20\d\d)/', $s, $m)) {
+                        $yr = (int) $m[1] * 100;
+                        if (preg_match('/(\d+)(?:st|nd|rd|th)\s+Phase/i', $s, $p)) {
+                            $yr += (int) $p[1];
+                        }
+
+                        return $yr;
+                    }
+                    if (preg_match('/^(\d+)(?:st|nd|rd|th)/i', $s, $m)) {
+                        return (int) $m[1] * 10 + (str_contains($s, 'College') ? 2 : 1);
+                    }
+
+                    return 0;
+                };
+
+                return $score($b) <=> $score($a) ?: strcmp($b, $a);
+            })
+            ->keys()
+            ->values()
+            ->map(function (string $source, int $idx) use ($counts): array {
+                $own = (int) $counts[$source];
+
+                return [
+                    'number' => $idx + 1,
+                    'source' => $source,
+                    'name' => $source,
+                    'name_bn' => $source,
+                    'special' => false,
+                    'questions' => $own,
+                    'added' => 0,
+                    'shown' => $own,
+                    'total' => $own,
+                    'full_marks' => $own,
+                    'exam_date' => null,
+                ];
+            });
     }
 
     /**

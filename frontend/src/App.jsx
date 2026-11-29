@@ -55,6 +55,7 @@ const ServerPage = p(() => import("@/pages/public/ServerPage"))
 const Legal = p(() => import("@/pages/public/Legal"))
 const Login = p(() => import("@/pages/auth/Login"))
 const Onboarding = a(() => import("@/pages/auth/Onboarding"))
+const Prepare = p(() => import("@/pages/auth/Prepare"))
 const NotFound = p(() => import("@/pages/NotFound"))
 
 const Today = a(() => import("@/pages/app/Today"))
@@ -237,6 +238,7 @@ function AppRoutes() {
         <Route path="bcs-papers" element={<OpenBcsPapers />} />
         <Route path="bcs-papers/:number" element={<OpenBcsPapers />} />
         <Route path="impersonate" element={<Impersonate />} />
+        <Route path="prepare/:exam" element={<Prepare />} />
         <Route path="login" element={<Login mode="login" />} />
         <Route path="signup" element={<Login mode="signup" />} />
         <Route path="onboarding" element={<RequireAuth><Onboarding /></RequireAuth>} />

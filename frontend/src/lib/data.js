@@ -11,6 +11,7 @@ export const examFamilies = [
   { id: "bcs", name: "BCS", nameBn: "বিসিএস" },
   { id: "teacher", name: "Teacher Registration & Recruitment", nameBn: "শিক্ষক নিবন্ধন ও নিয়োগ" },
   { id: "bank", name: "Bank Recruitment", nameBn: "ব্যাংক নিয়োগ" },
+  { id: "govt", name: "Govt & PSU Recruitment", nameBn: "সরকারি ও স্বায়ত্তশাসিত নিয়োগ" },
 ]
 
 export const exams = [
@@ -204,6 +205,69 @@ export const exams = [
       { type: "Viva Voce", marks: 25, duration: "Board interview", negative: "None", pass: "As per the circular of each post", subjects: [] },
     ],
   },
+  {
+    slug: "nsi",
+    name: "NSI",
+    nameBn: "এনএসআই নিয়োগ",
+    family: "govt",
+    org: "National Security Intelligence",
+    orgShort: "NSI",
+    tier: 1,
+    icon: "shield-halved",
+    color: "primary",
+    syllabusVersion: "NSI 2026",
+    summary: "Recruitment for Assistant Director (Grade 9), Field Officer (Grade 10) and other posts at National Security Intelligence.",
+    stages: [
+      {
+        type: "Preliminary MCQ",
+        marks: 80,
+        duration: "1 hour",
+        negative: "0.25 per wrong answer",
+        pass: "Merit-based",
+        subjects: [
+          ["Bangla Language & Literature", "বাংলা ভাষা ও সাহিত্য", 15],
+          ["English Language & Grammar", "ইংরেজি ভাষা ও গ্রামার", 20],
+          ["Mathematics & Mental Ability", "গণিত ও মানসিক দক্ষতা", 15],
+          ["Bangladesh Affairs", "বাংলাদেশ বিষয়াবলি", 15],
+          ["International Affairs", "আন্তর্জাতিক বিষয়াবলি", 10],
+          ["Computer & ICT", "কম্পিউটার ও আইসিটি", 5],
+        ],
+      },
+      { type: "Written Exam", marks: 100, duration: "2 hours", negative: "None", pass: "As per circular", subjects: [] },
+      { type: "Viva Voce", marks: 20, duration: "Board interview", negative: "None", pass: "As per circular", subjects: [] },
+    ],
+  },
+  {
+    slug: "petrobangla",
+    name: "Petrobangla",
+    nameBn: "পেট্রোবাংলা নিয়োগ",
+    family: "govt",
+    org: "Bangladesh Oil, Gas & Mineral Corporation",
+    orgShort: "Petrobangla",
+    tier: 1,
+    icon: "industry",
+    color: "info",
+    syllabusVersion: "Petrobangla 2026",
+    summary: "Recruitment for Assistant Manager (Grade 9), Assistant Officer and Sub-Assistant Engineer (Grade 10) at Petrobangla and its 12 companies.",
+    stages: [
+      {
+        type: "Preliminary MCQ",
+        marks: 70,
+        duration: "1 hour",
+        negative: "0.25 per wrong answer",
+        pass: "Merit-based",
+        subjects: [
+          ["Bangla Language & Grammar", "বাংলা ভাষা ও ব্যাকরণ", 15],
+          ["English Language & Grammar", "ইংরেজি ভাষা ও গ্রামার", 20],
+          ["Mathematics & Reasoning", "গণিত ও যুক্তি", 15],
+          ["General Knowledge & Energy", "সাধারণ জ্ঞান ও জ্বালানি খাত", 10],
+          ["Computer & ICT", "কম্পিউটার ও আইসিটি", 10],
+        ],
+      },
+      { type: "Written Exam", marks: 100, duration: "2 hours", negative: "None", pass: "As per circular", subjects: [] },
+      { type: "Viva Voce", marks: 25, duration: "Board interview", negative: "None", pass: "As per circular", subjects: [] },
+    ],
+  },
 ]
 
 export const noticeTypes = {
@@ -222,14 +286,14 @@ export const noticeTypes = {
 export const notices = []
 
 export const subjects = [
-  { id: "bangla", name: "Bangla", nameBn: "বাংলা", icon: "font", image: "/subjects/bangla.jpg", accuracy: 72, done: 340, total: 820, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank"] },
-  { id: "english", name: "English", nameBn: "ইংরেজি", icon: "language", image: "/subjects/english.jpg", accuracy: 64, done: 290, total: 760, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank"] },
-  { id: "math", name: "Mathematics & Reasoning", nameBn: "গাণিতিক যুক্তি ও গণিত", icon: "calculator", image: "/subjects/math.jpg", accuracy: 54, done: 220, total: 700, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank"] },
-  { id: "bd-affairs", name: "Bangladesh Affairs", nameBn: "বাংলাদেশ বিষয়াবলি", icon: "flag", image: "/subjects/bd-affairs.jpg", accuracy: 68, done: 210, total: 900, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank"] },
-  { id: "intl-affairs", name: "International Affairs", nameBn: "আন্তর্জাতিক বিষয়াবলি", icon: "earth-asia", image: "/subjects/intl-affairs.jpg", accuracy: 52, done: 150, total: 700, exams: ["bcs-general", "ntrca", "combined-bank", "bangladesh-bank"] },
-  { id: "ict", name: "Computer & ICT", nameBn: "কম্পিউটার ও আইসিটি", icon: "laptop-code", image: "/subjects/ict.jpg", accuracy: 81, done: 160, total: 420, exams: ["bcs-general", "combined-bank", "bangladesh-bank"] },
-  { id: "science", name: "General Science", nameBn: "সাধারণ বিজ্ঞান", icon: "flask", image: "/subjects/science.jpg", accuracy: 70, done: 160, total: 420, exams: ["bcs-general", "primary-teacher"] },
-  { id: "mental", name: "Mental & Analytical Ability", nameBn: "মানসিক দক্ষতা ও অ্যানালিটিক্যাল", icon: "brain", image: "/subjects/mental.jpg", accuracy: 76, done: 130, total: 380, exams: ["bcs-general", "bangladesh-bank", "combined-bank"] },
+  { id: "bangla", name: "Bangla", nameBn: "বাংলা", icon: "font", image: "/subjects/bangla.jpg", accuracy: 72, done: 340, total: 820, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "english", name: "English", nameBn: "ইংরেজি", icon: "language", image: "/subjects/english.jpg", accuracy: 64, done: 290, total: 760, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "math", name: "Mathematics & Reasoning", nameBn: "গাণিতিক যুক্তি ও গণিত", icon: "calculator", image: "/subjects/math.jpg", accuracy: 54, done: 220, total: 700, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "bd-affairs", name: "Bangladesh Affairs", nameBn: "বাংলাদেশ বিষয়াবলি", icon: "flag", image: "/subjects/bd-affairs.jpg", accuracy: 68, done: 210, total: 900, exams: ["bcs-general", "ntrca", "primary-teacher", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "intl-affairs", name: "International Affairs", nameBn: "আন্তর্জাতিক বিষয়াবলি", icon: "earth-asia", image: "/subjects/intl-affairs.jpg", accuracy: 52, done: 150, total: 700, exams: ["bcs-general", "ntrca", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "ict", name: "Computer & ICT", nameBn: "কম্পিউটার ও আইসিটি", icon: "laptop-code", image: "/subjects/ict.jpg", accuracy: 81, done: 160, total: 420, exams: ["bcs-general", "combined-bank", "bangladesh-bank", "nsi", "petrobangla"] },
+  { id: "science", name: "General Science", nameBn: "সাধারণ বিজ্ঞান", icon: "flask", image: "/subjects/science.jpg", accuracy: 70, done: 160, total: 420, exams: ["bcs-general", "primary-teacher", "nsi", "petrobangla"] },
+  { id: "mental", name: "Mental & Analytical Ability", nameBn: "মানসিক দক্ষতা ও অ্যানালিটিক্যাল", icon: "brain", image: "/subjects/mental.jpg", accuracy: 76, done: 130, total: 380, exams: ["bcs-general", "bangladesh-bank", "combined-bank", "nsi", "petrobangla"] },
   { id: "banking", name: "Banking & Economics", nameBn: "ব্যাংকিং ও অর্থনৈতিক জ্ঞান", icon: "building-columns", image: "/subjects/banking.jpg", accuracy: 59, done: 110, total: 350, exams: ["combined-bank", "bangladesh-bank"] },
   { id: "geography", name: "Geography & Environment", nameBn: "ভূগোল ও পরিবেশ", icon: "mountain-sun", image: "/subjects/geography.jpg", accuracy: 66, done: 90, total: 300, exams: ["bcs-general"] },
   { id: "ethics", name: "Ethics & Good Governance", nameBn: "নৈতিকতা ও সুশাসন", icon: "scale-balanced", image: "/subjects/ethics.jpg", accuracy: 69, done: 80, total: 260, exams: ["bcs-general"] },

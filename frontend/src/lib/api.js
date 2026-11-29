@@ -161,7 +161,7 @@ export const pastPapersApi = {
     const { papers } = await api(`/past-papers?exam=${encodeURIComponent(exam)}`)
     return { papers: papers.map((p) => ({ ...p, own: p.questions, questions: p.shown })) }
   },
-  topicFrequency: () => api("/topic-frequency"),
+  topicFrequency: (exam = "bcs-general") => api(`/topic-frequency?exam=${encodeURIComponent(exam)}`),
   /** One paper with every question, its answer and explanation, numbered 1 to N. */
   show: async (number, exam = "bcs-general") => {
     const { paper, questions, extra_questions: extra } = await api(`/past-papers/${encodeURIComponent(number)}?exam=${encodeURIComponent(exam)}`)
@@ -272,4 +272,6 @@ export const aiApi = {
   /** intent: "why_others" | "trick" | "simple" | "free"; history: [{ role: "user"|"assistant", text }] */
   explain: ({ questionId, intent, message, lang, history }) =>
     api("/ai/explain", { method: "POST", body: { question_id: questionId, intent, message: message || undefined, lang, history } }),
+  chat: ({ message, lang, history }) =>
+    api("/ai/chat", { method: "POST", body: { message, lang, history } }),
 }

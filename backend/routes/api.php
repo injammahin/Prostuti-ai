@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\V1\AiChatController;
 use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\CatalogController;
@@ -62,6 +63,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('live-exams/{slug}/questions', [LiveExamController::class, 'questions'])->name('live-exams.questions');
     Route::post('live-exams/{slug}/submit', [LiveExamController::class, 'submit'])->middleware('throttle:30,1,live-submit')->name('live-exams.submit');
     Route::post('ai/explain', [AiTutorController::class, 'ask'])->middleware('throttle:20,1,ai')->name('ai.explain');
+    Route::post('ai/chat', [AiChatController::class, 'chat'])->middleware('throttle:30,1,ai-chat')->name('ai.chat');
     Route::post('reports', [ReportController::class, 'store'])->middleware('throttle:10,1,reports')->name('reports.store');
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
 

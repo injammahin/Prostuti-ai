@@ -1,5 +1,6 @@
 import { useEffect, useState, Suspense } from "react"
 import AnnouncementBar from "@/components/AnnouncementBar"
+import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
@@ -207,6 +208,7 @@ export default function PublicLayout() {
           </div>
         </div>
       </footer>
+      <StickyAiChat />
     </div>
   )
 }

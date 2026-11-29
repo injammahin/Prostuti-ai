@@ -5,13 +5,18 @@ namespace App\Filament\Resources\LiveExams\Widgets;
 use App\Models\LiveExam;
 use App\Models\LiveExamRegistration;
 use App\Models\LiveExamSubmission;
+use Carbon\CarbonInterface;
 use Filament\Support\Icons\Heroicon;
 use Filament\Widgets\StatsOverviewWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
+use Illuminate\Support\Str;
 
 class LiveExamStats extends StatsOverviewWidget
 {
     protected ?string $pollingInterval = '30s';
+
+    /** Two per row on phones instead of four tall stacked cards. */
+    protected int|array|null $columns = ['default' => 2, 'lg' => 4];
 
     /**
      * @return array<Stat>
@@ -19,6 +24,7 @@ class LiveExamStats extends StatsOverviewWidget
     protected function getStats(): array
     {
         $totalExams = LiveExam::query()->count();
+        $upcomingExams = LiveExam::query()->where('starts_at', '>', now())->count();
         $totalRegistrations = LiveExamRegistration::query()->count();
         $totalSubmissions = LiveExamSubmission::query()->count();
         $nextExam = LiveExam::query()
@@ -32,25 +38,40 @@ class LiveExamStats extends StatsOverviewWidget
             : 0;
 
         return [
-            Stat::make('Total Live Exams', number_format($totalExams))
-                ->description('Scheduled & past weekly tests')
+            $this->nextExamStat($nextExam),
+            Stat::make('Live exams', number_format($totalExams))
+                ->description($upcomingExams > 0 ? "{$upcomingExams} coming up" : 'None coming up')
                 ->icon(Heroicon::OutlinedTrophy)
                 ->color('primary'),
-            Stat::make('Total Registered Users', number_format($totalRegistrations))
+            Stat::make('Registrations', number_format($totalRegistrations))
                 ->description('Across all live exams')
                 ->icon(Heroicon::OutlinedUsers)
                 ->color('info'),
-            Stat::make('Exam Submissions', number_format($totalSubmissions))
-                ->description("{$attendancePct}% overall attendance")
+            Stat::make('Took the exam', number_format($totalSubmissions))
+                ->description("{$attendancePct}% of registered students")
                 ->icon(Heroicon::OutlinedCheckBadge)
                 ->color('success'),
-            Stat::make(
-                'Next / Active Exam',
-                $nextExam ? $nextExam->starts_at->copy()->timezone('Asia/Dhaka')->format('D, d M · g:i A') : 'None scheduled'
-            )
-                ->description($nextExam ? $nextExam->title : 'Create a new live exam')
-                ->icon(Heroicon::OutlinedCalendarDays)
-                ->color($nextExam && $nextExam->phase() === 'live' ? 'danger' : 'warning'),
         ];
+    }
+
+    /** "Live now" or "2 days 4 hours from now" with the exam's name and time; a nudge when nothing is scheduled. */
+    private function nextExamStat(?LiveExam $nextExam): Stat
+    {
+        if ($nextExam === null) {
+            return Stat::make('Next live exam', 'None')
+                ->description('Click "New live exam" to schedule one')
+                ->icon(Heroicon::OutlinedCalendarDays)
+                ->color('warning');
+        }
+
+        $isLive = $nextExam->phase() === 'live';
+        $value = $isLive
+            ? 'Live now'
+            : $nextExam->starts_at->diffForHumans(syntax: CarbonInterface::DIFF_ABSOLUTE, parts: 2);
+
+        return Stat::make($isLive ? 'Running now' : 'Next live exam starts in', $value)
+            ->description(Str::limit($nextExam->title, 28).' · '.$nextExam->starts_at->copy()->timezone('Asia/Dhaka')->format('D, g:i A'))
+            ->icon(Heroicon::OutlinedCalendarDays)
+            ->color($isLive ? 'danger' : 'primary');
     }
 }

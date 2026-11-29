@@ -1,36 +1,55 @@
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faFire, faMagnifyingGlass, faArrowRight, faLayerGroup, faChartBar } from "@fortawesome/free-solid-svg-icons"
+import { faFire, faMagnifyingGlass, faArrowRight, faLayerGroup, faChartBar, faFileLines, faListCheck, faBookOpen, faChevronRight } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { PageHeader, Pill } from "@/components/shared"
+import { PageHeader } from "@/components/shared"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 
+/** One blue scale (the site's primary colour) for every heat level. */
 function heatClass(count) {
-  if (!count) return "bg-muted/35 text-muted-foreground/40"
-  if (count <= 4) return "bg-sky-100 text-sky-900 dark:bg-sky-950/60 dark:text-sky-200"
-  if (count <= 12) return "bg-sky-300 text-sky-950 dark:bg-sky-800 dark:text-sky-100"
-  if (count <= 24) return "bg-primary/80 text-white"
-  return "bg-primary text-white font-bold"
+  if (!count) return "bg-muted/50 text-muted-foreground/40"
+  if (count <= 4) return "bg-primary/10 text-primary"
+  if (count <= 12) return "bg-primary/30 text-primary"
+  if (count <= 24) return "bg-primary/65 text-white"
+  return "bg-primary text-white"
 }
 
-function topicCellClass(count) {
-  if (!count) return "bg-muted/30 text-muted-foreground/30"
-  if (count === 1) return "bg-sky-100 text-sky-900 dark:bg-sky-950/60 dark:text-sky-200"
-  if (count === 2) return "bg-sky-300 text-sky-950 dark:bg-sky-800 dark:text-sky-100"
-  return "bg-primary text-white font-bold"
+function trendClass(count) {
+  if (!count) return "bg-muted"
+  if (count === 1) return "bg-primary/30"
+  if (count === 2) return "bg-primary/60"
+  return "bg-primary"
 }
+
+const LEGEND = [
+  ["0", "bg-muted/50 ring-1 ring-border"],
+  ["1–4", "bg-primary/10"],
+  ["5–12", "bg-primary/30"],
+  ["13–24", "bg-primary/65"],
+  ["25+", "bg-primary"],
+]
+
+const PAGE = 20
 
 export default function TopicMap() {
-  const { L, num } = useApp()
-  const { data, loading } = useApi(() => pastPapersApi.topicFrequency(), [], { key: "bcs-topic-frequency" })
+  const { L, num, mainExam } = useApp()
+  const { data, loading } = useApi(() => pastPapersApi.topicFrequency(mainExam || "bcs-general"), [mainExam], {
+    key: `topic-frequency-${mainExam || "bcs-general"}`,
+  })
   const [selectedSubject, setSelectedSubject] = useState("all")
   const [search, setSearch] = useState("")
   const [order, setOrder] = useState("newest")
+
+  useEffect(() => {
+    setSelectedSubject("all")
+    setShown(PAGE)
+  }, [mainExam])
+  const [shown, setShown] = useState(PAGE)
 
   const papers = useMemo(() => {
     const list = data?.papers ?? []
@@ -55,97 +74,106 @@ export default function TopicMap() {
     return [...list].slice(-12).reverse()
   }, [data])
 
+  const pickSubject = (slug) => {
+    setSelectedSubject(slug)
+    setShown(PAGE)
+  }
+
+  const examLabel = data?.exam ? L(data.exam.name, data.exam.name_bn || data.exam.name) : L("BCS", "বিসিএস")
+
+  const kpis = [
+    { icon: faListCheck, label: L("Questions analysed", "বিশ্লেষিত প্রশ্ন"), value: num(summary.total_questions), note: L(`From ${examLabel} papers`, `${examLabel} প্রশ্নপত্র থেকে`) },
+    { icon: faFileLines, label: L("Papers / sets mapped", "ম্যাপ করা প্রশ্নপত্র"), value: num(summary.total_papers), note: L("Across exam years", "বিগত সালের প্রশ্ন") },
+    { icon: faBookOpen, label: L("Distinct topics", "মোট টপিক"), value: num(summary.total_topics), note: L(`${summary.total_subjects ?? 0} subjects`, `${num(summary.total_subjects)}টি বিষয়`) },
+  ]
+
   return (
     <div className="space-y-6">
       <PageHeader
-        title={L("BCS Topic Frequency Map (10th – 50th)", "বিসিএস টপিক ফ্রিকোয়েন্সি ম্যাপ (১০ম – ৫০তম)")}
-        subtitle={L(
-          "Heatmap of every BCS preliminary paper by subject and topic so you know which chapters appear most often.",
-          "১০ম থেকে ৫০তম বিসিএস প্রিলিমিনারি পরীক্ষার বিষয় ও টপিকভিত্তিক ফ্রিকোয়েন্সি হিটম্যাপ—কোন অধ্যায় থেকে সবচেয়ে বেশি প্রশ্ন আসে তা দেখুন।"
-        )}
+        title={L(`${examLabel} topic frequency map`, `${examLabel} টপিক ফ্রিকোয়েন্সি ম্যাপ`)}
+        subtitle={L(`Which subjects and topics come up most in ${examLabel}, so you study what matters first.`, `${examLabel} পরীক্ষায় কোন বিষয় ও টপিক থেকে সবচেয়ে বেশি প্রশ্ন আসে—গুরুত্বপূর্ণগুলো আগে পড়ুন।`)}
         action={
-          <Button asChild size="sm">
+          <Button asChild size="sm" className="rounded-full">
             <Link to="/app/practice">
-              {L("Start Practice", "অনুশীলন শুরু করুন")} <FontAwesomeIcon icon={faArrowRight} />
+              {L("Start practice", "অনুশীলন শুরু করুন")} <FontAwesomeIcon icon={faArrowRight} />
             </Link>
           </Button>
         }
       />
 
-      {loading && <div className="h-72 animate-pulse rounded-2xl border bg-muted/40" />}
+      {loading && (
+        <div className="space-y-4">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {[0, 1, 2, 3].map((i) => (
+              <div key={i} className="h-24 animate-pulse rounded-2xl border bg-muted/40" />
+            ))}
+          </div>
+          <div className="h-80 animate-pulse rounded-2xl border bg-muted/40" />
+        </div>
+      )}
 
       {!loading && data && (
         <>
-          {/* Summary KPI cards */}
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">{L("Questions Analyzed", "বিশ্লেষিত প্রশ্ন")}</p>
-              <p className="mt-1 text-2xl font-extrabold text-primary">{num(summary.total_questions)}</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">{L("Across real BCS papers", "আসল বিসিএস প্রশ্নপত্র থেকে")}</p>
-            </div>
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">{L("BCS Papers Mapped", "ম্যাপ করা বিসিএস")}</p>
-              <p className="mt-1 text-2xl font-extrabold">{num(summary.total_papers)}</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">{L("10th to latest BCS", "১০ম থেকে সর্বশেষ বিসিএস")}</p>
-            </div>
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">{L("Distinct Topics", "মোট টপিক")}</p>
-              <p className="mt-1 text-2xl font-extrabold">{num(summary.total_topics)}</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">{num(summary.total_subjects)} {L("subjects covered", "টি বিষয়")}</p>
-            </div>
-            <div className="rounded-2xl border bg-primary/5 p-4">
-              <p className="text-xs font-medium text-primary">
-                <FontAwesomeIcon icon={faFire} className="mr-1" />
-                {L("#1 Most Tested Topic", "সর্বাধিক পরীক্ষিত টপিক")}
+          {/* Summary */}
+          <div className="grid grid-cols-3 gap-2 sm:gap-3 lg:grid-cols-4">
+            {kpis.map((k) => (
+              <div key={k.label} className="card min-w-0 p-3 sm:p-4">
+                <span className="grid size-7 place-items-center rounded-lg bg-primary/10 text-primary">
+                  <FontAwesomeIcon icon={k.icon} className="text-[0.7rem]" />
+                </span>
+                <p className="mt-2 text-xl leading-none font-extrabold tabular-nums sm:text-2xl">{k.value}</p>
+                <p className="mt-1 line-clamp-2 text-[0.7rem] leading-tight font-medium text-muted-foreground sm:text-xs">{k.label}</p>
+                <p className="mt-0.5 hidden truncate text-xs text-muted-foreground sm:block">{k.note}</p>
+              </div>
+            ))}
+            <div className="hero col-span-3 rounded-2xl p-4 lg:col-span-1">
+              <p className="flex items-center gap-1.5 text-xs font-semibold text-white/85">
+                <FontAwesomeIcon icon={faFire} className="text-amber-300" />
+                {L("Most tested topic", "সবচেয়ে বেশি আসা টপিক")}
               </p>
-              <p className="mt-1 truncate text-base font-extrabold">{summary.top_topic || "—"}</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">{summary.top_subject}</p>
+              <p className="bn mt-2 truncate text-xl leading-tight font-extrabold">{summary.top_topic || "—"}</p>
+              <p className="mt-1 truncate text-xs text-white/80">{summary.top_subject}</p>
             </div>
           </div>
 
-          {/* Subject x BCS Paper Heatmap */}
-          <div className="rounded-2xl border bg-card p-5 shadow-xs">
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-              <div>
+          {/* Subject × BCS heatmap */}
+          <section className="card overflow-hidden">
+            <div className="flex flex-wrap items-start justify-between gap-3 p-4 md:p-5">
+              <div className="min-w-0">
                 <h2 className="flex items-center gap-2 text-base font-bold md:text-lg">
                   <FontAwesomeIcon icon={faChartBar} className="text-primary" />
-                  {L("Subject × BCS Year Heatmap", "বিষয় ও বিসিএস বছরভিত্তিক হিটম্যাপ")}
+                  {L("Subject × BCS heatmap", "বিষয় × বিসিএস হিটম্যাপ")}
                 </h2>
-                <p className="text-xs text-muted-foreground">
-                  {L("Click any subject row to filter high-yield topics below.", "নিচের গুরুত্বপূর্ণ টপিক দেখতে যেকোনো বিষয়ের সারিতে ক্লিক করুন।")}
-                </p>
+                <p className="mt-0.5 text-xs text-muted-foreground">{L("Questions per subject in each BCS. Tap a subject to see its top topics below.", "প্রতি বিসিএসে প্রতিটি বিষয়ের প্রশ্নসংখ্যা। বিষয়ে ট্যাপ করলে নিচে তার গুরুত্বপূর্ণ টপিক দেখাবে।")}</p>
               </div>
-              <div className="flex items-center gap-2 text-xs">
-                <span className="text-muted-foreground">{L("Order:", "ক্রম:")}</span>
-                <button
-                  type="button"
-                  onClick={() => setOrder("newest")}
-                  className={cn("rounded-full border px-2.5 py-1 font-medium", order === "newest" ? "border-primary bg-primary/10 text-primary" : "text-muted-foreground")}
-                >
-                  {L("Newest first", "নতুন থেকে")}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setOrder("oldest")}
-                  className={cn("rounded-full border px-2.5 py-1 font-medium", order === "oldest" ? "border-primary bg-primary/10 text-primary" : "text-muted-foreground")}
-                >
-                  {L("10th → Latest", "১০ম → সর্বশেষ")}
-                </button>
+              <div className="inline-flex rounded-full bg-muted p-1 text-xs font-semibold">
+                {[
+                  ["newest", L("Newest first", "নতুন আগে")],
+                  ["oldest", L("10th first", "১০ম আগে")],
+                ].map(([value, label]) => (
+                  <button
+                    key={value}
+                    type="button"
+                    onClick={() => setOrder(value)}
+                    className={cn("rounded-full px-3 py-1.5 transition-colors", order === value ? "bg-card text-primary shadow-sm" : "text-muted-foreground")}
+                  >
+                    {label}
+                  </button>
+                ))}
               </div>
             </div>
 
-            <div className="overflow-x-auto pb-2">
-              <table className="w-full border-separate border-spacing-1 text-xs">
+            <div className="overflow-x-auto border-t [scrollbar-width:thin]">
+              <table className="border-separate border-spacing-0 text-xs">
                 <thead>
                   <tr>
-                    <th className="sticky left-0 z-10 min-w-[170px] bg-card px-2 py-1.5 text-left font-semibold">
+                    <th className="sticky left-0 z-20 w-28 min-w-28 border-r bg-card px-2.5 py-2 text-left font-semibold text-muted-foreground shadow-[6px_0_8px_-6px_rgb(0_0_0/0.15)] md:w-48 md:min-w-48 md:px-3">
                       {L("Subject", "বিষয়")}
                     </th>
-                    <th className="px-2 py-1.5 text-center font-semibold text-muted-foreground">{L("Total", "মোট")}</th>
                     {papers.map((p) => (
-                      <th key={p.number} className="min-w-[44px] px-1 py-1 text-center font-semibold">
-                        <div>{p.number}</div>
-                        <div className="text-[10px] font-normal text-muted-foreground">{p.year || ""}</div>
+                      <th key={p.key} className="px-0.5 py-2 text-center font-semibold" title={p.name}>
+                        <div className="leading-tight whitespace-nowrap">{p.short || p.number}</div>
+                        <div className="text-[10px] font-normal text-muted-foreground">{p.year ? `'${String(p.year).slice(2)}` : ""}</div>
                       </th>
                     ))}
                   </tr>
@@ -154,31 +182,31 @@ export default function TopicMap() {
                   {subjects.map((sub) => {
                     const active = selectedSubject === sub.slug
                     return (
-                      <tr
-                        key={sub.slug}
-                        onClick={() => setSelectedSubject(active ? "all" : sub.slug)}
-                        className="cursor-pointer transition-opacity hover:opacity-90"
-                      >
+                      <tr key={sub.slug} onClick={() => pickSubject(active ? "all" : sub.slug)} className="group cursor-pointer">
                         <td
                           className={cn(
-                            "sticky left-0 z-10 rounded-lg bg-card px-2.5 py-2 font-semibold",
-                            active && "bg-primary/10 text-primary"
+                            "sticky left-0 z-10 border-t border-r bg-card px-2.5 py-1 shadow-[6px_0_8px_-6px_rgb(0_0_0/0.15)] transition-colors group-hover:bg-muted md:px-3",
+                            active && "bg-secondary group-hover:bg-secondary"
                           )}
                         >
-                          {L(sub.name, sub.name_bn)}
-                        </td>
-                        <td className="rounded-lg bg-muted/40 px-2 py-2 text-center font-bold">
-                          {num(sub.total)}
+                          {/* Phones: name above its total; wider screens: side by side. */}
+                          <div className="flex flex-col gap-0.5 md:flex-row md:items-center md:justify-between md:gap-2">
+                            <span className={cn("line-clamp-2 text-[11px] leading-tight font-semibold md:text-xs", active && "text-primary")} title={sub.name}>
+                              {L(sub.name, sub.name_bn)}
+                            </span>
+                            <span className="w-fit shrink-0 rounded-md bg-muted px-1.5 py-0.5 text-[10px] font-bold text-muted-foreground tabular-nums">{num(sub.total)}</span>
+                          </div>
                         </td>
                         {papers.map((p) => {
-                          const c = sub.by_paper?.[p.number] || 0
+                          const c = sub.by_paper?.[p.key] || 0
                           return (
-                            <td
-                              key={p.number}
-                              title={`${sub.name} · ${p.name} (${p.year ?? ""}): ${c} questions`}
-                              className={cn("rounded-md px-1 py-2 text-center font-medium tabular-nums", heatClass(c))}
-                            >
-                              {c > 0 ? c : "·"}
+                            <td key={p.key} className={cn("border-t p-0.5", active && "bg-secondary/60")}>
+                              <div
+                                title={`${sub.name} · ${p.name}${p.year ? ` (${p.year})` : ""}: ${c} ${c === 1 ? "question" : "questions"}`}
+                                className={cn("grid h-7 min-w-8 place-items-center rounded-md px-1 text-[10px] font-semibold tabular-nums md:h-8 md:min-w-9 md:text-[11px]", heatClass(c))}
+                              >
+                                {c > 0 ? c : ""}
+                              </div>
                             </td>
                           )
                         })}
@@ -189,59 +217,43 @@ export default function TopicMap() {
               </table>
             </div>
 
-            <div className="mt-3 flex flex-wrap items-center gap-3 text-[11px] text-muted-foreground">
-              <span>{L("Intensity:", "তীব্রতা:")}</span>
-              <span className="inline-flex items-center gap-1"><span className="size-3 rounded bg-muted/40 border" /> 0</span>
-              <span className="inline-flex items-center gap-1"><span className="size-3 rounded bg-sky-100 dark:bg-sky-950/60" /> 1–4</span>
-              <span className="inline-flex items-center gap-1"><span className="size-3 rounded bg-sky-300 dark:bg-sky-800" /> 5–12</span>
-              <span className="inline-flex items-center gap-1"><span className="size-3 rounded bg-primary/80" /> 13–24</span>
-              <span className="inline-flex items-center gap-1"><span className="size-3 rounded bg-primary" /> 25+</span>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t px-4 py-3 text-[11px] text-muted-foreground md:px-5">
+              <span className="font-medium">{L("Questions per paper:", "প্রতি পরীক্ষায় প্রশ্ন:")}</span>
+              {LEGEND.map(([label, cls]) => (
+                <span key={label} className="inline-flex items-center gap-1.5">
+                  <span className={cn("size-3 rounded", cls)} /> {label}
+                </span>
+              ))}
+              <span className="ml-auto hidden text-muted-foreground/80 sm:inline">{L("Scroll sideways for older papers →", "পুরোনো পরীক্ষা দেখতে পাশে স্ক্রল করুন →")}</span>
             </div>
-          </div>
+          </section>
 
-          {/* High-Yield Topics Breakdown */}
-          <div className="rounded-2xl border bg-card p-5 shadow-xs">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
+          {/* Most frequent topics */}
+          <section className="card p-4 md:p-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div className="min-w-0">
                 <h2 className="flex items-center gap-2 text-base font-bold md:text-lg">
                   <FontAwesomeIcon icon={faLayerGroup} className="text-primary" />
-                  {L("Most Frequent Topics", "সবচেয়ে বেশি আসা টপিকসমূহ")}
+                  {L("Most frequent topics", "সবচেয়ে বেশি আসা টপিক")}
                 </h2>
-                <p className="text-xs text-muted-foreground">
-                  {L("Prioritize your study by focusing on topics that repeat across BCS exams.", "যে টপিকগুলো বারবার পরীক্ষায় আসে সেগুলো দিয়ে প্রস্তুতি শুরু করুন।")}
-                </p>
+                <p className="mt-0.5 text-xs text-muted-foreground">{L("Study these first: they repeat across BCS exams.", "এগুলো আগে পড়ুন: বারবার বিসিএসে আসে।")}</p>
               </div>
               <div className="relative w-full sm:w-64">
-                <FontAwesomeIcon icon={faMagnifyingGlass} className="absolute top-1/2 left-3 -translate-y-1/2 text-xs text-muted-foreground" />
-                <Input
-                  value={search}
-                  onChange={(e) => setSearch(e.target.value)}
-                  placeholder={L("Filter topic…", "টপিক খুঁজুন…")}
-                  className="h-9 pl-8 text-sm"
-                />
+                <FontAwesomeIcon icon={faMagnifyingGlass} className="absolute top-1/2 left-3.5 -translate-y-1/2 text-xs text-muted-foreground" />
+                <Input value={search} onChange={(e) => { setSearch(e.target.value); setShown(PAGE) }} placeholder={L("Search a topic…", "টপিক খুঁজুন…")} className="h-10 rounded-full pl-9 text-sm" />
               </div>
             </div>
 
-            {/* Subject filter pills */}
-            <div className="mt-4 flex flex-wrap gap-1.5">
-              <button
-                type="button"
-                onClick={() => setSelectedSubject("all")}
-                className={cn(
-                  "rounded-full border px-3 py-1 text-xs font-semibold transition-colors",
-                  selectedSubject === "all" ? "border-primary bg-primary text-primary-foreground" : "text-muted-foreground hover:border-primary/40"
-                )}
-              >
-                {L("All Subjects", "সকল বিষয়")}
-              </button>
-              {subjects.map((s) => (
+            {/* Subject filter: one scrollable row on phones */}
+            <div className="-mx-4 mt-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
+              {[{ slug: "all", name: "All subjects", name_bn: "সব বিষয়" }, ...subjects].map((s) => (
                 <button
                   key={s.slug}
                   type="button"
-                  onClick={() => setSelectedSubject(s.slug)}
+                  onClick={() => pickSubject(s.slug)}
                   className={cn(
-                    "rounded-full border px-3 py-1 text-xs font-semibold transition-colors",
-                    selectedSubject === s.slug ? "border-primary bg-primary text-primary-foreground" : "text-muted-foreground hover:border-primary/40"
+                    "shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors",
+                    selectedSubject === s.slug ? "border-primary bg-primary text-primary-foreground" : "bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
                   )}
                 >
                   {L(s.name, s.name_bn)}
@@ -249,57 +261,42 @@ export default function TopicMap() {
               ))}
             </div>
 
-            <div className="mt-4 overflow-x-auto">
-              <table className="w-full text-left text-sm">
-                <thead>
-                  <tr className="border-b text-xs text-muted-foreground">
-                    <th className="py-2 pr-4">{L("Topic", "টপিক")}</th>
-                    <th className="py-2 pr-4">{L("Subject", "বিষয়")}</th>
-                    <th className="py-2 pr-4">{L("Questions", "প্রশ্ন")}</th>
-                    <th className="py-2 pr-4">{L("BCS Papers", "কতটি বিসিএস")}</th>
-                    <th className="py-2 pr-4">{L("Recent 12 BCS Trend", "সাম্প্রতিক ১২ বিসিএস প্রবণতা")}</th>
-                    <th className="py-2 text-right">{L("Action", "অনুশীলন")}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {filteredTopics.slice(0, 40).map((t, idx) => (
-                    <tr key={`${t.subject_slug}-${t.topic}`} className="border-b last:border-none">
-                      <td className="py-2.5 pr-4 font-semibold">
-                        <span className="mr-2 text-xs text-muted-foreground">{idx + 1}.</span>
-                        {t.topic}
-                      </td>
-                      <td className="py-2.5 pr-4">
-                        <Pill tone="muted">{L(t.subject_name, t.subject_bn)}</Pill>
-                      </td>
-                      <td className="py-2.5 pr-4 font-bold text-primary">{num(t.total)}</td>
-                      <td className="py-2.5 pr-4 text-muted-foreground">{num(t.papers_count)} {L("papers", "বার")}</td>
-                      <td className="py-2.5 pr-4">
-                        <div className="flex items-center gap-1">
-                          {recentPapers.map((p) => {
-                            const c = t.by_paper?.[p.number] || 0
-                            return (
-                              <span
-                                key={p.number}
-                                title={`${p.name}: ${c}`}
-                                className={cn("grid size-5 place-items-center rounded text-[10px]", topicCellClass(c))}
-                              >
-                                {c > 0 ? c : ""}
-                              </span>
-                            )
-                          })}
-                        </div>
-                      </td>
-                      <td className="py-2.5 text-right">
-                        <Button asChild size="sm" variant="outline">
-                          <Link to="/app/practice">{L("Practice", "অনুশীলন")}</Link>
-                        </Button>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
+            <ol className="mt-4 divide-y overflow-hidden rounded-2xl border">
+              {filteredTopics.slice(0, shown).map((t, idx) => (
+                <li key={`${t.subject_slug}-${t.topic}`} className="flex items-center gap-3 px-3 py-3 md:px-4">
+                  <span className={cn("grid size-8 shrink-0 place-items-center rounded-lg text-xs font-bold tabular-nums", idx < 3 ? "bg-amber-400/20 text-amber-700 dark:text-amber-300" : "bg-muted text-muted-foreground")}>
+                    {idx + 1}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className="bn truncate font-semibold">{t.topic}</p>
+                    <p className="mt-0.5 truncate text-xs text-muted-foreground">{L(t.subject_name, t.subject_bn)}</p>
+                    <p className="mt-0.5 text-xs text-muted-foreground">
+                      <b className="text-primary">{num(t.total)}</b> {L("questions", "প্রশ্ন")} · {L(`${t.papers_count} papers`, `${num(t.papers_count)}টি পরীক্ষায়`)}
+                    </p>
+                  </div>
+                  <div className="hidden items-end gap-0.5 lg:flex" title={L("Recent papers", "সাম্প্রতিক পরীক্ষা")}>
+                    {recentPapers.map((p) => {
+                      const c = t.by_paper?.[p.key] || 0
+                      return <span key={p.key} title={`${p.name}: ${c}`} className={cn("w-2 rounded-sm", trendClass(c))} style={{ height: `${c ? Math.min(28, 8 + c * 6) : 6}px` }} />
+                    })}
+                  </div>
+                  <Link to="/app/practice" className="grid size-9 shrink-0 place-items-center rounded-full border text-muted-foreground transition-colors hover:border-primary hover:text-primary md:h-9 md:w-auto md:gap-1.5 md:px-3.5 md:text-xs md:font-semibold" aria-label={L("Practise this topic", "এই টপিক অনুশীলন")}>
+                    <span className="hidden md:inline">{L("Practice", "অনুশীলন")}</span>
+                    <FontAwesomeIcon icon={faChevronRight} className="text-[0.65rem]" />
+                  </Link>
+                </li>
+              ))}
+              {filteredTopics.length === 0 && <li className="px-4 py-10 text-center text-sm text-muted-foreground">{L("No topic matches your search.", "এই নামে কোনো টপিক পাওয়া যায়নি।")}</li>}
+            </ol>
+
+            {filteredTopics.length > shown && (
+              <div className="mt-4 text-center">
+                <Button variant="outline" className="rounded-full" onClick={() => setShown((n) => n + PAGE)}>
+                  {L(`Show more (${filteredTopics.length - shown} left)`, `আরও দেখুন (${num(filteredTopics.length - shown)}টি বাকি)`)}
+                </Button>
+              </div>
+            )}
+          </section>
         </>
       )}
     </div>

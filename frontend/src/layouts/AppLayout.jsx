@@ -47,6 +47,7 @@ import { useApp } from "@/lib/app-context"
 import { exams } from "@/lib/data"
 import { adminApi } from "@/lib/api"
 import AnnouncementBar from "@/components/AnnouncementBar"
+import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { cn } from "@/lib/utils"
 
@@ -487,6 +488,7 @@ function AppFrame() {
           </div>
         </nav>
       )}
+      {!immersive && <StickyAiChat />}
     </div>
   )
 }

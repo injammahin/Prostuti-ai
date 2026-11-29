@@ -29,6 +29,7 @@ class PastPaperController extends Controller
         'petrobangla' => [
             1 => ['source' => 'Petrobangla AM 2024', 'name' => 'Petrobangla Assistant Manager (2024)', 'name_bn' => 'পেট্রোবাংলা সহকারী ব্যবস্থাপক (২০২৪)', 'exam_date' => '2024-11-22', 'total' => 70, 'full_marks' => 70],
             2 => ['source' => 'BAPEX AM 2023', 'name' => 'BAPEX Assistant Manager (2023)', 'name_bn' => 'বাপেক্স সহকারী ব্যবস্থাপক (২০২৩)', 'exam_date' => '2023-09-15', 'total' => 60, 'full_marks' => 60],
+            3 => ['source' => 'Petrobangla Upcoming Exam Analysis', 'name' => 'Upcoming Exam Analysis Question', 'name_bn' => 'আসন্ন পরীক্ষার বিশ্লেষণমূলক প্রশ্ন (৫২৯টি)', 'exam_date' => '2026-11-29', 'total' => 529, 'full_marks' => 529],
         ],
     ];
 

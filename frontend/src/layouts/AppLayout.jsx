@@ -103,6 +103,7 @@ const titles = {
 }
 
 const PAPER_NAV_LABELS = {
+  "bcs-medical": ["Previous Medical BCS", "বিগত মেডিকেল বিসিএস"],
   nsi: ["Previous NSI questions", "বিগত এনএসআই প্রশ্ন"],
   petrobangla: ["Previous Petrobangla questions", "বিগত পেট্রোবাংলা প্রশ্ন"],
   ntrca: ["Previous NTRCA questions", "বিগত এনটিআরসিএ প্রশ্ন"],

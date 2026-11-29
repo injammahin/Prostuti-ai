@@ -47,6 +47,7 @@ const NoticeDetail = p(() => import("@/pages/public/NoticeDetail"))
 const Calendar = p(() => import("@/pages/public/Calendar"))
 const Exams = p(() => import("@/pages/public/Exams"))
 const ExamDetail = p(() => import("@/pages/public/ExamDetail"))
+const ShareGate = p(() => import("@/pages/public/ShareGate"))
 const Blog = p(() => import("@/pages/public/Blog"))
 const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
@@ -239,6 +240,7 @@ function AppRoutes() {
         <Route path="bcs-papers/:number" element={<OpenBcsPapers />} />
         <Route path="impersonate" element={<Impersonate />} />
         <Route path="prepare/:exam" element={<Prepare />} />
+        <Route path="go/:slug" element={<ShareGate />} />
         <Route path="login" element={<Login mode="login" />} />
         <Route path="signup" element={<Login mode="signup" />} />
         <Route path="onboarding" element={<RequireAuth><Onboarding /></RequireAuth>} />

@@ -36,6 +36,17 @@ class PastPaperController extends Controller
     {
         $exam = (string) $request->query('exam', 'bcs-general');
 
+        if ($exam === 'bcs-medical') {
+            $ready = PastPapers::index()->countBy('paper');
+            $all = $ready->sum();
+
+            return response()->json([
+                'papers' => collect([48, 42, 39])
+                    ->map(fn (int $number): array => self::paper($number, $own = $ready[$number] ?? 0, max(0, min(PastPapers::FULL_SET - $own, $all - $own))))
+                    ->values(),
+            ]);
+        }
+
         if ($exam !== 'bcs-general') {
             $papers = self::papersForExam($exam);
 
@@ -63,7 +74,7 @@ class PastPaperController extends Controller
         $exam = (string) $request->query('exam', 'bcs-general');
         $num = (int) $number;
 
-        if ($exam !== 'bcs-general') {
+        if ($exam !== 'bcs-general' && $exam !== 'bcs-medical') {
             $meta = self::papersForExam($exam)->firstWhere('number', $num);
             abort_if($meta === null, 404);
 

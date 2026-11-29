@@ -22,6 +22,7 @@ import { authApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 
 const educations = [
+  { id: "medical", label: "MBBS / BDS (Medical)", hint: "Eligible for Special BCS (Medical) & BCS General", icon: faGraduationCap, suggest: ["bcs-medical", "bcs-general"] },
   { id: "honours", label: "Bachelor's / Honours (4 years)", hint: "Eligible for BCS, Banks, NSI, Petrobangla & NTRCA College", icon: faGraduationCap, suggest: ["bcs-general", "combined-bank", "nsi", "petrobangla"] },
   { id: "masters", label: "Master's Degree", hint: "Post-graduate candidates (BCS, BB, NSI, Petrobangla)", icon: faGraduationCap, suggest: ["bcs-general", "bangladesh-bank", "nsi", "petrobangla"] },
   { id: "degree_pass", label: "Degree (Pass Course)", hint: "Eligible for Primary Teacher, NSI & NTRCA School", icon: faChalkboardUser, suggest: ["primary-teacher", "ntrca", "nsi"] },

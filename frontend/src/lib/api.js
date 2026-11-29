@@ -194,6 +194,10 @@ export const blogApi = {
   show: (slug) => api(`/posts/${encodeURIComponent(slug)}`),
 }
 
+export const shareLinksApi = {
+  show: (slug) => api(`/share-links/${encodeURIComponent(slug)}`),
+}
+
 export const noticesApi = {
   show: (slug) => api(`/notices/${encodeURIComponent(slug)}`),
 }

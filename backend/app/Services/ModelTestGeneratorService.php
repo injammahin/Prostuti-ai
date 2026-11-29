@@ -127,6 +127,15 @@ class ModelTestGeneratorService
         ['slug' => 'ict', 'name' => 'Computer & ICT', 'name_bn' => 'কম্পিউটার ও আইসিটি', 'count' => 10, 'file' => 'questions-ict.json'],
     ];
 
+    public const BCS_MEDICAL_SYLLABUS = [
+        ['slug' => 'medical', 'name' => 'Medical Science', 'name_bn' => 'মেডিকেল সায়েন্স', 'count' => 100, 'file' => 'questions-48th-bcs.json'],
+        ['slug' => 'bangla', 'name' => 'Bangla', 'name_bn' => 'বাংলা ভাষা ও সাহিত্য', 'count' => 20, 'file' => 'questions-bangla.json'],
+        ['slug' => 'english', 'name' => 'English', 'name_bn' => 'English Language & Literature', 'count' => 20, 'file' => 'questions-english.json'],
+        ['slug' => 'bd-affairs', 'name' => 'Bangladesh Affairs', 'name_bn' => 'বাংলাদেশ বিষয়াবলি', 'count' => 20, 'file' => 'questions-bd-affairs.json'],
+        ['slug' => 'intl-affairs', 'name' => 'International Affairs', 'name_bn' => 'আন্তর্জাতিক বিষয়াবলি', 'count' => 20, 'file' => 'questions-intl-affairs.json'],
+        ['slug' => 'math', 'name' => 'Mathematics & Reasoning', 'name_bn' => 'গাণিতিক যুক্তি ও মানসিক দক্ষতা', 'count' => 20, 'file' => 'questions-math.json'],
+    ];
+
     /**
      * Deep algorithm to generate balanced questions for any target examination.
      */
@@ -138,6 +147,7 @@ class ModelTestGeneratorService
             'ntrca' => self::NTRCA_SYLLABUS,
             'nsi' => self::NSI_SYLLABUS,
             'petrobangla' => self::PETROBANGLA_SYLLABUS,
+            'bcs-medical' => self::BCS_MEDICAL_SYLLABUS,
             default => self::BCS_SYLLABUS,
         };
 
@@ -412,6 +422,9 @@ class ModelTestGeneratorService
         }
         if (str_contains($sub, 'মানসিক') || str_contains($sub, 'mental')) {
             return 'mental';
+        }
+        if (str_contains($sub, 'medical') || str_contains($sub, 'মেডিকেল')) {
+            return 'medical';
         }
         if (str_contains($sub, 'বিজ্ঞান') || str_contains($sub, 'science')) {
             return 'science';

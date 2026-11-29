@@ -135,6 +135,30 @@ class ModelTestSeeder extends Seeder
                 'exam' => 'petrobangla', 'type' => 'speed_drill', 'minutes' => 30, 'pass' => 20, 'difficulty' => 'standard',
                 'syllabus' => [$subject('english', 'English', 'ইংরেজি', 20), $subject('math', 'Mathematics & Reasoning', 'গণিত ও যুক্তি', 20)],
             ],
+            'bcs-medical-full-model-test-1' => [
+                'title' => 'Special BCS (Medical) Full Model Test #1',
+                'title_bn' => 'বিশেষ বিসিএস (মেডিকেল) পূর্ণাঙ্গ মডেল টেস্ট #১',
+                'exam' => 'bcs-medical', 'type' => 'full', 'minutes' => 120, 'pass' => 100, 'difficulty' => 'standard',
+                'syllabus' => ModelTestGeneratorService::BCS_MEDICAL_SYLLABUS,
+            ],
+            'bcs-medical-full-model-test-2' => [
+                'title' => 'Special BCS (Medical) Full Model Test #2',
+                'title_bn' => 'বিশেষ বিসিএস (মেডিকেল) পূর্ণাঙ্গ মডেল টেস্ট #২',
+                'exam' => 'bcs-medical', 'type' => 'full', 'minutes' => 120, 'pass' => 100, 'difficulty' => 'challenging',
+                'syllabus' => ModelTestGeneratorService::BCS_MEDICAL_SYLLABUS,
+            ],
+            'bcs-medical-science-drill' => [
+                'title' => 'Special BCS (Medical): 100-Mark Medical Science Drill',
+                'title_bn' => 'বিশেষ বিসিএস (মেডিকেল): ১০০ নম্বরের মেডিকেল সায়েন্স ড্রিল',
+                'exam' => 'bcs-medical', 'type' => 'subject', 'minutes' => 60, 'pass' => 50, 'difficulty' => 'standard',
+                'syllabus' => [$subject('medical', 'Medical Science', 'মেডিকেল সায়েন্স', 100)],
+            ],
+            'bcs-medical-general-drill' => [
+                'title' => 'Special BCS (Medical): 100-Mark General Part Drill',
+                'title_bn' => 'বিশেষ বিসিএস (মেডিকেল): ১০০ নম্বরের জেনারেল পার্ট ড্রিল',
+                'exam' => 'bcs-medical', 'type' => 'subject', 'minutes' => 60, 'pass' => 50, 'difficulty' => 'standard',
+                'syllabus' => array_slice(ModelTestGeneratorService::BCS_MEDICAL_SYLLABUS, 1),
+            ],
         ];
     }
 

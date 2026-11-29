@@ -17,7 +17,9 @@ export default function PastPapers() {
   const [query, setQuery] = useState("")
 
   const isBcs = !mainExam || mainExam === "bcs-general"
+  const isBcsLike = isBcs || mainExam === "bcs-medical"
   const PAPER_TITLES = {
+    "bcs-medical": ["Previous Special BCS (Medical) questions", "বিগত বিশেষ বিসিএস (মেডিকেল) প্রশ্ন ও সমাধান"],
     nsi: ["Previous NSI questions", "বিগত এনএসআই প্রশ্ন ও সমাধান"],
     petrobangla: ["Previous Petrobangla questions", "বিগত পেট্রোবাংলা প্রশ্ন ও সমাধান"],
     ntrca: ["Previous NTRCA questions", "বিগত এনটিআরসিএ প্রশ্ন ও সমাধান"],
@@ -120,7 +122,7 @@ export default function PastPapers() {
           ) : (
             <div className="grid gap-3 sm:grid-cols-2 md:gap-4 xl:grid-cols-3">
               {papers.map((paper) => {
-                const isLatestSpecial = isBcs && paper.number === 49
+                const isLatestSpecial = (isBcs && paper.number === 49) || (mainExam === "bcs-medical" && paper.number === 48)
                 const isLatestGeneral = isBcs && paper.number === 50
                 const isHighlight = true
                 return (
@@ -193,7 +195,7 @@ export default function PastPapers() {
           <p className="flex items-start gap-2 text-xs text-muted-foreground">
             <FontAwesomeIcon icon={faCircleInfo} className="mt-0.5" />
             <span>
-              {!isBcs
+              {!isBcsLike
                 ? L(
                     "Open “Questions & solutions” to read every question with its answer and explanation, or “Take as exam” to sit the paper with the real time limit and −0.25 negative marking.",
                     "“প্রশ্ন ও সমাধান”-এ সব প্রশ্ন উত্তর ও ব্যাখ্যাসহ পড়ুন, অথবা “পরীক্ষা দিন”-এ আসল সময়সীমা ও −০.২৫ নেগেটিভ মার্কিংসহ পরীক্ষা দিন।"

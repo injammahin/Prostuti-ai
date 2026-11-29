@@ -12,7 +12,8 @@
    "combined-bank",
    "bangladesh-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 0
  },
@@ -29,7 +30,8 @@
    "combined-bank",
    "bangladesh-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 1
  },
@@ -46,7 +48,8 @@
    "combined-bank",
    "bangladesh-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 2
  },
@@ -63,7 +66,8 @@
    "combined-bank",
    "bangladesh-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 3
  },
@@ -79,7 +83,8 @@
    "combined-bank",
    "bangladesh-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 4
  },
@@ -123,7 +128,8 @@
    "bangladesh-bank",
    "combined-bank",
    "nsi",
-   "petrobangla"
+   "petrobangla",
+   "bcs-medical"
   ],
   "sort": 7
  },
@@ -167,7 +173,9 @@
   "name_bn": "মেডিকেল সায়েন্স",
   "icon": "flask",
   "image": "/subjects/science.jpg",
-  "exams": [],
+  "exams": [
+   "bcs-medical"
+  ],
   "sort": 11
  }
 ]

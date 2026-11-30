@@ -16,6 +16,7 @@
             @foreach (['/bcs' => 'BCS questions & solutions', '/ntrca' => 'NTRCA', '/primary-teacher' => 'Primary Teacher', '/bank-jobs' => 'Bank jobs', '/model-tests' => 'Model tests', '/exams' => 'Exam syllabus & marks', '/notices' => 'Notice board', '/calendar' => 'Exam calendar', '/blog' => 'Blog', '/about' => 'About bd3schools', '/contact' => 'Contact', '/privacy' => 'Privacy policy', '/terms' => 'Terms'] as $href => $label)
                 <a href="{{ $href }}">{{ $label }}</a>
             @endforeach
+            <a href="mailto:bd3schools@gmail.com">bd3schools@gmail.com</a>
         </nav>
     </footer>
 </div>

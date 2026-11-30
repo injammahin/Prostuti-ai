@@ -4,7 +4,7 @@ import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faBars, faArrowRight } from "@fortawesome/free-solid-svg-icons"
+import { faBars, faArrowRight, faEnvelope } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook } from "@fortawesome/free-brands-svg-icons"
 import { Button } from "@/components/ui/button"
 import { Logo } from "@/components/shared"
@@ -12,11 +12,12 @@ import { useApp } from "@/lib/app-context"
 import ServerContent from "@/components/ServerContent"
 import { useLazy } from "@/components/use-lazy"
 import { firstPageDone, firstPageWaiting, pageAddress, serverPage } from "@/lib/server-page"
-import { FACEBOOK_URL } from "@/lib/site"
+import { CONTACT_EMAIL, FACEBOOK_URL } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 const socials = [
   ["Facebook", faFacebook, FACEBOOK_URL],
+  ...(CONTACT_EMAIL ? [["Email", faEnvelope, `mailto:${CONTACT_EMAIL}`]] : []),
 ]
 
 const links = [
@@ -146,14 +147,22 @@ export default function PublicLayout() {
                   <a
                     key={label}
                     href={url}
-                    target="_blank"
-                    rel="noreferrer"
+                    target={url.startsWith("mailto:") ? undefined : "_blank"}
+                    rel={url.startsWith("mailto:") ? undefined : "noreferrer"}
                     aria-label={label}
                     className="grid size-9 place-items-center rounded-full border border-border text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
                   >
                     <FontAwesomeIcon icon={ic} />
                   </a>
                 ))}
+                {CONTACT_EMAIL && (
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary hover:underline"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>
+                )}
               </div>
             </div>
 

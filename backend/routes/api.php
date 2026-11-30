@@ -13,6 +13,7 @@ use App\Http\Controllers\Api\V1\PageController;
 use App\Http\Controllers\Api\V1\PastPaperController;
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\PracticeSessionController;
+use App\Http\Controllers\Api\V1\QuestionBankController;
 use App\Http\Controllers\Api\V1\ReportController;
 use App\Http\Controllers\Api\V1\ShareLinkController;
 use App\Http\Controllers\Api\V1\SiteSettingsController;
@@ -53,6 +54,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('share-links/{slug}', [ShareLinkController::class, 'show'])->name('share-links.show');
     Route::get('past-papers', [PastPaperController::class, 'index'])->name('past-papers');
     Route::get('past-papers/{number}', [PastPaperController::class, 'show'])->where('number', '[a-zA-Z0-9-]+')->name('past-papers.show');
+    Route::get('question-bank', [QuestionBankController::class, 'index'])->name('question-bank');
     Route::get('topic-frequency', [TopicFrequencyController::class, 'index'])->name('topic-frequency');
     Route::get('model-tests', [ModelTestController::class, 'index'])->name('model-tests.index');
     Route::get('model-tests/{id}', [ModelTestController::class, 'show'])->name('model-tests.show');

@@ -178,6 +178,20 @@ export const pastPapersApi = {
   },
 }
 
+/** Unrestricted subject + topic question bank reader. */
+export const questionBankApi = {
+  list: ({ exam = "", subject = "", topic = "all", q = "", page = 1, perPage = 50 } = {}) => {
+    const params = new URLSearchParams()
+    if (exam) params.set("exam", exam)
+    if (subject) params.set("subject", subject)
+    if (topic && topic !== "all") params.set("topic", topic)
+    if (q) params.set("q", q)
+    params.set("page", String(page))
+    params.set("per_page", String(perPage))
+    return api(`/question-bank?${params.toString()}`)
+  },
+}
+
 /** Dynamic model tests and real exam drills. */
 export const modelTestsApi = {
   list: (exam) => api(`/model-tests${exam ? `?exam=${encodeURIComponent(exam)}` : ""}`),

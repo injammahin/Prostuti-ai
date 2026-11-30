@@ -26,6 +26,7 @@ import {
   faBarsStaggered,
   faLock,
   faFileLines,
+  faBookOpen,
   faTrophy,
   faFire,
 } from "@fortawesome/free-solid-svg-icons"
@@ -56,6 +57,7 @@ const groups = [
     label: "g_study",
     items: [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
+      { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
@@ -93,6 +95,7 @@ const moreItems = groups.flatMap((g) => g.items).filter((i) => !tabs.some((t) =>
 
 const titles = {
   "/app": "dashboard",
+  "/app/question-bank": "questionBank",
   "/app/practice": "practice",
   "/app/model-test": "tests",
   "/app/live-exams": "liveExams",

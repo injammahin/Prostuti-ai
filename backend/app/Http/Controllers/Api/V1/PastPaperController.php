@@ -162,7 +162,10 @@ class PastPaperController extends Controller
         }
 
         // Dynamic grouping for NTRCA, Primary Teacher, Combined Bank, Bangladesh Bank, etc.
-        return $counts
+        $hasFullPapers = $counts->contains(fn (int $c): bool => $c >= 20);
+        $filtered = $hasFullPapers ? $counts->filter(fn (int $c): bool => $c >= 20) : $counts;
+
+        return $filtered
             ->sortKeysUsing(function (string $a, string $b): int {
                 $score = static function (string $s): int {
                     if (preg_match('/(20\d\d)/', $s, $m)) {

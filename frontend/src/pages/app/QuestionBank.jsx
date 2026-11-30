@@ -23,6 +23,7 @@ import { Button } from "@/components/ui/button"
 import { PageHeader, HeroCard } from "@/components/shared"
 import { SubjectIcon, subjectAccent } from "@/components/SubjectIcon"
 import AskAiSheet from "@/components/AskAiSheet"
+import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { useApp } from "@/lib/app-context"
 import { exams } from "@/lib/data"
 import { questionBankApi } from "@/lib/api"
@@ -440,19 +441,12 @@ export default function QuestionBank() {
       )}
 
       {isGuest && (
-        <div className="flex flex-col gap-3 rounded-2xl border border-primary/25 bg-primary/5 p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm">
-            <b className="font-semibold">{L("You're reading freely as a guest.", "আপনি অতিথি হিসেবে বিনামূল্যে পড়ছেন।")}</b>{" "}
-            <span className="text-muted-foreground">
-              {L("Create a free account to bookmark questions and ask the AI tutor.", "ফ্রি অ্যাকাউন্ট খুলে প্রশ্ন বুকমার্ক ও AI টিউটরের সাহায্য নিন।")}
-            </span>
-          </p>
-          <Button asChild className="h-9 shrink-0 rounded-full px-5 text-xs font-semibold">
-            <Link to="/signup" state={{ from: "/app/question-bank" }}>
-              {L("Create free account", "ফ্রি অ্যাকাউন্ট খুলুন")}
-            </Link>
-          </Button>
-        </div>
+        <GuestSaveBanner
+          compact
+          dismissKey="question-bank"
+          title={L("Save your progress, bookmarks & AI explanations", "অগ্রগতি, বুকমার্ক ও AI ব্যাখ্যা সংরক্ষণ করুন")}
+          subtitle={L("1-click free Google sign-in — keep reading without leaving this page.", "গুগল দিয়ে ১ ক্লিকে ফ্রি সাইন ইন — এই পেজেই থাকুন।")}
+        />
       )}
 
       {loading && (

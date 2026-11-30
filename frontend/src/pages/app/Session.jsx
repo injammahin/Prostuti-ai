@@ -20,6 +20,7 @@ import { Button } from "@/components/ui/button"
 import { Bar, Pill, Panel, Ring } from "@/components/shared"
 import ReportDialog from "@/components/ReportDialog"
 import AskAiSheet from "@/components/AskAiSheet"
+import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { practiceApi } from "@/lib/api"
 import { toast } from "sonner"
 import { useApp } from "@/lib/app-context"
@@ -329,20 +330,14 @@ export default function Session() {
             )}
           </p>
           {isGuest && (
-            <div className="mt-5 rounded-xl border border-primary/25 bg-primary/5 p-4 text-left">
-              <p className="text-sm font-semibold">{L("Don't lose this score", "এই স্কোরটি হারিয়ে ফেলবেন না")}</p>
-              <p className="mt-0.5 text-xs text-muted-foreground">
-                {L(
-                  "You're a guest, so this result isn't saved. Create a free account to track every exam, review your mistakes and see your progress.",
-                  "আপনি অতিথি, তাই এই ফলাফল সংরক্ষিত হবে না। ফ্রি অ্যাকাউন্ট খুলে প্রতিটি পরীক্ষার ফল, ভুলগুলো ও অগ্রগতি দেখুন।"
-                )}
-              </p>
-              <Button asChild className="btn-shine mt-3 h-10 w-full rounded-full">
-                <Link to="/signup" state={{ from: "/app/bcs-papers" }}>
-                  {L("Create free account — 30 seconds", "ফ্রি অ্যাকাউন্ট খুলুন — ৩০ সেকেন্ডে")}
-                </Link>
-              </Button>
-            </div>
+            <GuestSaveBanner
+              className="mt-5 text-left"
+              title={L("Don't lose this score", "এই স্কোরটি হারিয়ে ফেলবেন না")}
+              subtitle={L(
+                "Sign in with Google in 1 click to save this result, review your mistakes and track your accuracy.",
+                "গুগল দিয়ে ১ ক্লিকে সাইন ইন করে ফলাফল সংরক্ষণ করুন, ভুলগুলো দেখুন ও অগ্রগতি ট্র্যাক করুন।"
+              )}
+            />
           )}
           <div className="mt-6 grid gap-2">
             {paperNumber && (

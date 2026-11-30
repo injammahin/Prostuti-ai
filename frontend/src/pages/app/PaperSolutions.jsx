@@ -20,6 +20,7 @@ import {
 import { faBookmark as faBookmarkOutline } from "@fortawesome/free-regular-svg-icons"
 import { Button } from "@/components/ui/button"
 import AskAiSheet from "@/components/AskAiSheet"
+import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
@@ -287,22 +288,12 @@ export default function PaperSolutions() {
           </div>
 
           {isGuest && (
-            <div className="flex flex-col gap-3 rounded-2xl border border-primary/25 bg-primary/5 p-4 sm:flex-row sm:items-center sm:justify-between">
-              <p className="text-sm">
-                <b className="font-semibold">{L("You're reading as a guest.", "আপনি অতিথি হিসেবে পড়ছেন।")}</b>{" "}
-                <span className="text-muted-foreground">
-                  {L(
-                    "Create a free account to save your exam scores, bookmark questions and ask the AI tutor.",
-                    "ফ্রি অ্যাকাউন্ট খুলে পরীক্ষার স্কোর সংরক্ষণ, প্রশ্ন বুকমার্ক ও AI টিউটরের সাহায্য নিন।"
-                  )}
-                </span>
-              </p>
-              <Button asChild className="h-9 shrink-0 rounded-full px-5 text-xs font-semibold">
-                <Link to="/signup" state={{ from: `/app/bcs-papers/${number}` }}>
-                  {L("Create free account", "ফ্রি অ্যাকাউন্ট খুলুন")}
-                </Link>
-              </Button>
-            </div>
+            <GuestSaveBanner
+              compact
+              dismissKey="paper-solutions"
+              title={L("Save your exam scores, bookmarks & AI explanations", "স্কোর, বুকমার্ক ও AI ব্যাখ্যা সংরক্ষণ করুন")}
+              subtitle={L("Sign in with Google in 1 click — stay right on this paper.", "গুগল দিয়ে ১ ক্লিকে সাইন ইন — এই প্রশ্নপত্রেই থাকুন।")}
+            />
           )}
 
           {/* The question sheet */}

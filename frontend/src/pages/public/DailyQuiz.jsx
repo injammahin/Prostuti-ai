@@ -23,6 +23,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons"
 import { faWhatsapp, faFacebookF } from "@fortawesome/free-brands-svg-icons"
 import { toast } from "sonner"
+import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { Button } from "@/components/ui/button"
 import { Crumbs, Ring } from "@/components/shared"
 import AskAiSheet from "@/components/AskAiSheet"
@@ -446,7 +447,15 @@ ${autoStartUrl}
             ))}
           </div>
 
-          <div className="mt-7 flex flex-col sm:flex-row items-center gap-3">
+          {(!user || isGuest) && (
+            <GuestSaveBanner
+              className="mt-6 text-left"
+              title={L("Save this score & see your national rank", "এই স্কোর ও আপনার র‍্যাংক সংরক্ষণ করুন")}
+              subtitle={L("Continue with Google in 1 click so your score and streak aren't lost.", "গুগল দিয়ে ১ ক্লিকে সাইন ইন করুন যাতে আপনার স্কোর ও ধারাবাহিকতা হারিয়ে না যায়।")}
+            />
+          )}
+
+          <div className="mt-5 flex flex-col sm:flex-row items-center gap-3">
             {user && !isGuest ? (
               <Button asChild className="h-12 w-full rounded-full text-sm font-bold shadow-md">
                 <Link to="/app/practice">
@@ -454,25 +463,14 @@ ${autoStartUrl}
                 </Link>
               </Button>
             ) : (
-              <>
-                <Button
-                  onClick={goGuest}
-                  className="h-12 w-full sm:flex-1 rounded-full text-sm font-bold shadow-md gap-2"
-                >
-                  <FontAwesomeIcon icon={faEye} />
-                  {L("Enter Dashboard as Guest (Instant)", "গেস্ট হিসেবে সরাসরি দেখুন (তাত্ক্ষণিক)")}
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  className="h-12 w-full sm:flex-1 rounded-full text-sm font-bold border-primary/30 hover:bg-primary/10 gap-2"
-                >
-                  <Link to="/signup">
-                    <FontAwesomeIcon icon={faUserPlus} />
-                    {L("Create Free Account (Save Rank)", "ফ্রি অ্যাকাউন্ট খুলুন (র্যাংক সেভ রাখুন)")}
-                  </Link>
-                </Button>
-              </>
+              <Button
+                onClick={goGuest}
+                variant="outline"
+                className="h-11 w-full rounded-full text-sm font-semibold gap-2"
+              >
+                <FontAwesomeIcon icon={faEye} />
+                {L("Continue browsing as Guest", "গেস্ট হিসেবেই চালিয়ে যান")}
+              </Button>
             )}
           </div>
           <p className="mt-3 text-center text-[11px] text-muted-foreground">

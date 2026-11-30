@@ -1,4 +1,4 @@
-﻿import { useState } from "react"
+import { useState } from "react"
 import { Link, useParams } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
@@ -9,6 +9,7 @@ import {
   faCircleCheck,
   faClockRotateLeft,
   faFlag,
+  faPlay,
   faTriangleExclamation,
   faUserCheck,
 } from "@fortawesome/free-solid-svg-icons"
@@ -32,7 +33,7 @@ import { PageLoader } from "@/components/Loaders"
 export default function NoticeDetail({ inApp = false }) {
   const noticesVersion = useNoticesVersion()
   const { slug } = useParams()
-  const { followed, toggleFollow, user, L } = useApp()
+  const { followed, toggleFollow, requireAccount, user, L } = useApp()
   const [report, setReport] = useState(false)
   const [elig, setElig] = useState(false)
   const listed = notices.find((x) => x.slug === slug)
@@ -65,7 +66,7 @@ export default function NoticeDetail({ inApp = false }) {
   ].filter(([, v]) => v)
 
   const follow = () => {
-    if (!user) return toast(L("Log in to follow exams and get alerts", "পরীক্ষা ফলো করতে ও অ্যালার্ট পেতে লগ ইন করুন"))
+    if (!requireAccount("get deadline & exam date reminders")) return
     toggleFollow(n.exam)
     toast.success(following
         ? L(`Stopped alerts for ${exam?.name}`, `${examName(exam)}: অ্যালার্ট বন্ধ হয়েছে`)
@@ -195,6 +196,32 @@ export default function NoticeDetail({ inApp = false }) {
               </Button>
             </Panel>
           )}
+
+          {n.exam && (
+            <Panel className="flex flex-col gap-3 border-primary/25 bg-gradient-to-r from-primary/6 via-card to-emerald-500/6 sm:flex-row sm:items-center sm:justify-between">
+              <div className="min-w-0">
+                <p className="font-semibold text-foreground">
+                  {L(`Practice ${exam?.name || "this exam"} questions`, `${examName(exam) || "এই পরীক্ষার"} প্রশ্ন অনুশীলন করুন`)}
+                </p>
+                <p className="mt-0.5 text-xs text-muted-foreground">
+                  {L("Try 5 quick questions right now or browse the full chapter-wise question bank.", "এখনই ৫টি দ্রুত প্রশ্ন সমাধান করুন অথবা পুরো প্রশ্ন ব্যাংক পড়ুন।")}
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap gap-2">
+                <Button asChild className="h-9 rounded-full px-4 text-xs font-semibold">
+                  <Link to={`/app/practice/session?mode=drill&exam=${encodeURIComponent(n.exam)}&n=5`}>
+                    <FontAwesomeIcon icon={faPlay} className="text-[0.7rem]" />
+                    {L("Solve 5 questions", "৫টি প্রশ্ন দিন")}
+                  </Link>
+                </Button>
+                <Button asChild variant="outline" className="h-9 rounded-full px-4 text-xs font-semibold">
+                  <Link to="/app/question-bank">
+                    {L("Question bank", "প্রশ্ন ব্যাংক")}
+                  </Link>
+                </Button>
+              </div>
+            </Panel>
+          )}
         </div>
 
         {/* Actions */}
@@ -208,7 +235,7 @@ export default function NoticeDetail({ inApp = false }) {
           )}
           <div className="grid grid-cols-2 gap-2 md:grid-cols-1">
             <Button variant="outline" className="h-11 rounded-full" onClick={follow}>
-              <FontAwesomeIcon icon={following ? faBellSlash : faBell} /> {following ? L("Following", "ফলো করছেন") : L("Follow exam", "ফলো করুন")}
+              <FontAwesomeIcon icon={following ? faBellSlash : faBell} /> {following ? L("Alerts on", "অ্যালার্ট চালু") : L("Remind me", "রিমাইন্ডার পান")}
             </Button>
             <Button variant="outline" className="h-11 rounded-full" onClick={() => downloadIcs(n)}>
               <FontAwesomeIcon icon={faCalendarPlus} /> {L("Add to calendar", "ক্যালেন্ডারে যোগ")}

@@ -83,7 +83,7 @@ class PastPaperController extends Controller
                 ->live()
                 ->with('subject')
                 ->whereHas('exam', fn ($q) => $q->where('slug', $exam))
-                ->onPaper($meta['source'])
+                ->where('source', $meta['source'])
                 ->orderBy('id')
                 ->get()
                 ->values();

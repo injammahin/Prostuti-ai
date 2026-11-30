@@ -40,7 +40,7 @@ class WelcomeBanner extends Widget
             ],
             'shortcuts' => [
                 ['label' => 'Questions to review', 'icon' => 'heroicon-o-clipboard-document-check', 'url' => QuestionResource::getUrl('index').($waiting ? '?filters[status][value]=draft' : ''), 'value' => $waiting],
-                ['label' => 'New students today', 'icon' => 'heroicon-o-user-plus', 'url' => UserResource::getUrl('index'), 'value' => User::query()->where('is_admin', false)->where('created_at', '>=', $todayStart)->count()],
+                ['label' => 'New students today', 'icon' => 'heroicon-o-user-plus', 'url' => UserResource::getUrl('index'), 'value' => User::visibleInAnalytics()->where('created_at', '>=', $todayStart)->count()],
                 ['label' => 'Open job circulars', 'icon' => 'heroicon-o-document-text', 'url' => NoticeResource::getUrl('index'), 'value' => Notice::query()->published()->where('apply_until', '>=', $now->toDateString())->count()],
                 ['label' => 'Upcoming exam dates', 'icon' => 'heroicon-o-calendar-days', 'url' => NoticeResource::getUrl('index'), 'value' => Notice::query()->published()->where('exam_date', '>=', $now->toDateString())->count()],
             ],

@@ -40,6 +40,10 @@ class ActivityLog extends Model
      */
     public static function record(string $action, string $description, ?User $user = null, array $properties = [], ?Request $request = null): self
     {
+        if ($user?->isHiddenFromAnalytics()) {
+            return new static();
+        }
+
         $request ??= request();
         $visitorId = $request->header('X-Visitor-Id');
 

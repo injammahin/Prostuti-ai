@@ -5,10 +5,12 @@ namespace App\Filament\Resources\DailyQuizAttempts;
 use App\Filament\Resources\DailyQuizAttempts\Pages\ListDailyQuizAttempts;
 use App\Filament\Resources\DailyQuizAttempts\Tables\DailyQuizAttemptsTable;
 use App\Models\DailyQuizAttempt;
+use App\Models\User;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 use UnitEnum;
 
 class DailyQuizAttemptResource extends Resource
@@ -29,6 +31,11 @@ class DailyQuizAttemptResource extends Resource
 
     protected static ?string $slug = 'daily-quiz-attendance';
 
+    public static function getEloquentQuery(): Builder
+    {
+        return User::excludeAnalyticsUser(parent::getEloquentQuery());
+    }
+
     public static function canCreate(): bool
     {
         return false;
@@ -36,7 +43,7 @@ class DailyQuizAttemptResource extends Resource
 
     public static function getNavigationBadge(): ?string
     {
-        $count = DailyQuizAttempt::query()->where('slot', DailyQuizAttempt::slotFor())->count();
+        $count = User::excludeAnalyticsUser(DailyQuizAttempt::query()->where('slot', DailyQuizAttempt::slotFor()))->count();
 
         return $count ? (string) $count : null;
     }

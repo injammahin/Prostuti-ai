@@ -41,10 +41,7 @@ class UserResource extends Resource
      */
     public static function getEloquentQuery(): Builder
     {
-        $query = parent::getEloquentQuery();
-        $adminEmail = User::adminEmail();
-
-        return $adminEmail === '' ? $query : $query->whereRaw('lower(email) <> ?', [$adminEmail]);
+        return User::visibleInAnalytics(parent::getEloquentQuery());
     }
 
     /**

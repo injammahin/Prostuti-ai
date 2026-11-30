@@ -4,6 +4,7 @@ namespace App\Filament\Widgets;
 
 use App\Filament\Resources\ActivityLogs\ActivityLogResource;
 use App\Models\ActivityLog;
+use App\Models\User;
 use Filament\Actions\Action;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
@@ -22,7 +23,7 @@ class LatestActivity extends TableWidget
     public function table(Table $table): Table
     {
         return $table
-            ->query(ActivityLog::query()->with('user')->latest('created_at'))
+            ->query(User::excludeAnalyticsUser(ActivityLog::query()->with('user')->latest('created_at')))
             ->defaultPaginationPageOption(8)
             ->paginated([8])
             ->columns([

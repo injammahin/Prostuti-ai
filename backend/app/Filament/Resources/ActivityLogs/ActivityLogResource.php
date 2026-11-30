@@ -5,10 +5,12 @@ namespace App\Filament\Resources\ActivityLogs;
 use App\Filament\Resources\ActivityLogs\Pages\ListActivityLogs;
 use App\Filament\Resources\ActivityLogs\Tables\ActivityLogsTable;
 use App\Models\ActivityLog;
+use App\Models\User;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 use UnitEnum;
 
 class ActivityLogResource extends Resource
@@ -26,6 +28,11 @@ class ActivityLogResource extends Resource
     protected static ?string $modelLabel = 'activity';
 
     protected static ?string $pluralModelLabel = 'Activity log';
+
+    public static function getEloquentQuery(): Builder
+    {
+        return User::excludeAnalyticsUser(parent::getEloquentQuery());
+    }
 
     public static function canCreate(): bool
     {

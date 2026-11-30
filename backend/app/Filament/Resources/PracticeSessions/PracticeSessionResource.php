@@ -5,10 +5,12 @@ namespace App\Filament\Resources\PracticeSessions;
 use App\Filament\Resources\PracticeSessions\Pages\ListPracticeSessions;
 use App\Filament\Resources\PracticeSessions\Tables\PracticeSessionsTable;
 use App\Models\PracticeSession;
+use App\Models\User;
 use BackedEnum;
 use Filament\Resources\Resource;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 use UnitEnum;
 
 class PracticeSessionResource extends Resource
@@ -26,6 +28,11 @@ class PracticeSessionResource extends Resource
     protected static ?string $modelLabel = 'attempt';
 
     protected static ?string $pluralModelLabel = 'Exam attempts';
+
+    public static function getEloquentQuery(): Builder
+    {
+        return User::excludeAnalyticsUser(parent::getEloquentQuery());
+    }
 
     public static function canCreate(): bool
     {

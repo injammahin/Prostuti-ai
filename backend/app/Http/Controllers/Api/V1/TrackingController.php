@@ -23,11 +23,16 @@ class TrackingController extends Controller
             'referrer' => ['nullable', 'string', 'max:255'],
         ]);
 
+        $user = $request->user('sanctum') ?? $request->user('web');
+        if ($user?->isHiddenFromAnalytics()) {
+            return response()->noContent();
+        }
+
         $userAgent = $request->userAgent();
 
         PageView::query()->create([
             'visitor_id' => $validated['visitor_id'],
-            'user_id' => $request->user('sanctum')?->id,
+            'user_id' => $user?->id,
             'path' => $validated['path'],
             'referrer' => $this->externalReferrer($validated['referrer'] ?? null, $request),
             'device' => PageView::deviceFrom($userAgent),
@@ -53,6 +58,10 @@ class TrackingController extends Controller
         $score = min($validated['score'], $validated['total']);
 
         $user = $request->user('sanctum');
+        if ($user?->isHiddenFromAnalytics()) {
+            return response()->json(['ok' => true]);
+        }
+
         $who = $user?->name ?? 'A guest';
         $userAgent = $request->userAgent();
         $visitorId = $request->header('X-Visitor-Id');

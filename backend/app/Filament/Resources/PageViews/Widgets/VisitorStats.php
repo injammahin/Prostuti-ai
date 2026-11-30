@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\PageViews\Widgets;
 
 use App\Models\PageView;
+use App\Models\User;
 use Filament\Support\Icons\Heroicon;
 use Filament\Widgets\StatsOverviewWidget;
 use Filament\Widgets\StatsOverviewWidget\Stat;
@@ -22,12 +23,12 @@ class VisitorStats extends StatsOverviewWidget
     protected function getStats(): array
     {
         $today = now(config('app.student_timezone'))->startOfDay()->utc();
-        $uniqueSince = fn ($since) => PageView::query()->where('created_at', '>=', $since)->distinct()->count('visitor_id');
+        $uniqueSince = fn ($since) => User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $since))->distinct()->count('visitor_id');
         $liveSince = now()->subMinutes(5);
         $liveVisitors = $uniqueSince($liveSince);
-        $liveUsers = PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id')->distinct()->count('user_id');
+        $liveUsers = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id'))->distinct()->count('user_id');
 
-        $month = PageView::query()->where('created_at', '>=', now()->subDays(30));
+        $month = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', now()->subDays(30)));
         $monthViews = (clone $month)->count();
         $monthVisitors = (clone $month)->distinct()->count('visitor_id');
         $monthSignedIn = (clone $month)->whereNotNull('user_id')->distinct()->count('visitor_id');

@@ -32,24 +32,24 @@ class PlatformStats extends StatsOverviewWidget
         $today = $this->startOfToday();
         $yesterday = $today->subDay();
 
-        $visitorsSeries = $this->countPerDay(PageView::query(), 14, distinct: 'visitor_id');
-        $signupSeries = $this->countPerDay(User::query()->where('is_admin', false), 14);
-        $answerSeries = $this->countPerDay(SessionAnswer::query(), 14);
-        $quizSeries = $this->countPerDay(ActivityLog::query()->where('action', 'daily_quiz.completed'), 14);
+        $visitorsSeries = $this->countPerDay(User::excludeAnalyticsUser(PageView::query()), 14, distinct: 'visitor_id');
+        $signupSeries = $this->countPerDay(User::visibleInAnalytics(), 14);
+        $answerSeries = $this->countPerDay(User::excludeAnalyticsUser(SessionAnswer::query()), 14);
+        $quizSeries = $this->countPerDay(User::excludeAnalyticsUser(ActivityLog::query()->where('action', 'daily_quiz.completed')), 14);
 
-        $answersToday = SessionAnswer::query()->where('created_at', '>=', $today);
+        $answersToday = User::excludeAnalyticsUser(SessionAnswer::query()->where('created_at', '>=', $today));
         $answeredToday = (clone $answersToday)->count();
         $correctToday = (clone $answersToday)->where('is_correct', true)->count();
-        $students = User::query()->where('is_admin', false)->count();
+        $students = User::visibleInAnalytics()->count();
 
         $liveSince = now()->subMinutes(5);
-        $liveVisitors = PageView::query()->where('created_at', '>=', $liveSince)->distinct()->count('visitor_id');
-        $liveUsers = PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id')->distinct()->count('user_id');
+        $liveVisitors = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $liveSince))->distinct()->count('visitor_id');
+        $liveUsers = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id'))->distinct()->count('user_id');
         $liveLabel = number_format($liveVisitors).' live now'.($liveUsers ? ' ('.$liveUsers.' users)' : '').' · '.$this->versus(end($visitorsSeries), $this->yesterday($visitorsSeries));
 
         return [
             $this->stat('Visitors today', end($visitorsSeries), $liveLabel, $visitorsSeries, Heroicon::OutlinedGlobeAlt, 'primary'),
-            $this->stat('Students', $students, '+'.User::query()->where('is_admin', false)->where('created_at', '>=', $today->subDays(6))->count().' joined this week', $signupSeries, Heroicon::OutlinedUserGroup, 'primary'),
+            $this->stat('Students', $students, '+'.User::visibleInAnalytics()->where('created_at', '>=', $today->subDays(6))->count().' joined this week', $signupSeries, Heroicon::OutlinedUserGroup, 'primary'),
             $this->stat('Questions answered today', $answeredToday, $answeredToday ? round($correctToday / $answeredToday * 100).'% answered correctly' : 'No answers yet today', $answerSeries, Heroicon::OutlinedCheckBadge, 'primary'),
             $this->stat('Daily quiz plays today', end($quizSeries), number_format(array_sum($quizSeries)).' in the last 14 days', $quizSeries, Heroicon::OutlinedTrophy, 'primary'),
         ];

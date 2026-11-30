@@ -39,9 +39,9 @@ class TrafficChart extends ChartWidget
     protected function getData(): array
     {
         $days = (int) $this->filter;
-        $visitors = $this->countPerDay(PageView::query(), $days, distinct: 'visitor_id');
-        $signups = $this->countPerDay(User::query()->where('is_admin', false), $days);
-        $answers = $this->countPerDay(SessionAnswer::query(), $days);
+        $visitors = $this->countPerDay(User::excludeAnalyticsUser(PageView::query()), $days, distinct: 'visitor_id');
+        $signups = $this->countPerDay(User::visibleInAnalytics(), $days);
+        $answers = $this->countPerDay(User::excludeAnalyticsUser(SessionAnswer::query()), $days);
 
         return [
             'datasets' => [

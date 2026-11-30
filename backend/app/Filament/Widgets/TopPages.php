@@ -3,6 +3,7 @@
 namespace App\Filament\Widgets;
 
 use App\Models\PageView;
+use App\Models\User;
 use Filament\Widgets\Widget;
 use Illuminate\Support\Facades\DB;
 
@@ -21,16 +22,14 @@ class TopPages extends Widget
     {
         $since = now()->subDays(7);
 
-        $pages = PageView::query()
-            ->where('created_at', '>=', $since)
+        $pages = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $since))
             ->select('path', DB::raw('count(*) as views'), DB::raw('count(distinct visitor_id) as visitors'))
             ->groupBy('path')
             ->orderByDesc('views')
             ->limit(8)
             ->get();
 
-        $sources = PageView::query()
-            ->where('created_at', '>=', $since)
+        $sources = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $since))
             ->whereNotNull('referrer')
             ->select('referrer', DB::raw('count(distinct visitor_id) as visitors'))
             ->groupBy('referrer')
@@ -38,8 +37,7 @@ class TopPages extends Widget
             ->limit(5)
             ->get();
 
-        $devices = PageView::query()
-            ->where('created_at', '>=', $since)
+        $devices = User::excludeAnalyticsUser(PageView::query()->where('created_at', '>=', $since))
             ->select('device', DB::raw('count(distinct visitor_id) as visitors'))
             ->groupBy('device')
             ->pluck('visitors', 'device');

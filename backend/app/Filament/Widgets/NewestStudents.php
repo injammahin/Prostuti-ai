@@ -18,7 +18,7 @@ class NewestStudents extends TableWidget
     public function table(Table $table): Table
     {
         return $table
-            ->query(User::query()->where('is_admin', false)->latest())
+            ->query(User::visibleInAnalytics()->latest())
             ->paginated(false)
             ->modifyQueryUsing(fn ($query) => $query->limit(6))
             ->columns([

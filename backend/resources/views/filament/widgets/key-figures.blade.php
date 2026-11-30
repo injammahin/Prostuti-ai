@@ -1,5 +1,5 @@
 <x-filament-widgets::widget>
-    <div class="pa-strip is-compact">
+    <div class="pa-strip is-compact" wire:poll.30s>
         @foreach ($figures as $label => $value)
             <div class="pa-cell">
                 <span class="pa-cell-text">

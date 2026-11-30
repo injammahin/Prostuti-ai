@@ -23,6 +23,9 @@ class VisitorStats extends StatsOverviewWidget
     {
         $today = now(config('app.student_timezone'))->startOfDay()->utc();
         $uniqueSince = fn ($since) => PageView::query()->where('created_at', '>=', $since)->distinct()->count('visitor_id');
+        $liveSince = now()->subMinutes(5);
+        $liveVisitors = $uniqueSince($liveSince);
+        $liveUsers = PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id')->distinct()->count('user_id');
 
         $month = PageView::query()->where('created_at', '>=', now()->subDays(30));
         $monthViews = (clone $month)->count();
@@ -32,7 +35,7 @@ class VisitorStats extends StatsOverviewWidget
 
         return [
             Stat::make('Visitors today', number_format($uniqueSince($today)))
-                ->description(number_format($uniqueSince(now()->subDays(7))).' in the last 7 days')
+                ->description(number_format($liveVisitors).' live now (5m)'.($liveUsers ? ' · '.number_format($liveUsers).' users' : '').' · '.number_format($uniqueSince(now()->subDays(7))).' in 7d')
                 ->icon(Heroicon::OutlinedUsers)
                 ->color('primary'),
             Stat::make('Visitors (30 days)', number_format($monthVisitors))

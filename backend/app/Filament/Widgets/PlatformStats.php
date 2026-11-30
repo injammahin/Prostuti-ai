@@ -42,8 +42,13 @@ class PlatformStats extends StatsOverviewWidget
         $correctToday = (clone $answersToday)->where('is_correct', true)->count();
         $students = User::query()->where('is_admin', false)->count();
 
+        $liveSince = now()->subMinutes(5);
+        $liveVisitors = PageView::query()->where('created_at', '>=', $liveSince)->distinct()->count('visitor_id');
+        $liveUsers = PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id')->distinct()->count('user_id');
+        $liveLabel = number_format($liveVisitors).' live now'.($liveUsers ? ' ('.$liveUsers.' users)' : '').' · '.$this->versus(end($visitorsSeries), $this->yesterday($visitorsSeries));
+
         return [
-            $this->stat('Visitors today', end($visitorsSeries), $this->versus(end($visitorsSeries), $this->yesterday($visitorsSeries)), $visitorsSeries, Heroicon::OutlinedGlobeAlt, 'primary'),
+            $this->stat('Visitors today', end($visitorsSeries), $liveLabel, $visitorsSeries, Heroicon::OutlinedGlobeAlt, 'primary'),
             $this->stat('Students', $students, '+'.User::query()->where('is_admin', false)->where('created_at', '>=', $today->subDays(6))->count().' joined this week', $signupSeries, Heroicon::OutlinedUserGroup, 'primary'),
             $this->stat('Questions answered today', $answeredToday, $answeredToday ? round($correctToday / $answeredToday * 100).'% answered correctly' : 'No answers yet today', $answerSeries, Heroicon::OutlinedCheckBadge, 'primary'),
             $this->stat('Daily quiz plays today', end($quizSeries), number_format(array_sum($quizSeries)).' in the last 14 days', $quizSeries, Heroicon::OutlinedTrophy, 'primary'),

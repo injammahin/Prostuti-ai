@@ -26,6 +26,10 @@ class KeyFigures extends Widget
     {
         $today = $this->startOfToday();
         $lastMonth = now()->subDays(30);
+        $liveSince = now()->subMinutes(5);
+
+        $liveVisitors = PageView::query()->where('created_at', '>=', $liveSince)->distinct()->count('visitor_id');
+        $liveUsers = PageView::query()->where('created_at', '>=', $liveSince)->whereNotNull('user_id')->distinct()->count('user_id');
 
         $answers = SessionAnswer::query()->where('created_at', '>=', $lastMonth);
         $answered = (clone $answers)->count();
@@ -33,6 +37,7 @@ class KeyFigures extends Widget
 
         return [
             'figures' => [
+                'Live now (5m)' => number_format($liveVisitors).($liveUsers ? ' ('.number_format($liveUsers).' users)' : ''),
                 'Page views today' => number_format(PageView::query()->where('created_at', '>=', $today)->count()),
                 'Active students today' => number_format(SessionAnswer::query()->whereNotNull('user_id')->where('created_at', '>=', $today)->distinct()->count('user_id')),
                 'Sessions, 30 days' => number_format(PracticeSession::query()->where('created_at', '>=', $lastMonth)->count()),

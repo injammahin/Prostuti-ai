@@ -66,6 +66,7 @@ const Today = a(() => import("@/pages/app/Today"))
 const Practice = a(() => import("@/pages/app/Practice"))
 const QuestionBank = a(() => import("@/pages/app/QuestionBank"))
 const Flashcards = a(() => import("@/pages/app/Flashcards"))
+const VivaSimulator = a(() => import("@/pages/app/VivaSimulator"))
 const Session = a(() => import("@/pages/app/Session"))
 const ModelTests = a(() => import("@/pages/app/ModelTests"))
 const TestRun = a(() => import("@/pages/app/TestRun"))
@@ -262,6 +263,7 @@ function AppRoutes() {
           <Route index element={<Today />} />
           <Route path="question-bank" element={<QuestionBank />} />
           <Route path="flashcards" element={<Flashcards />} />
+          <Route path="viva" element={<VivaSimulator />} />
           <Route path="search" element={<QuestionSearch />} />
           <Route path="practice" element={<Practice />} />
           <Route path="practice/session" element={<Session />} />

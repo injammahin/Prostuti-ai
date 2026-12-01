@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Api\V1\AiChatController;
 use App\Http\Controllers\Api\V1\AiTutorController;
+use App\Http\Controllers\Api\V1\AiVivaController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\CatalogController;
 use App\Http\Controllers\Api\V1\DailyQuizController;
@@ -69,6 +70,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('ai/explain', [AiTutorController::class, 'ask'])->middleware('throttle:20,1,ai')->name('ai.explain');
     Route::post('ai/explain/stream', [AiTutorController::class, 'stream'])->middleware('throttle:20,1,ai')->name('ai.explain.stream');
     Route::post('ai/chat', [AiChatController::class, 'chat'])->middleware('throttle:30,1,ai-chat')->name('ai.chat');
+    Route::post('ai/viva', [AiVivaController::class, 'turn'])->middleware('throttle:30,1,ai-viva')->name('ai.viva');
     Route::post('reports', [ReportController::class, 'store'])->middleware('throttle:10,1,reports')->name('reports.store');
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
 

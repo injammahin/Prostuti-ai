@@ -345,4 +345,6 @@ export const aiApi = {
   },
   chat: ({ message, lang, history }) =>
     api("/ai/chat", { method: "POST", body: { message, lang, history } }),
+  viva: (payload) =>
+    api("/ai/viva", { method: "POST", body: payload }),
 }

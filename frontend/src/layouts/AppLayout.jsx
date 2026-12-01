@@ -30,6 +30,7 @@ import {
   faTrophy,
   faFire,
   faBolt,
+  faUserTie,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -60,6 +61,7 @@ const groups = [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
       { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
       { to: "/app/flashcards", key: "flashcards", icon: faBolt },
+      { to: "/app/viva", key: "viva", icon: faUserTie },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
@@ -99,6 +101,7 @@ const titles = {
   "/app": "dashboard",
   "/app/question-bank": "questionBank",
   "/app/flashcards": "flashcards",
+  "/app/viva": "viva",
   "/app/search": "search",
   "/app/practice": "practice",
   "/app/model-test": "tests",

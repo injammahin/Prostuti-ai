@@ -1,4 +1,4 @@
-import { Suspense, useState } from "react"
+import { Suspense, useEffect, useRef, useState } from "react"
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
@@ -46,7 +46,7 @@ import { Logo, Pill } from "@/components/shared"
 import { LangToggle } from "@/layouts/PublicLayout"
 import { useApp } from "@/lib/app-context"
 import { exams } from "@/lib/data"
-import { adminApi } from "@/lib/api"
+import { adminApi, questionSearchApi } from "@/lib/api"
 import AnnouncementBar from "@/components/AnnouncementBar"
 import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
@@ -96,6 +96,7 @@ const moreItems = groups.flatMap((g) => g.items).filter((i) => !tabs.some((t) =>
 const titles = {
   "/app": "dashboard",
   "/app/question-bank": "questionBank",
+  "/app/search": "search",
   "/app/practice": "practice",
   "/app/model-test": "tests",
   "/app/live-exams": "liveExams",
@@ -292,23 +293,159 @@ function UserMenu({ showName }) {
 
 function SearchBox() {
   const nav = useNavigate()
-  const { L } = useApp()
+  const { L, num } = useApp()
+  const [val, setVal] = useState("")
+  const [open, setOpen] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [results, setResults] = useState({ questions: [], notices: [], total: 0 })
+  const boxRef = useRef(null)
+
+  useEffect(() => {
+    const onDocClick = (e) => {
+      if (boxRef.current && !boxRef.current.contains(e.target)) setOpen(false)
+    }
+    document.addEventListener("mousedown", onDocClick)
+    return () => document.removeEventListener("mousedown", onDocClick)
+  }, [])
+
+  useEffect(() => {
+    const q = val.trim()
+    if (q.length < 2) {
+      setResults({ questions: [], notices: [], total: 0 })
+      setBusy(false)
+      return
+    }
+    let alive = true
+    setBusy(true)
+    const timer = setTimeout(async () => {
+      try {
+        const res = await questionSearchApi.search({ q, perPage: 5 })
+        if (!alive) return
+        setResults({
+          questions: res.questions ?? [],
+          notices: (res.notices ?? []).slice(0, 2),
+          total: res.meta?.total ?? 0,
+        })
+      } catch {
+        if (alive) setResults({ questions: [], notices: [], total: 0 })
+      } finally {
+        if (alive) setBusy(false)
+      }
+    }, 240)
+    return () => {
+      alive = false
+      clearTimeout(timer)
+    }
+  }, [val])
+
+  const goSearch = (qText) => {
+    const cleaned = (qText ?? val).trim()
+    setOpen(false)
+    nav(`/app/search${cleaned ? `?q=${encodeURIComponent(cleaned)}` : ""}`)
+  }
+
   return (
-    <form
-      onSubmit={(e) => {
-        e.preventDefault()
-        const q = new FormData(e.currentTarget).get("q")
-        nav(`/app/notices?q=${encodeURIComponent(q || "")}`)
-      }}
-      className="relative hidden w-72 lg:block"
-    >
-      <FontAwesomeIcon icon={faMagnifyingGlass} className="absolute top-1/2 left-4 -translate-y-1/2 text-sm text-muted-foreground" />
-      <input
-        name="q"
-        placeholder={L("Search for an exam or notice…", "পরীক্ষা বা নোটিশ খুঁজুন…")}
-        className="card h-10 w-full rounded-full pr-4 pl-10 text-sm outline-none transition-shadow focus:ring-[3px] focus:ring-primary/15"
-      />
-    </form>
+    <div ref={boxRef} className="relative hidden w-80 lg:block">
+      <form
+        onSubmit={(e) => {
+          e.preventDefault()
+          goSearch()
+        }}
+        className="relative"
+      >
+        <FontAwesomeIcon icon={faMagnifyingGlass} className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-sm text-muted-foreground" />
+        <input
+          name="q"
+          value={val}
+          onFocus={() => setOpen(true)}
+          onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
+          onChange={(e) => {
+            setVal(e.target.value)
+            setOpen(true)
+          }}
+          autoComplete="off"
+          placeholder={L("Search any question, topic or notice…", "যেকোনো প্রশ্ন, টপিক বা নোটিশ খুঁজুন…")}
+          className="card h-10 w-full rounded-full pr-12 pl-10 text-sm outline-none transition-shadow focus:ring-[3px] focus:ring-primary/15"
+        />
+        <button
+          type="submit"
+          aria-label={L("Search", "খুঁজুন")}
+          className="absolute top-1/2 right-1.5 grid size-7 -translate-y-1/2 place-items-center rounded-full bg-primary text-white transition-opacity hover:opacity-90"
+        >
+          <FontAwesomeIcon icon={faArrowRight} className="text-xs" />
+        </button>
+      </form>
+
+      {open && val.trim().length >= 2 && (
+        <div className="absolute top-12 right-0 z-50 w-[26rem] overflow-hidden rounded-2xl border bg-card shadow-xl">
+          {busy ? (
+            <p className="px-4 py-4 text-xs text-muted-foreground">{L("Searching questions...", "প্রশ্ন খোঁজা হচ্ছে...")}</p>
+          ) : results.questions.length === 0 && results.notices.length === 0 ? (
+            <div className="px-4 py-4 text-xs text-muted-foreground">
+              {L("No matching questions or notices found.", "কোনো মিল পাওয়া যায়নি।")}
+            </div>
+          ) : (
+            <div className="max-h-96 divide-y overflow-y-auto">
+              {results.notices.map((n) => (
+                <Link
+                  key={n.slug}
+                  to={`/app/notices/${n.slug}`}
+                  onClick={() => setOpen(false)}
+                  className="flex items-center justify-between gap-2 px-4 py-2.5 text-xs transition-colors hover:bg-muted/60"
+                >
+                  <div className="min-w-0">
+                    <span className="mr-1.5 rounded bg-primary/10 px-1.5 py-px text-[0.65rem] font-semibold text-primary">
+                      {L("Notice", "নোটিশ")}
+                    </span>
+                    <span className="bn font-semibold text-foreground">{L(n.title, n.title_bn || n.title)}</span>
+                  </div>
+                  <FontAwesomeIcon icon={faArrowRight} className="shrink-0 text-[0.65rem] text-muted-foreground" />
+                </Link>
+              ))}
+
+              {results.questions.map((q) => (
+                <button
+                  key={q.id}
+                  type="button"
+                  onClick={() => goSearch(q.body.slice(0, 60))}
+                  className="block w-full px-4 py-2.5 text-left transition-colors hover:bg-muted/60"
+                >
+                  <div className="mb-1 flex flex-wrap items-center gap-1.5">
+                    {(q.repeat_count ?? 1) > 1 ? (
+                      <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-px text-[0.65rem] font-bold text-amber-700 dark:text-amber-300">
+                        <FontAwesomeIcon icon={faFire} className="text-[0.6rem]" />
+                        {L(`Repeated ${num(q.repeat_count)}×`, `${num(q.repeat_count)} বার এসেছে`)}
+                      </span>
+                    ) : (
+                      (q.source || q.exam?.name) && (
+                        <span className="rounded-full bg-primary/10 px-2 py-px text-[0.65rem] font-semibold text-primary">
+                          {q.source || L(q.exam?.name, q.exam?.name_bn)}
+                        </span>
+                      )
+                    )}
+                    {q.subject && (
+                      <span className="text-[0.65rem] text-muted-foreground">{L(q.subject.name, q.subject.name_bn)}</span>
+                    )}
+                  </div>
+                  <p className="bn line-clamp-2 text-xs font-medium text-foreground">{q.body}</p>
+                </button>
+              ))}
+            </div>
+          )}
+
+          {!busy && results.total > 0 && (
+            <button
+              type="button"
+              onClick={() => goSearch()}
+              className="flex w-full items-center justify-between border-t bg-muted/40 px-4 py-2.5 text-xs font-semibold text-primary hover:bg-muted/70"
+            >
+              <span>{L(`See all ${num(results.total)} results`, `সব ${num(results.total)}টি ফলাফল দেখুন`)}</span>
+              <FontAwesomeIcon icon={faArrowRight} className="text-[0.7rem]" />
+            </button>
+          )}
+        </div>
+      )}
+    </div>
   )
 }
 
@@ -426,6 +563,13 @@ function AppFrame() {
             <ExamSwitcher className="max-w-[46vw] sm:max-w-none lg:ml-5" />
             <div className="ml-auto flex items-center gap-1 sm:gap-1.5">
               <SearchBox />
+              <Link
+                to="/app/search"
+                aria-label={L("Search questions", "প্রশ্ন খুঁজুন")}
+                className="grid size-9 place-items-center rounded-full text-muted-foreground hover:bg-muted lg:hidden"
+              >
+                <FontAwesomeIcon icon={faMagnifyingGlass} />
+              </Link>
               <LangToggle className="hidden md:block" />
               <Link
                 to="/app/alerts"

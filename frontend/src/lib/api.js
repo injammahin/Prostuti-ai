@@ -192,6 +192,20 @@ export const questionBankApi = {
   },
 }
 
+/** Global Central Job Solution search across all exams with repeat badges. */
+export const questionSearchApi = {
+  search: ({ q = "", exam = "all", subject = "all", repeatedOnly = false, page = 1, perPage = 30 } = {}) => {
+    const params = new URLSearchParams()
+    if (q) params.set("q", q)
+    if (exam && exam !== "all") params.set("exam", exam)
+    if (subject && subject !== "all") params.set("subject", subject)
+    if (repeatedOnly) params.set("repeated_only", "1")
+    params.set("page", String(page))
+    params.set("per_page", String(perPage))
+    return api(`/questions/search?${params.toString()}`)
+  },
+}
+
 /** Dynamic model tests and real exam drills. */
 export const modelTestsApi = {
   list: (exam) => api(`/model-tests${exam ? `?exam=${encodeURIComponent(exam)}` : ""}`),

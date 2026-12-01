@@ -81,6 +81,7 @@ const Alerts = a(() => import("@/pages/app/Alerts"))
 const Settings = a(() => import("@/pages/app/Settings"))
 const LiveExamRank = a(() => import("@/pages/app/LiveExamRank"))
 const TopicMap = a(() => import("@/pages/app/TopicMap"))
+const QuestionSearch = p(() => import("@/pages/public/QuestionSearch"))
 
 /** Small parts the visitor may open next (not needed for the first paint). */
 const siteParts = [() => import("@/components/MobileMenu"), () => import("@/components/SignupPrompt")]
@@ -225,6 +226,7 @@ function AppRoutes() {
           <Route path="notices/:slug" element={<NoticePage />} />
           <Route path="age-calculator" element={<AgeCalculator />} />
           <Route path="bcs-topic-map" element={<TopicMap publicView />} />
+          <Route path="search" element={<QuestionSearch publicView />} />
           <Route path="live-exams" element={<LiveExams />} />
           <Route path="live-exam/:slug" element={<LiveExamDetail />} />
           <Route path="contact" element={<ServerPage />} />
@@ -258,6 +260,7 @@ function AppRoutes() {
         <Route path="app" element={<RequireAuth><AppLayout /></RequireAuth>}>
           <Route index element={<Today />} />
           <Route path="question-bank" element={<QuestionBank />} />
+          <Route path="search" element={<QuestionSearch />} />
           <Route path="practice" element={<Practice />} />
           <Route path="practice/session" element={<Session />} />
           <Route path="model-test" element={<ModelTests />} />

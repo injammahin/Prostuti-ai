@@ -23,7 +23,7 @@ import { Button } from "@/components/ui/button"
 import { PageHeader, Bar } from "@/components/shared"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { useApp } from "@/lib/app-context"
-import { aiApi } from "@/lib/api"
+import { API_URL, aiApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
 
@@ -85,57 +85,181 @@ export default function VivaSimulator() {
   const [answer, setAnswer] = useState("")
   const [summary, setSummary] = useState(null)
   const [listening, setListening] = useState(false)
+  const [boardSpeaking, setBoardSpeaking] = useState(false)
+  const [micLevels, setMicLevels] = useState([22, 38, 56, 42, 64, 34, 24])
 
   const recognitionRef = useRef(null)
+  const audioRef = useRef(null)
+  const audioUrlRef = useRef(null)
+  const micStreamRef = useRef(null)
+  const audioCtxRef = useRef(null)
+  const rafRef = useRef(null)
+
   const speechSupported = useMemo(
     () => typeof window !== "undefined" && ("SpeechRecognition" in window || "webkitSpeechRecognition" in window),
     []
   )
 
-  const stopSpeaking = useCallback(() => {
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      window.speechSynthesis.cancel()
+  const stopMicMeter = useCallback(() => {
+    if (rafRef.current) {
+      cancelAnimationFrame(rafRef.current)
+      rafRef.current = null
+    }
+    if (audioCtxRef.current) {
+      try {
+        audioCtxRef.current.close()
+      } catch {}
+      audioCtxRef.current = null
+    }
+    if (micStreamRef.current) {
+      micStreamRef.current.getTracks().forEach((t) => t.stop())
+      micStreamRef.current = null
     }
   }, [])
 
-  const speakText = useCallback(
+  const startMicMeter = useCallback(async () => {
+    try {
+      if (!navigator?.mediaDevices?.getUserMedia) return
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      micStreamRef.current = stream
+      const AudioCtx = window.AudioContext || window.webkitAudioContext
+      if (!AudioCtx) return
+      const ctx = new AudioCtx()
+      audioCtxRef.current = ctx
+      const source = ctx.createMediaStreamSource(stream)
+      const analyser = ctx.createAnalyser()
+      analyser.fftSize = 32
+      source.connect(analyser)
+      const data = new Uint8Array(analyser.frequencyBinCount)
+
+      const tick = () => {
+        analyser.getByteFrequencyData(data)
+        const bars = Array.from({ length: 7 }, (_, i) => {
+          const val = data[i + 1] ?? data[i] ?? 0
+          return Math.max(18, Math.min(100, Math.round((val / 255) * 100) + 18))
+        })
+        setMicLevels(bars)
+        rafRef.current = requestAnimationFrame(tick)
+      }
+      rafRef.current = requestAnimationFrame(tick)
+    } catch {
+      // Fallback: CSS pulse animation still runs when listening === true
+    }
+  }, [])
+
+  const stopSpeaking = useCallback(() => {
+    if (audioRef.current) {
+      try {
+        audioRef.current.pause()
+        audioRef.current.currentTime = 0
+      } catch {}
+      audioRef.current = null
+    }
+    if (audioUrlRef.current) {
+      URL.revokeObjectURL(audioUrlRef.current)
+      audioUrlRef.current = null
+    }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel()
+    }
+    setBoardSpeaking(false)
+  }, [])
+
+  const speakWithBrowserFallback = useCallback(
     (text) => {
-      if (!voiceEnabled || !text || typeof window === "undefined" || !("speechSynthesis" in window)) return
+      if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setBoardSpeaking(false)
+        return
+      }
       try {
         window.speechSynthesis.cancel()
         const utter = new SpeechSynthesisUtterance(text)
         const voices = window.speechSynthesis.getVoices()
+
         if (vivaLang === "bn") {
           utter.lang = "bn-BD"
-          const bnVoice = voices.find((v) => v.lang.toLowerCase().startsWith("bn"))
+          const bnVoice =
+            voices.find((v) => v.lang.toLowerCase() === "bn-bd") ||
+            voices.find((v) => v.lang.toLowerCase().startsWith("bn"))
           if (bnVoice) utter.voice = bnVoice
-          utter.rate = 0.96
+          utter.rate = 0.94
         } else {
           utter.lang = "en-GB"
-          const enVoice =
+          // Prefer authoritative Male English voices
+          const malePattern = /\b(male|ryan|andrew|guy|george|daniel|david|mark|alex|arthur|oliver|james|christopher)\b/i
+          const enMale =
+            voices.find((v) => v.lang.toLowerCase().startsWith("en") && malePattern.test(v.name)) ||
             voices.find((v) => v.lang === "en-GB") ||
             voices.find((v) => v.lang.toLowerCase().startsWith("en"))
-          if (enVoice) utter.voice = enVoice
-          utter.rate = 0.98
+          if (enMale) utter.voice = enMale
+          utter.pitch = 0.92
+          utter.rate = 0.96
         }
+
+        utter.onstart = () => setBoardSpeaking(true)
+        utter.onend = () => setBoardSpeaking(false)
+        utter.onerror = () => setBoardSpeaking(false)
+        setBoardSpeaking(true)
         window.speechSynthesis.speak(utter)
       } catch {
-        // Ignore TTS failures on unsupported browsers
+        setBoardSpeaking(false)
       }
     },
-    [voiceEnabled, vivaLang]
+    [vivaLang]
+  )
+
+  const speakText = useCallback(
+    async (text) => {
+      if (!voiceEnabled || !text) return
+      stopSpeaking()
+
+      try {
+        const params = new URLSearchParams({ text: text.slice(0, 1000), lang: vivaLang })
+        const res = await fetch(`${API_URL}/ai/viva/tts?${params.toString()}`)
+        if (res.status === 200) {
+          const blob = await res.blob()
+          if (blob.size > 200) {
+            const url = URL.createObjectURL(blob)
+            audioUrlRef.current = url
+            const audio = new Audio(url)
+            audioRef.current = audio
+            audio.onplay = () => setBoardSpeaking(true)
+            audio.onended = () => {
+              setBoardSpeaking(false)
+              if (audioUrlRef.current === url) {
+                URL.revokeObjectURL(url)
+                audioUrlRef.current = null
+              }
+            }
+            audio.onerror = () => {
+              setBoardSpeaking(false)
+              speakWithBrowserFallback(text)
+            }
+            setBoardSpeaking(true)
+            await audio.play()
+            return
+          }
+        }
+      } catch {
+        // Fall back to browser speechSynthesis
+      }
+
+      speakWithBrowserFallback(text)
+    },
+    [voiceEnabled, vivaLang, stopSpeaking, speakWithBrowserFallback]
   )
 
   useEffect(() => {
     return () => {
       stopSpeaking()
+      stopMicMeter()
       if (recognitionRef.current) {
         try {
           recognitionRef.current.stop()
         } catch {}
       }
     }
-  }, [stopSpeaking])
+  }, [stopSpeaking, stopMicMeter])
 
   const toggleMic = () => {
     if (!speechSupported) {
@@ -144,10 +268,12 @@ export default function VivaSimulator() {
     }
     if (listening && recognitionRef.current) {
       recognitionRef.current.stop()
+      stopMicMeter()
       setListening(false)
       return
     }
     try {
+      stopSpeaking()
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition
       const rec = new SR()
       rec.lang = vivaLang === "bn" ? "bn-BD" : "en-US"
@@ -161,12 +287,20 @@ export default function VivaSimulator() {
         }
         setAnswer(baseText + transcript)
       }
-      rec.onerror = () => setListening(false)
-      rec.onend = () => setListening(false)
+      rec.onerror = () => {
+        stopMicMeter()
+        setListening(false)
+      }
+      rec.onend = () => {
+        stopMicMeter()
+        setListening(false)
+      }
       recognitionRef.current = rec
       rec.start()
       setListening(true)
+      startMicMeter()
     } catch {
+      stopMicMeter()
       setListening(false)
       toast.error(L("Could not start microphone.", "মাইক্রোফোন চালু করা যায়নি।"))
     }
@@ -575,29 +709,72 @@ export default function VivaSimulator() {
           )}
 
           {/* Active Board Question Card */}
-          <div className="rounded-2xl border bg-card p-5 shadow-sm sm:p-7">
-            <div className="flex items-center justify-between gap-3">
+          <div
+            className={cn(
+              "rounded-2xl border bg-card p-5 shadow-sm transition-all sm:p-7",
+              boardSpeaking && "border-primary/40 ring-2 ring-primary/20 shadow-md"
+            )}
+          >
+            <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <FontAwesomeIcon icon={faUserTie} className="text-lg" />
+                <div className="relative flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  {boardSpeaking && (
+                    <span className="absolute inset-0 animate-ping rounded-full bg-primary/25" />
+                  )}
+                  <FontAwesomeIcon icon={faUserTie} className="relative text-lg" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold">{currentBoard.speaker}</div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-sm font-bold">{currentBoard.speaker}</span>
+                    {boardSpeaking && (
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold text-primary">
+                        <span className="flex h-3 items-end gap-0.5" aria-hidden="true">
+                          {[0, 1, 2, 3, 4].map((bar) => (
+                            <span
+                              key={bar}
+                              className="w-0.5 animate-pulse rounded-full bg-primary"
+                              style={{
+                                height: `${[55, 100, 70, 95, 60][bar]}%`,
+                                animationDelay: `${bar * 120}ms`,
+                                animationDuration: "650ms",
+                              }}
+                            />
+                          ))}
+                        </span>
+                        {vivaLang === "bn" ? "বোর্ড কথা বলছেন..." : "Board speaking..."}
+                      </span>
+                    )}
+                  </div>
                   {currentBoard.topic && (
                     <div className="text-xs text-muted-foreground">{currentBoard.topic}</div>
                   )}
                 </div>
               </div>
-              <Button
-                type="button"
-                variant="ghost"
-                size="sm"
-                onClick={() => speakText(currentBoard.question)}
-                title={L("Listen again", "আবার শুনুন")}
-              >
-                <FontAwesomeIcon icon={faVolumeHigh} className="mr-1.5" />
-                {L("Listen", "শুনুন")}
-              </Button>
+              <div className="flex items-center gap-1.5">
+                {boardSpeaking ? (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={stopSpeaking}
+                    title={L("Stop speaking", "থামান")}
+                  >
+                    <FontAwesomeIcon icon={faVolumeXmark} className="mr-1.5 text-destructive" />
+                    {L("Stop", "থামান")}
+                  </Button>
+                ) : (
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => speakText(currentBoard.question)}
+                    title={L("Listen again", "আবার শুনুন")}
+                  >
+                    <FontAwesomeIcon icon={faVolumeHigh} className="mr-1.5" />
+                    {L("Listen", "শুনুন")}
+                  </Button>
+                )}
+              </div>
             </div>
 
             <p className="mt-4 text-base font-medium leading-relaxed sm:text-lg">
@@ -606,6 +783,29 @@ export default function VivaSimulator() {
 
             {/* Candidate Answer Box */}
             <div className="mt-5 space-y-3">
+              {listening && (
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/35 bg-emerald-50/80 px-3.5 py-2.5 dark:bg-emerald-950/30">
+                  <div className="flex items-center gap-2.5 text-xs font-semibold text-emerald-800 dark:text-emerald-300 sm:text-sm">
+                    <span className="relative flex h-2.5 w-2.5">
+                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
+                      <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-600" />
+                    </span>
+                    {vivaLang === "bn"
+                      ? "শুনছি — আপনার কথা গ্রহণ করা হচ্ছে..."
+                      : "Listening — accepting your spoken answer..."}
+                  </div>
+                  <div className="flex h-6 items-end gap-1" aria-hidden="true">
+                    {micLevels.map((lvl, idx) => (
+                      <span
+                        key={idx}
+                        className="w-1 rounded-full bg-emerald-600 transition-all duration-100 dark:bg-emerald-400"
+                        style={{ height: `${lvl}%` }}
+                      />
+                    ))}
+                  </div>
+                </div>
+              )}
+
               <textarea
                 rows={4}
                 value={answer}
@@ -618,7 +818,10 @@ export default function VivaSimulator() {
                     ? "বোর্ডকে আপনার উত্তর এখানে লিখুন বা মাইক্রোফোন ব্যবহার করে বলুন..."
                     : "Type your answer to the board here, or tap the mic to speak..."
                 }
-                className="w-full rounded-xl border bg-background p-3.5 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+                className={cn(
+                  "w-full rounded-xl border bg-background p-3.5 text-sm outline-none transition-all focus:border-primary focus:ring-2 focus:ring-primary/20",
+                  listening && "border-emerald-500 ring-2 ring-emerald-500/25"
+                )}
               />
 
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -626,7 +829,7 @@ export default function VivaSimulator() {
                   type="button"
                   variant={listening ? "destructive" : "outline"}
                   onClick={toggleMic}
-                  className="rounded-xl"
+                  className={cn("rounded-xl", listening && "animate-pulse")}
                 >
                   <FontAwesomeIcon icon={listening ? faMicrophoneSlash : faMicrophone} className="mr-2" />
                   {listening

@@ -5,6 +5,8 @@ namespace App\Http\Controllers\Api\V1;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 
@@ -344,5 +346,160 @@ PROMPT;
             'question' => $slot['question'],
             'feedback' => $feedback,
         ];
+    }
+
+    /**
+     * Synthesize clear Bangla (bn-BD) or Male English Viva Board audio (MP3).
+     * Uses edge-tts neural voices when available (bn-BD-PradeepNeural / en-GB-RyanNeural),
+     * falling back to Google Translate TTS for Bangla so pronunciation is always native & clear.
+     */
+    public function tts(Request $request): Response
+    {
+        $validated = $request->validate([
+            'text' => ['required', 'string', 'max:1000'],
+            'lang' => ['required', 'in:en,bn'],
+        ]);
+
+        $text = trim($validated['text']);
+        $lang = $validated['lang'];
+        $cacheKey = 'viva:tts:v1:'.md5("{$lang}|{$text}");
+
+        $audio = Cache::remember($cacheKey, now()->addHours(12), function () use ($text, $lang): ?string {
+            $edgeAudio = $this->synthesizeEdgeTts($text, $lang);
+            if ($edgeAudio !== null) {
+                return $edgeAudio;
+            }
+
+            if ($lang === 'bn') {
+                return $this->synthesizeGoogleBanglaTts($text);
+            }
+
+            return null;
+        });
+
+        if (! is_string($audio) || $audio === '') {
+            return response('', 204);
+        }
+
+        return response($audio, 200, [
+            'Content-Type' => 'audio/mpeg',
+            'Cache-Control' => 'public, max-age=43200',
+        ]);
+    }
+
+    private function synthesizeEdgeTts(string $text, string $lang): ?string
+    {
+        $voice = $lang === 'bn' ? 'bn-BD-PradeepNeural' : 'en-GB-RyanNeural';
+        $tmpFile = tempnam(sys_get_temp_dir(), 'viva_tts_');
+        if ($tmpFile === false) {
+            return null;
+        }
+        $mp3File = $tmpFile.'.mp3';
+        @unlink($tmpFile);
+
+        $escapedText = escapeshellarg($text);
+        $escapedFile = escapeshellarg($mp3File);
+        $escapedVoice = escapeshellarg($voice);
+
+        $commands = [
+            "edge-tts --voice {$escapedVoice} --text {$escapedText} --write-media {$escapedFile}",
+            "python3 -m edge_tts --voice {$escapedVoice} --text {$escapedText} --write-media {$escapedFile}",
+        ];
+
+        foreach ($commands as $cmd) {
+            $exitCode = 1;
+            @exec($cmd.' 2>/dev/null', $out, $exitCode);
+            if ($exitCode === 0 && is_file($mp3File) && filesize($mp3File) > 200) {
+                $bytes = file_get_contents($mp3File);
+                @unlink($mp3File);
+
+                return is_string($bytes) ? $bytes : null;
+            }
+        }
+
+        @unlink($mp3File);
+
+        return null;
+    }
+
+    private function synthesizeGoogleBanglaTts(string $text): ?string
+    {
+        $chunks = $this->splitTtsChunks($text, 170);
+        if ($chunks === []) {
+            return null;
+        }
+
+        $combined = '';
+        foreach ($chunks as $chunk) {
+            try {
+                $res = Http::connectTimeout(3)->timeout(8)
+                    ->withHeaders([
+                        'User-Agent' => 'Mozilla/5.0',
+                        'Referer' => 'https://translate.google.com/',
+                    ])
+                    ->get('https://translate.google.com/translate_tts', [
+                        'ie' => 'UTF-8',
+                        'client' => 'tw-ob',
+                        'tl' => 'bn',
+                        'q' => $chunk,
+                    ]);
+
+                if (! $res->ok() || strlen($res->body()) < 100) {
+                    return null;
+                }
+                $combined .= $res->body();
+            } catch (\Throwable $e) {
+                Log::warning('Viva Bangla TTS fallback error: '.$e->getMessage());
+
+                return null;
+            }
+        }
+
+        return $combined !== '' ? $combined : null;
+    }
+
+    /**
+     * @return list<string>
+     */
+    private function splitTtsChunks(string $text, int $maxLen): array
+    {
+        $sentences = preg_split('/(?<=[।.?!])\s+/u', trim($text)) ?: [$text];
+        $chunks = [];
+        $current = '';
+
+        foreach ($sentences as $sentence) {
+            $sentence = trim($sentence);
+            if ($sentence === '') {
+                continue;
+            }
+            if (mb_strlen($current.' '.$sentence) <= $maxLen) {
+                $current = trim($current.' '.$sentence);
+                continue;
+            }
+            if ($current !== '') {
+                $chunks[] = $current;
+                $current = '';
+            }
+            if (mb_strlen($sentence) <= $maxLen) {
+                $current = $sentence;
+                continue;
+            }
+            foreach (preg_split('/\s+/u', $sentence) ?: [] as $word) {
+                if (mb_strlen($current.' '.$word) <= $maxLen) {
+                    $current = trim($current.' '.$word);
+                } else {
+                    if ($current !== '') {
+                        $chunks[] = $current;
+                    }
+                    $current = $word;
+                }
+            }
+        }
+
+        if ($current !== '') {
+            $chunks[] = $current;
+        }
+
+        return $chunks;
     }
 }

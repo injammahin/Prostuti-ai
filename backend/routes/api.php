@@ -71,6 +71,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('ai/explain/stream', [AiTutorController::class, 'stream'])->middleware('throttle:20,1,ai')->name('ai.explain.stream');
     Route::post('ai/chat', [AiChatController::class, 'chat'])->middleware('throttle:30,1,ai-chat')->name('ai.chat');
     Route::post('ai/viva', [AiVivaController::class, 'turn'])->middleware('throttle:30,1,ai-viva')->name('ai.viva');
+    Route::get('ai/viva/tts', [AiVivaController::class, 'tts'])->middleware('throttle:60,1,ai-viva-tts')->name('ai.viva.tts');
     Route::post('reports', [ReportController::class, 'store'])->middleware('throttle:10,1,reports')->name('reports.store');
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
 

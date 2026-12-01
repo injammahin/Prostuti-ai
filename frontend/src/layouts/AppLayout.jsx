@@ -61,7 +61,7 @@ const groups = [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
       { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
       { to: "/app/flashcards", key: "flashcards", icon: faBolt },
-      { to: "/app/viva", key: "viva", icon: faUserTie },
+      { to: "/app/viva", key: "viva", icon: faUserTie, comingSoon: true },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
@@ -140,6 +140,43 @@ function navLabel(itemKey, t, mainExam, L) {
 function SideLink({ item, t, collapsed, tooltip = true }) {
   const { isGuest, L, mainExam } = useApp()
   const label = navLabel(item.key, t, mainExam, L)
+  if (item.comingSoon) {
+    const soonEl = (
+      <button
+        type="button"
+        onClick={() => toast.info(L(`${label} is coming soon!`, `${label} শীঘ্রই আসছে!`))}
+        aria-label={`${label} (${L("Coming soon", "শীঘ্রই আসছে")})`}
+        className="group relative flex h-11 w-full items-center gap-3 overflow-hidden rounded-xl px-3 text-left text-sm font-medium whitespace-nowrap text-muted-foreground/75 transition-colors hover:bg-muted/70"
+      >
+        <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/50">
+          <FontAwesomeIcon icon={item.icon} className="text-[0.9rem] opacity-60" />
+        </span>
+        <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>
+          {label}
+        </span>
+        <span
+          className={cn(
+            "inline-flex shrink-0 items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-700 transition-opacity duration-200 dark:text-amber-400",
+            collapsed && "opacity-0"
+          )}
+        >
+          <FontAwesomeIcon icon={faLock} className="text-[0.6rem]" />
+          {L("Soon", "শীঘ্রই")}
+        </span>
+      </button>
+    )
+    if (!tooltip) return soonEl
+    return (
+      <Tooltip delayDuration={collapsed ? 150 : 500} disableHoverableContent>
+        <TooltipTrigger asChild>
+          <div>{soonEl}</div>
+        </TooltipTrigger>
+        <TooltipContent side="right" sideOffset={10} className="rounded-lg px-3 py-1.5 text-xs">
+          {L(`${label} — Coming soon`, `${label} — শীঘ্রই আসছে`)}
+        </TooltipContent>
+      </Tooltip>
+    )
+  }
   if (isGuest && item.locked) {
     const locked = (
       <Link

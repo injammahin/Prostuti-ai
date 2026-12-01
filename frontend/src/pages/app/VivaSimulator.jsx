@@ -17,6 +17,7 @@ import {
   faGraduationCap,
   faBriefcase,
   faFlagCheckered,
+  faLock,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
@@ -63,6 +64,7 @@ export default function VivaSimulator() {
 
   // Setup state
   const [phase, setPhase] = useState("setup") // "setup" | "board" | "summary"
+  const VIVA_COMING_SOON = true
   const [vivaLang, setVivaLang] = useState("bn") // "bn" | "en"
   const [exam, setExam] = useState(() => {
     const m = (mainExam || "").toLowerCase()
@@ -250,7 +252,38 @@ export default function VivaSimulator() {
   )
 
   useEffect(() => {
-    return () => {
+    if (VIVA_COMING_SOON) {
+    return (
+      <div className="mx-auto max-w-2xl space-y-6">
+        <PageHeader
+          title={L("AI Mock Viva Board", "এআই মক ভাইভা বোর্ড")}
+          subtitle={L(
+            "Realistic BCS, Bank & Primary viva simulation",
+            "বিসিএস, ব্যাংক ও প্রাইমারি চাকরির বাস্তবসম্মত ভাইভা অনুশীলন"
+          )}
+        />
+        <div className="rounded-2xl border bg-card p-8 text-center shadow-sm">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400">
+            <FontAwesomeIcon icon={faLock} className="text-xl" />
+          </div>
+          <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">
+            {L("Coming soon", "শীঘ্রই আসছে")}
+          </span>
+          <h2 className="mt-3 text-xl font-bold">
+            {L("AI Mock Viva Practice is launching soon", "এআই মক ভাইভা অনুশীলন খুব শীঘ্রই চালু হচ্ছে")}
+          </h2>
+          <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
+            {L(
+              "We are fine-tuning Bangla & English board voices and realistic BCS, Bank & Primary viva questions.",
+              "বাংলা ও ইংরেজি বোর্ড ভয়েস এবং বিসিএস, ব্যাংক ও প্রাইমারি ভাইভার প্রশ্নগুলো আরও নিখুঁত করা হচ্ছে।"
+            )}
+          </p>
+        </div>
+      </div>
+    )
+  }
+
+  return () => {
       stopSpeaking()
       stopMicMeter()
       if (recognitionRef.current) {
@@ -437,6 +470,37 @@ export default function VivaSimulator() {
     setAnswer("")
     setSummary(null)
     setTurn(1)
+  }
+
+  if (VIVA_COMING_SOON) {
+    return (
+      <div className="mx-auto max-w-2xl space-y-6">
+        <PageHeader
+          title={L("AI Mock Viva Board", "এআই মক ভাইভা বোর্ড")}
+          subtitle={L(
+            "Realistic BCS, Bank & Primary viva simulation",
+            "বিসিএস, ব্যাংক ও প্রাইমারি চাকরির বাস্তবসম্মত ভাইভা অনুশীলন"
+          )}
+        />
+        <div className="rounded-2xl border bg-card p-8 text-center shadow-sm">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400">
+            <FontAwesomeIcon icon={faLock} className="text-xl" />
+          </div>
+          <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-700 dark:text-amber-300">
+            {L("Coming soon", "শীঘ্রই আসছে")}
+          </span>
+          <h2 className="mt-3 text-xl font-bold">
+            {L("AI Mock Viva Practice is launching soon", "এআই মক ভাইভা অনুশীলন খুব শীঘ্রই চালু হচ্ছে")}
+          </h2>
+          <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
+            {L(
+              "We are fine-tuning Bangla & English board voices and realistic BCS, Bank & Primary viva questions.",
+              "বাংলা ও ইংরেজি বোর্ড ভয়েস এবং বিসিএস, ব্যাংক ও প্রাইমারি ভাইভার প্রশ্নগুলো আরও নিখুঁত করা হচ্ছে।"
+            )}
+          </p>
+        </div>
+      </div>
+    )
   }
 
   return (

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faMagnifyingGlass, faBell, faCalendarDays, faCircleInfo, faXmark } from "@fortawesome/free-solid-svg-icons"
@@ -26,9 +26,16 @@ export default function Notices({ inApp = false }) {
   const noticesVersion = useNoticesVersion()
   const { followed, mainExam, user, L, num } = useApp()
   const [type, setType] = useState("all")
-  const [exam, setExam] = useState(inApp ? mainExam : "all")
+  const [exam, setExam] = useState(() => (inApp && notices.some((n) => n.exam === mainExam) ? mainExam : "all"))
   const [mine, setMine] = useState(false)
   const [q, setQ] = useState("")
+
+  // If notices load after mount and the pre-selected exam has 0 notices, show all notices instead of an empty screen.
+  useEffect(() => {
+    if (notices.length > 0 && exam !== "all" && !notices.some((n) => n.exam === exam)) {
+      setExam("all")
+    }
+  }, [noticesVersion, exam])
 
   useSeo({
     title: "Govt Job Notices & Exam Dates | সরকারি চাকরির বিজ্ঞপ্তি ও পরীক্ষার তারিখ — bd3schools",

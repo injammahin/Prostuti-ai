@@ -29,6 +29,7 @@ import {
   faBookOpen,
   faTrophy,
   faFire,
+  faBolt,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -58,6 +59,7 @@ const groups = [
     items: [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
       { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
+      { to: "/app/flashcards", key: "flashcards", icon: faBolt },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
@@ -70,7 +72,7 @@ const groups = [
     label: "g_track",
     items: [
       { to: "/app/progress", key: "progress", icon: faChartLine, locked: true },
-      { to: "/app/plan", key: "planner", icon: faRoute, locked: true },
+      { to: "/app/plan", key: "planner", icon: faRoute },
       { to: "/app/calendar", key: "calendar", icon: faCalendarDays },
       { to: "/app/topic-map", key: "topicMap", icon: faFire },
       { to: "/app/exams", key: "exams", icon: faLayerGroup },
@@ -96,6 +98,7 @@ const moreItems = groups.flatMap((g) => g.items).filter((i) => !tabs.some((t) =>
 const titles = {
   "/app": "dashboard",
   "/app/question-bank": "questionBank",
+  "/app/flashcards": "flashcards",
   "/app/search": "search",
   "/app/practice": "practice",
   "/app/model-test": "tests",
@@ -365,8 +368,22 @@ function SearchBox() {
           }}
           autoComplete="off"
           placeholder={L("Search any question, topic or notice…", "যেকোনো প্রশ্ন, টপিক বা নোটিশ খুঁজুন…")}
-          className="card h-10 w-full rounded-full pr-12 pl-10 text-sm outline-none transition-shadow focus:ring-[3px] focus:ring-primary/15"
+          className="card h-10 w-full rounded-full pr-16 pl-10 text-sm outline-none transition-shadow focus:ring-[3px] focus:ring-primary/15"
         />
+        {val && (
+          <button
+            type="button"
+            onClick={() => {
+              setVal("")
+              setResults({ questions: [], notices: [], total: 0 })
+              setOpen(false)
+            }}
+            aria-label={L("Clear search", "খোঁজা মুছুন")}
+            className="absolute top-1/2 right-9.5 grid size-6 -translate-y-1/2 place-items-center rounded-full text-xs text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            ✕
+          </button>
+        )}
         <button
           type="submit"
           aria-label={L("Search", "খুঁজুন")}
@@ -587,7 +604,7 @@ function AppFrame() {
 
       <main className={cn("w-full px-4 md:px-6 lg:px-8", immersive ? "py-0" : "pt-2 pb-28 md:pt-4 md:pb-12")}>
         {isGuest && !immersive && (
-          <div className="mb-5 flex items-center gap-3 rounded-2xl border border-primary/15 bg-secondary/60 p-3 pr-3.5">
+          <div className="no-print mb-5 flex items-center gap-3 rounded-2xl border border-primary/15 bg-secondary/60 p-3 pr-3.5">
             <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground">
               <FontAwesomeIcon icon={faUserPlus} className="text-sm" />
             </span>
@@ -635,7 +652,11 @@ function AppFrame() {
           </div>
         </nav>
       )}
-      {!immersive && <StickyAiChat />}
+      {!immersive && (
+        <div className="no-print">
+          <StickyAiChat />
+        </div>
+      )}
     </div>
   )
 }

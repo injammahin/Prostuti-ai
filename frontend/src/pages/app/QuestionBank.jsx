@@ -24,6 +24,7 @@ import { PageHeader, HeroCard } from "@/components/shared"
 import { SubjectIcon, subjectAccent } from "@/components/SubjectIcon"
 import AskAiSheet from "@/components/AskAiSheet"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
+import { PrintPdfButton, PrintBranding, PrintFooter } from "@/components/PrintBranding"
 import { useApp } from "@/lib/app-context"
 import { exams } from "@/lib/data"
 import { questionBankApi } from "@/lib/api"
@@ -326,7 +327,7 @@ export default function QuestionBank() {
 
   return (
     <div className="space-y-4 md:space-y-5">
-      <div className="flex flex-wrap items-center justify-between gap-2">
+      <div className="no-print flex flex-wrap items-center justify-between gap-2">
         <button
           onClick={closeSubject}
           className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3.5 py-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
@@ -336,6 +337,9 @@ export default function QuestionBank() {
         </button>
 
         <div className="flex flex-wrap items-center gap-2">
+          <PrintPdfButton
+            fileName={`${currentSubjectObj?.name || selectedSubject}${topic !== "all" ? ` - ${topic}` : ""}`}
+          />
           <Button
             variant={showAnswers ? "outline" : "default"}
             onClick={toggleAnswersMode}
@@ -356,7 +360,7 @@ export default function QuestionBank() {
       </div>
 
       {/* Subject Header Banner */}
-      <div className="flex flex-col gap-3 rounded-2xl border bg-card p-4 sm:flex-row sm:items-center sm:justify-between md:p-5">
+      <div className="no-print flex flex-col gap-3 rounded-2xl border bg-card p-4 sm:flex-row sm:items-center sm:justify-between md:p-5">
         <div className="flex items-center gap-3.5">
           <span className={cn("grid size-12 shrink-0 place-items-center rounded-2xl md:size-14", accent.tile)}>
             <SubjectIcon slug={selectedSubject} fallback={currentSubjectObj?.icon} className="size-6 md:size-7" />
@@ -401,7 +405,7 @@ export default function QuestionBank() {
 
       {/* Clean Topic / Chapter Tabs */}
       {topics.length > 0 && (
-        <div className="sticky top-16 z-10 -mx-1 rounded-2xl border bg-background/95 p-2.5 backdrop-blur-md md:top-[4.5rem]">
+        <div className="no-print sticky top-16 z-10 -mx-1 rounded-2xl border bg-background/95 p-2.5 backdrop-blur-md md:top-[4.5rem]">
           <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 md:flex-wrap">
             <TopicChip
               active={topic === "all"}
@@ -444,6 +448,7 @@ export default function QuestionBank() {
         <GuestSaveBanner
           compact
           dismissKey="question-bank"
+          className="no-print"
           title={L("Save your progress, bookmarks & AI explanations", "অগ্রগতি, বুকমার্ক ও AI ব্যাখ্যা সংরক্ষণ করুন")}
           subtitle={L("1-click free Google sign-in — keep reading without leaving this page.", "গুগল দিয়ে ১ ক্লিকে ফ্রি সাইন ইন — এই পেজেই থাকুন।")}
         />
@@ -472,10 +477,14 @@ export default function QuestionBank() {
               {L("No questions match this filter.", "এই ফিল্টারে কোনো প্রশ্ন পাওয়া যায়নি।")}
             </div>
           ) : (
-            <article className="rounded-2xl border-2 border-primary/20 bg-card p-1 shadow-sm">
-              <div className="rounded-xl border border-primary/10 px-3 py-4 sm:px-5 md:px-7 md:py-6">
+            <article className="rounded-2xl border-2 border-primary/20 bg-card p-1 shadow-sm print:border-0 print:shadow-none">
+              <div className="rounded-xl border border-primary/10 px-3 py-4 sm:px-5 md:px-7 md:py-6 print:border-0 print:p-0">
+                <PrintBranding
+                  title={`${L(currentSubjectObj?.name || selectedSubject, currentSubjectObj?.name_bn || selectedSubject)}${topic !== "all" ? ` — ${topic}` : ""}`}
+                  subtitle={L(`${num(questions.length)} questions with answers`, `উত্তরসহ ${num(questions.length)}টি প্রশ্ন`)}
+                />
                 {!showAnswers && (
-                  <p className="mb-4 rounded-lg bg-emerald-500/10 px-3 py-2 text-center text-xs font-medium text-emerald-700 dark:text-emerald-300">
+                  <p className="no-print mb-4 rounded-lg bg-emerald-500/10 px-3 py-2 text-center text-xs font-medium text-emerald-700 dark:text-emerald-300">
                     {L(
                       "Self-test mode: tap any option to check your answer, or click “Show answer” on any question.",
                       "নিজে যাচাই মোড: অপশনে চাপ দিয়ে উত্তর মিলিয়ে নিন, অথবা যেকোনো প্রশ্নে “উত্তর দেখুন” চাপুন।"
@@ -483,7 +492,7 @@ export default function QuestionBank() {
                   </p>
                 )}
 
-                <div className="lg:columns-2 lg:gap-10">
+                <div className="print-columns-2 lg:columns-2 lg:gap-10">
                   {questions.map((q, idx) => {
                     const choice = userChoices[q.id]
                     const showAns = showAnswers || Boolean(revealed[q.id]) || choice !== undefined
@@ -517,7 +526,17 @@ export default function QuestionBank() {
                                     key={i}
                                     type="button"
                                     disabled={showAnswers || choice !== undefined}
-                                    onClick={() => setUserChoices((c) => ({ ...c, [q.id]: i }))}
+                                    onClick={() => {
+                                      setUserChoices((c) => ({ ...c, [q.id]: i }))
+                                      if (i !== q.answer_index) {
+                                        try {
+                                          const prev = JSON.parse(localStorage.getItem("bd3schools:flashcard:review") || "[]")
+                                          if (Array.isArray(prev) && !prev.some((x) => x.id === q.id)) {
+                                            localStorage.setItem("bd3schools:flashcard:review", JSON.stringify([q, ...prev].slice(0, 100)))
+                                          }
+                                        } catch {}
+                                      }
+                                    }}
                                     className={cn(
                                       "flex items-start gap-1.5 rounded-lg px-2.5 py-1.5 text-left text-sm transition-all duration-150 disabled:cursor-default touch-manipulation select-none active:scale-[0.985]",
                                       !showAnswers && choice === undefined && "hover:bg-primary/10 active:bg-primary/20",
@@ -533,7 +552,7 @@ export default function QuestionBank() {
                             </div>
 
                             <div className="mt-1.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-                              <div className="flex items-center gap-0.5 text-muted-foreground">
+                              <div className="no-print flex items-center gap-0.5 text-muted-foreground">
                                 {q.explanation && showAns && (
                                   <button
                                     onClick={() => setOpenExplanations((o) => ({ ...o, [q.id]: !o[q.id] }))}
@@ -607,12 +626,13 @@ export default function QuestionBank() {
                     )
                   })}
                 </div>
+                <PrintFooter />
               </div>
             </article>
           )}
 
           {meta.current_page < meta.last_page && (
-            <div className="flex justify-center pt-2">
+            <div className="no-print flex justify-center pt-2">
               <Button
                 variant="outline"
                 disabled={loadingMore}

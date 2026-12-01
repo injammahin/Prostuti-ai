@@ -21,6 +21,7 @@ import { faBookmark as faBookmarkOutline } from "@fortawesome/free-regular-svg-i
 import { Button } from "@/components/ui/button"
 import AskAiSheet from "@/components/AskAiSheet"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
+import { PrintPdfButton, PrintBranding, PrintFooter } from "@/components/PrintBranding"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
@@ -175,7 +176,7 @@ export default function PaperSolutions() {
   return (
     <div className="space-y-4 pb-12 md:space-y-5">
       {/* Top bar: back + the two ways into the paper */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="no-print flex flex-wrap items-center justify-between gap-3">
         <Link
           to="/app/bcs-papers"
           className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
@@ -185,6 +186,7 @@ export default function PaperSolutions() {
         </Link>
         {paper && questions.length > 0 && (
           <div className="flex flex-wrap gap-2">
+            <PrintPdfButton fileName={paper.name || `Paper ${paper.number}`} />
             <Button variant="outline" className="h-9 rounded-full px-4 text-xs font-semibold" onClick={() => setShowAnswers((v) => !v)}>
               <FontAwesomeIcon icon={showAnswers ? faEyeSlash : faEye} />
               {showAnswers ? L("Hide answers (self-test)", "উত্তর লুকান (নিজে যাচাই)") : L("Show all answers", "সব উত্তর দেখান")}
@@ -237,7 +239,7 @@ export default function PaperSolutions() {
           {/* Sticky filter bar so 200 questions stay easy to move through */}
           <div
             className={cn(
-              "sticky top-16 z-10 -mx-1 space-y-2 bg-background/95 px-1 py-2 backdrop-blur-md transition-all duration-300 ease-in-out md:top-[4.5rem] md:translate-y-0 md:opacity-100 md:pointer-events-auto",
+              "no-print sticky top-16 z-10 -mx-1 space-y-2 bg-background/95 px-1 py-2 backdrop-blur-md transition-all duration-300 ease-in-out md:top-[4.5rem] md:translate-y-0 md:opacity-100 md:pointer-events-auto",
               filterBarVisible
                 ? "translate-y-0 opacity-100 pointer-events-auto"
                 : "-translate-y-[120%] opacity-0 pointer-events-none"
@@ -291,14 +293,19 @@ export default function PaperSolutions() {
             <GuestSaveBanner
               compact
               dismissKey="paper-solutions"
+              className="no-print"
               title={L("Save your exam scores, bookmarks & AI explanations", "স্কোর, বুকমার্ক ও AI ব্যাখ্যা সংরক্ষণ করুন")}
               subtitle={L("Sign in with Google in 1 click — stay right on this paper.", "গুগল দিয়ে ১ ক্লিকে সাইন ইন — এই প্রশ্নপত্রেই থাকুন।")}
             />
           )}
 
           {/* The question sheet */}
-          <article className="rounded-2xl border-2 border-primary/25 bg-card p-1 shadow-sm">
-            <div className="rounded-xl border border-primary/15 px-3 py-5 sm:px-5 md:px-8 md:py-7">
+          <article className="rounded-2xl border-2 border-primary/25 bg-card p-1 shadow-sm print:border-0 print:shadow-none">
+            <div className="rounded-xl border border-primary/15 px-3 py-5 sm:px-5 md:px-8 md:py-7 print:border-0 print:p-0">
+              <PrintBranding
+                title={L(paper.name, paper.name_bn || paper.name)}
+                subtitle={L(`${num(questions.length)} questions · Full marks: ${num(fullMarks)}`, `${num(questions.length)}টি প্রশ্ন · পূর্ণমান: ${num(fullMarks)}`)}
+              />
               <header className="border-b-2 border-double border-primary/30 pb-4 text-center">
                 <h1 className="bn text-2xl font-extrabold text-foreground md:text-3xl">
                   {L(`${paper.name} (Preliminary)`, `${paper.name_bn || paper.name} (প্রিলি.)`)}
@@ -349,7 +356,7 @@ export default function PaperSolutions() {
                       <span className="h-px flex-1 bg-primary/20" />
                     </h2>
                   )}
-                  <div className="lg:columns-2 lg:gap-10 lg:[column-rule:1px_solid_var(--border)]">
+                  <div className="print-columns-2 lg:columns-2 lg:gap-10 lg:[column-rule:1px_solid_var(--border)]">
                     {section.questions.map((q) => (
                       <QuestionItem
                         key={q.id}
@@ -374,6 +381,7 @@ export default function PaperSolutions() {
                   </div>
                 </section>
               ))}
+              <PrintFooter />
             </div>
           </article>
         </>
@@ -484,7 +492,7 @@ function QuestionItem({
           </div>
 
           <div className="mt-1.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-            <div className="flex items-center gap-0.5 text-muted-foreground">
+            <div className="no-print flex items-center gap-0.5 text-muted-foreground">
               {q.explanation && showAnswer && (
                 <button
                   onClick={onToggleExplanation}

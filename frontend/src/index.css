@@ -437,14 +437,55 @@ h1, h2, h3 {
 }
 
 /* Printing a question page (its PDF is made this way): the questions and answers only. */
+.print-only {
+  display: none;
+}
+
 @media print {
+  @page {
+    size: A4;
+    margin: 12mm 11mm;
+  }
   header,
   footer,
+  aside,
+  nav,
   .no-print,
   .qa-why,
   .qa-meta,
   [aria-label="Breadcrumb"] {
     display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-watermark {
+    display: flex !important;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 0;
+    transform: rotate(-32deg);
+    font-size: 46pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: rgba(15, 42, 85, 0.055);
+    user-select: none;
+  }
+  .print-columns-2 {
+    columns: 2 !important;
+    column-gap: 1.5rem !important;
+  }
+  body,
+  main {
+    background: #fff !important;
+    color: #000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
   .qa {
     content-visibility: visible;

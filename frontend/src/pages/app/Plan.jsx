@@ -16,6 +16,9 @@ import {
   faArrowLeft,
   faArrowRight,
   faWandMagicSparkles,
+  faFire,
+  faBell,
+  faBookOpen,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
@@ -23,6 +26,7 @@ import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, D
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { PageHeader, Panel, IconBox, Bar } from "@/components/shared"
+import GuestSaveBanner from "@/components/GuestSaveBanner"
 import { exams } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
@@ -43,8 +47,9 @@ const pick = (text, L) => (Array.isArray(text) ? L(...text) : text)
 const weekStart = (d) => addDays(startOfDay(d), -((d.getDay() + 1) % 7))
 
 const kinds = {
-  mcq: { icon: faListCheck, tone: "primary", label: ["Practice", "অনুশীলন"], to: "/app/practice" },
-  revision: { icon: faRotate, tone: "warning", label: ["Fix mistakes", "ভুল সংশোধন"], to: "/app/notebook" },
+  mcq: { icon: faBookOpen, tone: "primary", label: ["Question bank", "প্রশ্ন ব্যাংক"], to: "/app/question-bank" },
+  daily: { icon: faFire, tone: "chart5", label: ["Daily Quiz", "আজকের কুইজ"], to: "/daily" },
+  revision: { icon: faRotate, tone: "warning", label: ["Fix mistakes", "ভুল সংশোধন"], to: "/app/practice" },
   test: { icon: faStopwatch, tone: "chart5", label: ["Model test", "মডেল টেস্ট"], to: "/app/model-test" },
 }
 
@@ -100,6 +105,27 @@ const examTemplates = {
     [["Math: Geometry", "গণিত: জ্যামিতি"], 20, 22],
     [["Bangla: Translation", "বাংলা: অনুবাদ"], 20, 15],
     [["Finance & Economy", "অর্থ ও অর্থনীতি"], 20, 18],
+  ],
+  "bcs-medical": [
+    [["Medical Science: Anatomy & Physiology", "মেডিকেল সায়েন্স: অ্যানাটমি ও ফিজিওলজি"], 35, 25],
+    [["Bangla: সন্ধি ও সমাস", "বাংলা: সন্ধি ও সমাস"], 25, 20],
+    [["English: Prepositions & Synonyms", "ইংরেজি: Prepositions ও Synonyms"], 20, 15],
+    [["Bangladesh Affairs: Constitution", "বাংলাদেশ বিষয়াবলি: সংবিধান"], 25, 20],
+    [["International Affairs: Health & UN", "আন্তর্জাতিক বিষয়াবলি: স্বাস্থ্য ও জাতিসংঘ"], 20, 15],
+  ],
+  nsi: [
+    [["Bangla: বাগধারা ও এক কথায় প্রকাশ", "বাংলা: বাগধারা ও এক কথায় প্রকাশ"], 25, 20],
+    [["English: Idioms & Grammar", "ইংরেজি: Idioms ও Grammar"], 25, 20],
+    [["Bangladesh & Intelligence Affairs", "বাংলাদেশ ও গোয়েন্দা বিষয়ক সাধারণ জ্ঞান"], 25, 20],
+    [["Math & Analytical Reasoning", "গণিত ও বিশ্লেষণাত্মক যুক্তি"], 20, 20],
+    [["Computer & Cyber Security", "কম্পিউটার ও সাইবার নিরাপত্তা"], 20, 15],
+  ],
+  petrobangla: [
+    [["Bangla: সন্ধি, সমাস ও সাহিত্য", "বাংলা: সন্ধি, সমাস ও সাহিত্য"], 25, 20],
+    [["English: Grammar & Vocabulary", "ইংরেজি: ব্যাকরণ ও শব্দভান্ডার"], 25, 20],
+    [["Bangladesh Energy & Economy", "বাংলাদেশের জ্বালানি ও অর্থনীতি"], 20, 15],
+    [["Math: Algebra & Percentage", "গণিত: বীজগণিত ও শতকরা"], 20, 20],
+    [["General Science & ICT", "সাধারণ বিজ্ঞান ও আইসিটি"], 20, 15],
   ],
 }
 
@@ -283,15 +309,24 @@ function PlanSetup({ initial, onDone, onCancel }) {
 }
 
 export default function Plan() {
-  const { mainExam, setMainExam, L } = useApp()
+  const { mainExam, setMainExam, isGuest, requireAccount, L } = useApp()
   const activeExamSlug = mainExam || "bcs-general"
   const currentExamObj = exams.find((e) => e.slug === activeExamSlug) || exams[0]
 
   const [planSettings, setPlanSettings] = useState(() =>
-    ({ targetDate: "2027-03-15", dailyHours: 3, studyDays: [6, 0, 1, 2, 3, 4, 5], ...load("bd3schools:plan:settings", {}), exam: activeExamSlug })
+    ({
+      created: true,
+      startDate: toIsoDate(today),
+      targetDate: "2027-03-15",
+      dailyHours: 3,
+      studyDays: [6, 0, 1, 2, 3, 4, 5],
+      ...load("bd3schools:plan:settings", {}),
+      exam: activeExamSlug,
+    })
   )
   const [overrides, setOverrides] = useState(() => load("bd3schools:plan:done", {}))
   const [customTasks, setCustomTasks] = useState(() => load("bd3schools:plan:custom", {}))
+  const [reminderOn, setReminderOn] = useState(() => load("bd3schools:plan:reminder", false))
 
   const [week, setWeek] = useState(weekStart(today))
   const [selDate, setSelDate] = useState(today)
@@ -323,11 +358,12 @@ export default function Plan() {
         { id: `${n}-r`, kind: "revision", title: ["Retry this week's wrong answers", "এই সপ্তাহের ভুলগুলো আবার চেষ্টা"], meta: ["About 25 minutes", "প্রায় ২৫ মিনিট"], done: false },
       ]
     } else {
-      const count = planSettings.dailyHours >= 4 ? 3 : planSettings.dailyHours >= 2 ? 2 : 1
+      const count = planSettings.dailyHours >= 4 ? 3 : 2
       generated = Array.from({ length: count }, (_, k) => {
         const [title, q, min] = templates[(n * 2 + k) % templates.length]
         return { id: `${n}-${k}`, kind: "mcq", title, meta: [`${q} questions · ${min} min`, `${toBn(q)}টি প্রশ্ন · ${toBn(min)} মিনিট`], done: false }
       })
+      generated.push({ id: `${n}-dq`, kind: "daily", title: ["10-min Daily Quiz challenge", "১০ মিনিটের দৈনিক কুইজ"], meta: ["10 questions · Compete for rank", "১০টি প্রশ্ন · র‍্যাংক যাচাই"], done: false })
       if (planSettings.dailyHours >= 3) {
         generated.push({ id: `${n}-r`, kind: "revision", title: ["Retry your wrong answers", "ভুল উত্তরগুলো আবার চেষ্টা"], meta: ["About 15 minutes", "প্রায় ১৫ মিনিট"], done: false })
       }
@@ -379,65 +415,207 @@ export default function Plan() {
     toast.success(planSettings.created ? L("Your routine has been updated.", "আপনার রুটিন হালনাগাদ হয়েছে।") : L("Your study routine is ready!", "আপনার পড়ার রুটিন তৈরি!"))
   }
 
-  if (!planSettings.created || editing)
-    return <PlanSetup initial={planSettings} onDone={saveSettings} onCancel={planSettings.created ? () => setEditing(false) : null} />
+  // Sync active exam dropdown into routine automatically
+  useEffect(() => {
+    setPlanSettings((p) => (p.exam === activeExamSlug ? p : { ...p, exam: activeExamSlug }))
+  }, [activeExamSlug])
+
+  // Compute 30-day routine window and consecutive streak
+  const routineStart = useMemo(() => {
+    const raw = planSettings.startDate ? new Date(planSettings.startDate + "T00:00:00") : today
+    return Number.isNaN(raw.getTime()) ? today : raw
+  }, [planSettings.startDate])
+
+  const thirtyDays = useMemo(() => Array.from({ length: 30 }, (_, i) => addDays(routineStart, i)), [routineStart])
+
+  const streakDays = useMemo(() => {
+    let streak = 0
+    for (let i = 0; i < 30; i++) {
+      const d = addDays(today, -i)
+      const list = getTasksFor(d)
+      const anyDone = list.some(isDone)
+      if (anyDone) streak++
+      else if (i > 0) break
+    }
+    return streak
+  }, [overrides, customTasks, planSettings]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const toggleBrowserReminder = async () => {
+    if (reminderOn) {
+      setReminderOn(false)
+      try {
+        localStorage.setItem("bd3schools:plan:reminder", "false")
+      } catch {}
+      toast(L("Browser reminders turned off.", "ব্রাউজার রিমাইন্ডার বন্ধ করা হয়েছে।"))
+      return
+    }
+    if (typeof Notification === "undefined") {
+      setReminderOn(true)
+      try {
+        localStorage.setItem("bd3schools:plan:reminder", "true")
+      } catch {}
+      toast.success(L("Daily reminder saved!", "দৈনিক রিমাইন্ডার সেট হয়েছে!"))
+      return
+    }
+    const perm = Notification.permission === "granted" ? "granted" : await Notification.requestPermission()
+    if (perm === "granted") {
+      setReminderOn(true)
+      try {
+        localStorage.setItem("bd3schools:plan:reminder", "true")
+        new Notification("bd3schools · 30-Day Routine", {
+          body: L("Daily study reminders are on! Keep your streak alive.", "দৈনিক পড়ার রিমাইন্ডার চালু হয়েছে! আপনার স্ট্রিক ধরে রাখুন।"),
+        })
+      } catch {}
+      toast.success(L("Browser reminders enabled!", "ব্রাউজার রিমাইন্ডার চালু হয়েছে!"))
+    } else {
+      toast.error(L("Please allow notifications in browser settings.", "অনুগ্রহ করে ব্রাউজার সেটিংস থেকে নোটিফিকেশন অনুমতি দিন।"))
+    }
+  }
+
+  if (editing)
+    return <PlanSetup initial={planSettings} onDone={saveSettings} onCancel={() => setEditing(false)} />
 
   const planExam = exams.find((e) => e.slug === planSettings.exam) || currentExamObj
 
   return (
     <div className="mx-auto max-w-4xl space-y-5">
       <PageHeader
-        title={L("Study routine", "পড়ার রুটিন")}
-        subtitle={L("Your plan for each day. Tick a task when you finish it.", "প্রতিদিনের পরিকল্পনা। কাজ শেষ হলে টিক দিন।")}
+        title={L("30-Day Study Routine", "৩০ দিনের পড়ার রুটিন")}
+        subtitle={L(
+          "Automated daily checklist tailored to your target exam — tick each task as you go.",
+          "আপনার লক্ষ্য পরীক্ষার জন্য স্বয়ংক্রিয় দৈনিক চেকলিস্ট — শেষ হলে টিক দিন।"
+        )}
         action={
-          <Button variant="outline" className="h-10 shrink-0 rounded-full" onClick={() => setEditing(true)}>
-            <FontAwesomeIcon icon={faPen} /> <span className="hidden sm:inline">{L("Edit my plan", "পরিকল্পনা সম্পাদনা")}</span>
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button
+              variant={reminderOn ? "default" : "outline"}
+              className="h-10 shrink-0 rounded-full text-xs font-semibold"
+              onClick={toggleBrowserReminder}
+            >
+              <FontAwesomeIcon icon={faBell} />
+              <span>{reminderOn ? L("Reminders on", "রিমাইন্ডার চালু") : L("Remind me", "রিমাইন্ডার")}</span>
+            </Button>
+            <Button variant="outline" className="h-10 shrink-0 rounded-full" onClick={() => setEditing(true)}>
+              <FontAwesomeIcon icon={faPen} /> <span className="hidden sm:inline">{L("Customize", "কাস্টমাইজ")}</span>
+            </Button>
+          </div>
         }
       />
 
-      {/* Summary */}
-      <div className="grid gap-3 sm:grid-cols-2">
+      {isGuest && (
+        <GuestSaveBanner
+          compact
+          dismissKey="study-plan"
+          title={L("Save your 30-day streak & get email reminders", "৩০ দিনের স্ট্রিক সংরক্ষণ ও ইমেইল রিমাইন্ডার পান")}
+          subtitle={L("1-click Google sign-in — keep your routine synced across devices.", "গুগল দিয়ে ১ ক্লিকে সাইন ইন — আপনার রুটিন সংরক্ষিত রাখুন।")}
+        />
+      )}
+
+      {/* Summary + Streak */}
+      <div className="grid gap-3 sm:grid-cols-3">
         <Panel>
-          <div className="flex items-start gap-4">
-            <IconBox tone="primary" className="size-12 rounded-xl">
+          <div className="flex items-start gap-3">
+            <IconBox tone="primary" className="size-11 rounded-xl">
               <FontAwesomeIcon icon={faCalendarDay} />
             </IconBox>
             <div className="min-w-0 flex-1">
-              <p className="text-2xl font-bold tabular-nums">{L(`${daysLeft} days left`, `${toBn(daysLeft)} দিন বাকি`)}</p>
-              <p className="text-xs text-muted-foreground">
-                {L(planExam.name, planExam.nameBn || planExam.name)} · {fmt(examDate, { day: "numeric", month: "long", year: "numeric" })}
+              <p className="text-xl font-bold tabular-nums">{L(`${daysLeft} days left`, `${toBn(daysLeft)} দিন বাকি`)}</p>
+              <p className="truncate text-xs text-muted-foreground">
+                {L(planExam.name, planExam.nameBn || planExam.name)}
               </p>
             </div>
           </div>
-          <div className="mt-3 flex flex-wrap items-center gap-1.5 border-t pt-3 text-xs">
-            <span className="rounded-full bg-muted px-2.5 py-1 font-medium">{L(`${planSettings.dailyHours >= 4 ? "4+" : planSettings.dailyHours} hr a day`, `দিনে ${planSettings.dailyHours >= 4 ? "৪+" : toBn(planSettings.dailyHours)} ঘণ্টা`)}</span>
-            <span className="rounded-full bg-muted px-2.5 py-1 font-medium">{L(`${planSettings.studyDays.length} days a week`, `সপ্তাহে ${toBn(planSettings.studyDays.length)} দিন`)}</span>
-            <button onClick={() => setEditing(true)} className="ml-auto font-semibold text-primary hover:underline">
-              {L("Edit plan", "পরিকল্পনা বদলান")}
+          <div className="mt-3 flex items-center justify-between border-t pt-2.5 text-xs">
+            <span className="text-muted-foreground">{L(`${planSettings.dailyHours}h/day`, `দিনে ${toBn(planSettings.dailyHours)} ঘণ্টা`)}</span>
+            <button onClick={() => setEditing(true)} className="font-semibold text-primary hover:underline">
+              {L("Edit plan", "বদলান")}
             </button>
           </div>
         </Panel>
+
+        <Panel>
+          <div className="flex items-start gap-3">
+            <IconBox tone="warning" className="size-11 rounded-xl">
+              <FontAwesomeIcon icon={faFire} />
+            </IconBox>
+            <div className="min-w-0 flex-1">
+              <p className="text-xl font-bold tabular-nums">{L(`${streakDays} day streak`, `${toBn(streakDays)} দিন ধারাবাহিক`)}</p>
+              <p className="text-xs text-muted-foreground">
+                {L("Finish 1+ task daily to grow streak", "প্রতিদিন অন্তত ১টি কাজ শেষ করুন")}
+              </p>
+            </div>
+          </div>
+          <div className="mt-3 flex items-center justify-between border-t pt-2.5 text-xs">
+            <button onClick={() => !isGuest ? null : requireAccount("get email reminders")} className="font-semibold text-primary hover:underline">
+              <Link to={isGuest ? "#" : "/app/alerts"} onClick={(e) => isGuest && (e.preventDefault(), requireAccount("get daily email reminders"))}>
+                {L("Email reminders →", "ইমেইল রিমাইন্ডার →")}
+              </Link>
+            </button>
+          </div>
+        </Panel>
+
         <Panel>
           <div className="mb-2 flex items-baseline justify-between">
-            <p className="text-sm font-semibold">{L("Today's progress", "আজকের অগ্রগতি")}</p>
+            <p className="text-sm font-semibold">{L("Today's checklist", "আজকের চেকলিস্ট")}</p>
             <p className="text-sm text-muted-foreground">
               {L(
                 <>
-                  <b className="text-foreground">{todayDone}</b> of {todayTasks.length} done
+                  <b className="text-foreground">{todayDone}</b> of {todayTasks.length}
                 </>,
                 <>
-                  {toBn(todayTasks.length)}টির মধ্যে <b className="text-foreground">{toBn(todayDone)}</b>টি সম্পন্ন
+                  {toBn(todayTasks.length)}টির মধ্যে <b className="text-foreground">{toBn(todayDone)}</b>টি
                 </>
               )}
             </p>
           </div>
           <Bar value={todayTasks.length ? (todayDone / todayTasks.length) * 100 : 0} tone="bg-success" />
           <p className="mt-2 text-xs text-muted-foreground">
-            {todayTasks.length && todayDone === todayTasks.length ? L("All done for today 🎉", "আজকের সব কাজ শেষ 🎉") : L("Finish today's tasks to stay on track.", "লক্ষ্যে থাকতে আজকের কাজগুলো শেষ করুন।")}
+            {todayTasks.length && todayDone === todayTasks.length ? L("All done for today 🎉", "আজকের সব কাজ শেষ 🎉") : L("Tick tasks below as you finish.", "নিচের কাজগুলোতে টিক দিন।")}
           </p>
         </Panel>
       </div>
+
+      {/* 30-Day Routine Tracker */}
+      <Panel className="p-3 md:p-4">
+        <div className="mb-2.5 flex items-center justify-between">
+          <p className="text-sm font-semibold">{L("30-Day Routine Map", "৩০ দিনের রুটিন ম্যাপ")}</p>
+          <span className="text-xs text-muted-foreground">{L("Tap any day to view its tasks", "যেকোনো দিনের কাজ দেখতে ট্যাপ করুন")}</span>
+        </div>
+        <div className="grid grid-cols-10 gap-1.5 sm:grid-cols-15">
+          {thirtyDays.map((d, idx) => {
+            const list = getTasksFor(d)
+            const done = list.length > 0 && list.every(isDone)
+            const partial = !done && list.some(isDone)
+            const active = sameDay(d, selDate)
+            const isT = sameDay(d, today)
+            return (
+              <button
+                key={idx}
+                type="button"
+                onClick={() => {
+                  setSelDate(d)
+                  setWeek(weekStart(d))
+                }}
+                title={fmt(d, { day: "numeric", month: "short" })}
+                className={cn(
+                  "flex h-9 flex-col items-center justify-center rounded-lg border text-[0.7rem] font-bold tabular-nums transition-all",
+                  active
+                    ? "border-primary bg-primary text-white shadow-xs"
+                    : done
+                      ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                      : partial
+                        ? "border-amber-500/40 bg-amber-500/12 text-amber-700 dark:text-amber-300"
+                        : isT
+                          ? "border-primary/50 bg-primary/8 text-primary"
+                          : "bg-card text-muted-foreground hover:border-primary/40"
+                )}
+              >
+                {toBn(idx + 1)}
+              </button>
+            )
+          })}
+        </div>
+      </Panel>
 
       {/* Week strip */}
       <Panel className="p-3 md:p-4">

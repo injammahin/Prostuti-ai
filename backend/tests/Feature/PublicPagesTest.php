@@ -100,7 +100,7 @@ class PublicPagesTest extends TestCase
 
         // Bangla first, as most readers search in Bangla; the section is shown as a label.
         $this->get("/notices/{$notice->slug}")->assertOk()
-            ->assertSee('<title>পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December | bd3schools</title>', false)
+            ->assertSee('<title>পরীক্ষা ১১ ডিসেম্বর | bd3schools</title>', false)
             ->assertSee('পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December</h1>', false)
             ->assertSee('href="/notices/category/'.$notice->section().'"', false)
             ->assertSee('বাংলা সারাংশ')

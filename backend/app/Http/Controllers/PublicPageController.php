@@ -82,10 +82,10 @@ class PublicPageController extends Controller
 
             return new PublicPage(
                 path: $path,
-                title: PublicPage::fit((string) preg_replace('/\s*[|—–-]\s*bd3schools.*$/u', '', $article['meta_title']), 62).' | bd3schools',
+                title: PublicPage::searchTitle($article['meta_title']),
                 description: $article['meta_description'],
                 view: 'seo.post',
-                viewData: ['post' => $article, 'related' => $related],
+                viewData: ['post' => $article, 'related' => $related, 'notices' => NoticePages::forPost($post)],
                 lang: $post->lang,
                 type: 'article',
                 image: $article['cover_image'],

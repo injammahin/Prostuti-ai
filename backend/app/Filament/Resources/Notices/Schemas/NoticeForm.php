@@ -128,6 +128,11 @@ class NoticeForm
                             Textarea::make('summary_bn')
                                 ->label('Summary (বাংলা)')
                                 ->rows(3),
+                            Textarea::make('meta_description')
+                                ->label('Search description')
+                                ->rows(2)
+                                ->maxLength(160)
+                                ->helperText('Shown under the title in Google: 120–155 characters, Bangla first, with the key fact (number, date). Left empty, one is written from the summary.'),
                             FileUpload::make('attachment')
                                 ->label('Circular (image or PDF)')
                                 ->disk('public')

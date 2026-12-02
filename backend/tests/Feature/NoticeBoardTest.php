@@ -77,7 +77,7 @@ class NoticeBoardTest extends TestCase
 
     public function test_a_notice_shows_its_details_and_dates(): void
     {
-        $notice = Notice::factory()->create(['slug' => 'officer', 'post_name' => 'Assistant Officer', 'vacancies' => '25', 'fee' => '৳200', 'how_to_apply' => "Open the portal\nPay the fee", 'apply_until' => now()->addDays(10), 'attachment' => 'notices/a.pdf']);
+        $notice = Notice::factory()->create(['slug' => 'officer', 'post_name' => 'Assistant Officer', 'vacancies' => '25', 'fee' => '৳200', 'how_to_apply' => "Open the portal\nPay the fee", 'apply_until' => now()->addDays(10), 'attachment' => 'notices/a.pdf', 'url' => 'https://example.gov.bd/circular.pdf']);
 
         $html = $this->get('/notices/officer')->assertOk()
             ->assertSee('Assistant Officer')->assertSee('Pay the fee')->assertSee('Open the portal')->assertSee('Application open')->assertSee('Published / প্রকাশ')
@@ -85,7 +85,12 @@ class NoticeBoardTest extends TestCase
 
         preg_match('#data-page>(.*?)</script>#s', $html, $ld);
         $article = json_decode($ld[1], true)['@graph'][0];
-        $this->assertSame($notice->updated_at->toIso8601String(), $article['dateModified']);
+        // A news article, dated in Bangladesh time, based on the official source.
+        $this->assertSame('NewsArticle', $article['@type']);
+        $this->assertSame($notice->updated_at->copy()->setTimezone('Asia/Dhaka')->toIso8601String(), $article['dateModified']);
+        $this->assertStringEndsWith('+06:00', $article['datePublished']);
+        $this->assertSame($notice->url, $article['isBasedOn']);
+        $this->assertSame('bn-BD', $article['inLanguage']);
         $this->assertSame(['@id' => 'https://bd3schools.com/#organization'], $article['author']);
     }
 

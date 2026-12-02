@@ -5,10 +5,13 @@ namespace Tests\Feature;
 use App\Filament\Resources\Notices\Pages\EditNotice;
 use App\Models\Exam;
 use App\Models\Notice;
+use App\Models\Post;
 use App\Models\User;
 use App\Services\PageShell;
 use Filament\Actions\Testing\TestAction;
+use Illuminate\Database\Events\MigrationsEnded;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Livewire\Livewire;
 use Tests\TestCase;
@@ -70,10 +73,11 @@ class NoticeTemplateTest extends TestCase
         $this->assertLessThanOrEqual(160, mb_strlen($description));
         $this->assertGreaterThan(100, mb_strlen($description));
         $this->assertStringContainsString('Bangladesh Bank Job Circular 2026', $description);
-        $this->assertStringContainsString('বাংলাদেশ ব্যাংক নিয়োগ ২০২৬', $description);
+        $this->assertStringStartsWith('বাংলাদেশ ব্যাংক নিয়োগ ২০২৬', $description);
+        $this->assertLessThanOrEqual(Notice::DESCRIPTION_LENGTH, mb_strlen($description));
 
         $html = $this->get('/notices/bangladesh-bank-job-circular-2026')->assertOk()
-            ->assertSee('<title>বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts | bd3schools</title>', false)
+            ->assertSee('<title>বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | bd3schools</title>', false)
             ->assertSee('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts</h1>', false)
             ->assertSee('Officer (Cash)')->assertSee('10th')
             ->assertSee('Total vacancies')->assertSee('200')
@@ -84,8 +88,10 @@ class NoticeTemplateTest extends TestCase
 
         preg_match('#data-page>(.*?)</script>#s', $html, $ld);
         $graph = json_decode($ld[1], true)['@graph'];
-        $this->assertSame(['Article', 'JobPosting', 'BreadcrumbList'], array_column($graph, '@type'));
-        $this->assertSame('2026-11-20T00:00:00+00:00', $graph[0]['datePublished']);
+        $this->assertSame(['NewsArticle', 'JobPosting', 'BreadcrumbList'], array_column($graph, '@type'));
+        $this->assertSame('2026-11-20T00:00:00+06:00', $graph[0]['datePublished']);
+        $this->assertSame('NewsArticle', $graph[0]['@type']);
+        $this->assertSame('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ', $graph[0]['headline']);
         $this->assertSame('https://bd3schools.com/notices/category/bank', $graph[2]['itemListElement'][2]['item']);
 
         // Job search: the posts, the deadline in Dhaka time, who is hiring and where.
@@ -101,6 +107,46 @@ class NoticeTemplateTest extends TestCase
         // Two circulars of one organisation never share a title.
         $this->assertSame('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts', $second->circularHeading());
         $this->assertSame('NACTAR নিয়োগ বিজ্ঞপ্তি ২০২৬: ৯টি পদ | NACTAR Job Circular 2026: 9 Posts', $this->circular(['org' => 'NACTAR', 'org_bn' => null, 'vacancies' => '9'])->circularHeading());
+    }
+
+    public function test_search_titles_are_short_and_descriptions_are_whole_sentences_or_hand_written(): void
+    {
+        $long = $this->circular(['org' => 'Postmaster General Central Circle Dhaka', 'org_bn' => 'পোস্টমাস্টার জেনারেল, কেন্দ্রীয় সার্কেল, ঢাকা', 'vacancies' => '490']);
+        $html = $this->get("/notices/{$long->slug}")->assertOk()->getContent();
+        preg_match('#<title>(.*?)</title>#u', $html, $title);
+        $this->assertLessThanOrEqual(70, mb_strlen(html_entity_decode($title[1])));
+        $this->assertStringContainsString('পোস্টমাস্টার জেনারেল, কেন্দ্রীয় সার্কেল, ঢাকা নিয়োগ বিজ্ঞপ্তি ২০২৬: ৪৯০টি পদ | Postmaster General Central Circle Dhaka Job Circular 2026: 490 Posts</h1>', $html);
+
+        $sentences = $this->circular(['type' => 'other', 'slug' => 'holidays', 'title' => 'Holidays 2027', 'title_bn' => 'ছুটি ২০২৭', 'summary_bn' => str_repeat('প্রথম বাক্যটি এখানে লেখা আছে। ', 4).'শেষ বাক্যটি অনেক লম্বা, '.str_repeat('এটি জায়গায় ধরবে না ', 10).'।']);
+        $this->assertSame(trim(str_repeat('প্রথম বাক্যটি এখানে লেখা আছে। ', 4)).' Holidays 2027', $sentences->metaDescription());
+
+        $sentences->update(['meta_description' => 'হাতে লেখা বিবরণ: ২৯ দিন ছুটি।']);
+        $this->get('/notices/holidays')->assertSee('<meta name="description" content="হাতে লেখা বিবরণ: ২৯ দিন ছুটি।" />', false);
+    }
+
+    public function test_notices_and_blog_posts_link_to_each_other(): void
+    {
+        $tax = $this->circular(['org' => 'Taxes Zone-9 Dhaka', 'org_bn' => 'কর অঞ্চল-৯, ঢাকা', 'category' => 'govt', 'posts' => [['name' => 'Office Assistant cum Computer Typist', 'vacancies' => '3']]]);
+        $guide = Post::factory()->create(['slug' => 'computer-typing-test-speed-preparation', 'title' => 'টাইপিং টেস্ট গাইড', 'category' => 'guide', 'is_published' => true, 'published_at' => now()->subDay()]);
+        Post::factory()->create(['slug' => 'taxes-zone-job-exam-question-syllabus', 'title' => 'কর অঞ্চল প্রশ্ন (খসড়া)', 'is_published' => false, 'published_at' => null]);
+
+        $this->get("/notices/{$tax->slug}")->assertOk()
+            ->assertSee('href="/blog/computer-typing-test-speed-preparation"', false)->assertSee('টাইপিং টেস্ট গাইড')
+            ->assertDontSee('কর অঞ্চল প্রশ্ন (খসড়া)');
+
+        $this->get("/blog/{$guide->slug}")->assertOk()->assertSee("href=\"/notices/{$tax->slug}\"", false);
+    }
+
+    public function test_running_migrations_empties_the_page_cache(): void
+    {
+        $notice = $this->circular(['title' => 'Before']);
+        $this->get("/notices/{$notice->slug}")->assertSee('Before');
+
+        DB::table('notices')->where('id', $notice->id)->update(['title' => 'After']);
+        $this->get("/notices/{$notice->slug}")->assertSee('Before');
+
+        event(new MigrationsEnded('up'));
+        $this->get("/notices/{$notice->slug}")->assertSee('After');
     }
 
     public function test_a_published_notice_can_be_taken_off_the_website(): void

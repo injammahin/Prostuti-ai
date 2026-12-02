@@ -19,7 +19,7 @@ use Illuminate\Validation\Rule;
  * File: {"create": [{...notice}], "update": [{"slug": "...", ...changed fields}]} (a plain list means "create").
  * Fields: org, org_bn, title, title_bn, type, category, status, exam (exam slug), posts [{name, grade, vacancies}],
  * vacancies, eligibility, age_limit, fee, apply_from, apply_until, exam_date, how_to_apply (text or list of steps),
- * url (official source), apply_url, summary, summary_bn, published_on, slug (optional).
+ * url (official source), apply_url, summary, summary_bn, meta_description (search description), published_on, slug (optional).
  */
 #[Signature('notices:import {file : Path to the JSON file} {--publish : Publish new notices at once instead of saving drafts} {--dry-run : Only check the file}')]
 #[Description('Create draft notices (and update existing ones) from a JSON file')]
@@ -161,6 +161,7 @@ class ImportNotices extends Command
             'posts.*.name' => ['required', 'string', 'max:255'],
             'url' => ['nullable', 'url', 'max:255'],
             'apply_url' => ['nullable', 'url', 'max:255'],
+            'meta_description' => ['nullable', 'string', 'max:160'],
             'published_on' => ['nullable', 'date'],
             'apply_from' => ['nullable', 'date'],
             'apply_until' => ['nullable', 'date'],
@@ -189,6 +190,6 @@ class ImportNotices extends Command
             }
         }
 
-        return Arr::only($item, ['slug', 'org', 'org_bn', 'title', 'title_bn', 'type', 'category', 'status', 'exam_id', 'posts', 'post_name', 'vacancies', 'eligibility', 'age_limit', 'fee', 'apply_from', 'apply_until', 'exam_date', 'how_to_apply', 'url', 'apply_url', 'summary', 'summary_bn']);
+        return Arr::only($item, ['slug', 'org', 'org_bn', 'title', 'title_bn', 'type', 'category', 'status', 'exam_id', 'posts', 'post_name', 'vacancies', 'eligibility', 'age_limit', 'fee', 'apply_from', 'apply_until', 'exam_date', 'how_to_apply', 'url', 'apply_url', 'summary', 'summary_bn', 'meta_description']);
     }
 }

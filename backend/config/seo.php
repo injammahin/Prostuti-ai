@@ -22,7 +22,8 @@ return [
     // checked. An empty value releases all of them.
     'questions_on_hold' => array_map(intval(...), array_filter(explode(',', (string) env('SEO_QUESTIONS_ON_HOLD', '43,44,45,46,47')))),
 
-    // Pages are rebuilt at once when content changes in the admin panel; this is only the upper limit.
-    'cache_minutes' => (int) env('SEO_CACHE_MINUTES', 60),
+    // Pages are rebuilt at once when content changes (admin panel, import commands, migrations); this is only the upper
+    // limit, a safety net for changes made some other way.
+    'cache_minutes' => (int) env('SEO_CACHE_MINUTES', 5),
 
 ];

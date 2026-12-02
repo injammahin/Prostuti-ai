@@ -30,7 +30,7 @@ class PublicPage
         public array $crumbs = [],
         public array $links = [],
     ) {
-        $this->description = self::fit($description, 150);
+        $this->description = self::fit($description, 160);
     }
 
     /**
@@ -45,6 +45,20 @@ class PublicPage
         }
 
         return preg_replace(['/\s+\S*$/u', '/[\s,;:–—|-]+$/u'], '', mb_substr($text, 0, $length - 1)).'…';
+    }
+
+    /** Longest <title> we send; longer ones are cut off in search results. */
+    public const TITLE_LENGTH = 70;
+
+    /**
+     * A <title> of at most 70 characters: "<title> | bd3schools" when the brand fits, otherwise the title alone.
+     */
+    public static function searchTitle(string $title): string
+    {
+        $title = (string) preg_replace('/\s*[|—–-]\s*bd3schools.*$/u', '', str($title)->squish()->toString());
+        $branded = "{$title} | bd3schools";
+
+        return mb_strlen($branded) <= self::TITLE_LENGTH ? $branded : self::fit($title, self::TITLE_LENGTH);
     }
 
     /**
@@ -98,12 +112,12 @@ class PublicPage
     /**
      * @return array<string, mixed>
      */
-    public static function article(string $path, string $headline, string $description, ?string $published, ?string $modified, ?string $image, string $lang): array
+    public static function article(string $path, string $headline, string $description, ?string $published, ?string $modified, ?string $image, string $lang, string $type = 'Article', ?string $basedOn = null): array
     {
         $organization = ['@id' => config('seo.site').'/#organization'];
 
-        return [
-            '@type' => 'Article',
+        return array_filter([
+            '@type' => $type,
             '@id' => self::absolute($path).'#article',
             'mainEntityOfPage' => self::absolute($path),
             'headline' => str($headline)->limit(107)->toString(),
@@ -114,6 +128,7 @@ class PublicPage
             'inLanguage' => $lang,
             'author' => $organization,
             'publisher' => $organization,
-        ];
+            'isBasedOn' => $basedOn,
+        ], fn (mixed $value): bool => $value !== null);
     }
 }

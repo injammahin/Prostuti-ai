@@ -3,6 +3,8 @@
 namespace App\Services;
 
 use App\Models\Notice;
+use App\Models\Post;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
 
 /**
@@ -11,6 +13,9 @@ use Illuminate\Support\Collection;
 class NoticePages
 {
     public const PER_PAGE = 20;
+
+    /** Dates in structured data are given in Bangladesh time. */
+    private const TIMEZONE = 'Asia/Dhaka';
 
     /** A section of the board with fewer notices than this is kept out of search results. */
     private const ENOUGH_NOTICES = 3;
@@ -167,7 +172,6 @@ class NoticePages
         $path = "/notices/{$notice->slug}";
         $details = $notice->toWebsite();
         $related = self::all()->where('category', $details['category'])->where('slug', '!=', $notice->slug)->take(5)->values();
-        $headline = $details['heading'] ?? $notice->title;
         [$section] = Notice::CATEGORIES[$details['category']] ?? ['Others'];
 
         return new PublicPage(
@@ -180,19 +184,97 @@ class NoticePages
                 'related' => $related,
                 'typeLabel' => Notice::TYPES[$notice->type] ?? 'Notice',
                 'study' => self::studyLinks($details['exam'] ?? null, $details['category']),
+                'guides' => self::guides($notice),
                 'prep' => self::preparation($details),
                 'preview' => $preview,
             ],
             type: 'article',
             image: ShareImage::forNotice($notice),
             jsonLd: array_values(array_filter([
-                PublicPage::article($path, $headline, $notice->metaDescription(), $notice->published_on?->toIso8601String(), $notice->updated_at?->toIso8601String(), ShareImage::forNotice($notice), 'bn'),
+                PublicPage::article(
+                    $path,
+                    $notice->seoTitle(),
+                    $notice->metaDescription(),
+                    $notice->published_on ? Carbon::parse($notice->published_on->toDateString(), self::TIMEZONE)->toIso8601String() : null,
+                    $notice->updated_at?->copy()->setTimezone(self::TIMEZONE)->toIso8601String(),
+                    ShareImage::forNotice($notice),
+                    'bn-BD',
+                    'NewsArticle',
+                    $notice->url,
+                ),
                 $notice->jobPosting(),
             ])),
             index: ! $preview,
             crumbs: ['Home' => '/', 'Notices' => '/notices', $section => PublicPages::address('/notices', ['category' => $details['category']]), $notice->title => $path],
             data: ['notices' => [$details]],
         );
+    }
+
+    /** Blog guides written for one notice: notice slug => post slugs, best first. */
+    private const NOTICE_GUIDES = [
+        '46th-bcs-final-gazette-2026' => ['46th-bcs-joining-documents-checklist', 'bcs-cadre-salary-2026', 'bcs-cadre-choice-guide'],
+        '50th-bcs-final-result-status' => ['52nd-bcs-circular-preparation-plan', 'bcs-cadre-choice-guide'],
+        '52nd-bcs-circular-status' => ['52nd-bcs-circular-preparation-plan', 'bcs-cadre-choice-guide', 'how-to-start-bcs-preparation'],
+        'government-holiday-list-2027' => ['government-holiday-list-2027-calendar'],
+        'bank-holiday-list-2027' => ['government-holiday-list-2027-calendar'],
+        'police-trc-2026-updates' => ['police-constable-trc-written-exam-preparation-2026', '3rd-4th-class-job-viva-questions'],
+    ];
+
+    /** Blog guides for a section of the board, after the ones above. */
+    private const SECTION_GUIDES = [
+        'bcs' => ['52nd-bcs-circular-preparation-plan', 'bcs-cadre-choice-guide', 'how-to-start-bcs-preparation'],
+        'bank' => ['govt-bank-previous-question-solution', 'bank-job-preparation-guide', 'bank-job-salary-govt-vs-private-2026', 'bank-written-focus-writing'],
+        'ntrca' => ['ntrca-question-solution-all', 'ntrca-preparation-guide'],
+        'primary' => ['primary-assistant-teacher-question-solution-2026', 'primary-teacher-recruitment-preparation'],
+    ];
+
+    /**
+     * Up to three published blog guides for a notice: its own, then by organisation (DC offices, tax offices), then by
+     * the kind of posts, then by section. Drafts are skipped, so a guide shows up here the moment it is published.
+     *
+     * @return list<array{title: string, url: string}>
+     */
+    public static function guides(Notice $notice): array
+    {
+        $org = (string) $notice->org;
+        $postNames = collect($notice->posts ?? [])->pluck('name')->join(' ').' '.$notice->post_name;
+        $isCircular = $notice->isCircular();
+
+        $slugs = array_merge(
+            self::NOTICE_GUIDES[$notice->slug] ?? [],
+            preg_match('/^dc office|deputy commissioner|জেলা প্রশাসক/iu', $org) ? ['dc-office-job-question-solution'] : [],
+            preg_match('/tax(es)? (zone|appeal|inspection)|কর অঞ্চল|কর পরিদর্শন/iu', $org) ? ['taxes-zone-job-exam-question-syllabus'] : [],
+            $isCircular && preg_match('/computer|typist|operator|data entry|stenograph|কম্পিউটার|মুদ্রাক্ষরিক/iu', $postNames) ? ['computer-typing-test-speed-preparation'] : [],
+            self::SECTION_GUIDES[$notice->section()] ?? [],
+            $isCircular && $notice->section() !== 'admission' ? ['3rd-4th-class-job-viva-questions', 'how-to-apply-govt-jobs-teletalk'] : [],
+        );
+
+        if ($slugs === []) {
+            return [];
+        }
+
+        $published = Post::query()->published()->whereIn('slug', array_unique($slugs))->get(['slug', 'title'])->keyBy('slug');
+
+        return collect(array_unique($slugs))
+            ->filter(fn (string $slug): bool => $published->has($slug))
+            ->take(3)
+            ->map(fn (string $slug): array => ['title' => $published[$slug]->title, 'url' => $published[$slug]->path()])
+            ->values()
+            ->all();
+    }
+
+    /**
+     * Up to three current notices for a blog post: from the matching section of the board, otherwise the newest.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public static function forPost(Post $post): array
+    {
+        $section = ['bcs' => 'bcs', 'bank' => 'bank', 'ntrca' => 'ntrca', 'primary' => 'primary'][$post->category] ?? null;
+        $notices = self::all();
+        $matching = $section ? $notices->where('category', $section) : collect();
+
+        return ($matching->isNotEmpty() ? $matching : $notices)->take(3)->values()->all();
     }
 
     /**
@@ -213,10 +295,10 @@ class NoticePages
     }
 
     /**
-     * Its heading in both languages, Bangla first (see Notice::heading()), or the title when it has no Bangla title.
+     * The short Bangla title (see Notice::seoTitle()), with the brand when it still fits.
      */
     private static function title(Notice $notice): string
     {
-        return ($notice->heading() ?? $notice->title).' | bd3schools';
+        return PublicPage::searchTitle($notice->seoTitle());
     }
 }

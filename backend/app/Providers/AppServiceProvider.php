@@ -13,7 +13,9 @@ use App\Services\PageShell;
 use App\Services\PastPapers;
 use Filament\Auth\Http\Responses\Contracts\LogoutResponse;
 use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Database\Events\MigrationsEnded;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
@@ -52,6 +54,9 @@ class AppServiceProvider extends ServiceProvider
 
         Question::saved(fn () => PastPapers::refresh());
         Question::deleted(fn () => PastPapers::refresh());
+
+        // Migrations often change content with plain queries, which skip the model events above.
+        Event::listen(MigrationsEnded::class, fn () => PageShell::refresh());
     }
 
     /**

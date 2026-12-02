@@ -267,6 +267,18 @@
             </ul>
         </section>
 
+        {{-- Guides on the blog written for this kind of notice (only published ones). --}}
+        @if ($guides)
+            <section class="mt-6">
+                <h2 class="{{ $sectionTitle }}">{!! $icon('document', 'size-5 text-primary') !!} Guides <span class="bn font-semibold text-muted-foreground" lang="bn">(প্রস্তুতির গাইড)</span></h2>
+                <ul class="mt-3 space-y-2">
+                    @foreach ($guides as $guide)
+                        <li><a href="{{ $guide['url'] }}" class="card lift flex items-center justify-between gap-2 p-3.5 font-semibold text-primary"><span class="bn" lang="bn">{{ $guide['title'] }}</span><span aria-hidden="true">›</span></a></li>
+                    @endforeach
+                </ul>
+            </section>
+        @endif
+
         @include('seo.partials.share', ['path' => "/notices/{$notice['slug']}", 'title' => $notice['heading'] ?? $notice['title']])
         <p class="mt-4 text-xs leading-relaxed text-muted-foreground">Summary written by the bd3schools team from the official circular. Apply only through the official portal. bd3schools is not affiliated with any government office. <span class="bn" lang="bn">শুধু অফিসিয়াল পোর্টালেই আবেদন করুন।</span> <a href="/contact" class="underline">Report a mistake</a></p>
     </article>

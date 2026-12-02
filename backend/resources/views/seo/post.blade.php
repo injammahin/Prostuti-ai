@@ -18,6 +18,17 @@
             <ul class="mt-2 space-y-2">@foreach ($post['attachments'] as $file)<li><a href="{{ $file['url'] }}" class="font-semibold text-primary">{{ $file['title'] }}</a> ({{ $file['type'] }})</li>@endforeach</ul>
         @endif
     </article>
+    @if ($notices ?? [])
+        <section class="mx-auto mt-10 max-w-3xl">
+            <h2 class="text-lg font-bold">Latest notices <span class="bn font-semibold text-muted-foreground" lang="bn">(সর্বশেষ নোটিশ)</span></h2>
+            <ul class="mt-3 space-y-2">
+                @foreach ($notices as $item)
+                    <li><a href="/notices/{{ $item['slug'] }}" class="card lift block p-3.5 font-semibold text-primary"><span class="bn" lang="bn">{{ $item['heading'] ?? $item['title'] }}</span></a></li>
+                @endforeach
+            </ul>
+            <p class="mt-3 text-sm"><a href="/notices" class="font-semibold text-primary">All notices <span class="bn" lang="bn">(সব নোটিশ)</span> ›</a></p>
+        </section>
+    @endif
     @if ($related)
         <section class="mt-14">
             <h2 class="text-lg font-bold">Read next</h2>

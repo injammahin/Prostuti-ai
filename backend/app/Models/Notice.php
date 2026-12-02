@@ -17,7 +17,7 @@ use Illuminate\Support\Str;
  * A job circular, exam date, admit card, result or other official update shown on the website.
  * Its dates also feed the "Exam dates" calendar.
  */
-#[Fillable(['slug', 'title', 'title_bn', 'org', 'org_bn', 'exam_id', 'type', 'summary', 'summary_bn', 'url', 'apply_url', 'published_on', 'apply_from', 'apply_until', 'exam_date', 'verified_on', 'changes', 'is_published', 'category', 'status', 'post_name', 'posts', 'vacancies', 'eligibility', 'age_limit', 'fee', 'how_to_apply', 'attachment'])]
+#[Fillable(['slug', 'title', 'title_bn', 'org', 'org_bn', 'exam_id', 'type', 'summary', 'summary_bn', 'meta_description', 'url', 'apply_url', 'published_on', 'apply_from', 'apply_until', 'exam_date', 'verified_on', 'changes', 'is_published', 'category', 'status', 'post_name', 'posts', 'vacancies', 'eligibility', 'age_limit', 'fee', 'how_to_apply', 'attachment'])]
 class Notice extends Model
 {
     /** @use HasFactory<NoticeFactory> */
@@ -220,6 +220,21 @@ class Notice extends Model
     }
 
     /**
+     * The short title for search results: the Bangla part only, since most searches are in Bangla and a long bilingual
+     * title gets cut off. The full bilingual heading stays as the page's H1.
+     */
+    public function seoTitle(): string
+    {
+        if ($this->isCircular()) {
+            $total = $this->totalVacancies();
+
+            return ($this->org_bn ?: $this->org).' নিয়োগ বিজ্ঞপ্তি '.Bangla::digits($this->year()).($total ? ': '.Bangla::digits($total).'টি পদ' : '');
+        }
+
+        return $this->title_bn ?: $this->title;
+    }
+
+    /**
      * Structured data for job search (schema.org JobPosting): only while applications are open, as search engines ask.
      *
      * @return array<string, mixed>|null
@@ -261,22 +276,53 @@ class Notice extends Model
      */
     public function metaDescription(): string
     {
-        if (! $this->isCircular()) {
-            return Str::limit((string) ($this->summary_bn ?: $this->summary), 160);
+        if (filled($this->meta_description)) {
+            return Str::squish((string) $this->meta_description);
         }
 
+        if (! $this->isCircular()) {
+            return self::wholeSentences((string) ($this->summary_bn ?: $this->summary), $this->title_bn ? $this->title : null);
+        }
+
+        // Bangla first (most searches are in Bangla), then the English keywords, then the post names while they fit.
         $total = $this->totalVacancies();
         $year = $this->year();
         $orgBn = $this->org_bn ?: $this->org;
-        $english = "{$this->org} Job Circular {$year}".($total ? ": {$total} posts" : '').($this->apply_until ? ', apply by '.$this->apply_until->format('j M') : '').'.';
         $bangla = "{$orgBn} নিয়োগ ".Bangla::digits($year).($total ? ': '.Bangla::digits($total).'টি পদ' : '').($this->apply_until ? ', আবেদন শেষ '.Bangla::date($this->apply_until) : '').'।';
-        $both = "{$english} {$bangla}";
-        $room = 158 - mb_strlen($both);
-
-        // Add the post names while they fit.
+        $english = "{$this->org} Job Circular {$year}".($total ? ": {$total} posts" : '').($this->apply_until ? ', apply by '.$this->apply_until->format('j M') : '').'.';
+        $both = "{$bangla} {$english}";
+        $room = self::DESCRIPTION_LENGTH - mb_strlen($both);
         $posts = collect($this->posts ?? [])->pluck('name')->filter()->join(', ') ?: (string) $this->post_name;
 
-        return $posts !== '' && $room > 12 ? rtrim($english, '.').' – '.Str::limit($posts, $room - 3, '…').'. '.$bangla : $both;
+        return $posts !== '' && $room > 15 ? "{$bangla} ".rtrim($english, '.').' – '.Str::limit($posts, $room - 4, '…').'.' : $both;
+    }
+
+    /** Longest search description; Google cuts off longer ones. */
+    public const DESCRIPTION_LENGTH = 155;
+
+    /**
+     * As many whole sentences as fit (never one cut in the middle), then the English title when there is room for it.
+     */
+    private static function wholeSentences(string $text, ?string $english): string
+    {
+        $sentences = preg_split('/(?<=[।.!?])\s+/u', Str::squish($text), -1, PREG_SPLIT_NO_EMPTY) ?: [];
+        $description = '';
+
+        foreach ($sentences as $sentence) {
+            $next = trim("{$description} {$sentence}");
+
+            if (mb_strlen($next) > self::DESCRIPTION_LENGTH) {
+                break;
+            }
+
+            $description = $next;
+        }
+
+        if ($description === '') {
+            return Str::limit(Str::squish($text), self::DESCRIPTION_LENGTH - 1, '…');
+        }
+
+        return $english && mb_strlen("{$description} {$english}") <= self::DESCRIPTION_LENGTH ? "{$description} {$english}" : $description;
     }
 
     /**

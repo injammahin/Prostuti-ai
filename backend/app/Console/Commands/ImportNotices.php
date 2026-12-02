@@ -89,14 +89,15 @@ class ImportNotices extends Command
             return ["ERROR {$label}", $item['slug'] ?? '', implode(' ', $errors)];
         }
 
-        // The same circular: same slug, or the same circular file (a portal address can hold several circulars).
+        // The same circular: same slug, the same circular file (a portal address can hold several circulars), or the
+        // same portal with the same opening date.
         $circularUrl = filled($item['url'] ?? null) && ($item['url'] ?? null) !== ($item['apply_url'] ?? null) ? $item['url'] : null;
         $existing = Notice::query()
             ->where(fn ($query) => $query
                 ->when(filled($item['slug'] ?? null), fn ($query) => $query->orWhere('slug', $item['slug']))
                 ->when($circularUrl, fn ($query) => $query->orWhere('url', $circularUrl)))
             ->when(blank($item['slug'] ?? null) && ! $circularUrl, fn ($query) => $query->whereRaw('1 = 0'))
-            ->first();
+            ->first() ?? Notice::sameCircular($item['apply_url'] ?? null, $item['apply_from'] ?? null);
 
         if ($existing) {
             return ['SKIPPED (already exists: send an update)', $existing->slug, $existing->title];

@@ -51,14 +51,8 @@ class SyncTeletalkCirculars extends Command
                 $unknown[$circular['short']] = $circular['org'];
             }
 
-            // The same circular: same application portal (http/https and a trailing slash do not matter) and the same
-            // opening date, whoever added it and however the organisation was written.
-            $portal = $this->portalKey($circular['site']);
-            $existing = Notice::query()
-                ->whereNotNull('apply_url')
-                ->whereDate('apply_from', $circular['apply_from']->toDateString())
-                ->get()
-                ->first(fn (Notice $notice): bool => $this->portalKey((string) $notice->apply_url) === $portal);
+            // The same circular, whoever added it and however the organisation was written.
+            $existing = Notice::sameCircular($circular['site'], $circular['apply_from']);
 
             if ($existing) {
                 if ($existing->apply_until?->toDateString() !== $circular['apply_until']->toDateString()) {
@@ -97,14 +91,6 @@ class SyncTeletalkCirculars extends Command
         }
 
         return self::SUCCESS;
-    }
-
-    /**
-     * "https://BEPZA.teletalk.com.bd/" and "http://bepza.teletalk.com.bd" are the same portal.
-     */
-    private function portalKey(string $url): string
-    {
-        return rtrim(Str::lower((string) preg_replace('#^https?://(www\.)?#i', '', trim($url))), '/');
     }
 
     /**

@@ -191,6 +191,39 @@ class NoticeTemplateTest extends TestCase
         $this->artisan('notices:import', ['file' => $file])->assertFailed();
     }
 
+    public function test_import_skips_a_circular_known_only_by_its_portal(): void
+    {
+        $file = "{$this->folder}/notices.json";
+        $nsi = ['org' => 'NSI', 'title' => '746 vacancies in 17 posts', 'apply_from' => '2026-12-03', 'apply_until' => '2026-12-23', 'url' => 'http://ndr.teletalk.com.bd/', 'apply_url' => 'http://ndr.teletalk.com.bd/'];
+        File::put($file, json_encode(['create' => [$nsi]]));
+
+        $this->artisan('notices:import', ['file' => $file])->assertSuccessful();
+        $this->artisan('notices:import', ['file' => $file])->assertSuccessful();
+
+        // The same portal with another opening date is another circular.
+        File::put($file, json_encode(['create' => [['title' => 'A later NSI circular', 'apply_from' => '2027-03-01', 'url' => 'https://ndr.teletalk.com.bd'] + $nsi]]));
+        $this->artisan('notices:import', ['file' => $file])->assertSuccessful();
+
+        $this->assertSame(['nsi-job-circular-2026', 'nsi-job-circular-2026-2'], Notice::query()->orderBy('id')->pluck('slug')->all());
+    }
+
+    public function test_removed_copies_of_the_nsi_circular_lead_to_the_one_page_kept(): void
+    {
+        $nsi = ['org' => 'NSI', 'apply_from' => '2026-12-03', 'apply_until' => '2026-12-23', 'url' => 'http://ndr.teletalk.com.bd/', 'apply_url' => 'http://ndr.teletalk.com.bd/'];
+        $kept = $this->circular($nsi);
+        $this->circular($nsi);
+        $this->circular($nsi);
+        $other = $this->circular(['apply_from' => '2027-03-01'] + $nsi);
+        $this->assertSame('nsi-job-circular-2026-4', $other->slug);
+
+        (require database_path('migrations/2026_12_02_100000_remove_duplicate_nsi_notices.php'))->up();
+
+        $this->assertSame([$kept->slug, $other->slug], Notice::query()->orderBy('id')->pluck('slug')->all());
+        $this->get('/notices/nsi-job-circular-2026-2')->assertStatus(301)->assertRedirect('/notices/nsi-job-circular-2026');
+        $this->get('/notices/nsi-job-circular-2026-3')->assertStatus(301)->assertRedirect('/notices/nsi-job-circular-2026');
+        $this->get('/notices/nsi-job-circular-2026')->assertOk();
+    }
+
     public function test_expired_notices_are_closed_and_the_cache_can_be_cleared(): void
     {
         $open = $this->circular(['apply_until' => '2026-11-25', 'status' => 'open']);

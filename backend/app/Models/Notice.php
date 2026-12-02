@@ -153,6 +153,33 @@ class Notice extends Model
         return $free;
     }
 
+    /**
+     * The notice of the same circular: the same application portal (http/https, "www." and a trailing slash do not
+     * matter) and the same opening date. A portal alone is not enough: one portal can hold several circulars.
+     */
+    public static function sameCircular(?string $applyUrl, mixed $applyFrom): ?self
+    {
+        if (blank($applyUrl) || blank($applyFrom)) {
+            return null;
+        }
+
+        $portal = self::portalKey($applyUrl);
+
+        return self::query()
+            ->whereNotNull('apply_url')
+            ->whereDate('apply_from', Carbon::parse($applyFrom)->toDateString())
+            ->get()
+            ->first(fn (self $notice): bool => self::portalKey((string) $notice->apply_url) === $portal);
+    }
+
+    /**
+     * "https://BEPZA.teletalk.com.bd/" and "http://bepza.teletalk.com.bd" are the same portal.
+     */
+    public static function portalKey(string $url): string
+    {
+        return rtrim(Str::lower((string) preg_replace('#^https?://(www\.)?#i', '', trim($url))), '/');
+    }
+
     /** A job circular gets the bilingual "নিয়োগ বিজ্ঞপ্তি | Job Circular" title, heading and description. */
     public function isCircular(): bool
     {

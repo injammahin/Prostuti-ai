@@ -18,6 +18,22 @@ class NoticePages
     /** How many of the newest notices React keeps for search, the calendar and the app. */
     public const PRELOADED = 150;
 
+    /** Removed copies of a circular => the one page kept for it, so their old links and search results still work. */
+    private const MOVED = [
+        'nsi-job-circular-2026-2' => 'nsi-job-circular-2026',
+        'nsi-job-circular-2026-3' => 'nsi-job-circular-2026',
+    ];
+
+    /**
+     * The page that took over a removed notice's address, if any.
+     */
+    public static function moved(string $path): ?string
+    {
+        $slug = str_starts_with($path, '/notices/') ? substr($path, strlen('/notices/')) : null;
+
+        return isset(self::MOVED[$slug]) ? '/notices/'.self::MOVED[$slug] : null;
+    }
+
     /** Exams prepared for in the app: slug => [English, Bangla]. */
     private const PREP_EXAMS = [
         'bcs-general' => ['BCS', 'বিসিএস'],

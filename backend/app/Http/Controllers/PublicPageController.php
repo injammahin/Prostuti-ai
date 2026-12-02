@@ -205,7 +205,7 @@ class PublicPageController extends Controller
             if (! $exam) {
                 return null;
             }
-            $starts = $exam->starts_at?->copy()->timezone('Asia/Dhaka')->format('D, d M Y · g:i A') . ' (BD Time)';
+            $starts = $exam->starts_at?->copy()->timezone('Asia/Dhaka')->format('D, d M Y · g:i A').' (BD Time)';
 
             return new PublicPage(
                 path: "/live-exam/{$slug}",
@@ -322,7 +322,7 @@ class PublicPageController extends Controller
             return redirect(rtrim($path, '/'), 301);
         }
 
-        if ($moved = ExamPages::moved($path) ?? QuestionPages::moved($path)) {
+        if ($moved = ExamPages::moved($path) ?? QuestionPages::moved($path) ?? NoticePages::moved($path)) {
             return redirect($moved, 301);
         }
 

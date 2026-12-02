@@ -3,7 +3,11 @@
         @include('seo.partials.crumbs')
         <h1 class="bn mt-3 text-[1.75rem] leading-snug font-bold text-balance md:text-[2.4rem]">{{ $post['title'] }}</h1>
         <p class="bn mt-3 text-base text-muted-foreground md:text-lg">{{ $post['excerpt'] }}</p>
-        <p class="mt-3 text-xs text-muted-foreground">{{ $post['author'] }} · <time datetime="{{ $post['published_at'] }}">{{ \Illuminate\Support\Carbon::parse($post['published_at'])->format('j F Y') }}</time></p>
+        @php
+            $publishedOn = \Illuminate\Support\Carbon::parse($post['published_at']);
+            $updatedOn = $post['updated_at'] ? \Illuminate\Support\Carbon::parse($post['updated_at']) : null;
+        @endphp
+        <p class="mt-3 text-xs text-muted-foreground">{{ $post['author'] }} · <time datetime="{{ $post['published_at'] }}">{{ $publishedOn->format('j F Y') }}</time>@if ($updatedOn && $updatedOn->isAfter($publishedOn->copy()->endOfDay())) · Updated <time datetime="{{ $post['updated_at'] }}">{{ $updatedOn->format('j F Y') }}</time>@endif</p>
         @if ($post['cover_image'])
             <img src="{{ $post['cover_image'] }}" alt="{{ $post['title'] }}" width="1200" height="670" fetchpriority="high" class="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover">
         @endif

@@ -56,6 +56,32 @@ class PublicPagesTest extends TestCase
         $this->assertSame($post->slug, json_decode($data[1], true)['data']['blog-my-guide']['data']['slug']);
     }
 
+    public function test_an_article_with_an_faq_section_gets_faq_data_and_shows_when_it_was_updated(): void
+    {
+        $this->travelTo(now()->setDate(2026, 12, 2)->setTime(10, 0));
+        Post::factory()->create([
+            'slug' => 'faq-guide',
+            'body' => '<p>Intro.</p><h2>সাধারণ জিজ্ঞাসা (FAQ)</h2><h3>প্রশ্ন এক?</h3><p>উত্তর <strong>এক</strong>।</p><h3>প্রশ্ন দুই?</h3><p>উত্তর দুই।</p><p>আরও।</p><h2>শেষ কথা</h2><h3>Not a question</h3><p>Not an answer.</p>',
+            'is_published' => true,
+            'published_at' => now()->subDays(5),
+            'updated_at' => now(),
+        ]);
+
+        $html = $this->get('/blog/faq-guide')->assertOk()->assertSee('Updated <time datetime=', false)->getContent();
+
+        preg_match('#<script type="application/ld\+json" data-page>(.*?)</script>#s', $html, $ld);
+        $graph = json_decode($ld[1], true)['@graph'];
+        $this->assertSame(['Article', 'FAQPage', 'BreadcrumbList'], array_column($graph, '@type'));
+        $this->assertSame([
+            ['@type' => 'Question', 'name' => 'প্রশ্ন এক?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'উত্তর এক।']],
+            ['@type' => 'Question', 'name' => 'প্রশ্ন দুই?', 'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'উত্তর দুই।আরও।']],
+        ], $graph[1]['mainEntity']);
+
+        // Published and not changed since: no "Updated" line.
+        Post::factory()->create(['slug' => 'fresh', 'is_published' => true, 'published_at' => now()->subHour(), 'updated_at' => now()]);
+        $this->get('/blog/fresh')->assertOk()->assertDontSee('Updated <time', false);
+    }
+
     public function test_pages_show_changes_made_in_the_admin_panel_at_once(): void
     {
         $post = Post::factory()->create(['slug' => 'a', 'body' => '<p>Old text</p>', 'is_published' => true, 'published_at' => now()->subDay()]);
@@ -72,11 +98,14 @@ class PublicPagesTest extends TestCase
         Exam::factory()->create(['slug' => 'ntrca']);
         $notice = Notice::factory()->create(['type' => 'schedule', 'title' => 'Exam on 11 December', 'title_bn' => 'পরীক্ষা ১১ ডিসেম্বর', 'summary_bn' => 'বাংলা সারাংশ', 'url' => 'https://bpsc.gov.bd/x']);
 
+        // Bangla first, as most readers search in Bangla; the section is shown as a label.
         $this->get("/notices/{$notice->slug}")->assertOk()
-            ->assertSee('<title>Exam on 11 December | পরীক্ষা ১১ ডিসেম্বর | bd3schools</title>', false)
+            ->assertSee('<title>পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December | bd3schools</title>', false)
+            ->assertSee('পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December</h1>', false)
+            ->assertSee('href="/notices/category/'.$notice->section().'"', false)
             ->assertSee('বাংলা সারাংশ')
             ->assertSee('https://bpsc.gov.bd/x');
-        $this->get('/notices')->assertOk()->assertSee('Exam on 11 December');
+        $this->get('/notices')->assertOk()->assertSee('পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December');
     }
 
     public function test_every_public_page_has_its_own_title_h1_and_canonical(): void

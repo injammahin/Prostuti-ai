@@ -134,7 +134,13 @@ function Article({ slug }) {
               <div className="text-sm">
                 <p className="font-semibold">{post.author}</p>
                 <p className="text-xs text-muted-foreground">
-                  {fmtDate(post.published_at, { day: "numeric", month: "long", year: "numeric" })} · <FontAwesomeIcon icon={faClock} className="mx-0.5" />{" "}
+                  {fmtDate(post.published_at, { day: "numeric", month: "long", year: "numeric" })} ·{" "}
+                  {post.updated_at && new Date(post.updated_at).toDateString() !== new Date(post.published_at).toDateString() && new Date(post.updated_at) > new Date(post.published_at) && (
+                    <>
+                      {L("Updated", "হালনাগাদ")} {fmtDate(post.updated_at, { day: "numeric", month: "long", year: "numeric" })} ·{" "}
+                    </>
+                  )}
+                  <FontAwesomeIcon icon={faClock} className="mx-0.5" />{" "}
                   {L(`${post.reading_minutes} min read`, `${num(post.reading_minutes)} মিনিটে পড়া`)}
                 </p>
               </div>

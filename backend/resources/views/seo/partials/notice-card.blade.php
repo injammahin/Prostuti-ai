@@ -33,6 +33,9 @@
         @endif
         <span class="block min-w-0 flex-1">
             <span class="mb-1.5 flex flex-wrap items-center gap-1.5">
+                @if ($section = \App\Models\Notice::CATEGORIES[$notice['category'] ?? ''] ?? null)
+                    <span class="{{ $pill }} bg-primary/10 text-primary">{{ $section[0] }} · <span class="bn" lang="bn">{{ $section[1] }}</span></span>
+                @endif
                 <span class="{{ $pill }} bg-muted text-muted-foreground">{{ \App\Models\Notice::TYPES[$notice['type']] ?? 'Notice' }}</span>
                 @if ($state)
                     <span class="{{ $pill }} {{ $statusTone }}">{{ $state[0] }}</span>
@@ -43,7 +46,7 @@
             </span>
             {{-- line-clamp sets its own display; adding "block" here would switch the clamping off. --}}
             <span class="bn line-clamp-2 text-[0.95rem] leading-snug font-bold transition-colors group-hover:text-primary">{{ $notice['heading'] ?? $notice['title'] }}</span>
-            <span class="mt-1 line-clamp-1 text-sm text-muted-foreground">{{ $notice['heading'] ? $notice['title'] : $notice['summary'] }}</span>
+            <span class="mt-1 line-clamp-1 text-sm text-muted-foreground">{{ $notice['type'] === 'circular' ? $notice['title'] : $notice['summary'] }}</span>
             <span class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
                 <span class="font-semibold text-foreground/80">{{ $notice['org'] }}</span>
                 <span>Published <time datetime="{{ $notice['published'] }}">{{ $day($notice['published']) }}</time></span>

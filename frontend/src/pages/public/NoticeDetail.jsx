@@ -28,6 +28,18 @@ import { noticesApi } from "@/lib/api"
 import { useApi } from "@/lib/use-api"
 import NotFound from "@/pages/NotFound"
 import { useNoticesVersion } from "@/lib/notices-store"
+
+// The notice board's sections ([English, Bangla]), the same keys as Notice::CATEGORIES on the server.
+const SECTIONS = {
+  bcs: ["BCS", "বিসিএস"],
+  bank: ["Bank", "ব্যাংক"],
+  primary: ["Primary", "প্রাথমিক"],
+  ntrca: ["NTRCA", "এনটিআরসিএ"],
+  govt: ["Govt", "সরকারি"],
+  autonomous: ["Autonomous", "স্বায়ত্তশাসিত"],
+  admission: ["Admission", "ভর্তি"],
+  others: ["Others", "অন্যান্য"],
+}
 import { PageLoader } from "@/components/Loaders"
 
 export default function NoticeDetail({ inApp = false }) {
@@ -76,9 +88,14 @@ export default function NoticeDetail({ inApp = false }) {
   const content = (
     <article>
       {!inApp && <Crumbs items={[[L("Notices", "নোটিশ"), "/notices"], [noticeTitle(n)]]} />}
-      <PageHeader back={base} title={<span className="text-lg md:text-2xl">{noticeTitle(n)}</span>} subtitle={n.title_bn ? <span className={L("bn", "")}>{L(n.title_bn, n.title)}</span> : undefined} />
+      <PageHeader back={base} title={<span className="text-lg md:text-2xl">{noticeTitle(n)}</span>} subtitle={n.type === "circular" && n.title_bn ? <span className={L("bn", "")}>{L(n.title_bn, n.title)}</span> : undefined} />
 
       <div className="-mt-2 mb-4 flex flex-wrap items-center gap-2 text-sm">
+        {SECTIONS[n.category] && (
+          <Link to={`/notices/category/${n.category}`} className="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-semibold text-primary hover:bg-primary/15">
+            {L(...SECTIONS[n.category])}
+          </Link>
+        )}
         <NoticeTypePill type={n.type} />
         <span className="font-medium">{td(n.org)}</span>
         {exam && (

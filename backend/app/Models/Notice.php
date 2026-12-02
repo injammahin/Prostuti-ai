@@ -207,6 +207,19 @@ class Notice extends Model
     }
 
     /**
+     * The heading shown in lists, on the page and in search results, Bangla first because most readers search in Bangla:
+     * a circular's "<Org BN> নিয়োগ বিজ্ঞপ্তি … | <Org> Job Circular …", any other notice "<Bangla title> | <English title>".
+     */
+    public function heading(): ?string
+    {
+        if ($this->isCircular()) {
+            return $this->circularHeading();
+        }
+
+        return filled($this->title_bn) ? "{$this->title_bn} | {$this->title}" : null;
+    }
+
+    /**
      * Structured data for job search (schema.org JobPosting): only while applications are open, as search engines ask.
      *
      * @return array<string, mixed>|null
@@ -383,7 +396,7 @@ class Notice extends Model
             'title_bn' => $this->title_bn,
             'org' => $this->org,
             'org_bn' => $this->org_bn,
-            'heading' => $this->isCircular() ? $this->circularHeading() : null,
+            'heading' => $this->heading(),
             'exam' => $this->exam?->slug,
             'type' => $this->type,
             'published' => $this->published_on?->toDateString(),

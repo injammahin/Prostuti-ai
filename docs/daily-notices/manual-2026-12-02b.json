@@ -1,0 +1,87 @@
+{
+  "update": [
+    {
+      "slug": "46th-bcs-final-gazette-2026",
+      "title": "46th BCS final gazette: 1,416 appointed, join by 20 December",
+      "title_bn": "৪৬তম বিসিএসের চূড়ান্ত গেজেট: ১,৪১৬ জন নিয়োগ, যোগদান ২০ ডিসেম্বরের মধ্যে",
+      "url": "https://mopa.gov.bd/site/view/notices",
+      "summary": "On 29 November 2026 the Ministry of Public Administration issued the order appointing 1,416 candidates of the 46th BCS to entry-level (Grade 9) cadre posts. Appointees must join the office named by their cadre's controlling ministry or division by 20 December 2026, as most reports of the order say (a few sources give 21 December, so joining by the 20th is safe either way). Anyone who does not join in time is treated as unwilling, and the appointment is cancelled. On joining, each appointee also gives an undertaking on Tk 300 non-judicial stamp paper not to give or take dowry. The ministry can still change or cancel an appointment if adverse information comes to light later.",
+      "summary_bn": "জনপ্রশাসন মন্ত্রণালয় ২৯ নভেম্বর ২০২৬ তারিখে ৪৬তম বিসিএসের ১,৪১৬ জন প্রার্থীকে বিভিন্ন ক্যাডারের প্রারম্ভিক (৯ম গ্রেড) পদে নিয়োগ দিয়ে প্রজ্ঞাপন জারি করেছে। নিয়োগপ্রাপ্তদের ২০ ডিসেম্বর ২০২৬-এর মধ্যে নিজ ক্যাডারের নিয়ন্ত্রণকারী মন্ত্রণালয়/বিভাগের নির্ধারিত দপ্তরে যোগ দিতে হবে (বেশির ভাগ সংবাদে এই তারিখ; কয়েকটি সূত্রে ২১ ডিসেম্বর বলা হয়েছে, তাই ২০ তারিখের মধ্যে যোগ দেওয়াই নিরাপদ)। সময়মতো যোগ না দিলে নিয়োগ বাতিল বলে গণ্য হবে। যোগদানের সময় ৩০০ টাকার নন-জুডিশিয়াল স্ট্যাম্পে যৌতুক না নেওয়া ও না দেওয়ার অঙ্গীকারনামা দিতে হবে। পরে বিরূপ তথ্য পাওয়া গেলে মন্ত্রণালয় নিয়োগ সংশোধন বা বাতিল করতে পারবে।"
+    },
+    {
+      "slug": "government-holiday-list-2027",
+      "title": "Government holiday list 2027: 29 days, effectively 22 days off",
+      "title_bn": "সরকারি ছুটির তালিকা ২০২৭: মোট ২৯ দিন, কার্যকর ছুটি ২২ দিন",
+      "summary": "The Ministry of Public Administration published the 2027 public holiday list on 5 November 2026, after the cabinet approved it on 2 November. There are 29 holidays in total: 15 general holidays and 14 by executive order. Seven of them fall on a Friday or Saturday, so the holidays effectively give 22 days off. Eid ul-Fitr gets 5 days, Eid ul-Adha 6 days and Durga Puja 2 days. The list applies to all government, semi-government, statutory, autonomous and semi-autonomous offices.",
+      "summary_bn": "মন্ত্রিসভার ২ নভেম্বরের অনুমোদনের পর জনপ্রশাসন মন্ত্রণালয় ৫ নভেম্বর ২০২৬ তারিখে ২০২৭ সালের সরকারি ছুটির তালিকা প্রকাশ করেছে। মোট ছুটি ২৯ দিন: সাধারণ ছুটি ১৫ দিন ও নির্বাহী আদেশে ১৪ দিন। এর ৭ দিন শুক্র বা শনিবার পড়ায় কার্যকর ছুটি ২২ দিন। ঈদুল ফিতরে ৫ দিন, ঈদুল আজহায় ৬ দিন ও দুর্গাপূজায় ২ দিন ছুটি। তালিকাটি সব সরকারি, আধা-সরকারি, সংবিধিবদ্ধ, স্বায়ত্তশাসিত ও আধা-স্বায়ত্তশাসিত প্রতিষ্ঠানে প্রযোজ্য।"
+    }
+  ],
+  "create": [
+    {
+      "publish": false,
+      "slug": "bank-holiday-list-2027",
+      "org": "Bangladesh Bank",
+      "org_bn": "বাংলাদেশ ব্যাংক",
+      "type": "other",
+      "category": "bank",
+      "title": "Bank holiday list 2027: 31 days",
+      "title_bn": "ব্যাংক ছুটির তালিকা ২০২৭: মোট ৩১ দিন",
+      "summary": "Bangladesh Bank has fixed 31 bank holidays for 2027. Banks close on the public holidays and on a few extra bank-only holidays. The date-by-date list is in Bangladesh Bank's circular.",
+      "summary_bn": "বাংলাদেশ ব্যাংক ২০২৭ সালের জন্য ৩১ দিনের ব্যাংক ছুটি নির্ধারণ করেছে। সরকারি ছুটির পাশাপাশি কয়েকটি বাড়তি দিনে শুধু ব্যাংক বন্ধ থাকে। তারিখভিত্তিক তালিকা বাংলাদেশ ব্যাংকের প্রজ্ঞাপনে দেওয়া আছে।",
+      "url": "https://www.bb.org.bd/en/index.php/mediaroom/circular"
+    },
+    {
+      "publish": false,
+      "slug": "police-trc-2026-updates",
+      "org": "Bangladesh Police",
+      "org_bn": "বাংলাদেশ পুলিশ",
+      "type": "other",
+      "category": "govt",
+      "title": "Police Constable (TRC) 2026: applications closed, next steps",
+      "title_bn": "পুলিশ কনস্টেবল (টিআরসি) ২০২৬: আবেদন শেষ, পরবর্তী ধাপ",
+      "summary": "Bangladesh Police's Trainee Recruit Constable (TRC) recruitment for all 64 districts closed applications on 30 October 2026. The next stages are the physical measurement and fitness test, the written exam, and the psychological and oral test, followed by a medical check and police verification. The dates of each stage will be published by the district police; this page will be updated when they are out. Recruitment costs nothing beyond the application fee, so anyone asking for money is a fraud.",
+      "summary_bn": "৬৪ জেলায় বাংলাদেশ পুলিশের ট্রেইনি রিক্রুট কনস্টেবল (টিআরসি) পদে আবেদন ৩০ অক্টোবর ২০২৬ তারিখে শেষ হয়েছে। পরবর্তী ধাপ: শারীরিক মাপ ও সক্ষমতা যাচাই, লিখিত পরীক্ষা, মনস্তাত্ত্বিক ও মৌখিক পরীক্ষা, এরপর স্বাস্থ্য পরীক্ষা ও পুলিশ ভেরিফিকেশন। প্রতিটি ধাপের তারিখ জেলা পুলিশ প্রকাশ করবে; প্রকাশ হলেই এই পাতা হালনাগাদ করা হবে। আবেদন ফি ছাড়া নিয়োগে কোনো টাকা লাগে না; কেউ টাকা চাইলে তা প্রতারণা।",
+      "url": "https://police.teletalk.com.bd"
+    },
+    {
+      "publish": false,
+      "slug": "8-banks-officer-general-2nd-phase-list",
+      "org": "BSCS",
+      "org_bn": "ব্যাংকার্স সিলেকশন কমিটি",
+      "exam": "combined-bank",
+      "type": "result",
+      "category": "bank",
+      "status": "result",
+      "title": "Combined 8 banks & FIs Officer (General): 2nd phase selected list",
+      "title_bn": "সমন্বিত ৮ ব্যাংক ও আর্থিক প্রতিষ্ঠান অফিসার (জেনারেল): ২য় পর্যায়ে নির্বাচিতদের তালিকা",
+      "summary": "The Bankers' Selection Committee has published the second-phase list of candidates selected for the Officer (General) post in the combined 8 banks and financial institutions. Check your roll number in the list on the Bangladesh Bank e-recruitment site and follow the joining instructions of the bank you are assigned to.",
+      "summary_bn": "ব্যাংকার্স সিলেকশন কমিটি সমন্বিত ৮ ব্যাংক ও আর্থিক প্রতিষ্ঠানের অফিসার (জেনারেল) পদে ২য় পর্যায়ে নির্বাচিত প্রার্থীদের তালিকা প্রকাশ করেছে। বাংলাদেশ ব্যাংকের ই-রিক্রুটমেন্ট সাইটে তালিকায় নিজের রোল নম্বর দেখে নিন এবং যে ব্যাংকে মনোনীত হয়েছেন তার নির্দেশনা অনুসরণ করুন।"
+    },
+    {
+      "publish": false,
+      "slug": "senior-staff-nurse-geh-mcq-result-2026",
+      "org": "BPSC",
+      "org_bn": "বাংলাদেশ সরকারি কর্ম কমিশন",
+      "type": "result",
+      "category": "govt",
+      "status": "result",
+      "title": "Senior Staff Nurse (Government Employees Hospital): MCQ screening result",
+      "title_bn": "সিনিয়র স্টাফ নার্স (সরকারি কর্মচারী হাসপাতাল): এমসিকিউ বাছাই পরীক্ষার ফল",
+      "summary": "BPSC has published the result of the MCQ screening test, held on 3 August 2026, for the Senior Staff Nurse (Grade 10) post at the Government Employees Hospital. Candidates who passed will sit the written exam; the roll numbers and the written exam date are in the result notice on bpsc.gov.bd.",
+      "summary_bn": "সরকারি কর্মচারী হাসপাতালের সিনিয়র স্টাফ নার্স (১০ম গ্রেড) পদের ৩ আগস্ট ২০২৬ তারিখে অনুষ্ঠিত এমসিকিউ বাছাই পরীক্ষার ফল প্রকাশ করেছে পিএসসি। উত্তীর্ণরা লিখিত পরীক্ষায় অংশ নেবেন; রোল নম্বর ও লিখিত পরীক্ষার তারিখ bpsc.gov.bd-তে প্রকাশিত ফলাফলের নোটিশে দেওয়া আছে।"
+    },
+    {
+      "publish": false,
+      "slug": "ssc-2027-routine",
+      "org": "Education Boards",
+      "org_bn": "শিক্ষা বোর্ড",
+      "type": "schedule",
+      "category": "admission",
+      "title": "SSC exam 2027 routine",
+      "title_bn": "এসএসসি পরীক্ষা ২০২৭ রুটিন",
+      "summary": "Form fill-up for the 2027 SSC exam ran from 16 to 23 November 2026, with a late fee until 29 November. The fee was Tk 2,435 for the science group and Tk 2,315 for humanities and business studies. The exam routine will be published by the education boards; this page will carry the subject-wise dates as soon as it is out.",
+      "summary_bn": "২০২৭ সালের এসএসসি পরীক্ষার ফরম পূরণ চলেছে ১৬ থেকে ২৩ নভেম্বর ২০২৬, বিলম্ব ফিসহ ২৯ নভেম্বর পর্যন্ত। ফি ছিল বিজ্ঞান বিভাগে ২,৪৩৫ টাকা এবং মানবিক ও ব্যবসায় শিক্ষায় ২,৩১৫ টাকা। পরীক্ষার রুটিন শিক্ষা বোর্ড প্রকাশ করবে; প্রকাশ হলেই বিষয়ভিত্তিক তারিখ এই পাতায় দেওয়া হবে।",
+      "url": "https://dhakaeducationboard.gov.bd"
+    }
+  ]
+}

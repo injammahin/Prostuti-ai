@@ -89,9 +89,13 @@ class PublicPageController extends Controller
                 lang: $post->lang,
                 type: 'article',
                 image: $article['cover_image'],
-                jsonLd: [
+                jsonLd: array_values(array_filter([
                     PublicPage::article($path, $article['title'], $article['meta_description'], $article['published_at'], $article['updated_at'], $article['cover_image'], $post->lang),
-                ],
+                    ($faq = $post->faq()) ? [
+                        '@type' => 'FAQPage',
+                        'mainEntity' => array_map(fn (array $item): array => ['@type' => 'Question', 'name' => $item['question'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['answer']]], $faq),
+                    ] : null,
+                ])),
                 crumbs: ['Home' => '/', 'Blog' => '/blog', $article['title'] => $path],
                 data: ["blog-{$slug}" => ['data' => $article, 'related' => $related]],
             );

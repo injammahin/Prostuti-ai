@@ -48,6 +48,32 @@ class Post extends Model
         return ExamPages::moved("/blog/{$this->slug}") ?? "/blog/{$this->slug}";
     }
 
+    /**
+     * The questions and answers of its "সাধারণ জিজ্ঞাসা (FAQ)" section: each <h3> question with the paragraphs below it.
+     *
+     * @return list<array{question: string, answer: string}>
+     */
+    public function faq(): array
+    {
+        $parts = preg_split('#<h2[^>]*>[^<]*(?:FAQ|সাধারণ জিজ্ঞাসা)[^<]*</h2>#iu', (string) $this->body, 2);
+
+        if (count($parts) < 2) {
+            return [];
+        }
+
+        $section = preg_split('#<h2[\s>]#i', $parts[1])[0];
+        preg_match_all('#<h3[^>]*>(.*?)</h3>(.*?)(?=<h3[\s>]|$)#is', $section, $matches, PREG_SET_ORDER);
+
+        return collect($matches)
+            ->map(fn (array $match): array => [
+                'question' => trim(html_entity_decode(strip_tags($match[1]))),
+                'answer' => trim(html_entity_decode(strip_tags($match[2]))),
+            ])
+            ->filter(fn (array $item): bool => $item['question'] !== '' && $item['answer'] !== '')
+            ->values()
+            ->all();
+    }
+
     /** Roughly how long the article takes to read (about 200 words a minute). */
     public function readingMinutes(): int
     {

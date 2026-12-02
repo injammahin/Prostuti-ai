@@ -87,17 +87,23 @@
                     @if ($state)
                         <span class="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold {{ $badge }}"><span class="size-1.5 rounded-full bg-current"></span>{{ $state[0] }} · <span class="bn" lang="bn">{{ $state[1] }}</span></span>
                     @endif
+                    @if ($section = \App\Models\Notice::CATEGORIES[$notice['category'] ?? ''] ?? null)
+                        <a href="/notices/category/{{ $notice['category'] }}" class="inline-flex rounded-full bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary hover:bg-primary/15">{{ $section[0] }} · <span class="bn ms-1" lang="bn">{{ $section[1] }}</span></a>
+                    @endif
                     <span class="inline-flex rounded-full bg-card px-2.5 py-1 text-xs font-semibold text-muted-foreground ring-1 ring-border">{{ $typeLabel }}</span>
                     @if ($notice['isNew'])
                         <span class="inline-flex rounded-full bg-success/12 px-2.5 py-1 text-xs font-semibold text-success-ink">New</span>
                     @endif
                 </div>
                 <h1 class="bn mt-3 text-[1.3rem] leading-snug font-bold md:text-[1.75rem]">{{ $notice['heading'] ?? $notice['title'] }}</h1>
-                @if ($notice['heading'])
-                    <p class="mt-1.5 font-semibold text-foreground/80">{{ $notice['title'] }}</p>
-                @endif
-                @if ($notice['title_bn'])
-                    <p class="bn mt-1 font-semibold text-foreground/80" lang="bn">{{ $notice['title_bn'] }}</p>
+                {{-- A circular's heading names the organisation; its own title (and Bangla title) say what it is about. Other notices already have both titles in the heading. --}}
+                @if ($notice['type'] === 'circular' || ! $notice['heading'])
+                    @if ($notice['heading'])
+                        <p class="mt-1.5 font-semibold text-foreground/80">{{ $notice['title'] }}</p>
+                    @endif
+                    @if ($notice['title_bn'])
+                        <p class="bn mt-1 font-semibold text-foreground/80" lang="bn">{{ $notice['title_bn'] }}</p>
+                    @endif
                 @endif
                 <div class="mt-4 flex items-center gap-3">
                     <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-primary text-sm font-extrabold text-primary-foreground">{{ $initials }}</span>

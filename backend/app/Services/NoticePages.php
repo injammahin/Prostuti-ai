@@ -213,17 +213,10 @@ class NoticePages
     }
 
     /**
-     * A circular: "<Org BN> নিয়োগ বিজ্ঞপ্তি ২০২৬ | <Org> Job Circular 2026 | bd3schools".
-     * Other notices: both languages when they fit in a search result, otherwise the English title.
+     * Its heading in both languages, Bangla first (see Notice::heading()), or the title when it has no Bangla title.
      */
     private static function title(Notice $notice): string
     {
-        if ($notice->isCircular()) {
-            return $notice->circularHeading().' | bd3schools';
-        }
-
-        $both = $notice->title_bn ? "{$notice->title} | {$notice->title_bn}" : $notice->title;
-
-        return (mb_strlen($both) <= 60 ? $both : PublicPage::fit($notice->title, 60)).' | bd3schools';
+        return ($notice->heading() ?? $notice->title).' | bd3schools';
     }
 }

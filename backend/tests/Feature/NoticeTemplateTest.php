@@ -103,6 +103,18 @@ class NoticeTemplateTest extends TestCase
         $this->assertSame('NACTAR নিয়োগ বিজ্ঞপ্তি ২০২৬: ৯টি পদ | NACTAR Job Circular 2026: 9 Posts', $this->circular(['org' => 'NACTAR', 'org_bn' => null, 'vacancies' => '9'])->circularHeading());
     }
 
+    public function test_a_published_notice_can_be_taken_off_the_website(): void
+    {
+        $notice = $this->circular();
+        $this->get("/notices/{$notice->slug}")->assertOk();
+
+        $this->artisan('notices:publish', ['slugs' => [$notice->slug], '--unpublish' => true])->assertSuccessful();
+
+        $this->assertFalse($notice->fresh()->is_published);
+        $this->get("/notices/{$notice->slug}")->assertNotFound();
+        $this->artisan('notices:publish', ['slugs' => ['no-such-notice'], '--unpublish' => true])->assertFailed();
+    }
+
     public function test_job_search_data_is_only_on_open_circulars(): void
     {
         $this->assertNull($this->circular(['apply_until' => '2026-11-25'])->jobPosting());

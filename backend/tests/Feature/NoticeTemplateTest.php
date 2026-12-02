@@ -73,8 +73,8 @@ class NoticeTemplateTest extends TestCase
         $this->assertStringContainsString('বাংলাদেশ ব্যাংক নিয়োগ ২০২৬', $description);
 
         $html = $this->get('/notices/bangladesh-bank-job-circular-2026')->assertOk()
-            ->assertSee('<title>বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ | Bangladesh Bank Job Circular 2026 | bd3schools</title>', false)
-            ->assertSee('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ | Bangladesh Bank Job Circular 2026</h1>', false)
+            ->assertSee('<title>বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts | bd3schools</title>', false)
+            ->assertSee('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts</h1>', false)
             ->assertSee('Officer (Cash)')->assertSee('10th')
             ->assertSee('Total vacancies')->assertSee('200')
             ->assertSee('Apply online')->assertSee('https://erecruitment.bb.org.bd', false)
@@ -84,9 +84,39 @@ class NoticeTemplateTest extends TestCase
 
         preg_match('#data-page>(.*?)</script>#s', $html, $ld);
         $graph = json_decode($ld[1], true)['@graph'];
-        $this->assertSame(['Article', 'BreadcrumbList'], array_column($graph, '@type'));
+        $this->assertSame(['Article', 'JobPosting', 'BreadcrumbList'], array_column($graph, '@type'));
         $this->assertSame('2026-11-20T00:00:00+00:00', $graph[0]['datePublished']);
-        $this->assertSame('https://bd3schools.com/notices/category/bank', $graph[1]['itemListElement'][2]['item']);
+        $this->assertSame('https://bd3schools.com/notices/category/bank', $graph[2]['itemListElement'][2]['item']);
+
+        // Job search: the posts, the deadline in Dhaka time, who is hiring and where.
+        $job = $graph[1];
+        $this->assertSame('Assistant Director (General), Officer (Cash)', $job['title']);
+        $this->assertSame('2026-11-20', $job['datePosted']);
+        $this->assertSame('2026-12-10T23:59:59+06:00', $job['validThrough']);
+        $this->assertSame(['@type' => 'Organization', 'name' => 'Bangladesh Bank', 'sameAs' => 'https://www.bb.org.bd'], $job['hiringOrganization']);
+        $this->assertSame('BD', $job['jobLocation']['address']['addressCountry']);
+        $this->assertSame(200, $job['totalJobOpenings']);
+        $this->assertStringContainsString('<li>Officer (Cash) – 50 vacancies (Grade 10th)</li>', $job['description']);
+
+        // Two circulars of one organisation never share a title.
+        $this->assertSame('বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ২০০টি পদ | Bangladesh Bank Job Circular 2026: 200 Posts', $second->circularHeading());
+        $this->assertSame('NACTAR নিয়োগ বিজ্ঞপ্তি ২০২৬: ৯টি পদ | NACTAR Job Circular 2026: 9 Posts', $this->circular(['org' => 'NACTAR', 'org_bn' => null, 'vacancies' => '9'])->circularHeading());
+    }
+
+    public function test_job_search_data_is_only_on_open_circulars(): void
+    {
+        $this->assertNull($this->circular(['apply_until' => '2026-11-25'])->jobPosting());
+        $this->assertNull($this->circular(['apply_until' => null])->jobPosting());
+        $this->assertNull($this->circular(['type' => 'result', 'slug' => 'some-result'])->jobPosting());
+        $this->assertNotNull($this->circular()->jobPosting());
+    }
+
+    public function test_admission_notices_have_their_own_section_without_job_preparation(): void
+    {
+        $admission = $this->circular(['type' => 'schedule', 'slug' => 'gst-admission-2026-27-dates', 'org' => 'GST', 'title' => 'GST admission test dates', 'category' => 'admission', 'apply_until' => null]);
+
+        $this->get('/notices/category/admission')->assertOk()->assertSee('GST admission test dates');
+        $this->get("/notices/{$admission->slug}")->assertOk()->assertDontSee('/prepare/', false)->assertDontSee('JobPosting');
     }
 
     public function test_each_notice_offers_free_preparation_for_its_exam(): void

@@ -49,11 +49,17 @@ class NoticePages
      * The free preparation offered on a notice: its own exam, else the organisation's, else its section's; any other
      * government job gets the general (BCS preliminary) preparation, which covers the same subjects.
      *
+     * Admission notices are for students, not job seekers, so they get none.
+     *
      * @param  array<string, mixed>  $details
-     * @return array{slug: string, title: string, title_bn: string, post: ?string}
+     * @return array{slug: string, title: string, title_bn: string, post: ?string}|null
      */
-    public static function preparation(array $details): array
+    public static function preparation(array $details): ?array
     {
+        if ($details['category'] === 'admission') {
+            return null;
+        }
+
         $org = (string) $details['org'];
         $slug = match (true) {
             isset(self::PREP_EXAMS[$details['exam'] ?? '']) => $details['exam'],
@@ -179,7 +185,10 @@ class NoticePages
             ],
             type: 'article',
             image: ShareImage::forNotice($notice),
-            jsonLd: [PublicPage::article($path, $headline, $notice->metaDescription(), $notice->published_on?->toIso8601String(), $notice->updated_at?->toIso8601String(), ShareImage::forNotice($notice), 'bn')],
+            jsonLd: array_values(array_filter([
+                PublicPage::article($path, $headline, $notice->metaDescription(), $notice->published_on?->toIso8601String(), $notice->updated_at?->toIso8601String(), ShareImage::forNotice($notice), 'bn'),
+                $notice->jobPosting(),
+            ])),
             index: ! $preview,
             crumbs: ['Home' => '/', 'Notices' => '/notices', $section => PublicPages::address('/notices', ['category' => $details['category']]), $notice->title => $path],
             data: ['notices' => [$details]],

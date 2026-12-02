@@ -49,6 +49,7 @@ class Notice extends Model
         'ntrca' => ['NTRCA', 'এনটিআরসিএ'],
         'govt' => ['Govt', 'সরকারি'],
         'autonomous' => ['Autonomous', 'স্বায়ত্তশাসিত'],
+        'admission' => ['Admission', 'ভর্তি'],
         'others' => ['Others', 'অন্যান্য'],
     ];
 
@@ -192,13 +193,54 @@ class Notice extends Model
     }
 
     /**
-     * "বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬ | Bangladesh Bank Job Circular 2026".
+     * "বাংলাদেশ ব্যাংক নিয়োগ বিজ্ঞপ্তি ২০২৬: ১৫০টি পদ | Bangladesh Bank Job Circular 2026: 150 Posts". The number of
+     * posts keeps two circulars of one organisation apart in search results.
      */
     public function circularHeading(): string
     {
         $orgBn = $this->org_bn ?: $this->org;
+        $total = $this->totalVacancies();
+        $bangla = $total ? ': '.Bangla::digits($total).'টি পদ' : '';
+        $english = $total ? ": {$total} Posts" : '';
 
-        return "{$orgBn} নিয়োগ বিজ্ঞপ্তি ".Bangla::digits($this->year())." | {$this->org} Job Circular {$this->year()}";
+        return "{$orgBn} নিয়োগ বিজ্ঞপ্তি ".Bangla::digits($this->year())."{$bangla} | {$this->org} Job Circular {$this->year()}{$english}";
+    }
+
+    /**
+     * Structured data for job search (schema.org JobPosting): only while applications are open, as search engines ask.
+     *
+     * @return array<string, mixed>|null
+     */
+    public function jobPosting(): ?array
+    {
+        if (! $this->isCircular() || ! $this->apply_until || $this->currentStatus() === 'closed') {
+            return null;
+        }
+
+        $posts = collect($this->posts ?? [])->filter(fn (array $post): bool => filled($post['name'] ?? null));
+        $list = $posts->map(fn (array $post): string => '<li>'.e($post['name']).(filled($post['vacancies'] ?? null) ? ' – '.e($post['vacancies']).' vacancies' : '').(filled($post['grade'] ?? null) ? ' (Grade '.e($post['grade']).')' : '').'</li>')->join('');
+        $description = collect([
+            '<p>'.e((string) ($this->summary ?: $this->title)).'</p>',
+            $list !== '' ? "<ul>{$list}</ul>" : null,
+            filled($this->eligibility) ? '<p><strong>Eligibility:</strong> '.nl2br(e($this->eligibility)).'</p>' : null,
+            filled($this->age_limit) ? '<p><strong>Age limit:</strong> '.e($this->age_limit).'</p>' : null,
+            filled($this->fee) ? '<p><strong>Application fee:</strong> '.e($this->fee).'</p>' : null,
+            filled($this->apply_url) ? '<p><strong>Apply:</strong> '.e($this->apply_url).'</p>' : null,
+        ])->filter()->join('');
+        $site = $this->officialSite();
+        $total = (int) preg_replace('/\D/', '', (string) $this->totalVacancies());
+
+        return array_filter([
+            '@type' => 'JobPosting',
+            'title' => Str::limit($posts->pluck('name')->take(3)->join(', ') ?: $this->title, 100, '…'),
+            'description' => $description,
+            'datePosted' => ($this->published_on ?? $this->created_at)?->toDateString(),
+            'validThrough' => $this->apply_until->copy()->setTimezone('Asia/Dhaka')->setTime(23, 59, 59)->toIso8601String(),
+            'hiringOrganization' => array_filter(['@type' => 'Organization', 'name' => $this->org, 'sameAs' => $site['url'] ?? null]),
+            'jobLocation' => ['@type' => 'Place', 'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'BD']],
+            'totalJobOpenings' => $total > 0 ? $total : null,
+            'directApply' => false,
+        ], fn (mixed $value): bool => $value !== null);
     }
 
     /**

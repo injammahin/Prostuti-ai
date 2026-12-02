@@ -42,7 +42,7 @@ const SECTIONS = {
 }
 import { PageLoader } from "@/components/Loaders"
 
-export default function NoticeDetail({ inApp = false }) {
+export default function NoticeDetail({ inApp = false, base: portalBase }) {
   const noticesVersion = useNoticesVersion()
   const { slug } = useParams()
   const { followed, toggleFollow, requireAccount, user, L } = useApp()
@@ -57,7 +57,7 @@ export default function NoticeDetail({ inApp = false }) {
   if (!n) return <NotFound />
   const exam = exams.find((e) => e.slug === n.exam)
   const following = followed.includes(n.exam)
-  const base = inApp ? "/app/notices" : "/notices"
+  const base = portalBase ?? (inApp ? "/app/notices" : "/notices")
   const related = notices.filter((x) => x.exam === n.exam && x.slug !== n.slug).slice(0, 3)
 
   const details = [

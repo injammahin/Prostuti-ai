@@ -21,6 +21,7 @@ import GoogleButton from "@/components/GoogleButton"
 import { tr } from "@/lib/format"
 import { useApp } from "@/lib/app-context"
 import { adminApi, authApi } from "@/lib/api"
+import { portalPath } from "@/lib/admission"
 import { cn } from "@/lib/utils"
 
 const RESEND_SECONDS = 45
@@ -195,7 +196,7 @@ export default function Login({ mode = "login" }) {
     const from = loc.state?.from
     // New users still pick their exam first, then go back to the page they were on (e.g. a BCS paper).
     if (res.is_new_user) nav("/onboarding", { replace: true, state: from ? { from } : undefined })
-    else nav(from || "/app", { replace: true })
+    else nav(from || portalPath(res.user), { replace: true })
   }
 
   const signIn = (e) => {

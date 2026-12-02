@@ -63,6 +63,12 @@ const Prepare = p(() => import("@/pages/auth/Prepare"))
 const NotFound = p(() => import("@/pages/NotFound"))
 
 const Today = a(() => import("@/pages/app/Today"))
+const UniLayout = a(() => import("@/layouts/UniLayout"))
+const UniHome = a(() => import("@/pages/uni/Home"))
+const UniSubjects = a(() => import("@/pages/uni/Subjects"))
+const UniNotices = a(() => import("@/pages/uni/Notices"))
+const UniUniversities = a(() => import("@/pages/uni/Universities"))
+const UniSettings = a(() => import("@/pages/uni/Settings"))
 const Practice = a(() => import("@/pages/app/Practice"))
 const QuestionBank = a(() => import("@/pages/app/QuestionBank"))
 const Flashcards = a(() => import("@/pages/app/Flashcards"))
@@ -177,6 +183,13 @@ function OpenBcsPapers() {
   return <Navigate to={`/app${pathname}`} replace />
 }
 
+/** The job portal's home; students preparing for university admission are sent to their own portal. */
+function JobHome() {
+  const { user } = useApp()
+  if (user?.track === "university") return <Navigate to="/uni" replace />
+  return <Today />
+}
+
 function RequireAuth({ children }) {
   const { user } = useApp()
   const loc = useLocation()
@@ -203,7 +216,7 @@ function PageTracker() {
 function Preloader() {
   const { pathname } = useLocation()
   const { user } = useApp()
-  const forApp = Boolean(user) || /^\/(app|login|signup|onboarding|bcs-papers)(\/|$)/.test(pathname)
+  const forApp = Boolean(user) || /^\/(app|uni|login|signup|onboarding|bcs-papers)(\/|$)/.test(pathname)
   useEffect(() => {
     whenIdle(() => {
       preload([...siteParts, ...sitePages])
@@ -260,7 +273,7 @@ function AppRoutes() {
         <Route path="onboarding" element={<RequireAuth><Onboarding /></RequireAuth>} />
 
         <Route path="app" element={<RequireAuth><AppLayout /></RequireAuth>}>
-          <Route index element={<Today />} />
+          <Route index element={<JobHome />} />
           <Route path="question-bank" element={<QuestionBank />} />
           <Route path="flashcards" element={<Flashcards />} />
           <Route path="viva" element={<VivaSimulator />} />
@@ -293,6 +306,17 @@ function AppRoutes() {
           <Route path="settings" element={<MembersOnly><Settings /></MembersOnly>} />
           <Route path="live-exams" element={<MembersOnly><LiveExamRank /></MembersOnly>} />
           <Route path="live-exams/:slug/rank" element={<MembersOnly><LiveExamRank /></MembersOnly>} />
+        </Route>
+
+        {/* The admission portal for public university admission students: same frame, its own pages. */}
+        <Route path="uni" element={<RequireAuth><UniLayout /></RequireAuth>}>
+          <Route index element={<UniHome />} />
+          <Route path="subjects" element={<UniSubjects />} />
+          <Route path="notices" element={<UniNotices />} />
+          <Route path="notices/:slug" element={<NoticeDetail inApp base="/uni/notices" />} />
+          <Route path="universities" element={<UniUniversities />} />
+          <Route path="settings" element={<UniSettings />} />
+          <Route path="*" element={<Navigate to="/uni" replace />} />
         </Route>
 
         <Route path="admin/*" element={<GoToAdminPanel />} />

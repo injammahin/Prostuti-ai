@@ -193,6 +193,28 @@ class EmailCodeAuthTest extends TestCase
         $this->assertSame(0, $user->tokens()->count());
     }
 
+    public function test_a_student_can_choose_university_admission_with_their_group_and_targets(): void
+    {
+        $user = User::factory()->create();
+
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), [
+            'track' => 'university',
+            'admission' => ['group' => 'science', 'hsc_year' => 2026, 'targets' => ['du', 'gst', 'engineering']],
+        ])->assertOk()
+            ->assertJsonPath('data.track', 'university')
+            ->assertJsonPath('data.admission.group', 'science')
+            ->assertJsonPath('data.admission.targets', ['du', 'gst', 'engineering']);
+
+        // Switching back to job preparation keeps the admission details for later.
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['track' => 'job'])->assertOk()->assertJsonPath('data.track', 'job');
+        $this->assertSame('science', $user->fresh()->admission['group']);
+
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['track' => 'school'])->assertUnprocessable();
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['admission' => ['group' => 'arts']])->assertUnprocessable();
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['admission' => ['group' => 'science', 'targets' => ['harvard']]])->assertUnprocessable();
+        $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['admission' => ['group' => 'science', 'secret' => 1]])->assertUnprocessable();
+    }
+
     public function test_profile_update_cannot_make_someone_an_admin(): void
     {
         $user = User::factory()->create();

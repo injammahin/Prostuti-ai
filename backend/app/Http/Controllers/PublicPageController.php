@@ -24,7 +24,7 @@ use Illuminate\Support\Collection;
 class PublicPageController extends Controller
 {
     /** Pages of the app itself: served as they are, never shown in search results. */
-    private const PRIVATE_PATHS = ['app', 'app/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*'];
+    private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*'];
 
     /** Never answered with a web page. */
     private const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];

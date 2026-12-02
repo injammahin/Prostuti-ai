@@ -158,6 +158,19 @@ class Post extends Model
     }
 
     /**
+     * A post put on the website without a publish date (a draft switched on from the list) is published now; the
+     * website only shows posts whose publish date has come.
+     */
+    protected static function booted(): void
+    {
+        static::saving(function (Post $post): void {
+            if ($post->is_published && $post->published_at === null) {
+                $post->published_at = now();
+            }
+        });
+    }
+
+    /**
      * @return array<string, string>
      */
     protected function casts(): array

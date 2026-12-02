@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { useLazy } from "@/components/use-lazy"
 
 const load = () => import("@/components/ui/sonner").then((module) => ({ default: module.Toaster }))
-const usesToastsAtOnce = () => /^\/(app|login|signup|onboarding)(\/|$)/.test(window.location.pathname)
+const usesToastsAtOnce = () => /^\/(app|uni|login|signup|onboarding)(\/|$)/.test(window.location.pathname)
 
 /**
  * The toast area: loaded at once in the app, and on first use of a public page (a toast follows a tap).

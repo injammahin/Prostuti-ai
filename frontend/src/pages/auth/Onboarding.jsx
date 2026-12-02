@@ -18,8 +18,10 @@ import { Bar, IconBox } from "@/components/shared"
 import { Icon } from "@/components/icon"
 import { exams } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
+import { localDigits } from "@/lib/format"
 import { authApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
+import { groupById, hscGroups, suggestedTargets, targetById, targetsForGroup } from "@/lib/admission"
 
 const educations = [
   { id: "medical", label: "MBBS / BDS (Medical)", hint: "Eligible for Special BCS (Medical) & BCS General", icon: faGraduationCap, suggest: ["bcs-medical", "bcs-general"] },
@@ -52,11 +54,14 @@ function Choice({ active, onClick, children, className }) {
 }
 
 export default function Onboarding() {
-  const { set, lang } = useApp()
+  const { set, lang, user, L } = useApp()
   const nav = useNavigate()
-  const returnTo = useLocation().state?.from
-  const [step, setStep] = useState(0)
-  const [furthest, setFurthest] = useState(0) // furthest step reached, so users can go forward again after going back
+  const location = useLocation()
+  const returnTo = location.state?.from
+  // Coming from "University admission portal" in the menu: start straight at the admission questions.
+  const startTrack = location.state?.track ?? ""
+  const [step, setStep] = useState(() => (location.state?.track ? 1 : 0))
+  const [furthest, setFurthest] = useState(() => (location.state?.track ? 1 : 0)) // furthest step reached, so users can go forward again after going back
   const autoNext = useRef(null)
   useEffect(() => () => clearTimeout(autoNext.current), [])
   const goTo = (n) => {
@@ -66,16 +71,179 @@ export default function Onboarding() {
     window.scrollTo({ top: 0 })
   }
   const [form, setForm] = useState({
+    track: startTrack,
     education: "",
     targets: [],
     main: "",
     date: "2027-03-15",
     hours: 3,
     lang,
+    group: user?.admission?.group ?? "",
+    hscYear: user?.admission?.hsc_year ?? new Date().getFullYear(),
+    uniTargets: user?.admission?.targets ?? [],
   })
   const up = (p) => setForm((f) => ({ ...f, ...p }))
+  const thisYear = new Date().getFullYear()
 
-  const steps = [
+  // First question for everyone: a government job, or a public university admission test.
+  const trackStep = {
+    title: L("What are you preparing for?", "আপনি কিসের প্রস্তুতি নিচ্ছেন?"),
+    sub: L("We'll open the portal made for it. You can switch any time.", "সেই অনুযায়ী আপনার পোর্টাল খুলবে। পরে যেকোনো সময় পরিবর্তন করা যাবে।"),
+    ok: !!form.track,
+    body: (
+      <div className="space-y-3">
+        {[
+          { id: "job", icon: faBuildingColumns, title: L("Government job preparation", "সরকারি চাকরির প্রস্তুতি"), hint: L("BCS, bank, primary teacher, NTRCA, NSI and more", "বিসিএস, ব্যাংক, প্রাথমিক শিক্ষক, এনটিআরসিএ, এনএসআই ও আরও") },
+          { id: "university", icon: faGraduationCap, title: L("Public university admission", "পাবলিক বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি"), hint: L("DU, GST cluster, RU, CU, JU, engineering, medical and more", "ঢাবি, গুচ্ছ, রাবি, চবি, জাবি, প্রকৌশল, মেডিকেল ও আরও") },
+        ].map((o) => (
+          <Choice
+            key={o.id}
+            active={form.track === o.id}
+            onClick={() => {
+              up({ track: o.id })
+              clearTimeout(autoNext.current)
+              autoNext.current = setTimeout(() => goTo(1), AUTO_NEXT_MS)
+            }}
+          >
+            <IconBox tone="primary">
+              <FontAwesomeIcon icon={o.icon} />
+            </IconBox>
+            <span>
+              <span className="block font-semibold">{o.title}</span>
+              <span className="text-sm text-muted-foreground">{o.hint}</span>
+            </span>
+          </Choice>
+        ))}
+      </div>
+    ),
+  }
+
+  const languageChoice = (
+    <div>
+      <p className="mb-2 text-sm font-medium">{L("App language", "অ্যাপের ভাষা")}</p>
+      <div className="grid grid-cols-2 gap-2">
+        {[
+          ["bn", "বাংলা"],
+          ["en", "English"],
+        ].map(([v, l]) => (
+          <button key={v} onClick={() => up({ lang: v })} className={cn("h-12 rounded-xl border bg-card font-semibold", form.lang === v && "border-primary bg-primary text-primary-foreground")}>
+            {l}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+
+  const uniSteps = [
+    {
+      title: L("Which HSC group are you in?", "এইচএসসিতে আপনার বিভাগ কোনটি?"),
+      sub: L("Your group decides your admission units and subjects.", "বিভাগ অনুযায়ী আপনার ভর্তি ইউনিট ও বিষয় ঠিক হয়।"),
+      ok: !!form.group,
+      body: (
+        <div className="space-y-3">
+          {hscGroups.map((g) => (
+            <Choice
+              key={g.id}
+              active={form.group === g.id}
+              onClick={() => {
+                const allowed = targetsForGroup(g.id).map((t) => t.id)
+                const kept = form.uniTargets.filter((t) => allowed.includes(t))
+                up({ group: g.id, uniTargets: kept.length ? kept : suggestedTargets(g.id) })
+                clearTimeout(autoNext.current)
+                autoNext.current = setTimeout(() => goTo(2), AUTO_NEXT_MS)
+              }}
+            >
+              <IconBox tone="primary">
+                <FontAwesomeIcon icon={faGraduationCap} />
+              </IconBox>
+              <span>
+                <span className="block font-semibold">{L(...g.name)}</span>
+                <span className="text-sm text-muted-foreground">{L(...g.hint)}</span>
+              </span>
+            </Choice>
+          ))}
+        </div>
+      ),
+    },
+    {
+      title: L("When is your HSC exam?", "আপনার এইচএসসি পরীক্ষা কোন সালে?"),
+      sub: L("Admission tests usually follow a few months after the HSC result.", "সাধারণত এইচএসসির ফলের কয়েক মাস পর ভর্তি পরীক্ষা হয়।"),
+      ok: !!form.hscYear,
+      body: (
+        <div className="grid grid-cols-2 gap-2">
+          {[thisYear - 1, thisYear, thisYear + 1, thisYear + 2].map((y) => (
+            <button key={y} onClick={() => up({ hscYear: y })} className={cn("h-14 rounded-xl border bg-card text-lg font-semibold", form.hscYear === y && "border-primary bg-primary text-primary-foreground")}>
+              {localDigits(y)}
+            </button>
+          ))}
+        </div>
+      ),
+    },
+    {
+      title: L("Which universities are you aiming for?", "কোন বিশ্ববিদ্যালয়ে ভর্তির লক্ষ্য?"),
+      sub: L("Pick all that apply. You can change them later.", "যতগুলো প্রযোজ্য বেছে নিন। পরে পরিবর্তন করা যাবে।"),
+      ok: form.uniTargets.length > 0,
+      body: (
+        <div className="space-y-3">
+          {targetsForGroup(form.group).map((t) => {
+            const on = form.uniTargets.includes(t.id)
+            return (
+              <Choice key={t.id} active={on} onClick={() => up({ uniTargets: on ? form.uniTargets.filter((x) => x !== t.id) : [...form.uniTargets, t.id] })}>
+                <IconBox tone="primary">
+                  <FontAwesomeIcon icon={faBuildingColumns} />
+                </IconBox>
+                <span className="font-semibold">{L(...t.name)}</span>
+              </Choice>
+            )
+          })}
+        </div>
+      ),
+    },
+    {
+      title: L("Your study time", "আপনার পড়ার সময়"),
+      sub: L("You can change this any time.", "যেকোনো সময় পরিবর্তন করা যাবে।"),
+      ok: true,
+      body: (
+        <div className="space-y-6">
+          <div>
+            <p className="mb-2 text-sm font-medium">{L("Hours you can study per day", "প্রতিদিন কত ঘণ্টা পড়তে পারবেন")}</p>
+            <div className="grid grid-cols-5 gap-2">
+              {[1, 2, 3, 4, 6].map((h) => (
+                <button key={h} onClick={() => up({ hours: h })} className={cn("h-12 rounded-xl border bg-card font-semibold", form.hours === h && "border-primary bg-primary text-primary-foreground")}>
+                  {h}
+                  {h === 6 ? "+" : ""}h
+                </button>
+              ))}
+            </div>
+          </div>
+          {languageChoice}
+        </div>
+      ),
+    },
+    {
+      title: L("All set! Your admission portal is ready", "সব প্রস্তুত! আপনার ভর্তি পোর্টাল তৈরি"),
+      sub: L("Admission notices, your subjects and your target universities in one place.", "ভর্তি বিজ্ঞপ্তি, আপনার বিষয় ও লক্ষ্যের বিশ্ববিদ্যালয় এক জায়গায়।"),
+      ok: true,
+      body: (
+        <div className="rounded-2xl border bg-card p-6 text-center">
+          <div className="mx-auto grid size-16 place-items-center rounded-2xl bg-primary/10 text-2xl text-primary">
+            <FontAwesomeIcon icon={faGraduationCap} />
+          </div>
+          <p className="mt-4 text-lg font-bold">
+            {L(...(groupById(form.group)?.name ?? ["", ""]))} · {L("HSC", "এইচএসসি")} {localDigits(form.hscYear)}
+          </p>
+          <p className="mt-1 text-sm text-muted-foreground">{form.uniTargets.map((id) => L(...targetById(id).short)).join(" · ")}</p>
+          <ul className="mx-auto mt-4 max-w-xs space-y-2 text-left text-sm text-muted-foreground">
+            <li>✓ {L("Admission circulars, dates and results", "ভর্তি বিজ্ঞপ্তি, তারিখ ও ফলাফল")}</li>
+            <li>✓ {L("Subjects of your units", "আপনার ইউনিটের বিষয়")}</li>
+            <li>✓ {L("Official admission sites of your targets", "লক্ষ্যের বিশ্ববিদ্যালয়ের অফিসিয়াল ভর্তি সাইট")}</li>
+          </ul>
+        </div>
+      ),
+    },
+  ]
+
+  const jobSteps = [
     {
       title: "What's your education?",
       sub: "We'll suggest exams that fit you.",
@@ -90,7 +258,7 @@ export default function Onboarding() {
                 const changed = form.education !== e.id
                 up(changed ? { education: e.id, targets: e.suggest, main: e.suggest[0] } : {})
                 clearTimeout(autoNext.current)
-                autoNext.current = setTimeout(() => goTo(1), AUTO_NEXT_MS)
+                autoNext.current = setTimeout(() => goTo(2), AUTO_NEXT_MS)
               }}
             >
               <IconBox tone="primary">
@@ -211,12 +379,24 @@ export default function Onboarding() {
     },
   ]
 
+  const steps = [trackStep, ...(form.track === "university" ? uniSteps : jobSteps)]
   const s = steps[step]
   const done = () => {
+    if (form.track === "university") {
+      const admission = { group: form.group, hsc_year: form.hscYear, targets: form.uniTargets }
+      set({ lang: form.lang, user: { ...user, track: "university", admission } })
+      authApi
+        .updateMe({ track: "university", admission })
+        .then(({ data }) => set({ user: data }))
+        .catch(() => {})
+      nav(returnTo?.startsWith("/uni") ? returnTo : "/uni", { replace: true })
+      return
+    }
+
     const mainExam = form.main || "bcs-general"
-    set({ followed: form.targets, mainExam, lang: form.lang })
+    set({ followed: form.targets, mainExam, lang: form.lang, user: { ...user, track: "job" } })
     authApi
-      .updateMe({ main_exam: mainExam })
+      .updateMe({ main_exam: mainExam, track: "job" })
       .then(({ data }) => set({ user: data }))
       .catch(() => {})
     try {

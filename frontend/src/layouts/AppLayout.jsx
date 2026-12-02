@@ -48,7 +48,7 @@ import { Logo, Pill } from "@/components/shared"
 import { LangToggle } from "@/layouts/PublicLayout"
 import { useApp } from "@/lib/app-context"
 import { exams } from "@/lib/data"
-import { adminApi, questionSearchApi } from "@/lib/api"
+import { adminApi, authApi, questionSearchApi } from "@/lib/api"
 import AnnouncementBar from "@/components/AnnouncementBar"
 import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
@@ -130,6 +130,8 @@ const PAPER_NAV_LABELS = {
 }
 
 function navLabel(itemKey, t, mainExam, L) {
+  // The admission portal names its items in both languages instead of using the job portal's translation keys.
+  if (Array.isArray(itemKey)) return L(...itemKey)
   if (itemKey === "papers" && PAPER_NAV_LABELS[mainExam]) {
     const [en, bn] = PAPER_NAV_LABELS[mainExam]
     return L(en, bn)
@@ -139,7 +141,8 @@ function navLabel(itemKey, t, mainExam, L) {
 
 function SideLink({ item, t, collapsed, tooltip = true }) {
   const { isGuest, L, mainExam } = useApp()
-  const label = navLabel(item.key, t, mainExam, L)
+  const label = navLabel(item.label ?? item.key, t, mainExam, L)
+  const hint = item.hint ? L(...item.hint) : t("h_" + item.key)
   if (item.comingSoon) {
     const soonEl = (
       <button
@@ -233,11 +236,11 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
       <TooltipContent side="right" sideOffset={10} className="rounded-lg px-3 py-1.5 text-xs">
         {collapsed && (
           <span className="block font-semibold">
-            {t("n_" + item.key)}
+            {label}
             {item.soon && ` · ${L("Soon", "শীঘ্রই")}`}
           </span>
         )}
-        <span className={cn("block", !collapsed && "font-medium")}>{t("h_" + item.key)}</span>
+        <span className={cn("block", !collapsed && "font-medium")}>{hint}</span>
       </TooltipContent>
     </Tooltip>
   )
@@ -275,9 +278,18 @@ function ExamSwitcher({ className }) {
   )
 }
 
-function UserMenu({ showName }) {
-  const { user, logout, t, isGuest, L } = useApp()
+function UserMenu({ showName, portal }) {
+  const { user, logout, t, isGuest, L, set } = useApp()
   const nav = useNavigate()
+  // Moving to the other portal is saved on the account, so the next sign-in opens it too. Admission needs the HSC group
+  // first, so a student without one answers those questions.
+  const switchPortal = () => {
+    const { track, to } = portal.switchTo
+    if (track === "university" && !user?.admission?.group) return nav("/onboarding", { state: { track } })
+    set({ user: { ...user, track } })
+    authApi.updateMe({ track }).then(({ data }) => set({ user: data })).catch(() => {})
+    nav(to)
+  }
   const initials = isGuest ? "G" : (user?.name || "U").split(" ").map((s) => s[0]).slice(0, 2).join("")
   return (
     <DropdownMenu>
@@ -309,8 +321,11 @@ function UserMenu({ showName }) {
           </>
         ) : (
           <>
-            <DropdownMenuItem className="rounded-lg py-2" onClick={() => nav("/app/settings")}>
+            <DropdownMenuItem className="rounded-lg py-2" onClick={() => nav(portal.settings)}>
               <FontAwesomeIcon icon={faGear} fixedWidth /> {t("settings")}
+            </DropdownMenuItem>
+            <DropdownMenuItem className="rounded-lg py-2" onClick={switchPortal}>
+              <FontAwesomeIcon icon={faRoute} fixedWidth /> {L(...portal.switchTo.label)}
             </DropdownMenuItem>
             {user?.is_admin && (
               <DropdownMenuItem className="rounded-lg py-2" onClick={() => adminApi.openPanel({ newTab: true }).catch((e) => toast.error(e.message))}>
@@ -506,12 +521,13 @@ function SearchBox() {
   )
 }
 
-function NavGroups({ t, collapsed = false, tooltip = true, onNavigate }) {
+function NavGroups({ groups, t, collapsed = false, tooltip = true, onNavigate }) {
+  const { L } = useApp()
   return groups.map((g) => (
-    <div key={g.label}>
+    <div key={String(g.label)}>
       <div className="relative h-7">
         <p className={cn("px-3.5 text-[0.7rem] font-semibold tracking-wider whitespace-nowrap text-muted-foreground/80 uppercase transition-opacity duration-200", collapsed && "opacity-0")}>
-          {t(g.label)}
+          {Array.isArray(g.label) ? L(...g.label) : t(g.label)}
         </p>
         <span className={cn("absolute top-2 left-3.5 h-px w-5 bg-border transition-opacity duration-200", collapsed ? "opacity-100" : "opacity-0")} />
       </div>
@@ -523,21 +539,44 @@ function NavGroups({ t, collapsed = false, tooltip = true, onNavigate }) {
     </div>
   ))
 }
+/** The job portal (/app): what its menu, phone tabs, titles and top bar hold. */
+const jobPortal = {
+  home: "/app",
+  groups,
+  tabs,
+  moreItems,
+  titles,
+  settings: "/app/settings",
+  alerts: "/app/alerts",
+  search: true,
+  aiChat: true,
+  Switcher: ExamSwitcher,
+  switchTo: { track: "university", to: "/uni", label: ["University admission portal", "বিশ্ববিদ্যালয় ভর্তি পোর্টাল"] },
+}
+
 export default function AppLayout() {
+  return <PortalLayout portal={jobPortal} />
+}
+
+/**
+ * The frame both portals share (sidebar, top bar, phone tabs, guest banner); each portal brings its own menu and pages.
+ */
+export function PortalLayout({ portal }) {
   return (
     <TooltipProvider>
-      <AppFrame />
+      <AppFrame portal={portal} />
     </TooltipProvider>
   )
 }
 
-function AppFrame() {
+function AppFrame({ portal }) {
   const { t, isGuest, set, mainExam, sidebarCollapsed: collapsed, L, fmtDate } = useApp()
   const [drawer, setDrawer] = useState(false)
   const { pathname } = useLocation()
+  const { home, groups, tabs, moreItems, titles, Switcher } = portal
   const immersive = /\/app\/(practice\/session|(model-)?test\/run)/.test(pathname)
   const moreActive = moreItems.some((s) => pathname.startsWith(s.to))
-  const title = titles[pathname] ?? titles[Object.keys(titles).filter((k) => k !== "/app" && pathname.startsWith(k))[0]] ?? "dashboard"
+  const title = titles[pathname] ?? titles[Object.keys(titles).filter((k) => k !== home && pathname.startsWith(k))[0]] ?? titles[home]
   const today = fmtDate(new Date(), { weekday: "long", day: "numeric", month: "long" })
 
   return (
@@ -561,7 +600,7 @@ function AppFrame() {
             if (e.currentTarget.scrollLeft) e.currentTarget.scrollLeft = 0
           }}
         >
-          <NavGroups t={t} collapsed={collapsed} />
+          <NavGroups groups={groups} t={t} collapsed={collapsed} />
         </nav>
       </aside>
 
@@ -576,7 +615,7 @@ function AppFrame() {
             </SheetTitle>
           </SheetHeader>
           <nav className="no-scrollbar flex-1 space-y-6 overflow-y-auto px-3 py-4">
-            <NavGroups t={t} tooltip={false} onNavigate={(e) => e.target.closest("a") && setDrawer(false)} />
+            <NavGroups groups={groups} t={t} tooltip={false} onNavigate={(e) => e.target.closest("a") && setDrawer(false)} />
           </nav>
           <div className="pb-safe flex items-center gap-2 border-t px-4 py-3">
             <LangToggle />
@@ -617,26 +656,32 @@ function AppFrame() {
               <p className="text-lg leading-tight font-semibold">{navLabel(title, t, mainExam, L)}</p>
               <p className="text-xs text-muted-foreground">{today}</p>
             </div>
-            <ExamSwitcher className="max-w-[46vw] sm:max-w-none lg:ml-5" />
+            {Switcher && <Switcher className="max-w-[46vw] sm:max-w-none lg:ml-5" />}
             <div className="ml-auto flex items-center gap-1 sm:gap-1.5">
-              <SearchBox />
-              <Link
-                to="/app/search"
-                aria-label={L("Search questions", "প্রশ্ন খুঁজুন")}
-                className="grid size-9 place-items-center rounded-full text-muted-foreground hover:bg-muted lg:hidden"
-              >
-                <FontAwesomeIcon icon={faMagnifyingGlass} />
-              </Link>
+              {portal.search && (
+                <>
+                  <SearchBox />
+                  <Link
+                    to="/app/search"
+                    aria-label={L("Search questions", "প্রশ্ন খুঁজুন")}
+                    className="grid size-9 place-items-center rounded-full text-muted-foreground hover:bg-muted lg:hidden"
+                  >
+                    <FontAwesomeIcon icon={faMagnifyingGlass} />
+                  </Link>
+                </>
+              )}
               <LangToggle className="hidden md:block" />
-              <Link
-                to="/app/alerts"
-                className="relative grid size-10 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-                aria-label="Alerts"
-              >
-                <FontAwesomeIcon icon={faBell} className="text-[1.05rem]" />
-                <span className="absolute top-2 right-2.5 size-2 rounded-full bg-destructive ring-2 ring-background" />
-              </Link>
-              <UserMenu showName />
+              {portal.alerts && (
+                <Link
+                  to={portal.alerts}
+                  className="relative grid size-10 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+                  aria-label="Alerts"
+                >
+                  <FontAwesomeIcon icon={faBell} className="text-[1.05rem]" />
+                  <span className="absolute top-2 right-2.5 size-2 rounded-full bg-destructive ring-2 ring-background" />
+                </Link>
+              )}
+              <UserMenu showName portal={portal} />
             </div>
           </div>
         </header>
@@ -670,13 +715,13 @@ function AppFrame() {
         <nav className="pb-safe fixed inset-x-0 bottom-0 z-30 border-t bg-card/95 backdrop-blur-md md:hidden" aria-label="Main">
           <div className="mx-auto grid h-16 max-w-lg grid-cols-5">
             {tabs.map((i) => (
-              <NavLink key={i.to} to={i.to} end={i.end} className="flex items-center justify-center" aria-label={t(i.key)}>
+              <NavLink key={i.to} to={i.to} end={i.end} className="flex items-center justify-center" aria-label={i.label ? L(...i.label) : t(i.key)}>
                 {({ isActive }) => (
                   <span className={cn("flex flex-col items-center gap-1 text-[0.68rem] font-semibold text-muted-foreground transition-colors", isActive && "text-primary")}>
                     <span className={cn("grid h-7 w-12 place-items-center rounded-full transition-colors", isActive && "bg-secondary")}>
                       <FontAwesomeIcon icon={i.icon} className="text-[1.05rem]" />
                     </span>
-                    {t(i.key)}
+                    {i.label ? L(...i.label) : t(i.key)}
                   </span>
                 )}
               </NavLink>
@@ -692,7 +737,7 @@ function AppFrame() {
           </div>
         </nav>
       )}
-      {!immersive && (
+      {!immersive && portal.aiChat && (
         <div className="no-print">
           <StickyAiChat />
         </div>

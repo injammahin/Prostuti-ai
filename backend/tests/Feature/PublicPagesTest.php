@@ -139,5 +139,9 @@ class PublicPagesTest extends TestCase
         $this->get('/up')->assertOk();
         $this->get('/app/progress')->assertOk()->assertHeader('X-Robots-Tag', 'noindex')->assertSee('<div id="root"></div>', false);
         $this->get('/login')->assertOk()->assertSee('<div id="root"></div>', false);
+
+        // The university admission portal opens like the job portal, also on a direct visit, and stays out of search.
+        $this->get('/uni')->assertOk()->assertHeader('X-Robots-Tag', 'noindex')->assertSee('<div id="root"></div>', false);
+        $this->get('/uni/notices/some-notice')->assertOk()->assertHeader('X-Robots-Tag', 'noindex');
     }
 }

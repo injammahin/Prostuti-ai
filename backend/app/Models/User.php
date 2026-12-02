@@ -12,13 +12,14 @@ use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Support\Facades\DB;
 use Laravel\Sanctum\HasApiTokens;
 
 /**
  * There is exactly one admin: the account whose email is ADMIN_EMAIL in .env. Nobody can be made admin
  * from the panel or the API (is_admin is not fillable, and the flag only counts for that email).
  */
-#[Fillable(['name', 'email', 'password', 'phone', 'google_id', 'avatar_url', 'main_exam', 'last_login_at'])]
+#[Fillable(['name', 'email', 'password', 'phone', 'google_id', 'avatar_url', 'main_exam', 'track', 'admission', 'last_login_at'])]
 #[Hidden(['password', 'remember_token', 'google_id'])]
 class User extends Authenticatable implements FilamentUser
 {
@@ -34,6 +35,15 @@ class User extends Authenticatable implements FilamentUser
         'injammahin5507@gmail.com',
         'imjammahin5507@gmail.com',
     ];
+
+    /** What a student prepares for: each track has its own portal (/app for jobs, /uni for admission). */
+    public const TRACKS = ['job', 'university'];
+
+    /** HSC groups, which decide the admission units and subjects. */
+    public const HSC_GROUPS = ['science', 'humanities', 'business'];
+
+    /** Admission tests a student can aim for (same keys as the admission portal's list in frontend/src/lib/admission.js). */
+    public const ADMISSION_TARGETS = ['du', 'gst', 'ru', 'cu', 'ju', 'ku', 'engineering', 'medical', 'agriculture'];
 
     /**
      * The admin email from .env, lower-cased ("" when not set).
@@ -81,7 +91,7 @@ class User extends Authenticatable implements FilamentUser
             ->where(function (Builder $q) use ($emails): void {
                 $q->where('is_admin', true);
                 if ($emails !== []) {
-                    $q->orWhereIn(\Illuminate\Support\Facades\DB::raw('LOWER(email)'), $emails);
+                    $q->orWhereIn(DB::raw('LOWER(email)'), $emails);
                 }
             })
             ->pluck('id')
@@ -99,7 +109,7 @@ class User extends Authenticatable implements FilamentUser
         $query->where('is_admin', false);
 
         if ($emails !== []) {
-            $query->whereNotIn(\Illuminate\Support\Facades\DB::raw('LOWER(email)'), $emails);
+            $query->whereNotIn(DB::raw('LOWER(email)'), $emails);
         }
 
         return $query;
@@ -155,6 +165,7 @@ class User extends Authenticatable implements FilamentUser
             'email_verified_at' => 'datetime',
             'last_login_at' => 'datetime',
             'password' => 'hashed',
+            'admission' => 'array',
         ];
     }
 }

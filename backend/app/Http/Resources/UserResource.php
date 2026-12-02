@@ -25,6 +25,8 @@ class UserResource extends JsonResource
             'phone' => $this->phone,
             'avatar_url' => $this->avatar_url,
             'main_exam' => $this->main_exam,
+            'track' => $this->track,
+            'admission' => $this->admission,
             'is_admin' => $this->is_admin,
             'has_google' => $this->google_id !== null,
             'created_at' => $this->created_at,

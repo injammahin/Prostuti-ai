@@ -32,6 +32,12 @@ class UsersTable
                     ->searchable()
                     ->placeholder('—')
                     ->toggleable(),
+                TextColumn::make('track')
+                    ->label('Portal')
+                    ->badge()
+                    ->color(fn (?string $state): string => $state === 'university' ? 'info' : 'gray')
+                    ->formatStateUsing(fn (?string $state): string => $state === 'university' ? 'University admission' : 'Job')
+                    ->placeholder('Job'),
                 TextColumn::make('main_exam')
                     ->label('Preparing for')
                     ->badge()
@@ -52,6 +58,9 @@ class UsersTable
                     ->sortable(),
             ])
             ->filters([
+                SelectFilter::make('track')
+                    ->label('Portal')
+                    ->options(['job' => 'Job', 'university' => 'University admission']),
                 SelectFilter::make('main_exam')
                     ->label('Preparing for')
                     ->options(UserForm::EXAMS),

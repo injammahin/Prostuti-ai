@@ -2,11 +2,13 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Resources\Posts\Pages\ListPosts;
 use App\Filament\Resources\Posts\PostResource;
 use App\Models\Post;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Storage;
+use Livewire\Livewire;
 use Tests\TestCase;
 
 class BlogTest extends TestCase
@@ -90,6 +92,24 @@ class BlogTest extends TestCase
         $scheduled = Post::factory()->scheduled()->create();
 
         $this->getJson(route('api.v1.posts.show', $draft->slug))->assertNotFound();
+        $this->getJson(route('api.v1.posts.show', $scheduled->slug))->assertNotFound();
+    }
+
+    public function test_switching_on_a_draft_without_a_date_in_the_post_list_publishes_it_now(): void
+    {
+        $this->actingAs(User::factory()->admin()->create());
+        $draft = Post::factory()->create(['is_published' => false, 'published_at' => null]);
+        $scheduled = Post::factory()->scheduled()->create(['is_published' => false]);
+
+        Livewire::test(ListPosts::class)
+            ->call('updateTableColumnState', 'is_published', (string) $draft->getKey(), true)
+            ->call('updateTableColumnState', 'is_published', (string) $scheduled->getKey(), true);
+
+        $this->assertNotNull($draft->fresh()->published_at);
+        $this->getJson(route('api.v1.posts.show', $draft->slug))->assertOk();
+
+        // A post with a date keeps it, so scheduling still works.
+        $this->assertTrue($scheduled->fresh()->published_at->isFuture());
         $this->getJson(route('api.v1.posts.show', $scheduled->slug))->assertNotFound();
     }
 }

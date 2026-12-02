@@ -5,5 +5,6 @@ Disallow: /app/practice/session
 Disallow: /app/model-test/run
 Disallow: /app/model-test/result
 Disallow: /app/settings
+Disallow: /uni/settings
 
 Sitemap: https://bd3schools.com/sitemap.xml

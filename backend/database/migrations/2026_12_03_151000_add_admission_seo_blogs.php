@@ -166,7 +166,7 @@ return new class extends Migration
                     'lang' => 'bn',
                     'excerpt' => $post['excerpt'],
                     'body' => $body,
-                    'cover_image' => null,
+                    'cover_image' => "/covers/blog/{$post['slug']}.jpg",
                     'author' => 'bd3schools Admission Team',
                     'tags' => json_encode($post['tags'], JSON_UNESCAPED_UNICODE),
                     'meta_title' => mb_substr($post['title'], 0, 60),

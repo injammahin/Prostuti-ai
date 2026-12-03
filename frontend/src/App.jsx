@@ -56,6 +56,7 @@ const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
 const NoticePage = p(() => import("@/pages/public/NoticePage"))
 const ServerPage = p(() => import("@/pages/public/ServerPage"))
+const AdmissionHub = p(() => import("@/pages/public/AdmissionHub"))
 const DuLanding = p(() => import("@/pages/public/DuLanding"))
 const DuUnit = p(() => import("@/pages/public/DuUnit"))
 const DuPaper = p(() => import("@/pages/public/DuPaper"))
@@ -271,10 +272,11 @@ function AppRoutes() {
           <Route path="privacy" element={<Legal page="privacy" />} />
           <Route path="terms" element={<Legal page="terms" />} />
           <Route path="doctors" element={<Navigate to="/exams" replace />} />
-          <Route path="admission/du" element={<DuLanding />} />
-          <Route path="admission/du/:unitSlug" element={<DuUnit />} />
-          <Route path="admission/du/:unitSlug/:session" element={<DuPaper />} />
+          <Route path="admission" element={<AdmissionHub />} />
           <Route path="admission/subject/:subject/*" element={<AdmissionSubjectChapter />} />
+          <Route path="admission/:code" element={<DuLanding />} />
+          <Route path="admission/:code/:unitSlug" element={<DuUnit />} />
+          <Route path="admission/:code/:unitSlug/:session" element={<DuPaper />} />
         </Route>
         <Route path="bcs-papers" element={<OpenBcsPapers />} />
         <Route path="bcs-papers/:number" element={<OpenBcsPapers />} />

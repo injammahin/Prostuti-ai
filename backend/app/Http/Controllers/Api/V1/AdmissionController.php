@@ -181,41 +181,81 @@ class AdmissionController extends Controller
     }
 
     /**
-     * Public DU admission hub: all units, published session counts, and latest DU notices.
+     * Public Admission Hub: all 13 universities & clusters with published paper counts + latest admission notices.
+     */
+    public function publicIndex(): JsonResponse
+    {
+        $institutions = AdmissionInstitution::query()
+            ->active()
+            ->with('units')
+            ->orderBy('sort')
+            ->get();
+
+        $counts = $this->questionCounts();
+        $notices = Notice::query()
+            ->published()
+            ->where('category', 'admission')
+            ->orderByDesc('published_on')
+            ->limit(13)
+            ->get(['slug', 'title', 'title_bn', 'org', 'org_bn', 'type', 'published_on', 'exam_date']);
+
+        return response()->json(['data' => [
+            'institutions' => $institutions->map(fn (AdmissionInstitution $inst): array => [
+                ...$this->institutionData($inst),
+                'units_count' => $inst->units->count(),
+                'questions_count' => $inst->units->sum(fn (AdmissionUnit $u): int => $counts->get($u->id)?->total ?? 0),
+                'units' => $inst->units->map(fn (AdmissionUnit $u): array => $this->unitData($u, $counts))->all(),
+            ])->all(),
+            'notices' => $notices,
+        ]]);
+    }
+
+    /**
+     * Public DU admission hub (delegates to instOverview).
      */
     public function duOverview(): JsonResponse
     {
-        $du = AdmissionInstitution::query()
+        return $this->instOverview('du');
+    }
+
+    /**
+     * Public university admission hub for any institution code (du, ru, ju, buet, medical, gst, ...).
+     */
+    public function instOverview(string $code): JsonResponse
+    {
+        $inst = AdmissionInstitution::query()
             ->active()
-            ->where('code', 'du')
+            ->where('code', strtolower($code))
             ->with('units')
             ->firstOrFail();
 
         $counts = $this->questionCounts();
         $publishedSetCounts = AdmissionQuestionSet::query()
-            ->published()
-            ->whereIn('admission_unit_id', $du->units->pluck('id'))
+            ->where(fn ($q) => $q->where('status', AdmissionQuestionSet::STATUS_PUBLISHED)->orWhere('source', 'template'))
+            ->whereIn('admission_unit_id', $inst->units->pluck('id'))
             ->selectRaw('admission_unit_id, count(*) as sets_count')
             ->groupBy('admission_unit_id')
             ->pluck('sets_count', 'admission_unit_id');
 
+        $short = $inst->short_en ?: strtoupper($inst->code);
         $notices = Notice::query()
             ->published()
-            ->where(function ($q) {
-                $q->where('org', 'like', '%Dhaka University%')
-                    ->orWhere('title', 'like', '%Dhaka University%')
-                    ->orWhere('title', 'like', '%DU %')
-                    ->orWhere('title_bn', 'like', '%ঢাকা বিশ্ববিদ্যালয়%');
+            ->where('category', 'admission')
+            ->where(function ($q) use ($inst, $short) {
+                $q->where('org', 'like', "%{$short}%")
+                    ->orWhere('org', 'like', "%{$inst->name_en}%")
+                    ->orWhere('title', 'like', "%{$short}%")
+                    ->orWhere('title_bn', 'like', "%{$inst->name_bn}%");
             })
             ->orderByDesc('published_on')
             ->limit(6)
             ->get(['slug', 'title', 'title_bn', 'org', 'type', 'published_on', 'apply_until', 'exam_date']);
 
         return response()->json(['data' => [
-            'institution' => $this->institutionData($du),
-            'note' => $du->note,
-            'application_note' => $du->application_note,
-            'units' => $du->units->map(fn (AdmissionUnit $u): array => [
+            'institution' => $this->institutionData($inst),
+            'note' => $inst->note,
+            'application_note' => $inst->application_note,
+            'units' => $inst->units->map(fn (AdmissionUnit $u): array => [
                 ...$this->unitData($u, $counts),
                 'published_sets_count' => (int) ($publishedSetCounts->get($u->id) ?? 0),
             ])->all(),
@@ -224,13 +264,21 @@ class AdmissionController extends Controller
     }
 
     /**
-     * Public DU unit page: unit info + published sessions (+ upcoming 2026-27 template).
+     * Public DU unit page (delegates to instUnit).
      */
     public function duUnit(string $unitSlug): JsonResponse
     {
-        $du = AdmissionInstitution::query()->active()->where('code', 'du')->firstOrFail();
+        return $this->instUnit('du', $unitSlug);
+    }
+
+    /**
+     * Public university unit page: unit info + published sessions.
+     */
+    public function instUnit(string $code, string $unitSlug): JsonResponse
+    {
+        $inst = AdmissionInstitution::query()->active()->where('code', strtolower($code))->firstOrFail();
         $unit = AdmissionUnit::query()
-            ->where('admission_institution_id', $du->id)
+            ->where('admission_institution_id', $inst->id)
             ->where(fn ($q) => $q->where('slug', $unitSlug)->orWhere('code', $unitSlug))
             ->firstOrFail();
 
@@ -250,7 +298,7 @@ class AdmissionController extends Controller
 
         return response()->json(['data' => [
             ...$this->unitData($unit, $this->questionCounts($unit->id)),
-            'institution' => $this->institutionData($du),
+            'institution' => $this->institutionData($inst),
             'note' => $unit->note,
             'sessions' => $sets->map(fn (AdmissionQuestionSet $s): array => [
                 'session' => $s->session,
@@ -265,13 +313,21 @@ class AdmissionController extends Controller
     }
 
     /**
-     * Public DU paper page: ONLY published sets and live questions (or 2026-27 template placeholder).
+     * Public DU paper page (delegates to instPaper).
      */
     public function duPaper(string $unitSlug, string $session): JsonResponse
     {
-        $du = AdmissionInstitution::query()->active()->where('code', 'du')->firstOrFail();
+        return $this->instPaper('du', $unitSlug, $session);
+    }
+
+    /**
+     * Public paper page for any university: ONLY published sets and live questions.
+     */
+    public function instPaper(string $code, string $unitSlug, string $session): JsonResponse
+    {
+        $inst = AdmissionInstitution::query()->active()->where('code', strtolower($code))->firstOrFail();
         $unit = AdmissionUnit::query()
-            ->where('admission_institution_id', $du->id)
+            ->where('admission_institution_id', $inst->id)
             ->where(fn ($q) => $q->where('slug', $unitSlug)->orWhere('code', $unitSlug))
             ->firstOrFail();
 
@@ -310,18 +366,20 @@ class AdmissionController extends Controller
                 ])
                 ->all();
 
+        $short = $inst->short_en ?: strtoupper($inst->code);
         $notice = Notice::query()
             ->published()
-            ->where(function ($q) {
-                $q->where('org', 'like', '%Dhaka University%')
-                    ->orWhere('title', 'like', '%Dhaka University%')
-                    ->orWhere('title_bn', 'like', '%ঢাকা বিশ্ববিদ্যালয়%');
+            ->where('category', 'admission')
+            ->where(function ($q) use ($inst, $short) {
+                $q->where('org', 'like', "%{$short}%")
+                    ->orWhere('title', 'like', "%{$short}%")
+                    ->orWhere('title_bn', 'like', "%{$inst->name_bn}%");
             })
             ->orderByDesc('published_on')
             ->first(['slug', 'title', 'title_bn', 'exam_date']);
 
         return response()->json(['data' => [
-            'institution' => $this->institutionData($du),
+            'institution' => $this->institutionData($inst),
             'unit' => $this->unitData($unit, $this->questionCounts($unit->id)),
             'set' => [
                 'session' => $set->session,

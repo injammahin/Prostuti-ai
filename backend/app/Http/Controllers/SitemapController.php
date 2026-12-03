@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\AdmissionInstitution;
+use App\Models\AdmissionQuestionSet;
 use App\Models\LiveExam;
 use App\Models\Notice;
 use App\Models\Post;
@@ -18,7 +20,7 @@ use Illuminate\Support\Collection;
  */
 class SitemapController extends Controller
 {
-    public const SECTIONS = ['pages', 'bcs', 'questions', 'notices', 'blog'];
+    public const SECTIONS = ['pages', 'bcs', 'admission', 'questions', 'notices', 'blog'];
 
     public function index(): Response
     {
@@ -45,6 +47,7 @@ class SitemapController extends Controller
         return match ($section) {
             'pages' => $this->pages(),
             'bcs' => ExamPages::paths()->filter(fn (Carbon $changed, string $path): bool => $path === '/bcs' || str_starts_with($path, '/bcs/')),
+            'admission' => $this->admission(),
             'questions' => QuestionPages::paths(),
             'notices' => $this->notices(),
             'blog' => $this->posts(),
@@ -87,6 +90,38 @@ class SitemapController extends Controller
     {
         return Notice::query()->published()->orderByDesc('published_on')->get(['slug', 'updated_at'])->toBase()
             ->mapWithKeys(fn (Notice $notice): array => ["/notices/{$notice->slug}" => $notice->updated_at]);
+    }
+
+    /**
+     * @return Collection<string, Carbon|null>
+     */
+    private function admission(): Collection
+    {
+        $urls = collect(['/admission' => now()]);
+        $institutions = AdmissionInstitution::query()->active()->with('units')->get();
+
+        foreach ($institutions as $inst) {
+            $urls->put("/admission/{$inst->code}", $inst->updated_at);
+            foreach ($inst->units as $unit) {
+                $unitSlug = $unit->slug ?: $unit->code;
+                $urls->put("/admission/{$inst->code}/{$unitSlug}", $unit->updated_at);
+            }
+        }
+
+        $sets = AdmissionQuestionSet::query()
+            ->where(fn ($q) => $q->where('status', AdmissionQuestionSet::STATUS_PUBLISHED)->orWhere('source', 'template'))
+            ->with('unit.institution')
+            ->get();
+
+        foreach ($sets as $set) {
+            $instCode = $set->unit?->institution?->code;
+            $unitSlug = $set->unit?->slug ?: $set->unit?->code;
+            if ($instCode && $unitSlug) {
+                $urls->put("/admission/{$instCode}/{$unitSlug}/{$set->session}", $set->updated_at);
+            }
+        }
+
+        return $urls;
     }
 
     /**

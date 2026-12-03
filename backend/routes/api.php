@@ -54,6 +54,10 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('admission/units/{unit}', [AdmissionController::class, 'unit'])->name('admission.units.show');
     Route::get('admission/units/{unit}/papers/{session}', [AdmissionController::class, 'paper'])->name('admission.units.paper');
     Route::get('admission/subjects', [AdmissionController::class, 'subjects'])->name('admission.subjects');
+    Route::get('admission/public', [AdmissionController::class, 'publicIndex'])->name('admission.public');
+    Route::get('admission/public/{code}', [AdmissionController::class, 'instOverview'])->name('admission.public.inst');
+    Route::get('admission/public/{code}/{unitSlug}', [AdmissionController::class, 'instUnit'])->name('admission.public.unit');
+    Route::get('admission/public/{code}/{unitSlug}/{session}', [AdmissionController::class, 'instPaper'])->name('admission.public.paper');
     Route::get('admission/du', [AdmissionController::class, 'duOverview'])->name('admission.du');
     Route::get('admission/du/{unitSlug}', [AdmissionController::class, 'duUnit'])->name('admission.du.unit');
     Route::get('admission/du/{unitSlug}/{session}', [AdmissionController::class, 'duPaper'])->name('admission.du.paper');

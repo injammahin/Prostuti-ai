@@ -8,6 +8,7 @@ import {
   faClock,
   faFlag,
   faHourglassHalf,
+  faLock,
   faPlay,
 } from "@fortawesome/free-solid-svg-icons"
 import { PageLoader } from "@/components/Loaders"
@@ -42,29 +43,35 @@ function shortUnitTitleBn(code, nameBn) {
 }
 
 export default function DuPaper() {
-  const { unitSlug, session } = useParams()
-  const { L, num } = useApp()
+  const { code = "du", unitSlug, session } = useParams()
+  const { user, L, num } = useApp()
   const { data, loading, error } = useApi(
-    () => admissionApi.duPaper(unitSlug, session),
-    [unitSlug, session],
-    { key: `du-paper-${unitSlug}-${session}` }
+    () => admissionApi.publicPaper(code, unitSlug, session),
+    [code, unitSlug, session],
+    { key: `adm-paper-${code}-${unitSlug}-${session}` }
   )
   const [revealed, setRevealed] = useState({})
   const [reportQ, setReportQ] = useState(null)
 
   const payload = data?.data
+  const inst = payload?.institution
   const unit = payload?.unit
   const set = payload?.set
   const notice = payload?.notice
   const questions = payload?.questions || []
+  const FREE_LIMIT = 5
+  const isGated = !user && questions.length > FREE_LIMIT
+  const visibleQuestions = isGated ? questions.slice(0, FREE_LIMIT) : questions
+  const lockedCount = Math.max(0, questions.length - FREE_LIMIT)
 
   // Short Bangla SEO title (<= 60 chars) + full meta description
+  const shortInstBn = inst?.short_bn || (code === "du" ? "ঢাবি" : code.toUpperCase())
   const seoTitle = unit
-    ? `ঢাবি ${shortUnitTitleBn(unit.code, unit.name_bn)} ${session} প্রশ্ন ও সমাধান | bd3schools`
-    : `ঢাবি ভর্তি প্রশ্ন ${session} | bd3schools`
+    ? `${shortInstBn} ${shortUnitTitleBn(unit.code, unit.name_bn)} ${session} প্রশ্ন ও সমাধান | bd3schools`
+    : `${shortInstBn} ভর্তি প্রশ্ন ${session} | bd3schools`
 
   const seoDesc = unit
-    ? `ঢাকা বিশ্ববিদ্যালয় ${unit.name_bn} (${session}) ভর্তি পরীক্ষার প্রশ্ন, নির্ভুল উত্তরমালা, এইচএসসি অধ্যায়ভিত্তিক বাংলা ব্যাখ্যা এবং সময় ধরে অনলাইন মডেল টেস্ট।`
+    ? `${inst?.name_bn || shortInstBn} ${unit.name_bn} (${session}) ভর্তি পরীক্ষার প্রশ্ন, নির্ভুল উত্তরমালা, এইচএসসি অধ্যায়ভিত্তিক বাংলা ব্যাখ্যা এবং সময় ধরে অনলাইন মডেল টেস্ট।`
     : undefined
 
   const jsonLd =
@@ -75,18 +82,19 @@ export default function DuPaper() {
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Home", item: "https://bd3schools.com/" },
-              { "@type": "ListItem", position: 2, name: "DU Admission", item: "https://bd3schools.com/admission/du" },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: unit.name_bn,
-                item: `https://bd3schools.com/admission/du/${unit.slug || unitSlug}`,
-              },
+              { "@type": "ListItem", position: 2, name: "Admission", item: "https://bd3schools.com/admission" },
+              { "@type": "ListItem", position: 3, name: inst?.name_bn || shortInstBn, item: `https://bd3schools.com/admission/${code}` },
               {
                 "@type": "ListItem",
                 position: 4,
+                name: unit.name_bn,
+                item: `https://bd3schools.com/admission/${code}/${unit.slug || unitSlug}`,
+              },
+              {
+                "@type": "ListItem",
+                position: 5,
                 name: session,
-                item: `https://bd3schools.com/admission/du/${unit.slug || unitSlug}/${session}`,
+                item: `https://bd3schools.com/admission/${code}/${unit.slug || unitSlug}/${session}`,
               },
             ],
           },
@@ -96,7 +104,7 @@ export default function DuPaper() {
             mainEntity: [
               {
                 "@type": "Question",
-                name: `ঢাবি ${unit.name_bn} ${session} পরীক্ষার নম্বর ও সময় কত?`,
+                name: `${shortInstBn} ${unit.name_bn} ${session} পরীক্ষার নম্বর ও সময় কত?`,
                 acceptedAnswer: {
                   "@type": "Answer",
                   text: `পূর্ণমান ${set.total_marks || 100}, সময় ${set.duration_min || 90} মিনিট এবং প্রতিটি ভুল উত্তরের জন্য ${set.negative_mark ?? 0.25} নম্বর কাটা হয়।`,
@@ -104,7 +112,7 @@ export default function DuPaper() {
               },
               {
                 "@type": "Question",
-                name: `ঢাবি ${unit.name_bn} ${session} প্রশ্ন ও বাংলা সমাধান কোথায় পাব?`,
+                name: `${shortInstBn} ${unit.name_bn} ${session} প্রশ্ন ও বাংলা সমাধান কোথায় পাব?`,
                 acceptedAnswer: {
                   "@type": "Answer",
                   text: `bd3schools-এ অধ্যায়ভিত্তিক ট্যাগ ও মূল বাংলা ব্যাখ্যাসহ পুরো প্রশ্নপত্র অনুশীলন করতে পারবেন।`,
@@ -138,7 +146,7 @@ export default function DuPaper() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
       <Link
-        to={`/admission/du/${unit.slug || unitSlug}`}
+        to={`/admission/${code}/${unit.slug || unitSlug}`}
         className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-primary"
       >
         <FontAwesomeIcon icon={faArrowLeft} />
@@ -147,7 +155,7 @@ export default function DuPaper() {
 
       <div className="mt-4 rounded-2xl border bg-card p-6">
         <h1 className="text-xl font-extrabold sm:text-2xl">
-          {L(`DU ${unit.name_en} — ${session}`, `ঢাবি ${unit.name_bn} — ${session}`)}
+          {L(`${inst?.short_en || code.toUpperCase()} ${unit.name_en} — ${session}`, `${shortInstBn} ${unit.name_bn} — ${session}`)}
         </h1>
 
         <div className="mt-3 flex flex-wrap gap-3 text-xs text-muted-foreground">
@@ -205,7 +213,7 @@ export default function DuPaper() {
         </div>
       ) : (
         <div className="mt-6 space-y-4">
-          {questions.map((q, idx) => {
+          {visibleQuestions.map((q, idx) => {
             const showAns = Boolean(revealed[q.id])
             return (
               <div key={q.id} className="rounded-2xl border bg-card p-5">
@@ -278,6 +286,40 @@ export default function DuPaper() {
               </div>
             )
           })}
+
+          {isGated && (
+            <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-6 text-center shadow-sm sm:p-8">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/15 text-primary">
+                <FontAwesomeIcon icon={faLock} className="text-lg" />
+              </div>
+              <h2 className="mt-3 text-lg font-extrabold sm:text-xl">
+                {L(
+                  `Unlock all ${lockedCount} remaining questions for free`,
+                  `বাকি ${num(lockedCount)}টি প্রশ্ন, উত্তর ও ব্যাখ্যা ফ্রি আনলক করুন`
+                )}
+              </h2>
+              <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">
+                {L(
+                  "Create a free bd3schools account or log in to view every question, Bangla explanations, timed model tests, and mistake review.",
+                  "ফ্রি অ্যাকাউন্ট তৈরি করে বা লগইন করে এই প্রশ্নপত্রের সব প্রশ্ন, বাংলা ব্যাখ্যা, টাইমড মডেল টেস্ট এবং ভুল প্রশ্নের নোটবুক সম্পূর্ণ ফ্রিতে ব্যবহার করুন।"
+                )}
+              </p>
+              <div className="mt-5 flex flex-wrap justify-center gap-3">
+                <Link
+                  to="/signup"
+                  className="inline-flex items-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:opacity-95"
+                >
+                  {L("Create Free Account", "ফ্রি অ্যাকাউন্ট খুলুন")}
+                </Link>
+                <Link
+                  to="/login"
+                  className="inline-flex items-center rounded-full border bg-background px-6 py-2.5 text-sm font-semibold hover:bg-muted"
+                >
+                  {L("Log in", "লগইন করুন")}
+                </Link>
+              </div>
+            </div>
+          )}
         </div>
       )}
 

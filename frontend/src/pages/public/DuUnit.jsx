@@ -9,20 +9,21 @@ import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 
 export default function DuUnit() {
-  const { unitSlug } = useParams()
+  const { code = "du", unitSlug } = useParams()
   const { L, num } = useApp()
-  const { data, loading, error } = useApi(() => admissionApi.duUnit(unitSlug), [unitSlug], { key: `du-unit-${unitSlug}` })
+  const { data, loading, error } = useApi(() => admissionApi.publicUnit(code, unitSlug), [code, unitSlug], { key: `adm-unit-${code}-${unitSlug}` })
 
   const unit = data?.data
+  const inst = unit?.institution
 
   useSeo({
     title: unit
-      ? L(`DU ${unit.name_en} Past Papers | bd3schools`, `ঢাবি ${unit.name_bn} বিগত প্রশ্ন | bd3schools`)
-      : "DU Unit Papers | bd3schools",
+      ? L(`${inst?.short_en || code.toUpperCase()} ${unit.name_en} Past Papers | bd3schools`, `${inst?.short_bn || ""} ${unit.name_bn} বিগত প্রশ্ন | bd3schools`)
+      : "Admission Unit Papers | bd3schools",
     description: unit
       ? L(
-          `Previous admission question papers and solutions for Dhaka University ${unit.name_en}.`,
-          `ঢাকা বিশ্ববিদ্যালয় ${unit.name_bn}-এর বিগত বছরের ভর্তি পরীক্ষার প্রশ্নপত্র ও বাংলা সমাধান।`
+          `Previous admission question papers and solutions for ${inst?.name_en || code.toUpperCase()} ${unit.name_en}.`,
+          `${inst?.name_bn || ""} ${unit.name_bn}-এর বিগত বছরের ভর্তি পরীক্ষার প্রশ্নপত্র ও বাংলা সমাধান।`
         )
       : undefined,
   })
@@ -32,16 +33,16 @@ export default function DuUnit() {
     return (
       <EmptyState
         title={L("Unit not found", "ইউনিট পাওয়া যায়নি")}
-        action={<Link to="/admission/du" className="font-semibold text-primary">{L("Back to DU", "ঢাবি পাতায় ফিরুন")}</Link>}
+        action={<Link to={`/admission/${code}`} className="font-semibold text-primary">{L("Back to university", "বিশ্ববিদ্যালয় পাতায় ফিরুন")}</Link>}
       />
     )
   }
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
-      <Link to="/admission/du" className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-primary">
+      <Link to={`/admission/${code}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-primary">
         <FontAwesomeIcon icon={faArrowLeft} />
-        {L("All DU Units", "সব ঢাবি ইউনিট")}
+        {L(inst?.name_en || "All Units", inst?.name_bn || "সব ইউনিট")}
       </Link>
 
       <div className="mt-4 rounded-2xl border bg-card p-6">
@@ -69,7 +70,7 @@ export default function DuUnit() {
           {unit.sessions.map((s) => (
             <Link
               key={s.session}
-              to={`/admission/du/${unit.slug || unitSlug}/${s.session}`}
+              to={`/admission/${code}/${unit.slug || unitSlug}/${s.session}`}
               className="flex items-center justify-between rounded-xl border bg-card p-4 transition-colors hover:border-primary/40"
             >
               <div className="flex items-center gap-3">

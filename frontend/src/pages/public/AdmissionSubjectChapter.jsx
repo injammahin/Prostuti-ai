@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faArrowLeft } from "@fortawesome/free-solid-svg-icons"
+import { faArrowLeft, faLock } from "@fortawesome/free-solid-svg-icons"
 import { PageLoader } from "@/components/Loaders"
 import { EmptyState } from "@/components/shared"
 import { admissionApi } from "@/lib/api"
@@ -12,7 +12,7 @@ export default function AdmissionSubjectChapter() {
   const params = useParams()
   const subject = params.subject
   const chapter = params["*"] ?? params.chapter ?? ""
-  const { L, num } = useApp()
+  const { user, L, num } = useApp()
   const decodedChapter = decodeURIComponent(chapter)
   const { data, loading, error } = useApi(
     () => admissionApi.subjectChapter(subject, decodedChapter),
@@ -54,7 +54,13 @@ export default function AdmissionSubjectChapter() {
       </div>
 
       <div className="mt-6 space-y-4">
-        {(payload.questions || []).map((q, idx) => (
+        {(() => {
+          const allQs = payload.questions || []
+          const gated = !user && allQs.length > 5
+          const shown = gated ? allQs.slice(0, 5) : allQs
+          return (
+            <>
+              {shown.map((q, idx) => (
           <div key={q.id} className="rounded-2xl border bg-card p-5">
             <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
               <span className="font-bold text-foreground">{num(idx + 1)}.</span>
@@ -91,7 +97,31 @@ export default function AdmissionSubjectChapter() {
               </p>
             )}
           </div>
-        ))}
+              ))}
+              {gated && (
+                <div className="rounded-2xl border-2 border-primary/30 bg-primary/5 p-6 text-center shadow-sm">
+                  <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-primary/15 text-primary">
+                    <FontAwesomeIcon icon={faLock} />
+                  </div>
+                  <h2 className="mt-3 text-lg font-bold">
+                    {L(
+                      `Log in to unlock ${allQs.length - 5} more questions in this chapter`,
+                      `এই অধ্যায়ের বাকি ${num(allQs.length - 5)}টি প্রশ্ন ফ্রি দেখতে লগইন করুন`
+                    )}
+                  </h2>
+                  <div className="mt-4 flex flex-wrap justify-center gap-3">
+                    <Link to="/signup" className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground">
+                      {L("Create Free Account", "ফ্রি অ্যাকাউন্ট খুলুন")}
+                    </Link>
+                    <Link to="/login" className="rounded-full border bg-background px-5 py-2 text-sm font-semibold">
+                      {L("Log in", "লগইন করুন")}
+                    </Link>
+                  </div>
+                </div>
+              )}
+            </>
+          )
+        })()}
       </div>
     </div>
   )

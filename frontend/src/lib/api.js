@@ -261,6 +261,10 @@ export const admissionApi = {
   duOverview: () => api("/admission/du"),
   duUnit: (unitSlug) => api(`/admission/du/${encodeURIComponent(unitSlug)}`),
   duPaper: (unitSlug, session) => api(`/admission/du/${encodeURIComponent(unitSlug)}/${encodeURIComponent(session)}`),
+  publicIndex: () => api("/admission/public"),
+  publicInst: (code) => api(`/admission/public/${encodeURIComponent(code)}`),
+  publicUnit: (code, unitSlug) => api(`/admission/public/${encodeURIComponent(code)}/${encodeURIComponent(unitSlug)}`),
+  publicPaper: (code, unitSlug, session) => api(`/admission/public/${encodeURIComponent(code)}/${encodeURIComponent(unitSlug)}/${encodeURIComponent(session)}`),
   subjectChapter: (subjectSlug, chapter) => api(`/admission/subject/${encodeURIComponent(subjectSlug)}?chapter=${encodeURIComponent(chapter)}`),
 }
 

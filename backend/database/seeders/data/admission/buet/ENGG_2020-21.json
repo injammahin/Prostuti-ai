@@ -1,0 +1,152 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2020-21",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/higher-math/%E0%A6%9C%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোভিড-১৯ (COVID-19) অতিমারী সময়ে $4 \\times 10^3$ kg ভরের একটি পিকআপ ট্রাক এবং $10^3$ kg ভরের একটি মাইক্রোবাস অক্সিজেন সিলিন্ডার সরবরাহের জন্য একটি হাসপাতালে যাচ্ছিল। পিকআপ ট্রাকের বেগ ঘণ্টায় 80 km ছিল। একই গতিশক্তি সম্পন্ন হতে হলে মাইক্রোবাসকে কত বেগে চলতে হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$120$ kmh$^{-1}$",
+        "b": "$140$ kmh$^{-1}$",
+        "c": "$160$ kmh$^{-1}$",
+        "d": "$200$ kmh$^{-1}$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$160$ kmh$^{-1}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "200 kg ভরের একটি কৃত্রিম উপগ্রহকে ভূ-পৃষ্ঠ থেকে একটি নির্দিষ্ট উচ্চতায় তুলে তার মধ্যে 6000 MJ গতিশক্তি দেয়া হলো। উপগ্রহটি কত উচ্চতায় পৃথিবীকে পরিভ্রমণ করবে? পৃথিবীর ভর $6 \\times 10^{24}$ kg, ব্যাসার্ধ 6400 km এবং $G = 6.6 \\times 10^{-11}$ Nm$^2$kg$^{-2}$। (Written Question, Options Generated)",
+      "options": {
+        "a": "$300$ km",
+        "b": "$200$ km",
+        "c": "$250$ km",
+        "d": "$400$ km"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$200$ km' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি ইলেকট্রিক কেটলির সাহায্যে 2 kg পানির তাপমাত্রা 25$^\\circ$C থেকে 80$^\\circ$C এ উন্নীত করলে এন্ট্রপির পরিবর্তন বের কর। পানির আপেক্ষিক তাপ 4200 Jkg$^{-1}$K$^{-1}$। (Written Question, Options Generated)",
+      "options": {
+        "a": "$1222.75$ JK$^{-1}$",
+        "b": "$1422.75$ JK$^{-1}$",
+        "c": "$1622.75$ JK$^{-1}$",
+        "d": "$1022.75$ JK$^{-1}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1422.75$ JK$^{-1}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "আলোর ধর্ম",
+      "question_bn": "টাংস্টেন ধাতুতে আলোকতড়িৎ বিচ্ছুরণ সংঘটনের সর্বোচ্চ তরঙ্গদৈর্ঘ্য 230 nm। উক্ত ধাতুতে কত তরঙ্গদৈর্ঘ্যের আলো ফেললে নির্গত ইলেকট্রনের সর্বোচ্চ গতিশক্তি 1.5 eV হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$200$ nm",
+        "b": "$150$ nm",
+        "c": "$180$ nm",
+        "d": "$210$ nm"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$180$ nm' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "একটি এক্স-রে টিউবকে 80 kV বিভব পার্থক্যে রাখা হলে, লক্ষ্যবস্তুতে ইলেকট্রনগুলো সর্বোচ্চ কতবেগে আঘাত করবে? আঘাতের পর ইলেকট্রনের শক্তির 2% এক্স-রে বর্ণালিতে রূপান্তরিত হলে উৎপন্ন বর্ণালির সর্বনিম্ন তরঙ্গদৈর্ঘ্য কত হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$1.67 \\times 10^8$ ms$^{-1}$, $0.776$ nm",
+        "b": "$1.50 \\times 10^8$ ms$^{-1}$, $0.500$ nm",
+        "c": "$1.67 \\times 10^8$ ms$^{-1}$, $0.650$ nm",
+        "d": "$1.80 \\times 10^8$ ms$^{-1}$, $0.776$ nm"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.67 \\times 10^8$ ms$^{-1}$, $0.776$ nm' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "জটিল সংখ্যা",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$-1 + \\sqrt{3}i$ জটিল সংখ্যাটিকে পোলার আকারে প্রকাশ কর। অতঃপর মডুলাস এবং আর্গুমেন্ট নির্ণয় কর। (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "$2(cos(\\pi/3) + i sin(\\pi/3))$, $2$, $\\pi/3$",
+        "b": "$2(cos(2\\pi/3) + i sin(2\\pi/3))$, $2$, $2\\pi/3$",
+        "c": "$4(cos(2\\pi/3) + i sin(2\\pi/3))$, $4$, $2\\pi/3$",
+        "d": "$2(cos(5\\pi/6) + i sin(5\\pi/6))$, $2$, $5\\pi/6$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'জটিল সংখ্যা' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$2(cos(2\\pi/3) + i sin(2\\pi/3))$, $2$, $2\\pi/3$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

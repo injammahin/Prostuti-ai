@@ -1,0 +1,61 @@
+{
+  "institution_code": "ru",
+  "unit_code": "C",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/rajshahi-university/জীববিজ্ঞান-19765/2022/mcq",
+    "https://sattacademy.com/ques-bank/rajshahi-university/রসায়ন/2022/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন ও রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "বোলতা বা পিপড়া কামড়ালে মানুষের দেহে কোন এসিড প্রবেশ করে?",
+      "options": {
+        "a": "সাইট্রিক এসিড",
+        "b": "ফালডিক এসিড",
+        "c": "ফরমিক এসিড",
+        "d": "হাইড্রোক্লোরিক এসিড"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন ও রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'ফরমিক এসিড'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Biology",
+      "paper": "1st",
+      "chapter": "কোষ ও এর গঠন / শারীরতত্ত্ব",
+      "topic": "জীববিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "চুলের রং কালো হয় কোন পদার্থের উপস্থিতিতে?",
+      "options": {
+        "a": "অ্যামিনো এসিড",
+        "b": "কেরাটিন",
+        "c": "মেলানিন",
+        "d": "কোবাটিন"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চমাধ্যমিক জীববিজ্ঞানের 'কোষ ও এর গঠন / শারীরতত্ত্ব' অধ্যায় অনুযায়ী সঠিক উত্তর 'মেলানিন'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

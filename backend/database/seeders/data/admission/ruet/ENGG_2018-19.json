@@ -1,0 +1,61 @@
+{
+  "institution_code": "ruet",
+  "unit_code": "ENGG",
+  "session": "2018-19",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/ruet/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/ruet/chemistry/%E0%A6%AE%E0%A7%8C%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4-%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%93-%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "ফেনল থেকে বেনজিন তৈরির জন্য জিংক চূর্ণের সাথে কত তাপমাত্রায় উত্তপ্ত করতে হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "$100^\\circ$C",
+        "b": "$400^\\circ$C",
+        "c": "$200^\\circ$C",
+        "d": "$600^\\circ$C"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$400^\\circ$C'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$P_4 + 3OH^- + 3H_2O \\xrightarrow{\\Delta}$ এই বিক্রিয়ার প্রধান উৎপাদসমূহ কী কী? (Written Question, Options Generated)",
+      "options": {
+        "a": "$P_2O_5 + H_2$",
+        "b": "$H_3PO_4 + HCl$",
+        "c": "$PH_3 + H_2PO_2^-$",
+        "d": "$PCl_5 + H_2O$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$PH_3 + H_2PO_2^-$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "institution_code": "agri",
+  "unit_code": "AGRI",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A6%97%E0%A6%A4-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/agri-cluster/physics/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%B2%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "নিচের কোনটি $K_2CrO_4$ দ্রবণে হলুদ অধঃক্ষেপ দেয়?",
+      "options": {
+        "a": "$Li^+$",
+        "b": "$Pb^{2+}$",
+        "c": "$Ca^{2+}$",
+        "d": "$Al^{3+}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$Pb^{2+}$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোন আয়নটি আর্গনের ($Ar$) সাথে আইসোইলেকট্রনিক?",
+      "options": {
+        "a": "$Mg^{2+}$",
+        "b": "$Ca^+$",
+        "c": "$Cl^-$",
+        "d": "$Br^-$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$Cl^-$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "প্রতি $10^\\circ C$ তাপমাত্রা বৃদ্ধিতে কোনো বিক্রিয়ার হার দ্বিগুণ বৃদ্ধি পায়। যদি তাপমাত্রা $110^\\circ C$ থেকে $150^\\circ C$ এ উন্নীত হয় তবে বিক্রিয়ার হার কত গুণ বৃদ্ধি পাবে?",
+      "options": {
+        "a": "$4$",
+        "b": "$8$",
+        "c": "$16$",
+        "d": "$32$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$16$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$CH_3CH = CH - CH(OH) - CH_3$ যৌগে কতটি স্টেরিও আইসোমার সম্ভব?",
+      "options": {
+        "a": "$2$",
+        "b": "$4$",
+        "c": "$8$",
+        "d": "$16$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$4$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "নিচের কোনটি হেটেরোসাইক্লিক যৌগ?",
+      "options": {
+        "a": "নাইট্রোবেনজিন",
+        "b": "ন্যাপথালিন",
+        "c": "পিরিডিন",
+        "d": "বেনজিন ডায়াজোনিয়াম লবণ"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'পিরিডিন'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি সিস্টেমে গ্যাসের চাপ $1.0 \\times 10^5 \\text{ Pa}$ স্থির রেখে $600 \\text{ kJ}$ তাপশক্তি সরবরাহ করা হলো। এর ফলে আয়তন $1.5 \\text{ m}^3$ থেকে $2.0 \\text{ m}^3$ হলো। অন্তঃস্থ শক্তির পরিবর্তন কত $kJ$?",
+      "options": {
+        "a": "$100$",
+        "b": "$250$",
+        "c": "$550$",
+        "d": "$650$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$550$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি ত্রুটিপূর্ণভাবে দাগাঙ্কিত থার্মোমিটার স্বাভাবিক চাপে গলিত বরফে $5^\\circ$ ও ফুটন্ত পানিতে $95^\\circ$ পাঠ দেয়। কত $^\\circ C$ তাপমাত্রায় থার্মোমিটারটি সঠিক পাঠ দেয়?",
+      "options": {
+        "a": "$45$",
+        "b": "$50$",
+        "c": "$55$",
+        "d": "$60$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$50$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$\\frac{\\pi}{5} \\text{ Nm}$ মানের একটি টর্ক $30 \\text{ rpm}$ বেগে ঘূর্ণায়মান একটি চাকাটিকে $10 \\text{ s}$ এ থামিয়ে দেয়। চাকার জড়তার ভ্রামক কত $\\text{ kgm}^2$?",
+      "options": {
+        "a": "$2$",
+        "b": "$2\\pi$",
+        "c": "$6\\pi$",
+        "d": "$15$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$2$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    }
+  ]
+}

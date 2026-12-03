@@ -30,6 +30,10 @@ class ReportController extends Controller
             },
         ]);
 
+        if ($target instanceof Question) {
+            $target->increment('reported_count');
+        }
+
         return response()->json(['message' => 'Report saved.'], 201);
     }
 }

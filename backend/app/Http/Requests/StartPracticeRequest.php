@@ -31,6 +31,8 @@ class StartPracticeRequest extends FormRequest
             'count' => ['nullable', 'integer', 'min:5', 'max:200'],
             // A previous paper, written as on questions' source, e.g. "47th BCS".
             'paper' => ['nullable', 'string', 'max:60'],
+            // An admission unit (university admission portal); with "past", paper is its session, e.g. "2025-26".
+            'unit' => ['nullable', 'integer', Rule::exists('admission_units', 'id')],
         ];
     }
 }

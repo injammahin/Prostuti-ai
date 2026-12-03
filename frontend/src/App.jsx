@@ -56,6 +56,10 @@ const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
 const NoticePage = p(() => import("@/pages/public/NoticePage"))
 const ServerPage = p(() => import("@/pages/public/ServerPage"))
+const DuLanding = p(() => import("@/pages/public/DuLanding"))
+const DuUnit = p(() => import("@/pages/public/DuUnit"))
+const DuPaper = p(() => import("@/pages/public/DuPaper"))
+const AdmissionSubjectChapter = p(() => import("@/pages/public/AdmissionSubjectChapter"))
 const Legal = p(() => import("@/pages/public/Legal"))
 const Login = p(() => import("@/pages/auth/Login"))
 const Onboarding = a(() => import("@/pages/auth/Onboarding"))
@@ -66,9 +70,14 @@ const Today = a(() => import("@/pages/app/Today"))
 const UniLayout = a(() => import("@/layouts/UniLayout"))
 const UniHome = a(() => import("@/pages/uni/Home"))
 const UniSubjects = a(() => import("@/pages/uni/Subjects"))
+const UniModelTests = a(() => import("@/pages/uni/ModelTests"))
 const UniNotices = a(() => import("@/pages/uni/Notices"))
 const UniUniversities = a(() => import("@/pages/uni/Universities"))
 const UniSettings = a(() => import("@/pages/uni/Settings"))
+const UniUniversity = a(() => import("@/pages/uni/University"))
+const UniUnit = a(() => import("@/pages/uni/Unit"))
+const UniPractice = a(() => import("@/pages/uni/Practice"))
+const UniPaper = a(() => import("@/pages/uni/Paper"))
 const Practice = a(() => import("@/pages/app/Practice"))
 const QuestionBank = a(() => import("@/pages/app/QuestionBank"))
 const Flashcards = a(() => import("@/pages/app/Flashcards"))
@@ -262,6 +271,10 @@ function AppRoutes() {
           <Route path="privacy" element={<Legal page="privacy" />} />
           <Route path="terms" element={<Legal page="terms" />} />
           <Route path="doctors" element={<Navigate to="/exams" replace />} />
+          <Route path="admission/du" element={<DuLanding />} />
+          <Route path="admission/du/:unitSlug" element={<DuUnit />} />
+          <Route path="admission/du/:unitSlug/:session" element={<DuPaper />} />
+          <Route path="admission/subject/:subject/*" element={<AdmissionSubjectChapter />} />
         </Route>
         <Route path="bcs-papers" element={<OpenBcsPapers />} />
         <Route path="bcs-papers/:number" element={<OpenBcsPapers />} />
@@ -312,9 +325,14 @@ function AppRoutes() {
         <Route path="uni" element={<RequireAuth><UniLayout /></RequireAuth>}>
           <Route index element={<UniHome />} />
           <Route path="subjects" element={<UniSubjects />} />
+          <Route path="model-tests" element={<UniModelTests />} />
           <Route path="notices" element={<UniNotices />} />
           <Route path="notices/:slug" element={<NoticeDetail inApp base="/uni/notices" />} />
           <Route path="universities" element={<UniUniversities />} />
+          <Route path="universities/:code" element={<UniUniversity />} />
+          <Route path="units/:id" element={<UniUnit />} />
+          <Route path="units/:id/papers/:session" element={<UniPaper />} />
+          <Route path="practice/:id" element={<UniPractice />} />
           <Route path="settings" element={<UniSettings />} />
           <Route path="*" element={<Navigate to="/uni" replace />} />
         </Route>

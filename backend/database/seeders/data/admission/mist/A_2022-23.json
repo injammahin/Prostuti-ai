@@ -1,0 +1,83 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "ক্যালসিয়াম কার্বাইডের ($\\text{CaC}_2$) মধ্যে সাধারণ তাপমাত্রায় পানি ফোঁটায় ফোঁটায় যুক্ত করলে কোন গ্যাস উৎপন্ন হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "মিথেন",
+        "b": "ইথাইন (অ্যাসিটিলিন)",
+        "c": "ইথিন",
+        "d": "ইথেন"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'ইথাইন (অ্যাসিটিলিন)'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "অনার্দ্র $\\text{AlCl}_3$ ও $\\text{HCl}$ প্রভাবকের উপস্থিতিতে $300^\\circ\\text{C}$ তাপমাত্রায় বিউটেনকে ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$) উত্তপ্ত করলে সমাণুকরণ প্রক্রিয়ায় কোন যৌগটি উৎপন্ন হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "আইসোবিউটেন ($2$-মিথাইলপ্রোপেন)",
+        "b": "বিউট-২-ইন",
+        "c": "সাইক্লোবিউটেন",
+        "d": "প্রোপেন ও মিথেন"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'আইসোবিউটেন ($2$-মিথাইলপ্রোপেন)'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "একটি ট্রেন $t$ সেকেন্ডে $3t + \\frac{t^2}{8}$ ফুট দূরত্ব অতিক্রম করে। $5$ মিনিট পর ট্রেনটির বেগ কত হবে? (Written Question, Option Generated)",
+      "options": {
+        "a": "$78\\text{ ft/s}$",
+        "b": "$75\\text{ ft/s}$",
+        "c": "$81\\text{ ft/s}$",
+        "d": "$153\\text{ ft/s}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$78\\text{ ft/s}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

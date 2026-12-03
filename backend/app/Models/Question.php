@@ -13,7 +13,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 /**
  * A multiple-choice question. Only questions with status "live" are ever shown to students.
  */
-#[Fillable(['ref', 'subject_id', 'exam_id', 'topic', 'difficulty', 'source', 'lang', 'body', 'options', 'answer_index', 'explanation', 'status'])]
+#[Fillable(['ref', 'subject_id', 'exam_id', 'admission_unit_id', 'question_set_id', 'admission_session', 'number_in_paper', 'question_type', 'paper', 'chapter', 'topic', 'difficulty', 'source', 'lang', 'body', 'options', 'answer_index', 'explanation', 'status', 'verified', 'reported_count', 'answer_confidence', 'review_note'])]
 class Question extends Model
 {
     /** @use HasFactory<QuestionFactory> */
@@ -141,6 +141,16 @@ class Question extends Model
     public function exam(): BelongsTo
     {
         return $this->belongsTo(Exam::class);
+    }
+
+    /**
+     * The university admission unit it belongs to (admission portal), if any.
+     *
+     * @return BelongsTo<AdmissionUnit, $this>
+     */
+    public function admissionUnit(): BelongsTo
+    {
+        return $this->belongsTo(AdmissionUnit::class);
     }
 
     /**

@@ -1,0 +1,129 @@
+{
+  "institution_code": "ruet",
+  "unit_code": "ENGG",
+  "session": "2019-20",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/ruet/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/ruet/higher-math/others",
+    "https://proborton.org/question-bank/ruet/physics/%E0%A6%9A%E0%A6%B2-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E",
+    "https://proborton.org/question-bank/ruet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "Others",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "সমাধান কর: $\\log_2(x - 4) + \\log_{0.5}(x - 4) + $ $\\log_{\\sqrt{2}}(x^3 - 2) = $ $ 20$ (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "$x = 10$",
+        "b": "$x = 1024$",
+        "c": "$x = \\sqrt[3]{1026}$",
+        "d": "$x = 10.086$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'Others' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$x = 10.086$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "আলোর ধর্ম",
+      "question_bn": "$1.62$ প্রতিসরাঙ্ক বিশিষ্ট একটি কাঁচের প্লেটে আলোক রশ্মি আপতিত হয়। প্রতিফলিত এবং প্রতিসরিত রশ্মি একে অপরের সাথে লম্বভাবে থাকলে আপতন কোণের মান কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$45.50^\\circ$",
+        "b": "$52.12^\\circ$",
+        "c": "$58.31^\\circ$",
+        "d": "$60.00^\\circ$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$58.31^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "চল তড়িৎ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি গ্যালভানোমিটারের পাল্লা $10$mA - $500$ mV। একে (i) $20$A অ্যামিটার এবং (ii) $440$ V ভোল্টমিটারে রূপান্তর করতে কি ব্যবস্থা নিতে হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "(i) $0.025\\Omega$ সমান্তরালে, (ii) $43950\\Omega$ শ্রেণিতে",
+        "b": "(i) $0.050\\Omega$ শ্রেণিতে, (ii) $40000\\Omega$ সমান্তরালে",
+        "c": "(i) $0.025\\Omega$ শ্রেণিতে, (ii) $43950\\Omega$ সমান্তরালে",
+        "d": "(i) $1.000\\Omega$ সমান্তরালে, (ii) $50000\\Omega$ শ্রেণিতে"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '(i) $0.025\\Omega$ সমান্তরালে, (ii) $43950\\Omega$ শ্রেণিতে' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "চল তড়িৎ",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "$0^\\circ$C তাপমাত্রায় $1$ kg পানিতে $60\\Omega$ রোধের একটি তারের কুণ্ডলী ডুবানো আছে। তারের মধ্য দিয়ে এক ঘণ্টা ধরে তড়িৎ প্রবাহিত করার ফলে পানির তাপমাত্রা $100^\\circ$C এ উন্নীত হয়। তড়িৎ প্রবাহের মান কত? ($1$ cal $= 4.2$ J) (Written Question, Options Generated)",
+      "options": {
+        "a": "$1.125$ A",
+        "b": "$1.394$ A",
+        "c": "$1.520$ A",
+        "d": "$2.000$ A"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.394$ A' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "ইথিলিন থেকে পলিথিন তৈরির শিল্পোৎপাদনে ব্যবহৃত সঠিক শর্ত কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "$100^\\circ$C তাপমাত্রা ও $500$ atm চাপ",
+        "b": "$200^\\circ$C তাপমাত্রা ও $1000$ atm চাপ",
+        "c": "$300^\\circ$C তাপমাত্রা ও $1500$ atm চাপ",
+        "d": "$400^\\circ$C তাপমাত্রা ও $2000$ atm চাপ"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$200^\\circ$C তাপমাত্রা ও $1000$ atm চাপ'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%9A%E0%A6%B2-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "চল তড়িৎ",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "চিত্রের বর্তনীতে বিদ্যুৎপ্রবাহ i এর মান কত? a এবং b বিন্দুদ্বয়ের মধ্যে বিভব পার্থক্য কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.264$ A, $4$ V",
+        "b": "$0.5$ A, $5$ V",
+        "c": "$0.150$ A, $3.2$ V",
+        "d": "$0.264$ A, $2.1$ V"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.264$ A, $4$ V' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একখণ্ড প্রাচীন গাছের $^{14}C$ ও $^{12}C$ এর অনুপাত বর্তমানকালের জীবিত গাছের ওই অনুপাতের $\\frac{1}{12}$ অংশ। $^{14}C$ এর অর্ধায়ু 5570 বছর। প্রাচীন গাছটির বয়স নির্ণয় কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$19972.5$ বছর",
+        "b": "$15572.5$ বছর",
+        "c": "$22451.4$ বছর",
+        "d": "$18023.4$ বছর"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$19972.5$ বছর' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "Si ও Ge ডায়োড দুটির নী-ভোল্টেজ যথাক্রমে 0.7 V এবং 0.3 V। ডায়োড দুটি চিত্র অনুযায়ী সংযুক্ত। 4.8 k$\\Omega$ রোধের মধ্য দিয়ে কত তড়িৎ প্রবাহিত হবে? Ge ডায়োডটি উল্টাভাবে সংযোগ দিলে রোধের দুই প্রান্তের বিভব পার্থক্য কত হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$2.29$ mA, $0$ V",
+        "b": "$2.50$ mA, $12$ V",
+        "c": "$2.29$ mA, $11$ V",
+        "d": "$1.50$ mA, $0$ V"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'সেমিকন্ডাক্টর ও ইলেকট্রনিক্স' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$2.29$ mA, $0$ V' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

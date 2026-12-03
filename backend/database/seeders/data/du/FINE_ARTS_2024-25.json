@@ -1,0 +1,303 @@
+{
+  "institution_code": "du",
+  "unit_code": "FINE_ARTS",
+  "session": "2024-25",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://sattacademy.com/আন্ডারগ্র্যাজুয়েট-প্রোগ্রাম-ভর্তি-পরীক্ষা-২০২৪-২০২৫-চারুকলা-ইউনিট/all/mcq-questions"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "বাংলাদেশের রাষ্ট্রীয় মনোগ্রামে তারকা চিহ্নের সংখ্যা-",
+      "options": {
+        "a": "২টি",
+        "b": "৩টি",
+        "c": "৪টি",
+        "d": "৫টি"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '৪টি'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "দেশে প্রথম AI সংবাদ পাঠিকার নাম-",
+      "options": {
+        "a": "সোফিয়া",
+        "b": "লিসা",
+        "c": "সানা",
+        "d": "অপরাজিতা"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'অপরাজিতা'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "হোমো স্যাপিয়েন্স অর্থ-",
+      "options": {
+        "a": "বুদ্ধিমান মানুষ",
+        "b": "সৃজনশীল মানুষ",
+        "c": "চতুর মানুষ",
+        "d": "উভলিঙ্গ মানুষ"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'বুদ্ধিমান মানুষ'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "গ্রাফিতি-",
+      "options": {
+        "a": "দেয়াললিপি ও দেয়ালচিত্র",
+        "b": "গ্রাফিক প্রিন্ট",
+        "c": "গ্রাফাইটের দেয়াল",
+        "d": "গ্রাফযুক্ত চিত্র"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'দেয়াললিপি ও দেয়ালচিত্র'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "রাজা রবি বর্মার আসল পরিচয়-",
+      "options": {
+        "a": "সম্রাট",
+        "b": "রাজা",
+        "c": "চিত্রশিল্পী",
+        "d": "জমিদার"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'চিত্রশিল্পী'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "কোম্পানি শৈলী প্রবর্তনের শহর-",
+      "options": {
+        "a": "কলকাতা",
+        "b": "দিল্লী",
+        "c": "বোম্বে",
+        "d": "মুর্শিদাবাদ"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'মুর্শিদাবাদ'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "One who loves books is called a-",
+      "options": {
+        "a": "bibliographer",
+        "b": "bibliophile",
+        "c": "book-maker",
+        "d": "book-lover"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'bibliophile'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "Choose the correct spelling-",
+      "options": {
+        "a": "Grafiti",
+        "b": "Graffiti",
+        "c": "Grafitti",
+        "d": "Graffitfi"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'Graffiti'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "বাংলাদেশ দিনে দিনে উন্নতি করুক'-এর সঠিক ইংরেজি",
+      "options": {
+        "a": "Bangladesh is prospering day by day",
+        "b": "Bangladesh is developing day by day",
+        "c": "May Bangladesh succeed day by day",
+        "d": "May Bangladesh prosper day by day"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'May Bangladesh prosper day by day'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "'Feedback' stands for-",
+      "options": {
+        "a": "encouragement",
+        "b": "opinion",
+        "c": "help",
+        "d": "correction"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'opinion'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 10
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "Typography শব্দের বাংলা-",
+      "options": {
+        "a": "চিত্রলিপি",
+        "b": "টাইপরাইটার",
+        "c": "মুদ্রাক্ষরশিল্প",
+        "d": "অক্ষরের চিত্র"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'মুদ্রাক্ষরশিল্প'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 11
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "সঠিক বানান-",
+      "options": {
+        "a": "নিয়মানুবর্তিতা",
+        "b": "নিয়মানুবর্তীতা",
+        "c": "নিয়মানুবর্তিতা",
+        "d": "নিয়মানুবর্তীতা"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'নিয়মানুবর্তিতা'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 12
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "'নন্দন' শব্দটির সমার্থক-",
+      "options": {
+        "a": "অভিনন্দন",
+        "b": "সৌন্দর্য",
+        "c": "সৌখিনতা",
+        "d": "বিলাস"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'সৌন্দর্য'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 13
+    }
+  ]
+}

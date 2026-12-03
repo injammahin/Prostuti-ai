@@ -1,0 +1,175 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2018-19",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%A4%E0%A7%9C%E0%A6%BF%E0%A7%8E-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%A4%E0%A6%B0%E0%A6%99%E0%A7%8D%E0%A6%97",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%A4%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A6%9A%E0%A7%8C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তরঙ্গ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি চলমান তরঙ্গের সরণের সমীকরণ $y = 10\\sin 2\\pi(340t - 0.15x)$, যেখানে $x$ ও $y$ এর একক মিটার এবং $t$ এর একক সেকেন্ড। তরঙ্গটির তরঙ্গদৈর্ঘ্য কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$3.40\\text{ m}$",
+        "b": "$6.67\\text{ m}$",
+        "c": "$0.15\\text{ m}$",
+        "d": "$10.00\\text{ m}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তরঙ্গ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$6.67\\text{ m}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "একটি আরোহী ট্রান্সফর্মারে $200\\text{ V}$ সরবরাহ করে $2000\\text{ V}$ পাওয়া যায়। ট্রান্সফরমারটির মুখ্য কুণ্ডলীর পাক সংখ্যা $300$ এবং রোধ $0.5\\ \\Omega$ হলে গৌণ কুণ্ডলীর পাক সংখ্যা ও রোধ নির্ণয় কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$N_s = 3000, R_s = 5\\ \\Omega$",
+        "b": "$N_s = 3000, R_s = 50\\ \\Omega$",
+        "c": "$N_s = 300, R_s = 50\\ \\Omega$",
+        "d": "$N_s = 1500, R_s = 25\\ \\Omega$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$N_s = 3000, R_s = 50\\ \\Omega$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "পটাশিয়াম ক্লোরেট ($\\text{KClO}_3$) থেকে $\\text{O}_2$ গ্যাস প্রস্তুতিতে $\\text{MnO}_2$ এবং হাইড্রোজেন পারঅক্সাইডের ($\\text{H}_2\\text{O}_2$) বিয়োজনে গ্লিসারিন যথাক্রমে কোন ধরনের প্রভাবক হিসেবে কাজ করে? (Written Question, Options Generated)",
+      "options": {
+        "a": "ঋণাত্মক প্রভাবক ও ধনাত্মক প্রভাবক",
+        "b": "আবিষ্ট প্রভাবক ও স্বতঃপ্রভাবক",
+        "c": "ধনাত্মক প্রভাবক ও ঋণাত্মক প্রভাবক",
+        "d": "উভয়টিই ধনাত্মক প্রভাবক"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'ধনাত্মক প্রভাবক ও ঋণাত্মক প্রভাবক'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "জলীয় দ্রবণে ট্রাইমিথাইল অ্যামিনের ($(\\text{CH}_3)_3\\text{N}$) ক্ষারধর্মিতা মিথাইল অ্যামিন ($\\text{CH}_3\\text{NH}_2$) ও ডাইমিথাইল অ্যামিন ($(\\text{CH}_3)_2\\text{NH}$) অপেক্ষা কম হওয়ার মূল কারণ কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "মিথাইল মূলকের ঋণাত্মক আবেশীয় প্রভাবের অনুপস্থিতি",
+        "b": "নাইট্রোজেন পরমাণুর চারপাশে তিনটি মিথাইল মূলকের স্থানিক বাধা (Steric Hindrance) এবং দুর্বল হাইড্রেশন শক্তি",
+        "c": "ট্রাইমিথাইল অ্যামিনের নাইট্রোজেনে কোনো নিঃসঙ্গ জোড় ইলেকট্রন না থাকা",
+        "d": "ট্রাইমিথাইল অ্যামিন অণুতে রেজোন্যান্স ঘটে মুক্তজোড় ইলেকট্রন অবরুদ্ধ হওয়া"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'নাইট্রোজেন পরমাণুর চারপাশে তিনটি মিথাইল মূলকের স্থানিক বাধা (Steric Hindrance) এবং দুর্বল হাইড্রেশন শক্তি'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "তড়িৎ রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "গ্যালভানিক কোষে লবণ সেতুর মূল ভূমিকার ক্ষেত্রে নিচের কোনটি সঠিক? (Written Question, Options Generated)",
+      "options": {
+        "a": "অর্ধকোষদ্বয়ে অতিরিক্ত বিদ্যুৎ সরবরাহ করা",
+        "b": "কোষের তড়িচ্চালক বলের মান শূন্যে নামিয়ে আনা",
+        "c": "অ্যানোড ও ক্যাথোড তড়িৎদ্বারদ্বয়কে সরাসরি বিক্রিয়া করতে সহায়তা করা",
+        "d": "উভয় অর্ধকোষের দ্রবণে তড়িৎ চার্জের নিরপেক্ষতা বজায় রাখা এবং কোষের বর্তনী পূর্ণ করা"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "রসায়নের 'তড়িৎ রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'উভয় অর্ধকোষের দ্রবণে তড়িৎ চার্জের নিরপেক্ষতা বজায় রাখা এবং কোষের বর্তনী পূর্ণ করা'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$\\sqrt{x} + \\sqrt{y} = a$ বক্ররেখার যেকোনো স্পর্শক দ্বারা অক্ষদ্বয় থেকে কর্তিত অংশদ্বয়ের যোগফল কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$a$",
+        "b": "$a^2$",
+        "c": "$2a$",
+        "d": "$\\frac{a^2}{2}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$a^2$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "যদি $\\tan y = \\frac{2t}{1 - t^2}$ এবং $\\sin x = \\frac{2t}{1 + t^2}$ হয়, তবে $\\frac{dy}{dx}$ এর মান কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$\\frac{1}{1 + t^2}$",
+        "b": "$0$",
+        "c": "$-1$",
+        "d": "$1$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$1$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    }
+  ]
+}

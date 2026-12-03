@@ -1,0 +1,192 @@
+{
+  "institution_code": "ju",
+  "unit_code": "B",
+  "session": "2025-26",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/jahangirnagar-university/তথ্য-ও-যোগাযোগ-প্রযুক্তি/2025/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "VoIP এর ব্যান্ড উইডথ কত?",
+      "options": {
+        "a": "5 Mbps",
+        "b": "7 Mbps",
+        "c": "5 Mbps",
+        "d": "4 Mbps"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '7 Mbps'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "${(11110.001)}_{2}={(?)}_{10}$",
+      "options": {
+        "a": "25",
+        "b": "125",
+        "c": "125",
+        "d": "125"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '125'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "Zoom ব্যবহার করে পাঠদানকে.....বলা যায়",
+      "options": {
+        "a": "ভার্চুয়াল ক্লাস",
+        "b": "মাল্টিমিডিয়া ক্লাস",
+        "c": "ই-লার্নিং",
+        "d": "অনলাইন ক্লাস"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'ই-লার্নিং'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "$voidmain()int a=3,b;b=2a; printf(\"%d\",b);$ এই প্রোগ্রামে কোন স্ট্যাটমেন্টের জন্য b এর মান 3 হবে?",
+      "options": {
+        "a": "$b=a++;$",
+        "b": "${b}^{+}=a;$",
+        "c": "$b=a--;$",
+        "d": "a ও b উভয়ই"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '$b=a++;$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "ভার্চুয়াল রিয়ালিটির উদ্ভাবক কে?",
+      "options": {
+        "a": "জর্জ চার্লস ডেভল",
+        "b": "জ্যারন চ্যাপল লেনি",
+        "c": "জেমস আরনট",
+        "d": "হার্বাট বোয়ার"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'জ্যারন চ্যাপল লেনি'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "ডাটা কমিউনিকেশন সিস্টেমে নীচের কোনটিকে মিডিয়াম হিসাবে গণ্য করা হয়?",
+      "options": {
+        "a": "মডেম",
+        "b": "রাউটার",
+        "c": "সার্ভার",
+        "d": "ফাইবার অপটিক ক্যাবল"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'ফাইবার অপটিক ক্যাবল'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "http://www.yahoo.com/home/index.html এখানে http হলো-",
+      "options": {
+        "a": "ওয়েব প্রটোকল",
+        "b": "ওয়েব এড্রেস",
+        "c": "ওয়েব লিংক",
+        "d": "ওয়েব লিংক"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'ওয়েব প্রটোকল'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "BCD কোডের বিট সংখ্যা কত?",
+      "options": {
+        "a": "4 bit",
+        "b": "6 bit",
+        "c": "8 bit",
+        "d": "16 bit"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '4 bit'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    }
+  ]
+}

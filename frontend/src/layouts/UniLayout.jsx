@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
   faHouse,
   faBookOpen,
-  faListCheck,
   faStopwatch,
   faBullhorn,
   faBuildingColumns,
@@ -21,16 +20,16 @@ const groups = [
     label: ["Study", "পড়াশোনা"],
     items: [
       { to: "/uni", key: "uni-home", label: ["Home", "হোম"], hint: ["Your admission plan for today", "আজকের ভর্তি প্রস্তুতি"], icon: faHouse, end: true },
+      {
+        to: "/uni/universities",
+        key: "uni-universities",
+        label: ["Universities & units", "বিশ্ববিদ্যালয় ও ইউনিট"],
+        hint: ["Pick a unit: previous questions and practice", "ইউনিট বেছে নিন: বিগত প্রশ্ন ও অনুশীলন"],
+        icon: faBuildingColumns,
+      },
       { to: "/uni/subjects", key: "uni-subjects", label: ["My subjects", "আমার বিষয়"], hint: ["Subjects of your group's units", "আপনার ইউনিটের বিষয়"], icon: faBookOpen },
-      { to: "/uni/question-bank", key: "uni-questions", label: ["Questions", "প্রশ্নব্যাংক"], icon: faListCheck, comingSoon: true },
-      { to: "/uni/model-tests", key: "uni-tests", label: ["Model tests", "মডেল টেস্ট"], icon: faStopwatch, comingSoon: true },
+      { to: "/uni/model-tests", key: "uni-tests", label: ["Model tests", "মডেল টেস্ট"], hint: ["Timed tests for Science, Arts & Commerce", "বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষার মডেল টেস্ট"], icon: faStopwatch },
       { to: "/uni/notices", key: "uni-notices", label: ["Admission notices", "ভর্তি বিজ্ঞপ্তি"], hint: ["Circulars, dates and results", "বিজ্ঞপ্তি, তারিখ ও ফলাফল"], icon: faBullhorn },
-    ],
-  },
-  {
-    label: ["Plan", "পরিকল্পনা"],
-    items: [
-      { to: "/uni/universities", key: "uni-universities", label: ["Universities", "বিশ্ববিদ্যালয়"], hint: ["Your targets and official admission sites", "লক্ষ্য ও অফিসিয়াল ভর্তি সাইট"], icon: faBuildingColumns },
     ],
   },
   {
@@ -41,13 +40,17 @@ const groups = [
 
 const tabs = [
   { to: "/uni", key: "uni-home", label: ["Home", "হোম"], icon: faHouse, end: true },
-  { to: "/uni/subjects", key: "uni-subjects", label: ["Subjects", "বিষয়"], icon: faBookOpen },
+  { to: "/uni/universities", key: "uni-universities", label: ["Practice", "অনুশীলন"], icon: faBuildingColumns },
   { to: "/uni/notices", key: "uni-notices", label: ["Notices", "নোটিশ"], icon: faBullhorn },
-  { to: "/uni/universities", key: "uni-universities", label: ["Universities", "বিশ্ববিদ্যালয়"], icon: faBuildingColumns },
+  { to: "/uni/subjects", key: "uni-subjects", label: ["Subjects", "বিষয়"], icon: faBookOpen },
 ]
 
 const items = groups.flatMap((g) => g.items)
-const titles = Object.fromEntries(items.map((i) => [i.to, i.label]))
+const titles = {
+  ...Object.fromEntries(items.map((i) => [i.to, i.label])),
+  "/uni/units": ["Unit", "ইউনিট"],
+  "/uni/practice": ["Practice", "অনুশীলন"],
+}
 
 /** Top-bar badge: which portal this is and the student's group; opens settings to change it. */
 function TrackBadge({ className }) {

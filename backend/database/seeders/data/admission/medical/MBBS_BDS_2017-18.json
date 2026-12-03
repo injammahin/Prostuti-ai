@@ -1,0 +1,220 @@
+{
+  "institution_code": "medical",
+  "unit_code": "MBBS_BDS",
+  "session": "2017-18",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/medical/chemistry/%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%9F%E0%A6%B0%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A6-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B9%E0%A6%BE%E0%A6%B0",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%A4%E0%A6%B0%E0%A6%99%E0%A7%8D%E0%A6%97",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%9C%E0%A6%97%E0%A7%8E-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%AA",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%B0-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "পৃথিবীর কোন অক্ষাংশের অভিকর্ষজ ত্বরণের মানকে আদর্শ মান ধরা হয়?",
+      "options": {
+        "a": "$50^\\circ$ অক্ষাংশ",
+        "b": "$23^\\circ$ অক্ষাংশ",
+        "c": "$90^\\circ$ অক্ষাংশ",
+        "d": "$45^\\circ$ অক্ষাংশ"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$45^\\circ$ অক্ষাংশ' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত জগৎ ও পরিমাপ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "ভরবেগের মাত্রা সমীকরণ নিচের কোনটি?",
+      "options": {
+        "a": "[MLT$^{-1}$]",
+        "b": "[MLT$^{-2}$]",
+        "c": "[ML$^{2}$T]",
+        "d": "[ML$^{2}$T$^{-2}$]"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত জগৎ ও পরিমাপ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '[MLT$^{-1}$]' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত জগৎ ও পরিমাপ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$1$ মাইল ও $1$ কিলোমিটার দূরত্বের মধ্যে পার্থক্য মিটারে কত?",
+      "options": {
+        "a": "$629 \\text{ m}$",
+        "b": "$906 \\text{ m}$",
+        "c": "$960 \\text{ m}$",
+        "d": "$609 \\text{ m}$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত জগৎ ও পরিমাপ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$609 \\text{ m}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তরঙ্গ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "শ্রেণি কক্ষের শব্দের তীব্রতা লেভেল কত?",
+      "options": {
+        "a": "$70 \\text{ dB}$",
+        "b": "$50 \\text{ dB}$",
+        "c": "$10 \\text{ dB}$",
+        "d": "$90 \\text{ dB}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তরঙ্গ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$50 \\text{ dB}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "স্থির তড়িৎ",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "পৃথিবীর বিভব কত ধরা হয়?",
+      "options": {
+        "a": "$100 \\text{ V}$",
+        "b": "$0 \\text{ V}$",
+        "c": "$10 \\text{ V}$",
+        "d": "$1 \\text{ MV}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'স্থির তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0 \\text{ V}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "দ্রুত গতি সম্পন্ন ইলেকট্রন কোন ধাতুকে আঘাত করলে, তা থেকে উচ্চ ভেদন ক্ষমতা সম্পন্ন যে বিকিরণ উৎপন্ন হয়, সেটি কোনটি?",
+      "options": {
+        "a": "বিটা রশ্মি",
+        "b": "এক্স রশ্মি",
+        "c": "গামা রশ্মি",
+        "d": "আলফা রশ্মি"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'এক্স রশ্মি' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "জ্যোতির্বিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "সূর্য প্রতিসেকেন্ডে কতটুকু শক্তি বিকিরণ করে?",
+      "options": {
+        "a": "$4 \\times 10^{25} \\text{ J}$",
+        "b": "$4 \\times 10^{26} \\text{ J}$",
+        "c": "$4 \\times 10^{29} \\text{ J}$",
+        "d": "$4 \\times 10^{30} \\text{ J}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'জ্যোতির্বিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$4 \\times 10^{26} \\text{ J}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "জ্যোতির্বিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "‘A Brief History of Time’ গ্রন্থটির রচয়িতা কে?",
+      "options": {
+        "a": "রবার্ট উইলসন",
+        "b": "এডউইন হাবল",
+        "c": "স্টিফেন হকিং",
+        "d": "বিশপ উশার"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'জ্যোতির্বিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'স্টিফেন হকিং' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "ল্যাবরেটরিতে কখন নিরাপত্তা চশমা ব্যবহার করা আবশ্যক?",
+      "options": {
+        "a": "দ্রবণ প্রস্তুতিতে",
+        "b": "রাসায়নিক বস্তুর ওজন গ্রহণে",
+        "c": "রাসায়নিক পদার্থ উদ্বায়ী হলে",
+        "d": "যন্ত্রপাতি পরিষ্কার করার সময়"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'ল্যাবরেটরির নিরাপদ ব্যবহার' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'রাসায়নিক পদার্থ উদ্বায়ী হলে'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    }
+  ]
+}

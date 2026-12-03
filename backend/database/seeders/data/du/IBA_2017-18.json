@@ -1,0 +1,61 @@
+{
+  "institution_code": "du",
+  "unit_code": "IBA",
+  "session": "2017-18",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/dhaka-university/analytical-ability/2017/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Analytical Ability",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "যে শব্দযুগল পরস্পর-সম্পর্কিত নয়-",
+      "options": {
+        "a": "সক্রেটিস ও দর্শন",
+        "b": "টলেমি ও ভূগোল",
+        "c": "হোমার ও উপন্যাস",
+        "d": "ইউক্লিড ও জ্যামিতি"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'হোমার ও উপন্যাস'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Analytical Ability",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "যুক্তিবিদ্যা জনক-",
+      "options": {
+        "a": "জন স্টুয়ার্ট মিল",
+        "b": "জেরেমি বেনথাম",
+        "c": "আই. এম. কপি",
+        "d": "এরিস্টটল"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'এরিস্টটল'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

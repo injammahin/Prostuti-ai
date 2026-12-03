@@ -1,0 +1,60 @@
+{
+  "institution_code": "medical",
+  "unit_code": "MBBS_BDS",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "পদার্থবিজ্ঞানী আবদুস সালাম ও স্টিফেন ওয়াইনবার্গ কোন বল দুটিকে একীভূত করেছিলেন?",
+      "options": {
+        "a": "দুর্বল নিউক্লীয় বল ও সবল নিউক্লীয় বল",
+        "b": "সবল নিউক্লীয় বল ও তড়িৎচৌম্বক বল",
+        "c": "তড়িৎচৌম্বক ও দুর্বল নিউক্লীয় বল",
+        "d": "বিশ্বজনীন মহাকর্ষ বল ও তড়িৎচৌম্বক বল"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'তড়িৎচৌম্বক ও দুর্বল নিউক্লীয় বল' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি ধাতব পৃষ্ঠে অতিবেগুনি রশ্মি আপতিত হলে কোন কণা নির্গত হয়?",
+      "options": {
+        "a": "ইলেকট্রন",
+        "b": "প্রোটন",
+        "c": "নিউট্রন",
+        "d": "আলফা পার্টিকেল"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'ইলেকট্রন' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

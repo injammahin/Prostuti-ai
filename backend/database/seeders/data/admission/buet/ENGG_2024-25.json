@@ -1,0 +1,176 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2024-25",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/chemistry",
+    "https://proborton.org/question-bank/buet/higher-math",
+    "https://proborton.org/question-bank/buet/physics",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$24^\\circ$C তাপমাত্রায় $0.789$ atm চাপে $4$ L আয়তনের পাত্রে $NH_4HS$ এর বিয়োজনে $NH_3$ ও $H_2S$ উৎপন্ন হয়। উক্ত বিক্রিয়ার $K_p$ এর মান কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.0525$ atm$^2$",
+        "b": "$0.1556$ atm$^2$",
+        "c": "$0.3112$ atm$^2$",
+        "d": "$0.7890$ atm$^2$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$0.1556$ atm$^2$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "ম্যাট্রিক্স ও নির্ণায়ক",
+      "topic": "ম্যাট্রিক্স",
+      "question_bn": "$A$ একটি $(3 \\times 3)$ ম্যাট্রিক্স। $A$ ম্যাট্রিক্সটি নির্ণয় কর যা নিচের $x, y, z$ যুক্ত পদযুক্ত ম্যাট্রিক্স এর জন্য সত্য: $A \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = \\begin{bmatrix} x+y \\\\ x-y \\\\ 0 \\end{bmatrix}$ (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "$\\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & -1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+        "b": "$\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+        "c": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+        "d": "$\\begin{bmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'ম্যাট্রিক্স ও নির্ণায়ক' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$\\begin{bmatrix} 1 & 1 & 0 \\\\ 1 & -1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি স্থিতিস্থাপক তারের উপাদানের ইয়ং গুণাঙ্ক $2 \\times 10^{11}$ Nm$^{-2}$। তারটির উপর 10 N বল প্রযুক্ত হলে, এটির দৈর্ঘ্য 2 cm প্রসারিত হয়। প্রযুক্ত বল দ্বারা কৃতকাজ নির্ণয় কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.2$ J",
+        "b": "$0.1$ J",
+        "c": "$1.0$ J",
+        "d": "$0.05$ J"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.1$ J' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "6000 $\\text{A}$ তরঙ্গদৈর্ঘ্যের একটি আলো ফ্রনহফার শ্রেণির একক চিড়ের মাধ্যমে অপবর্তন করা হলো। পর্দার দূরত্ব 1.5 m এবং কেন্দ্রীয় চরম থেকে ১ম অবম 0.5 mm দূরে হলে তাহলে চিড়ের প্রস্থ কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$1.5 \\times 10^{-3}$ m",
+        "b": "$1.8 \\times 10^{-3}$ m",
+        "c": "$2.0 \\times 10^{-3}$ m",
+        "d": "$1.8 \\times 10^{-4}$ m"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.8 \\times 10^{-3}$ m' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি 1m লাঠি x-অক্ষ বরাবর গতিশীল। এর গতিশীল ভর নিশ্চল ভরের 1.5 গুণ হলে, গতিশীল অবস্থায় এর দৈর্ঘ্য কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.667$ m",
+        "b": "$0.75$ m",
+        "c": "$0.5$ m",
+        "d": "$0.866$ m"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.667$ m' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "690.2 nm তরঙ্গদৈর্ঘ্যের জন্য নিবৃত্তি বিভব 0.54 V হলে 427.2 nm তরঙ্গদৈর্ঘ্যের জন্য নিবৃত্তি বিভব কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$1.248$ V",
+        "b": "$1.548$ V",
+        "c": "$1.648$ V",
+        "d": "$2.148$ V"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.648$ V' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$F = A\\bar{B} + B\\bar{C} + C\\bar{A}$। মৌলিক গেটের মাধ্যমে ডিজিটাল সার্কিটটি তৈরি করতে নিচের কোনটি প্রয়োজন? (Written Question, Options Generated)",
+      "options": {
+        "a": "2টি AND, 2টি NOT, 1টি OR গেট",
+        "b": "3টি AND, 3টি NOT, 1টি OR গেট",
+        "c": "3টি AND, 3টি NOT, 2টি OR গেট",
+        "d": "3টি OR, 3টি NOT, 1টি AND গেট"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'সেমিকন্ডাক্টর ও ইলেকট্রনিক্স' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '3টি AND, 3টি NOT, 1টি OR গেট' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    }
+  ]
+}

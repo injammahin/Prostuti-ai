@@ -52,6 +52,18 @@ class QuestionForm
                             ->label('Exam')
                             ->relationship('exam', 'name')
                             ->preload(),
+                        Select::make('admission_unit_id')
+                            ->label('University admission unit')
+                            ->helperText('Only for the admission portal (/uni). Leave empty for job exam questions.')
+                            ->options(fn (): array => AdmissionUnit::query()->with('institution')->orderBy('admission_institution_id')->orderBy('sort')->get()->mapWithKeys(fn (AdmissionUnit $unit): array => [$unit->id => $unit->label()])->all())
+                            ->searchable()
+                            ->live(),
+                        TextInput::make('admission_session')
+                            ->label('Admission session (previous paper)')
+                            ->placeholder('2025-26')
+                            ->regex('/^\d{4}-\d{2}$/')
+                            ->helperText('The session of the real admission test it came from. Leave empty for practice questions.')
+                            ->visible(fn ($get): bool => filled($get('admission_unit_id'))),
                         TextInput::make('source')
                             ->placeholder('e.g. 45th BCS')
                             ->helperText('Leave empty for practice questions that are not from a past paper.'),

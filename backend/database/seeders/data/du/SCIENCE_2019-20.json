@@ -1,0 +1,105 @@
+{
+  "institution_code": "du",
+  "unit_code": "SCIENCE",
+  "session": "2019-20",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://www.genmcq.com/questions/du-admission-2019-20.html"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "Cot(sin⁻¹ ½) = ?",
+      "options": {
+        "a": "1/√3",
+        "b": "2/√3",
+        "c": "√3",
+        "d": "√3/2"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '√3' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Biology",
+      "paper": "1st",
+      "chapter": "কোষ ও এর গঠন / শারীরতত্ত্ব",
+      "topic": "জীববিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোন অ্যামাইনো এসিডের জন্য ৪টি কোড রয়েছে? (Which amino acid has 4 codons?)",
+      "options": {
+        "a": "লিউসিন (Leucine)",
+        "b": "ভ্যালিন (Valine)",
+        "c": "আরজিনিন (Arginine)",
+        "d": "ট্রিপটোফেন (Tryptophan)"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চমাধ্যমিক জীববিজ্ঞানের 'কোষ ও এর গঠন / শারীরতত্ত্ব' অধ্যায় অনুযায়ী সঠিক উত্তর 'ভ্যালিন (Valine)'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন ও রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোনটি অম্লীয় জলীয় দ্রবণ তৈরি করে? (Which one of the following forms an aqueous acidic solution?)",
+      "options": {
+        "a": "Na₂O",
+        "b": "ZnO",
+        "c": "Al₂O₃",
+        "d": "CO₂"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন ও রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'CO₂'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "1/|3x − 1| > 1 এর সমাধান হলো- (The solution of 1/|3x − 1| > 1 is-)",
+      "options": {
+        "a": "(−∞, 1/3) ∪ (1, ∞)",
+        "b": "x > 1/3",
+        "c": "0 < x > 2/3",
+        "d": "(0, 1/3) ∪ (1/3, 2/3)"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '(0, 1/3) ∪ (1/3, 2/3)' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    }
+  ]
+}

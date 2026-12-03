@@ -1,0 +1,220 @@
+{
+  "institution_code": "ruet",
+  "unit_code": "ENGG",
+  "session": "2024-25",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/ruet/chemistry",
+    "https://proborton.org/question-bank/ruet/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/ruet/english",
+    "https://proborton.org/question-bank/ruet/higher-math",
+    "https://proborton.org/question-bank/ruet/higher-math/%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4",
+    "https://proborton.org/question-bank/ruet/physics",
+    "https://proborton.org/question-bank/ruet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "পরিবেশ রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$1.413$ g এর একটি অজ্ঞাত গ্যাস $27^\\circ$C এ যে আয়তন দখল করে, $0.173$ g $H_2$ গ্যাস $17^\\circ$C তাপমাত্রায় ও একই চাপে সেই সমান আয়তন দখল করে। অজ্ঞাত গ্যাসটি কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "মিথেন ($CH_4$)",
+        "b": "অ্যামোনিয়া ($NH_3$)",
+        "c": "অক্সিজেন ($O_2$)",
+        "d": "কার্বন ডাইঅক্সাইড ($CO_2$)"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'পরিবেশ রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'অ্যামোনিয়া ($NH_3$)'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "পাত্রে $10^{-6}$M $200$ mL $Ba(NO_3)_2$ এর মধ্যে $1$ L $10^{-6}$M $Na_2CO_3$ মিশালে $BaCO_3$ এর অধঃক্ষেপ পড়বে কি? [$K_{sp}(BaCO_3) = 5.1 \\times 10^{-9}$] (Written Question, Options Generated)",
+      "options": {
+        "a": "হ্যাঁ, অধঃক্ষেপ পড়বে",
+        "b": "না, অধঃক্ষেপ পড়বে না",
+        "c": "আংশিক অধঃক্ষেপ পড়বে",
+        "d": "তথ্য অপর্যাপ্ত"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'না, অধঃক্ষেপ পড়বে না'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "English",
+      "paper": null,
+      "chapter": "Translation",
+      "topic": "Grammar & Usage",
+      "question_bn": "Translation of 'এই বইটির লেখক কে?' (Preli Exam)",
+      "options": {
+        "a": "Who has authored the book?",
+        "b": "Who composed the book?",
+        "c": "Has the book composed by him?",
+        "d": "Did he author the book?"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "ইংরেজি 'Translation'-এর সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে 'Who has authored the book?' উত্তরটি প্রযোজ্য।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "English",
+      "paper": null,
+      "chapter": "Voice",
+      "topic": "Grammar & Usage",
+      "question_bn": "'Who can complete this difficult task?' Choose the correct passive voice. (Preli Exam)",
+      "options": {
+        "a": "By whom was this difficult task completed?",
+        "b": "This difficult task can be completed by whom?",
+        "c": "Who could have completed this difficult task?",
+        "d": "By whom can this difficult task be completed?"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "ইংরেজি 'Voice'-এর সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে 'By whom can this difficult task be completed?' উত্তরটি প্রযোজ্য।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "সমতলে বস্তুকণার গতি",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$s = \\frac{1}{3}t^3 + t^2 + 3t$ হলে, 1 সেকেন্ড পর ত্বরণ কত? (Preliminary Exam)",
+      "options": {
+        "a": "$4 \\text{ m/sec}^2$",
+        "b": "$2 \\text{ m/sec}^2$",
+        "c": "$5 \\text{ m/sec}^2$",
+        "d": "$1 \\text{ m/sec}^2$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'সমতলে বস্তুকণার গতি' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$4 \\text{ m/sec}^2$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$f(x) = x e^{-kx}, k > 0$ এর সর্বোচ্চ মান কত? (Preliminary Exam)",
+      "options": {
+        "a": "$\\frac{1}{ek}$",
+        "b": "$\\frac{k}{e}$",
+        "c": "$ek$",
+        "d": "$\\frac{e}{k}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$\\frac{1}{ek}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একক চিড়ের অপবর্তনে চিড়ের ব্যবধান $6 \\times 10^{-6}$ m ও তরঙ্গদৈর্ঘ্য $6000$ nm হলে উভয় পাশের ১ম ক্রমের অবমের কৌণিক দূরত্ব কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$5.74^\\circ$",
+        "b": "$10.12^\\circ$",
+        "c": "$11.478^\\circ$",
+        "d": "$15.50^\\circ$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$11.478^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বৃত্ত",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "কোন্ বৃত্তের কেন্দ্র $x$ অক্ষের উপর অবস্থিত এবং ব্যাসার্ধ 1? (Preliminary Exam)",
+      "options": {
+        "a": "$x^2 + y^2 - x = 0$",
+        "b": "$x^2 + y^2 - 2y = 0$",
+        "c": "$x^2 + y^2 - 2x = 0$",
+        "d": "$x^2 + y^2 + 4x = 0$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বৃত্ত' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$x^2 + y^2 - 2x = 0$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "নিচের বিক্রিয়াটি সম্পন্ন করলে প্রধান উৎপাদ [A] কোনটি হবে? $C_6H_5CHO + [O] \\xrightarrow[KOH]{KMnO_4} [A]$ (Written Question, Options Generated)",
+      "options": {
+        "a": "বেনজাইল অ্যালকোহল",
+        "b": "বেনজিন",
+        "c": "বেনজোয়িক অ্যাসিড",
+        "d": "টলুইন"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'বেনজোয়িক অ্যাসিড'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    }
+  ]
+}

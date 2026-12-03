@@ -7,6 +7,7 @@ import {
   faCheck,
   faGraduationCap,
   faBuildingColumns,
+  faLayerGroup,
   faChalkboardUser,
   faUser,
   faClipboardQuestion,
@@ -19,9 +20,10 @@ import { Icon } from "@/components/icon"
 import { exams } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
 import { localDigits } from "@/lib/format"
-import { authApi } from "@/lib/api"
+import { admissionApi, authApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
-import { groupById, hscGroups, suggestedTargets, targetById, targetsForGroup } from "@/lib/admission"
+import { fitsGroup, groupById, hscGroups, institutionName, suggestedTargets } from "@/lib/admission"
+import { useApi } from "@/lib/use-api"
 
 const educations = [
   { id: "medical", label: "MBBS / BDS (Medical)", hint: "Eligible for Special BCS (Medical) & BCS General", icon: faGraduationCap, suggest: ["bcs-medical", "bcs-general"] },
@@ -84,6 +86,9 @@ export default function Onboarding() {
   })
   const up = (p) => setForm((f) => ({ ...f, ...p }))
   const thisYear = new Date().getFullYear()
+  // The universities and clusters of the admission portal (loaded when needed).
+  const { data: institutionsData } = useApi(admissionApi.institutions, [], { enabled: form.track === "university", key: "admission-institutions" })
+  const institutions = institutionsData?.data ?? []
 
   // First question for everyone: a government job, or a public university admission test.
   const trackStep = {
@@ -146,9 +151,7 @@ export default function Onboarding() {
               key={g.id}
               active={form.group === g.id}
               onClick={() => {
-                const allowed = targetsForGroup(g.id).map((t) => t.id)
-                const kept = form.uniTargets.filter((t) => allowed.includes(t))
-                up({ group: g.id, uniTargets: kept.length ? kept : suggestedTargets(g.id) })
+                up({ group: g.id, uniTargets: form.uniTargets.length ? form.uniTargets : suggestedTargets(g.id) })
                 clearTimeout(autoNext.current)
                 autoNext.current = setTimeout(() => goTo(2), AUTO_NEXT_MS)
               }}
@@ -185,14 +188,19 @@ export default function Onboarding() {
       ok: form.uniTargets.length > 0,
       body: (
         <div className="space-y-3">
-          {targetsForGroup(form.group).map((t) => {
-            const on = form.uniTargets.includes(t.id)
+          {!institutions.length && <p className="text-sm text-muted-foreground">{L("Loading universities…", "বিশ্ববিদ্যালয়ের তালিকা আসছে…")}</p>}
+          {/* Universities that usually take the student's group come first; the rest stay selectable (advice only). */}
+          {[...institutions].sort((a, b) => Number(fitsGroup(b, form.group)) - Number(fitsGroup(a, form.group))).map((t) => {
+            const on = form.uniTargets.includes(t.code)
             return (
-              <Choice key={t.id} active={on} onClick={() => up({ uniTargets: on ? form.uniTargets.filter((x) => x !== t.id) : [...form.uniTargets, t.id] })}>
+              <Choice key={t.code} active={on} onClick={() => up({ uniTargets: on ? form.uniTargets.filter((x) => x !== t.code) : [...form.uniTargets, t.code] })}>
                 <IconBox tone="primary">
-                  <FontAwesomeIcon icon={faBuildingColumns} />
+                  <FontAwesomeIcon icon={t.admission_type === "cluster" ? faLayerGroup : faBuildingColumns} />
                 </IconBox>
-                <span className="font-semibold">{L(...t.name)}</span>
+                <span className="min-w-0">
+                  <span className="block font-semibold">{institutionName(t, L)}</span>
+                  {!fitsGroup(t, form.group) && <span className="text-xs text-muted-foreground">{L("Usually for other groups — check the circular", "সাধারণত অন্য বিভাগের জন্য — বিজ্ঞপ্তি দেখে নিন")}</span>}
+                </span>
               </Choice>
             )
           })}
@@ -232,7 +240,7 @@ export default function Onboarding() {
           <p className="mt-4 text-lg font-bold">
             {L(...(groupById(form.group)?.name ?? ["", ""]))} · {L("HSC", "এইচএসসি")} {localDigits(form.hscYear)}
           </p>
-          <p className="mt-1 text-sm text-muted-foreground">{form.uniTargets.map((id) => L(...targetById(id).short)).join(" · ")}</p>
+          <p className="mt-1 text-sm text-muted-foreground">{form.uniTargets.map((code) => institutions.find((t) => t.code === code)).filter(Boolean).map((t) => institutionName(t, L, true)).join(" · ")}</p>
           <ul className="mx-auto mt-4 max-w-xs space-y-2 text-left text-sm text-muted-foreground">
             <li>✓ {L("Admission circulars, dates and results", "ভর্তি বিজ্ঞপ্তি, তারিখ ও ফলাফল")}</li>
             <li>✓ {L("Subjects of your units", "আপনার ইউনিটের বিষয়")}</li>

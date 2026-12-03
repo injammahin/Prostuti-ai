@@ -1,0 +1,83 @@
+{
+  "institution_code": "kuet",
+  "unit_code": "ENGG",
+  "session": "2017-18",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/kuet/english/transformation-of-sentences",
+    "https://proborton.org/question-bank/kuet/higher-math/%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%93-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B6"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বিন্যাস ও সমাবেশ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "এক ব্যক্তির কাছে $500, 50$ ও $5$ টাকার যথাক্রমে $3, 4$ ও $5$ টি নোট রয়েছে। টাকা না ভাঙ্গিয়ে সে কত প্রকার ভিন্ন ভিন্ন মূল্যের দ্রব্য দান করতে পারবে?",
+      "options": {
+        "a": "$60$",
+        "b": "$121$",
+        "c": "$61$",
+        "d": "$119$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বিন্যাস ও সমাবেশ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$119$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "English",
+      "paper": null,
+      "chapter": "Transformation of Sentences",
+      "topic": "Grammar & Usage",
+      "question_bn": "'He will go only after compulsion.' The correct complex form of the sentence is-",
+      "options": {
+        "a": "He will go until he is compelled.",
+        "b": "He will not go unless he is compelled.",
+        "c": "When he is compelled he goes there.",
+        "d": "He will go when he is compelled."
+      },
+      "correct_answer": "b",
+      "explanation_bn": "ইংরেজি 'Transformation of Sentences'-এর সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে 'He will not go unless he is compelled.' উত্তরটি প্রযোজ্য।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "English",
+      "paper": null,
+      "chapter": "Transformation of Sentences",
+      "topic": "Grammar & Usage",
+      "question_bn": "Choose the correct negative sentence of the statement \"He is greater than I.\"",
+      "options": {
+        "a": "I am not as great as he.",
+        "b": "I am not greater than he.",
+        "c": "He is not greater than I.",
+        "d": "He is not so great as I."
+      },
+      "correct_answer": "a",
+      "explanation_bn": "ইংরেজি 'Transformation of Sentences'-এর সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে 'I am not as great as he.' উত্তরটি প্রযোজ্য।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

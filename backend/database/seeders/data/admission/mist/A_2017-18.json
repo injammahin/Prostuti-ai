@@ -1,0 +1,152 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2017-18",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%86%E0%A6%A6%E0%A6%B0%E0%A7%8D%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%A4%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A6%9A%E0%A7%8C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি পুকুরের পানির গভীরতা $6\\text{ m}$। বায়ুমণ্ডলের তাপমাত্রা $27^\\circ\\text{C}$ এবং পানির মধ্যে তা প্রতি মিটার গভীরতার জন্য $0.5^\\circ\\text{C}$ কমে। পুকুরের তলদেশে উৎপন্ন একটি বুদ্বুদ উপরিপৃষ্ঠে পৌঁছালে এর আয়তনের পরিবর্তনের শতকরা হার কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$59.6\\%$ বৃদ্ধি পাবে",
+        "b": "$37.2\\%$ বৃদ্ধি পাবে",
+        "c": "$78.4\\%$ বৃদ্ধি পাবে",
+        "d": "$59.6\\%$ হ্রাস পাবে"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$59.6\\%$ বৃদ্ধি পাবে' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$q~ C$ চার্জবিশিষ্ট একটি নিউক্লিয়াসের চারদিকে $r$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে ঘূর্ণায়মান $m$ ভরের একটি ইলেকট্রনের কক্ষীয় কম্পাঙ্কের রাশিমালা কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "$f = \\frac{e}{2\\pi}\\sqrt{\\frac{q}{4\\pi\\varepsilon_0 m r^3}}$",
+        "b": "$f = \\sqrt{\\frac{q e}{16\\pi^3 m r^3 \\varepsilon_0}}$",
+        "c": "$f = \\sqrt{\\frac{q e^2}{16\\pi^3 m r^3 \\varepsilon_0}}$",
+        "d": "$f = \\frac{e}{4\\pi}\\sqrt{\\frac{q}{\\pi\\varepsilon_0 m r}}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$f = \\sqrt{\\frac{q e}{16\\pi^3 m r^3 \\varepsilon_0}}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি বর্তনীর বিদ্যুৎ প্রবাহ $3\\text{ ms}$-এ $24\\text{ A}$ থেকে শূন্যে নামিয়ে আনা হলো। কুণ্ডলীতে গড় আবিষ্ট তড়িচ্চালক বলের মান $260\\text{ V}$ হলে কুণ্ডলীর চৌম্বক ক্ষেত্রে প্রথমে কত শক্তি সঞ্চিত ছিল? (Written Question, Options Generated)",
+      "options": {
+        "a": "$4.68\\text{ J}$",
+        "b": "$18.72\\text{ J}$",
+        "c": "$6.24\\text{ J}$",
+        "d": "$9.36\\text{ J}$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$9.36\\text{ J}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$0.4\\text{ m}^2$ ক্ষেত্রফলবিশিষ্ট একটি তল $4 \\times 10^{-5}\\text{ T}$ মানের সুষম চৌম্বকক্ষেত্রের সাথে $30^\\circ$ কোণ তৈরি করে থাকলে ওই তলের মধ্য দিয়ে অতিক্রান্ত চৌম্বক ফ্লাক্স কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$8.0 \\times 10^{-6}\\text{ Wb}$",
+        "b": "$1.39 \\times 10^{-5}\\text{ Wb}$",
+        "c": "$1.6 \\times 10^{-5}\\text{ Wb}$",
+        "d": "$4.0 \\times 10^{-6}\\text{ Wb}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$8.0 \\times 10^{-6}\\text{ Wb}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "হার্ডি-শুলজি (Hardy-Schulze) নিয়ম অনুসারে ঋণাত্মক আধানযুক্ত আর্সেনিয়াস সালফাইড ($\\text{As}_2\\text{S}_3$) সলকে কোয়াগুলেশন (অধঃক্ষেপণ) করার ক্ষেত্রে ক্যাটায়নের কোয়াগুলেশন ক্ষমতার সঠিক ক্রম কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "$\\text{Na}^+ > \\text{Ba}^{2+} > \\text{Al}^{3+}$",
+        "b": "$\\text{Ba}^{2+} > \\text{Al}^{3+} > \\text{Na}^+$",
+        "c": "$\\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+$",
+        "d": "$\\text{Al}^{3+} > \\text{Na}^+ > \\text{Ba}^{2+}$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$\\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$\\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2 + 2}}{3x - 6}$ এর মান কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$\\frac{1}{3}$",
+        "b": "$0$",
+        "c": "$-\\frac{1}{3}$",
+        "d": "সংজ্ঞায়িত নয়"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$-\\frac{1}{3}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

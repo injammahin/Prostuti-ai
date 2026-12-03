@@ -1,0 +1,198 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2023-24",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/chemistry",
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/english",
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%86%E0%A6%A6%E0%A6%B0%E0%A7%8D%E0%A6%B6-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8-%E0%A6%93-%E0%A6%97%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%AD%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$25^\\circ\\text{C}$ তাপমাত্রায় গ্লুকোজের জলীয় দ্রবণে জাইমেজ এনজাইম যোগ করলে গাঁজন প্রক্রিয়ায় কী উৎপন্ন হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "মিথানল ও কার্বন মনোক্সাইড",
+        "b": "ইথানল ও কার্বন ডাই-অক্সাইড",
+        "c": "ইথানয়িক এসিড ও পানি",
+        "d": "ইথিলিন ও অক্সিজেন"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'ইথানল ও কার্বন ডাই-অক্সাইড'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "অনার্দ্র $\\text{AlCl}_3$ প্রভাবকের উপস্থিতিতে $80^\\circ\\text{C}$ তাপমাত্রায় টলুইনের সাথে মিথাইল ক্লোরাইডের ($\\text{CH}_3\\text{Cl}$) বিক্রিয়ায় প্রধান উৎপাদ কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "অর্থো-জাইলিন ও প্যারা-জাইলিন",
+        "b": "মেটা-জাইলিন",
+        "c": "মেসিটিলিন",
+        "d": "ইথাইলবেনজিন"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'অর্থো-জাইলিন ও প্যারা-জাইলিন'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "বেনজালডিহাইডকে $50\\%\\text{ NaOH}$ দ্রবণের উপস্থিতিতে $40-50^\\circ\\text{C}$ তাপমাত্রায় উত্তপ্ত করলে উৎপন্ন প্রধান উৎপাদদ্বয় কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "বেনজয়িক এসিড ও বেনজিন",
+        "b": "বেনজাইল অ্যালকোহল ও সোডিয়াম বেনজোয়েট",
+        "c": "টলুইন ও সোডিয়াম ফিনেট",
+        "d": "সিনামালডিহাইড ও পানি"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো 'বেনজাইল অ্যালকোহল ও সোডিয়াম বেনজোয়েট'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "English",
+      "paper": null,
+      "chapter": "Narration",
+      "topic": "Grammar & Usage",
+      "question_bn": "Change into reported form: She said to me, 'Why don't you come on Monday?' (Written Question, Option Generated)",
+      "options": {
+        "a": "She asked me why did I not go on Monday.",
+        "b": "She asked to me why I didn't come on Monday.",
+        "c": "She asked me why I did not go on Monday.",
+        "d": "She told me why I don't go on Monday."
+      },
+      "correct_answer": "c",
+      "explanation_bn": "ইংরেজি 'Narration'-এর সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে 'She asked me why I did not go on Monday.' উত্তরটি প্রযোজ্য।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "$C^2_{\\text{rms}} \\sim T$ লেখচিত্র অনুসারে $1\\text{ mol}$ গ্যাসের তাপমাত্রা $A$ বিন্দু ($300\\text{ K}$) থেকে $B$ বিন্দুতে ($400\\text{ K}$) উন্নীত হলে গতিশক্তির পার্থক্য কত হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$831.4\\text{ J}$",
+        "b": "$623.5\\text{ J}$",
+        "c": "$1247.1\\text{ J}$",
+        "d": "$2494.2\\text{ J}$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1247.1\\text{ J}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভেক্টর",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$36\\text{ m}$ চওড়া একটি নদীতে তীরের সাথে $37^\\circ$ কোণে $10\\text{ ms}^{-1}$ বেগে একটি নৌকা চলছে। নদীতে তীরের সমান্তরালে স্রোতের বেগ $3\\text{ ms}^{-1}$ হলে, অপর তীরে পৌঁছাতে নৌকাটির আনুভূমিক সরণ $BC$ এর দূরত্ব কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$45.2\\text{ m}$",
+        "b": "$65.7\\text{ m}$",
+        "c": "$52.8\\text{ m}$",
+        "d": "$72.4\\text{ m}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভেক্টর' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$65.7\\text{ m}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি তেজস্ক্রিয় পরমাণুর অর্ধায়ু $12.5$ বছর হলে, $25$ বছর পর প্রাথমিক পরমাণুর কত অংশ অবশিষ্ট থাকবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$\\frac{1}{2}$ অংশ",
+        "b": "$\\frac{1}{8}$ অংশ",
+        "c": "$\\frac{1}{4}$ অংশ",
+        "d": "$\\frac{3}{4}$ অংশ"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$\\frac{1}{4}$ অংশ' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$\\lim_{x \\to 0} \\frac{\\tan x - \\sin x}{\\sin^3 x}$ এর মান কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$0$",
+        "b": "$1$",
+        "c": "$\\frac{1}{2}$",
+        "d": "$\\frac{1}{4}$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$\\frac{1}{2}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    }
+  ]
+}

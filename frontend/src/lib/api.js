@@ -251,9 +251,22 @@ export const catalogApi = {
   get: () => api("/catalog"),
 }
 
+/** University admission portal: universities, clusters and their units. */
+export const admissionApi = {
+  institutions: () => api("/admission/institutions"),
+  institution: (code) => api(`/admission/institutions/${encodeURIComponent(code)}`),
+  unit: (id) => api(`/admission/units/${id}`),
+  paper: (id, session) => api(`/admission/units/${id}/papers/${encodeURIComponent(session)}`),
+  subjects: () => api("/admission/subjects"),
+  duOverview: () => api("/admission/du"),
+  duUnit: (unitSlug) => api(`/admission/du/${encodeURIComponent(unitSlug)}`),
+  duPaper: (unitSlug, session) => api(`/admission/du/${encodeURIComponent(unitSlug)}/${encodeURIComponent(session)}`),
+  subjectChapter: (subjectSlug, chapter) => api(`/admission/subject/${encodeURIComponent(subjectSlug)}?chapter=${encodeURIComponent(chapter)}`),
+}
+
 export const practiceApi = {
-  start: ({ mode, exam, subject, count, paper }) =>
-    api("/practice/sessions", { method: "POST", body: { mode, exam: exam || undefined, subject: subject || undefined, count, paper: paper || undefined } }),
+  start: ({ mode, exam, subject, count, paper, unit }) =>
+    api("/practice/sessions", { method: "POST", body: { mode, exam: exam || undefined, subject: subject || undefined, count, paper: paper || undefined, unit: unit || undefined } }),
   show: (id) => api(`/practice/sessions/${id}`),
   answer: (id, questionId, chosenIndex, timeMs) =>
     api(`/practice/sessions/${id}/answers`, { method: "POST", body: { question_id: questionId, chosen_index: chosenIndex, time_ms: timeMs } }),

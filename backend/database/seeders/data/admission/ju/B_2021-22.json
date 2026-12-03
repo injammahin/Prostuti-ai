@@ -1,0 +1,281 @@
+{
+  "institution_code": "ju",
+  "unit_code": "B",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/jahangirnagar-university/তথ্য-ও-যোগাযোগ-প্রযুক্তি/2021/mcq",
+    "https://sattacademy.com/ques-bank/jahangirnagar-university/সাধারণ-জ্ঞান-97994/2021/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "The present corporate name of Facebook is __.",
+      "options": {
+        "a": "Facebook",
+        "b": "Beta",
+        "c": "Meta",
+        "d": "Alpha"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'Meta'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "ICT",
+      "paper": null,
+      "chapter": "সাধারণ অনুশীলন",
+      "topic": "ভর্তি প্রস্তুতি",
+      "question_bn": "Facebook buys data from third parties, gathered from both online and of-line sources to supplement it's own data on -",
+      "options": {
+        "a": "company",
+        "b": "users",
+        "c": "market",
+        "d": "public"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'users'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "What set is different?",
+      "options": {
+        "a": "Yemen-Oman",
+        "b": "Qatar-Kuwait",
+        "c": "Iraq-Iran",
+        "d": "Jordan-Syria"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'Qatar-Kuwait'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "'জয় বাংলা' বাংলাদেশের জাতীয় স্লোগান হিসেবে ঘোষণা করেছে-",
+      "options": {
+        "a": "মন্ত্রিপরিষদ বিভাগ",
+        "b": "হাইকোর্ট বিভাগ",
+        "c": "তথ্য মন্ত্রণালয়ের সংসদীয় স্থায়ী কমিটি",
+        "d": "মুক্তিযুদ্ধ মন্ত্রণালয়ের সংসদীয় স্থায়ী কমিটি"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'হাইকোর্ট বিভাগ'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "The present corporate name of Facebook is -",
+      "options": {
+        "a": "Facebook",
+        "b": "Beta",
+        "c": "Meta",
+        "d": "Alpha"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'Meta'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "মার্কিন যুক্তরাষ্ট্রের সাথে সীমান্ত নেই কোন দেশের?",
+      "options": {
+        "a": "মেক্সিকো",
+        "b": "কানাডা",
+        "c": "হুন্ডুরাস",
+        "d": "কিউবা"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'হুন্ডুরাস'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "1949 সালে হয়নি-",
+      "options": {
+        "a": "ন্যাটো প্রতিষ্ঠা",
+        "b": "সিআইএ প্রতিষ্ঠা",
+        "c": "চীনে কমিউনিজম প্রতিষ্ঠা",
+        "d": "জেনেভা কনভেশন স্বাক্ষর"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'সিআইএ প্রতিষ্ঠা'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "সর্বোচ্চ শক্তি পাওয়া যায় নিম্নের কোন খাদ্যটি থেকে?",
+      "options": {
+        "a": "মাখন",
+        "b": "ডিম",
+        "c": "দুধ",
+        "d": "চিনি"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'মাখন'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "২০২১ সালের মে মাসের কত তারিখে বাংলাদেশের প্রথম বৈদ্যুতিক মেট্রো ট্রেনের পরীক্ষা চালানো হয়?",
+      "options": {
+        "a": "11",
+        "b": "12",
+        "c": "13",
+        "d": "21"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '11'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "আয়তনে পৃথিবীর বৃহত্তম দেশ কোনটি?",
+      "options": {
+        "a": "রাশিয়া",
+        "b": "চীন",
+        "c": "ভারত",
+        "d": "কানাডা"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'রাশিয়া'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 10
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "Read the passage and fill in tha gaps",
+      "options": {
+        "a": "4 GW",
+        "b": "5 GW",
+        "c": "5 GW",
+        "d": "10 GW"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো '4 GW'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 11
+    },
+    {
+      "question_type": "mcq",
+      "subject": "GK",
+      "paper": null,
+      "chapter": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি",
+      "topic": "সাধারণ জ্ঞান",
+      "question_bn": "বঙ্গবন্ধু শেখ মুজিবুর রহমান রচিত 'অসমাপ্ত আত্মজীবনী' গ্রন্থ অবলম্বনে শূন্যস্থানে সঠিক শব্দ -",
+      "options": {
+        "a": "উচ্চবিত্ত",
+        "b": "বনেদী",
+        "c": "অভিঝাত",
+        "d": "মধ্যবিত্ত"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'মধ্যবিত্ত'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 12
+    }
+  ]
+}

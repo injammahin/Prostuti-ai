@@ -1,0 +1,84 @@
+{
+  "institution_code": "medical",
+  "unit_code": "MBBS_BDS",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%A0%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%9C%E0%A6%97%E0%A7%8E-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%AA",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একক ভরের দুটি বস্তুকণা একক দূরত্বে যে বল দ্বারা পরস্পরকে আকর্ষণ করে সেটি হলো-",
+      "options": {
+        "a": "প্লাঙ্কের ধ্রুবক",
+        "b": "মহাকর্ষীয় ধ্রুবক",
+        "c": "অভিকর্ষজ ত্বরণ",
+        "d": "একক বল"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'মহাকর্ষীয় ধ্রুবক' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত জগৎ ও পরিমাপ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোন কণার বিনিময়ের মাধ্যমে তড়িৎ চৌম্বক বল কার্যকর হয়?",
+      "options": {
+        "a": "বোসন",
+        "b": "নিওন",
+        "c": "ফোটন",
+        "d": "প্রোটন"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত জগৎ ও পরিমাপ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'ফোটন' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পদার্থের গাঠনিক ধর্ম",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "তরল ও কঠিন পদার্থের মধ্যকার স্পর্শকোণের মান কত হলে তরল পদার্থ কঠিন পদার্থকে ভেজাবে না?",
+      "options": {
+        "a": "$120^\\circ$",
+        "b": "$0^\\circ$",
+        "c": "$40^\\circ$",
+        "d": "$60^\\circ$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পদার্থের গাঠনিক ধর্ম' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$120^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

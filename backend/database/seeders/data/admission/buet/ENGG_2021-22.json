@@ -1,0 +1,61 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি কার্নো ইঞ্জিনের তাপগ্রাহকের তাপমাত্রা $7^\\circ\\text{C}$ এবং দক্ষতা 50%। ইঞ্জিনের দক্ষতা 70% করতে হলে উৎসের তাপমাত্রা কত বৃদ্ধি করতে হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$373.33 \\text{ K}$",
+        "b": "$400.00 \\text{ K}$",
+        "c": "$333.33 \\text{ K}$",
+        "d": "$280.00 \\text{ K}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$373.33 \\text{ K}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "ইয়ং এর দ্বি-চিড় পরীক্ষায় 5000 $\\text{A}$ তরঙ্গ দৈর্ঘ্যের আলো প্রয়োগ করা হলো। চিড়দ্বয়ের মধ্যবর্তী দূরত্ব 0.1 mm এবং চিড়গুলো থেকে পর্দার দূরত্ব 2 m। (i) কেন্দ্রীয় উজ্জ্বল ডোরা হতে দশম উজ্জ্বল ডোরার দূরত্ব কত? (ii) দশম উজ্জ্বল ডোরার কৌণিক অবস্থান বের কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.1 \\text{ m}, 2.87^\\circ$",
+        "b": "$0.05 \\text{ m}, 2.87^\\circ$",
+        "c": "$0.1 \\text{ m}, 5.74^\\circ$",
+        "d": "$0.2 \\text{ m}, 2.87^\\circ$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.1 \\text{ m}, 2.87^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

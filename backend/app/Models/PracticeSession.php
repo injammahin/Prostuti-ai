@@ -15,7 +15,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
  * One practice run (subject drill, past paper, mistakes review, diagnostic or daily quiz).
  * Guests get sessions too (user_id null); the unguessable UUID is what lets them answer.
  */
-#[Fillable(['user_id', 'mode', 'exam_id', 'subject_id', 'question_ids', 'total', 'correct', 'wrong', 'finished_at'])]
+#[Fillable(['user_id', 'mode', 'exam_id', 'subject_id', 'admission_unit_id', 'question_ids', 'total', 'correct', 'wrong', 'finished_at'])]
 class PracticeSession extends Model
 {
     /** @use HasFactory<PracticeSessionFactory> */
@@ -32,6 +32,16 @@ class PracticeSession extends Model
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
+    }
+
+    /**
+     * The university admission unit the session is for (admission portal).
+     *
+     * @return BelongsTo<AdmissionUnit, $this>
+     */
+    public function admissionUnit(): BelongsTo
+    {
+        return $this->belongsTo(AdmissionUnit::class);
     }
 
     /**
@@ -66,9 +76,10 @@ class PracticeSession extends Model
     /**
      * Pick questions and open a new session.
      */
-    public static function start(?User $user, string $mode, ?Exam $exam, ?Subject $subject, int $count, ?string $paper = null): self
+    public static function start(?User $user, string $mode, ?Exam $exam, ?Subject $subject, int $count, ?string $paper = null, ?AdmissionUnit $unit = null): self
     {
         $questionIds = match (true) {
+            $unit !== null => self::pickForUnit($user, $unit, $mode, $subject, $count, $paper),
             in_array($mode, ['past', 'past_exam'], true) && filled($paper) => self::pickPaper($paper, $count, fullSet: $mode === 'past_exam'),
             $mode === 'mistakes' => self::pickMistakes($user, $count),
             $mode === 'diagnostic' => self::pickAcrossSubjects($exam, $count),
@@ -80,9 +91,45 @@ class PracticeSession extends Model
             'mode' => $mode,
             'exam_id' => $exam?->id,
             'subject_id' => $subject?->id,
+            'admission_unit_id' => $unit?->id,
             'question_ids' => $questionIds,
             'total' => count($questionIds),
         ]);
+    }
+
+    /**
+     * Questions of an admission unit. "past": a previous paper of that unit (one session, e.g. "2025-26", in order, or
+     * all previous papers mixed when no session is given). "drill": practice from all of the unit's questions, the ones
+     * the student has not answered yet first, optionally one subject only.
+     *
+     * @return list<int>
+     */
+    private static function pickForUnit(?User $user, AdmissionUnit $unit, string $mode, ?Subject $subject, int $count, ?string $session): array
+    {
+        $query = Question::query()
+            ->live()
+            ->where('admission_unit_id', $unit->id)
+            ->when($subject, fn ($query) => $query->where('subject_id', $subject->id));
+
+        if (in_array($mode, ['past', 'past_exam'], true)) {
+            $query->whereNotNull('admission_session');
+
+            return filled($session)
+                ? $query->where('admission_session', $session)->orderBy('id')->limit($count)->pluck('id')->all()
+                : $query->inRandomOrder()->limit($count)->pluck('id')->all();
+        }
+
+        if ($user) {
+            $answered = SessionAnswer::query()->where('user_id', $user->id)->select('question_id');
+            $fresh = (clone $query)->whereNotIn('id', $answered)->inRandomOrder()->limit($count)->pluck('id');
+            $rest = $fresh->count() < $count
+                ? (clone $query)->whereNotIn('id', $fresh)->inRandomOrder()->limit($count - $fresh->count())->pluck('id')
+                : collect();
+
+            return $fresh->merge($rest)->all();
+        }
+
+        return $query->inRandomOrder()->limit($count)->pluck('id')->all();
     }
 
     /**

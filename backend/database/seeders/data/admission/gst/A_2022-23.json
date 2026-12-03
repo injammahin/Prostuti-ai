@@ -1,0 +1,152 @@
+{
+  "institution_code": "gst",
+  "unit_code": "A",
+  "session": "2022-23",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%B2%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A6%A0%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%A7%E0%A6%B0%E0%A7%8D%E0%A6%AE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "নিউক্লিয়ার ফিশন বিক্রিয়ায় নির্গত শক্তি হলো-",
+      "options": {
+        "a": "তেজস্ক্রিয় নিউক্লিয়াসের বন্ধনশক্তি",
+        "b": "ফিশন ভগ্নাংশ ও নিউট্রনের গতিশক্তি",
+        "c": "নিউট্রনের বিভবশক্তি",
+        "d": "শুধুমাত্র ফিশন ভগ্নাংশের গতিশক্তি"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'তেজস্ক্রিয় নিউক্লিয়াসের বন্ধনশক্তি' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "নিউক্লিয়ার বন্ধন শক্তি হলো নিউক্লিয়াসে একত্রে বেঁধে রাখার শক্তি-",
+      "options": {
+        "a": "প্রোটন ও নিউট্রনসমূহকে",
+        "b": "ইলেকট্রন ও নিউক্লিয়নসমূহকে",
+        "c": "শুধুমাত্র নিউট্রনসমূহকে",
+        "d": "শুধুমাত্র প্রোটনসমূহকে"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'প্রোটন ও নিউট্রনসমূহকে' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কৃষ্ণবস্তুর বিকিরণ ব্যাখ্যা করে-",
+      "options": {
+        "a": "প্লাঙ্কের তত্ত্ব",
+        "b": "চিরায়ত পদার্থবিজ্ঞানের তত্ত্ব",
+        "c": "র‍্যালে-জিন্সের তত্ত্ব",
+        "d": "তেজস্ক্রিয় ক্ষয়ের তত্ত্ব"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'প্লাঙ্কের তত্ত্ব' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "সমান্তরাল সমবায়ে যুক্ত চারটি তামার তারের সাহায্যে $6$ kg ভরের একটি বস্তুকে খাড়া উপরের দিকে $2$ ms$^{-1}$ সমবেগে টানা হলে প্রতিটি তারে কত N টান পড়বে?",
+      "options": {
+        "a": "$10.7$",
+        "b": "$12.7$",
+        "c": "$14.7$",
+        "d": "$17.8$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$14.7$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পদার্থের গাঠনিক ধর্ম",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$L$ দৈর্ঘ্য ও $r$ ব্যাসার্ধের একটি তারের এক প্রান্ত স্থির রেখে অপর প্রান্তে $m$ ভর ঝুলালে তারটির ইয়ং-এর গুণাঙ্ক (Y) $200$ GPa। তারটির ব্যাসার্ধ অর্ধেক করলে Y এর মান-",
+      "options": {
+        "a": "অর্ধেক হবে",
+        "b": "দ্বিগুণ বাড়বে",
+        "c": "পরিবর্তন হবে না",
+        "d": "চারগুণ বাড়বে"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পদার্থের গাঠনিক ধর্ম' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'পরিবর্তন হবে না' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "স্থিরবস্থা থেকে $20$ kg ভরের কোনো বস্তু একটি নির্দিষ্ট বলের ক্রিয়ার ফলে $3$ s পরে $6$ ms$^{-1}$ বেগ অর্জন করলে $5$ s পর এর গতিশক্তি কত kJ?",
+      "options": {
+        "a": "$3$",
+        "b": "$2$",
+        "c": "$1$",
+        "d": "$0.5$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "institution_code": "medical",
+  "unit_code": "MBBS_BDS",
+  "session": "2018-19",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%B0-%E0%A6%9A%E0%A7%8C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%95-%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%93-%E0%A6%9A%E0%A7%8C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%95%E0%A6%A4%E0%A7%8D%E0%A6%AC",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%9C%E0%A6%97%E0%A7%8E-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%AA",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "মঙ্গল গ্রহের ব্যাস $6000 \\text{ km}$। এর পৃষ্ঠে $g$ এর মান $3.8 \\text{ ms}^{-2}$ হলে মঙ্গল গ্রহ থেকে কোন বস্তুর মুক্তি বেগ কত?",
+      "options": {
+        "a": "7 kms⁻¹",
+        "b": "77 kms⁻¹",
+        "c": "77 kms⁻¹",
+        "d": "2 kms⁻¹"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '77 kms⁻¹' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত জগৎ ও পরিমাপ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি দণ্ডের পরিমাপকৃত দৈর্ঘ্য $10 \\text{ cm}$ ও প্রকৃতমান $10.40 \\text{ cm}$ হলে, পরিমাপের ত্রুটি কত?",
+      "options": {
+        "a": "4%",
+        "b": "8%",
+        "c": "84%",
+        "d": "4%"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত জগৎ ও পরিমাপ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '84%' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত জগৎ ও পরিমাপ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোন বৈজ্ঞানিক সর্বপ্রথম সূর্যকেন্দ্রিক সৌরজগতের ধারণা প্রদান করেন?",
+      "options": {
+        "a": "কেপলার",
+        "b": "টলেমি",
+        "c": "ডেমোক্রিটাস",
+        "d": "কোপার্নিকাস"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত জগৎ ও পরিমাপ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'কোপার্নিকাস' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চৌম্বকত্ব",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "চৌম্বক সম্পর্কিত নিচের কোন একটি সঠিক?",
+      "options": {
+        "a": "চৌম্বক ফ্লাক্স – ওয়েরস্টেড",
+        "b": "চৌম্বক প্রবেশ্যতা – ওয়েবার",
+        "c": "চৌম্বক ক্ষেত্র – টেসলা",
+        "d": "চৌম্বক ভ্রামক – হেনরি"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চৌম্বকত্ব' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'চৌম্বক ক্ষেত্র – টেসলা' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "অডিটোরিয়ামে কতজন দর্শক ঢুকছেন বা বের হচ্ছেন তা গণনার জন্য স্বয়ংক্রিয় যন্ত্রে নিচের কোনটি ব্যবহৃত হয়?",
+      "options": {
+        "a": "শুষ্ক কোষ",
+        "b": "আলোকতড়িৎ কোষ",
+        "c": "এক্স রে",
+        "d": "গামা রশ্মি"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'আলোকতড়িৎ কোষ' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    }
+  ]
+}

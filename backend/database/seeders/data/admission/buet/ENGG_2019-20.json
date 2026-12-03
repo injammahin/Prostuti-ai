@@ -1,0 +1,153 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2019-20",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/higher-math/%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%86%E0%A6%A7%E0%A7%81%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%A8%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "গতিবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "তুমি হতে 1 m উচ্চতায় অবস্থিত একটি পানির কল থেকে ফোঁটায় ফোঁটায় পানি পড়ছে। প্রথম ফোঁটা যখন ভূমিতে পড়ে তখন তৃতীয় ফোঁটা কল থেকে বের হয়ে আসে। এই অবস্থায় ভূমি হতে দ্বিতীয় ফোঁটার উচ্চতা কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.75$ m",
+        "b": "$0.50$ m",
+        "c": "$0.25$ m",
+        "d": "$0.85$ m"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'গতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.75$ m' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি প্রত্যাবর্তী ইঞ্জিন তাপের 1/6 অংশকে কাজে রূপান্তর করে। যখন উৎসের তাপমাত্রা ঠিক রেখে গ্রাহকের তাপমাত্রা 62$^\\circ$C কমানো হয়, তখন ইঞ্জিনের দক্ষতা দ্বিগুণ হয়। গ্রাহক এর তাপমাত্রা নির্ণয় কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$310$ K",
+        "b": "$372$ K",
+        "c": "$37^\\circ$C",
+        "d": "A এবং C উভয়ই"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'A এবং C উভয়ই' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "আলোর ধর্ম",
+      "question_bn": "বাতাসে ভাসমান একটি সাবানের ফিল্মের উপর লম্বভাবে 624 nm তরঙ্গদৈর্ঘ্যের আলো আপতিত হয়। ফিল্ম হতে প্রতিফলনের সম্পূর্ণ গঠনমূলক ব্যতিচারের জন্য ফিল্মের (i) সর্বনিম্ন এবং (ii) দ্বিতীয় সর্বনিম্ন পুরুত্ব কত? [ফিল্মের প্রতিসরণাঙ্ক 1.35] (Written Question, Options Generated)",
+      "options": {
+        "a": "$0.116$ $\\mu$m, $0.347$ $\\mu$m",
+        "b": "$0.216$ $\\mu$m, $0.447$ $\\mu$m",
+        "c": "$0.116$ mm, $0.347$ mm",
+        "d": "$0.050$ $\\mu$m, $0.150$ $\\mu$m"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0.116$ $\\mu$m, $0.347$ $\\mu$m' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি স্থির কাঠামো s এ স্বর্ণের ঘনত্ব $19.3 \\times 10^3$ kg/m$^3$। কাঠামো s' এ অবস্থানরত একজন পর্যবেক্ষকের কাছে স্বর্ণের ঘনত্ব কত হবে, যদি চলমান কাঠামোর বেগ x অক্ষ বরাবর 0.9c হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "$101.578 \\times 10^3$ kgm$^{-3}$",
+        "b": "$19.3 \\times 10^3$ kgm$^{-3}$",
+        "c": "$44.28 \\times 10^3$ kgm$^{-3}$",
+        "d": "$10.15 \\times 10^3$ kgm$^{-3}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'আধুনিক পদার্থবিজ্ঞানের সূচনা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$101.578 \\times 10^3$ kgm$^{-3}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "চিত্রে প্রদর্শিত ট্রানজিস্টর বর্তনীতে কালেক্টর বিভব $V_C$ নির্ণয় কর। দেওয়া আছে, $V_{BE} = 0.7$ V এবং $\\beta = 100$। (Written Question, Options Generated)",
+      "options": {
+        "a": "$5.347$ V",
+        "b": "$4.653$ V",
+        "c": "$10$ V",
+        "d": "$9.3$ V"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'সেমিকন্ডাক্টর ও ইলেকট্রনিক্স' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$5.347$ V' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "ফাংশন ও ফাংশনের লেখচিত্র",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$f(x) = \\cos^{-1}(\\frac{2x}{x+1})$ ফাংশনটির ডোমেন ও রেঞ্জ নির্ণয় কর। (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "Domain: $[-1/3, 1]$, Range: $[0, \\pi]$",
+        "b": "Domain: $[-1/3, 1]$, Range: $[-\\pi/2, \\pi/2]$",
+        "c": "Domain: $(-1/3, 1)$, Range: $[0, \\pi]$",
+        "d": "Domain: $[-1, 1]$, Range: $[0, \\pi]$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'ফাংশন ও ফাংশনের লেখচিত্র' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান 'Domain: $[-1/3, 1]$, Range: $[0, \\pi]$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

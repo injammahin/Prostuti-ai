@@ -61,6 +61,10 @@ class QuestionsTable
                 SelectFilter::make('status')->options(Question::STATUSES),
                 SelectFilter::make('subject')->relationship('subject', 'name')->preload(),
                 SelectFilter::make('exam')->relationship('exam', 'name')->preload(),
+                SelectFilter::make('admission_unit_id')
+                    ->label('Admission unit')
+                    ->options(fn (): array => AdmissionUnit::query()->with('institution')->orderBy('admission_institution_id')->orderBy('sort')->get()->mapWithKeys(fn (AdmissionUnit $unit): array => [$unit->id => $unit->label()])->all())
+                    ->searchable(),
                 SelectFilter::make('difficulty')->options(Question::DIFFICULTIES),
             ])
             ->recordActions([

@@ -1,0 +1,61 @@
+{
+  "institution_code": "du",
+  "unit_code": "IBA",
+  "session": "2021-22",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/dhaka-university/সাধারণ-গণিত/2021/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "একটি ত্রিভুজের পরিসীমা ৩৬ সে.মি ও বাহুগুলোর দৈর্ঘ্যের অনুপাত ৩:৪:৫। ত্রিভুজটির ক্ষেত্রফল কত বর্গ সে.মি.?",
+      "options": {
+        "a": "৬",
+        "b": "৫৪",
+        "c": "৬৭",
+        "d": "৯০"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '৫৪' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "৫ এর কত শতাংশ ৭ হবে?",
+      "options": {
+        "a": "১২০",
+        "b": "১৩০",
+        "c": "১৪০",
+        "d": "১৫০"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '১৪০' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

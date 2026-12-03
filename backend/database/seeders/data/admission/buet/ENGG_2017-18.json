@@ -1,0 +1,221 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2017-18",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/higher-math/%E0%A6%9C%E0%A6%9F%E0%A6%BF%E0%A6%B2-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/higher-math/%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A7%87%E0%A6%96%E0%A6%9A%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%B0",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%9A%E0%A6%B2-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "1 টি ক্রেন প্রতিটি 50 kg ওজনের 12 টি সিমেন্টের ব্যাগ সমদ্রুতিতে 160 m উঁচু একটি নির্মাণাধীন ভবনের ছাদে উঠাতে 1 min 10 sec সময় নেয়। ক্রেনটির ক্ষমতা অশ্বশক্তিতে বের কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$15.02$ HP",
+        "b": "$18.02$ HP",
+        "c": "$20.50$ HP",
+        "d": "$12.45$ HP"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$18.02$ HP' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "80 kg ওজনের একটি কৃত্রিম উপগ্রহ ভূপৃষ্ঠ থেকে কত উচ্চতায় স্থাপন করলে তা প্রতি 24 ঘন্টায় 2 বার একই স্থান পর্যবেক্ষণ করতে পারবে? [পৃথিবীর ব্যাসার্ধ 6400 km ও তার ভর $6 \\times 10^{21}$ Ton] (Written Question, Options Generated)",
+      "options": {
+        "a": "$20250$ km",
+        "b": "$36000$ km",
+        "c": "$10125$ km",
+        "d": "$25000$ km"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$20250$ km' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "এন্ট্রপি বলতে কী বুঝ? 100$^\\circ$C তাপমাত্রার 4 kg পানিকে 100$^\\circ$C তাপমাত্রার বাষ্পে পরিণত করা হল। এন্ট্রপির পরিবর্তন বের কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$24235.9$ J/K",
+        "b": "$20132.5$ J/K",
+        "c": "$30456.0$ J/K",
+        "d": "$22235.9$ J/K"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$24235.9$ J/K' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড় দুটির মধ্যবর্তী দূরত্ব 0.18 mm। চিড়গুলো থেকে 90 cm দূরে পর্দায় কোনো একটি একবর্ণী আলোর সাহায্যে ডোরা সৃষ্টি করা হল, যদি 3rd উজ্জ্বল ডোরাটি কেন্দ্রীয় উজ্জ্বল ডোরা থেকে 8.1 mm দূরত্বে অবস্থিত হয়, তাহলে আলোর তরঙ্গদৈর্ঘ্য বের কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$450$ nm",
+        "b": "$540$ nm",
+        "c": "$600$ nm",
+        "d": "$650$ nm"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$540$ nm' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "চল তড়িৎ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি পরিবর্তী প্রবাহকে $I = 100 \\sin 629t$ অ্যাম্পিয়ার দ্বারা প্রকাশ করা হলে, তড়িৎ প্রবাহের শীর্ষমান, কম্পাঙ্ক এবং বর্গমূলীয় গড় মান নির্ণয় কর। (Written Question, Options Generated)",
+      "options": {
+        "a": "$100$ A, $100$ Hz, $70.71$ A",
+        "b": "$100$ A, $50$ Hz, $70.71$ A",
+        "c": "$70.71$ A, $100$ Hz, $100$ A",
+        "d": "$100$ A, $100$ Hz, $141.42$ A"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$100$ A, $100$ Hz, $70.71$ A' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "চল তড়িৎ",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি 1.5 kW ইলেকট্রিক কেতলীতে 2 লিটার পানি নিয়ে গরম করলে তা 6 min 20 sec পর ফুটতে শুরু করে। প্রথমে কেতলীতে পানির তাপমাত্রা কত ছিল? কেতলীতে পানি ফোটাতে কত unit বিদ্যুৎ খরচ হয়েছে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$32.14^\\circ$C, $0.158$ unit",
+        "b": "$25.50^\\circ$C, $0.250$ unit",
+        "c": "$32.14^\\circ$C, $0.500$ unit",
+        "d": "$30.00^\\circ$C, $0.158$ unit"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$32.14^\\circ$C, $0.158$ unit' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোনো তেজস্ক্রিয় পদার্থের অর্ধায়ু 1000 বছর। কত বছর পর উহার তেজস্ক্রিয়তা ক্ষয়প্রাপ্ত হয়ে 1/10th হবে? ঐ তেজস্ক্রিয় পদার্থের গড় আয়ু কত হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$3321.9$ বছর, $1442.7$ বছর",
+        "b": "$3000.0$ বছর, $1500.5$ বছর",
+        "c": "$3321.9$ বছর, $1000.0$ বছর",
+        "d": "$2500.5$ বছর, $1442.7$ বছর"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$3321.9$ বছর, $1442.7$ বছর' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "জটিল সংখ্যা",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "যদি $re^{i\\theta} = $ $ \\frac{3+2i}{2+3i} + \\frac{1+5i}{1-2i}$ হয়, তবে $r$ ও $\\theta$ এর মান নির্ণয় কর। (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "$r = 3/\\sqrt{5}, $ $\\theta = \\pi - \\tan^{-1}(22/19)$",
+        "b": "$r = \\sqrt{5}, \\theta = \\tan^{-1}(22/19)$",
+        "c": "$r = 3/5, \\theta = \\pi/4$",
+        "d": "$r = 1, \\theta = \\pi$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'জটিল সংখ্যা' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$r = 3/\\sqrt{5}, $ $\\theta = \\pi - \\tan^{-1}(22/19)$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "ফাংশন ও ফাংশনের লেখচিত্র",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "যদি $f(\\frac{1-x}{1+x}) = x + 2$ হয়, তাহলে $f^{-1}(x)$ এর ডোমেন এবং রেঞ্জ বের কর। (লিখিত প্রশ্ন, Option Generated)",
+      "options": {
+        "a": "Domain: $\\mathbb{R} - \\{1\\}$, Range: $\\mathbb{R} - \\{-1\\}$",
+        "b": "Domain: $\\mathbb{R}$, Range: $\\mathbb{R}$",
+        "c": "Domain: $\\mathbb{R} - \\{-1\\}$, Range: $\\mathbb{R} - \\{1\\}$",
+        "d": "Domain: $(0, \\infty)$, Range: $(-\\infty, 0)$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'ফাংশন ও ফাংশনের লেখচিত্র' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান 'Domain: $\\mathbb{R} - \\{1\\}$, Range: $\\mathbb{R} - \\{-1\\}$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    }
+  ]
+}

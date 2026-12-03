@@ -199,11 +199,11 @@ class EmailCodeAuthTest extends TestCase
 
         $this->actingAs($user)->patchJson(route('api.v1.me.update'), [
             'track' => 'university',
-            'admission' => ['group' => 'science', 'hsc_year' => 2026, 'targets' => ['du', 'gst', 'engineering']],
+            'admission' => ['group' => 'science', 'hsc_year' => 2026, 'targets' => ['du', 'gst', 'buet']],
         ])->assertOk()
             ->assertJsonPath('data.track', 'university')
             ->assertJsonPath('data.admission.group', 'science')
-            ->assertJsonPath('data.admission.targets', ['du', 'gst', 'engineering']);
+            ->assertJsonPath('data.admission.targets', ['du', 'gst', 'buet']);
 
         // Switching back to job preparation keeps the admission details for later.
         $this->actingAs($user)->patchJson(route('api.v1.me.update'), ['track' => 'job'])->assertOk()->assertJsonPath('data.track', 'job');

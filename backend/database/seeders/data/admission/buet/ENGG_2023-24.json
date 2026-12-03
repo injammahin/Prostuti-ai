@@ -1,0 +1,84 @@
+{
+  "institution_code": "buet",
+  "unit_code": "ENGG",
+  "session": "2023-24",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%9A%E0%A6%B2-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/buet/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "তাপগতিবিদ্যা",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি রেফ্রিজারেটর 0$^\\circ$C ও 27$^\\circ$C এর মধ্যে কাজ করে। 0$^\\circ$C তাপমাত্রার 1 kg পানিকে, 0$^\\circ$C এর বরফে পরিণত করতে রেফ্রিজারেটরের কত কাজ করতে হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$30231.13$ J",
+        "b": "$33231.134$ J",
+        "c": "$35000.5$ J",
+        "d": "$28231.13$ J"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাপগতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$33231.134$ J' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "ইয়ং এর দ্বিচির পরীক্ষায় 6500 $\\text{A}$ ও 5200 $\\text{A}$ এর আলো ব্যবহার করলে সর্বনিম্ন কত দূরত্বে উজ্জ্বল পট্টি সমাপতিত হবে? [যখন চিরের প্রস্থ 2mm ও স্লিট থেকে পর্দার দূরত্ব 1.2m] (Written Question, Options Generated)",
+      "options": {
+        "a": "$1.24$ mm",
+        "b": "$1.56$ mm",
+        "c": "$1.82$ mm",
+        "d": "$2.10$ mm"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.56$ mm' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "চল তড়িৎ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "550W-220V মানবিশিষ্ট কোনো বাল্বকে (220 $\\pm$ 1%) V এ চালালে সর্বোচ্চ ও সর্বনিম্ন ব্যয়িত শক্তি কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$561.055$ W, $539.055$ W",
+        "b": "$555.5$ W, $545.5$ W",
+        "c": "$570.0$ W, $530.0$ W",
+        "d": "$561.0$ W, $540.0$ W"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$561.055$ W, $539.055$ W' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

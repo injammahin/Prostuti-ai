@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\V1\AdmissionController;
 use App\Http\Controllers\Api\V1\AiChatController;
 use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AiVivaController;
@@ -48,6 +49,15 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('daily-quiz', [DailyQuizController::class, 'show'])->name('daily-quiz');
     Route::post('daily-quiz/complete', [TrackingController::class, 'dailyQuizCompleted'])->middleware('throttle:20,1,daily-quiz')->name('daily-quiz.complete');
     Route::get('settings', [SiteSettingsController::class, 'show'])->name('settings');
+    Route::get('admission/institutions', [AdmissionController::class, 'index'])->name('admission.institutions');
+    Route::get('admission/institutions/{code}', [AdmissionController::class, 'show'])->name('admission.institutions.show');
+    Route::get('admission/units/{unit}', [AdmissionController::class, 'unit'])->name('admission.units.show');
+    Route::get('admission/units/{unit}/papers/{session}', [AdmissionController::class, 'paper'])->name('admission.units.paper');
+    Route::get('admission/subjects', [AdmissionController::class, 'subjects'])->name('admission.subjects');
+    Route::get('admission/du', [AdmissionController::class, 'duOverview'])->name('admission.du');
+    Route::get('admission/du/{unitSlug}', [AdmissionController::class, 'duUnit'])->name('admission.du.unit');
+    Route::get('admission/du/{unitSlug}/{session}', [AdmissionController::class, 'duPaper'])->name('admission.du.paper');
+    Route::get('admission/subject/{subjectSlug}/{chapter?}', [AdmissionController::class, 'subjectChapter'])->where('chapter', '.*')->name('admission.subject.chapter');
     Route::get('notices', [NoticeController::class, 'index'])->name('notices');
     Route::get('notices/{slug}', [NoticeController::class, 'show'])->name('notices.show');
     Route::get('pages', [PageController::class, 'show'])->name('pages');

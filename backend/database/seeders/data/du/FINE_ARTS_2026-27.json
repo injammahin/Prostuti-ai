@@ -1,0 +1,16 @@
+{
+  "institution_code": "du",
+  "unit_code": "FINE_ARTS",
+  "session": "2026-27",
+  "exam_date": "2026-12-22",
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "template",
+  "source_urls": [
+    "https://admission.eis.du.ac.bd"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": []
+}

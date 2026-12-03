@@ -1,0 +1,61 @@
+{
+  "institution_code": "medical",
+  "unit_code": "MBBS_BDS",
+  "session": "2020-21",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%A4%E0%A6%B0%E0%A6%99%E0%A7%8D%E0%A6%97",
+    "https://proborton.org/question-bank/medical/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি বস্তুর ভর পৃথিবীতে $75$ কেজি। চাঁদে বস্তুটির ভর কী হবে?",
+      "options": {
+        "a": "$70 \\text{ kg}$",
+        "b": "$280 \\text{ kg}$",
+        "c": "$14 \\text{ kg}$",
+        "d": "$75 \\text{ kg}$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$75 \\text{ kg}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তরঙ্গ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোন তীব্রতার মাত্রাকে কানের শ্রবণসীমা (threshold of audibility of ear) বলে?",
+      "options": {
+        "a": "$10 \\text{ dB}$",
+        "b": "$0 \\text{ dB}$",
+        "c": "$2 \\text{ dB}$",
+        "d": "$1 \\text{ dB}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তরঙ্গ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0 \\text{ dB}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "institution_code": "du",
+  "unit_code": "IBA",
+  "session": "2022-23",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/dhaka-university/সাধারণ-গণিত/2022/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "দুটি সংখ্যার অনুপাত ৪:৫। সংখ্যা দুটি হতে ৪ করে কমালে তাদের অনুপাত হয় ৩ : ৪। সংখ্যা দুটির সাথে ৪ যোগ করলে তাদের অনুপাত কত হবে?",
+      "options": {
+        "a": "১ : ২",
+        "b": "২ : ৩",
+        "c": "৩ : ৪",
+        "d": "৫ : ৬"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '৫ : ৬' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "একজন শিক্ষার্থী একটি সংখ্যাকে ৫/৩-এর পরিবর্তে ৩/৫ দিয়ে গুণ করল। সে গণনায় কত শতাংশ ভুল করল?",
+      "options": {
+        "a": "৫৪",
+        "b": "৬৪",
+        "c": "৭৪",
+        "d": "৮৪"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '৬৪' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    }
+  ]
+}

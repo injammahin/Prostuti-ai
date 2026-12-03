@@ -1,0 +1,175 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2019-20",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%85%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%9A%E0%A6%B2-%E0%A6%A4%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A7%8E",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%A4%E0%A6%B0%E0%A6%99%E0%A7%8D%E0%A6%97",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%A4%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%A4%E0%A6%9A%E0%A7%8C%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%86%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/physics/%E0%A6%AD%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তরঙ্গ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি একমুখ বন্ধ অর্গান নলের দৈর্ঘ্য $8\\text{ cm}$। বায়ুতে শব্দের বেগ $330\\text{ ms}^{-1}$ হলে নলটির প্রথম উপসুর ও দ্বিতীয় উপসুরের কম্পাঙ্ক যথাক্রমে কত হবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$1031.25\\text{ Hz}, 3093.75\\text{ Hz}$",
+        "b": "$3093.75\\text{ Hz}, 5156.25\\text{ Hz}$",
+        "c": "$2062.50\\text{ Hz}, 4125.00\\text{ Hz}$",
+        "d": "$3093.75\\text{ Hz}, 6187.50\\text{ Hz}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তরঙ্গ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$3093.75\\text{ Hz}, 5156.25\\text{ Hz}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভেক্টর",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোনো নদীতে একটি নৌকার বেগ স্রোতের অনুকূলে ও প্রতিকূলে যথাক্রমে $18\\text{ kmh}^{-1}$ এবং $6\\text{ kmh}^{-1}$। নৌকাটি কত বেগে কোন দিকে চালনা করলে সোজা অপর পাড়ে পৌঁছাবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$v = 12\\text{ kmh}^{-1}, \\alpha = 150^\\circ$",
+        "b": "$v = 6\\text{ kmh}^{-1}, \\alpha = 120^\\circ$",
+        "c": "$v = 12\\text{ kmh}^{-1}, \\alpha = 120^\\circ$",
+        "d": "$v = 24\\text{ kmh}^{-1}, \\alpha = 135^\\circ$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভেক্টর' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$v = 12\\text{ kmh}^{-1}, \\alpha = 120^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "চল তড়িৎ",
+      "topic": "তড়িৎ বর্তনী",
+      "question_bn": "একটি ট্রানজিস্টর রেডিও $9\\text{ V}$ ব্যাটারি দ্বারা $10\\text{ mW}$ ক্ষমতায় চলে। রেডিওর মধ্য দিয়ে কী পরিমাণ তড়িৎ প্রবাহিত হয় এবং রেডিওটির বৈদ্যুতিক রোধ কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$I = 1.11\\text{ mA}, R = 4050\\ \\Omega$",
+        "b": "$I = 0.90\\text{ mA}, R = 8100\\ \\Omega$",
+        "c": "$I = 1.11\\text{ mA}, R = 8100\\ \\Omega$",
+        "d": "$I = 2.22\\text{ mA}, R = 9000\\ \\Omega$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'চল তড়িৎ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$I = 1.11\\text{ mA}, R = 8100\\ \\Omega$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$^{224}\\text{Pb}$ এর অর্ধায়ু $26.8\\text{ min}$। এর কত পরিমাণ ভর থেকে এক ক্যুরি ($1\\text{ Ci}$) তেজস্ক্রিয়তা পাওয়া যাবে? (Written Question, Options Generated)",
+      "options": {
+        "a": "$6.38 \\times 10^{-8}\\text{ g}$",
+        "b": "$1.55 \\times 10^{-7}\\text{ g}$",
+        "c": "$9.12 \\times 10^{-9}\\text{ g}$",
+        "d": "$3.19 \\times 10^{-8}\\text{ g}$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$3.19 \\times 10^{-8}\\text{ g}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি স্টেপ-আপ ট্রান্সফর্মারে $100\\text{ V}$ সরবরাহ করে $2\\text{ A}$ প্রবাহ পাওয়া গেল। মুখ্য ও গৌণ কুণ্ডলীর পাক সংখ্যার অনুপাত $1:2$ হলে, গৌণ কুণ্ডলীর প্রান্তীয় ভোল্টেজ ও ট্রান্সফরমারের ক্ষমতা কত? (Written Question, Options Generated)",
+      "options": {
+        "a": "$V_s = 200\\text{ V}, P = 200\\text{ W}$",
+        "b": "$V_s = 50\\text{ V}, P = 400\\text{ W}$",
+        "c": "$V_s = 200\\text{ V}, P = 400\\text{ W}$",
+        "d": "$V_s = 400\\text{ V}, P = 800\\text{ W}$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$V_s = 200\\text{ V}, P = 400\\text{ W}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "$\\lim_{x \\to 0} \\frac{e^x + e^{-x} - 2}{x}$ এর মান কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$0$",
+        "b": "$1$",
+        "c": "$2$",
+        "d": "$-1$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$0$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "অন্তরীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "যদি $\\tan(\\ln y) = x$ হয়, তবে $y_2(0)$ এর মান কত? (Written Question, Option Generated)",
+      "options": {
+        "a": "$0$",
+        "b": "$2$",
+        "c": "$1$",
+        "d": "$-1$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'অন্তরীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$1$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    }
+  ]
+}

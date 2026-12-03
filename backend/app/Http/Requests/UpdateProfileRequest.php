@@ -32,8 +32,8 @@ class UpdateProfileRequest extends FormRequest
             'admission' => ['sometimes', 'nullable', 'array:group,hsc_year,targets'],
             'admission.group' => ['required_with:admission', Rule::in(User::HSC_GROUPS)],
             'admission.hsc_year' => ['nullable', 'integer', 'between:2020,2035'],
-            'admission.targets' => ['nullable', 'array', 'max:9'],
-            'admission.targets.*' => ['distinct', Rule::in(User::ADMISSION_TARGETS)],
+            'admission.targets' => ['nullable', 'array', 'max:20'],
+            'admission.targets.*' => ['distinct', 'string', Rule::exists('admission_institutions', 'code')],
         ];
     }
 }

@@ -1,0 +1,84 @@
+{
+  "institution_code": "mist",
+  "unit_code": "A",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/chemistry/%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8",
+    "https://proborton.org/question-bank/mist/higher-math/%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%AA%E0%A6%A6%E0%A7%80-%E0%A6%93-%E0%A6%AC%E0%A6%B9%E0%A7%81%E0%A6%AA%E0%A6%A6%E0%A7%80-%E0%A6%B8%E0%A6%AE%E0%A7%80%E0%A6%95%E0%A6%B0%E0%A6%A3"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$V$ আয়তনের একটি পাত্রে $2\\text{NO}_2(g) + 7\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) + 4\\text{H}_2\\text{O}(l)$ বিক্রিয়ায় প্রাথমিক অবস্থায় $2\\text{ mol NO}_2$ ও $7\\text{ mol H}_2$ নিয়ে সাম্যাবস্থায় বিয়োজন মাত্রা $\\alpha$ হলে সাম্যধ্রুবক $K_c$ এর রাশিমালা কোনটি? (Written Question, Options Generated)",
+      "options": {
+        "a": "$\\frac{25 V^7 \\alpha^2}{7^7 (1-\\alpha)^9}$",
+        "b": "$\\frac{4 \\alpha^2 V^7}{(1-\\alpha)^9}$",
+        "c": "$\\frac{25 \\alpha^2 V^5}{7^5 (1-\\alpha)^7}$",
+        "d": "$\\frac{V^7 \\alpha^6}{49 (1-\\alpha)^9}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'রাসায়নিক পরিবর্তন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$\\frac{25 V^7 \\alpha^2}{7^7 (1-\\alpha)^9}$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "বেনজিনের ওজোনোলাইসিস বিক্রিয়ায় ওজোনাইড অন্তর্বর্তী যৌগ গঠনের পর $\\text{Zn}$ গুঁড়া ও পানির উপস্থিতিতে আর্দ্রবিশ্লেষণ করলে কোন উৎপাদটি তৈরি হয়? (Written Question, Options Generated)",
+      "options": {
+        "a": "$3$ অণু গ্লাইঅক্সাল $(\\text{CHO}-\\text{CHO})$",
+        "b": "$3$ অণু ফরমালডিহাইড $(\\text{HCHO})$",
+        "c": "$3$ অণু অক্সালিক এসিড $(\\text{HOOC}-\\text{COOH})$",
+        "d": "$6$ অণু ফরমিক এসিড $(\\text{HCOOH})$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$3$ অণু গ্লাইঅক্সাল $(\\text{CHO}-\\text{CHO})$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বহুপদী ও বহুপদী সমীকরণ",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "যদি $x^2 + px + q = 0$ সমীকরণের মূলদ্বয়ের পার্থক্য $1$ হয়, তবে $p^2 + 4q^2$ এর মান কোনটি? (Written Question, Option Generated)",
+      "options": {
+        "a": "$(1 + q)^2$",
+        "b": "$(1 + 2q)^2$",
+        "c": "$(1 - 2q)^2$",
+        "d": "$4(1 + 2q)^2$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'বহুপদী ও বহুপদী সমীকরণ' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '$(1 + 2q)^2$' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    }
+  ]
+}

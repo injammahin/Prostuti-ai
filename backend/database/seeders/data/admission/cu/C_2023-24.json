@@ -1,0 +1,38 @@
+{
+  "institution_code": "cu",
+  "unit_code": "C",
+  "session": "2023-24",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/chittagong-university/হিসাববিজ্ঞান/2023/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Accounting",
+      "paper": "1st",
+      "chapter": "হিসাববিজ্ঞান পরিচিতি ও হিসাবচক্র",
+      "topic": "হিসাবরক্ষণ",
+      "question_bn": "নিচের কোনটি আর্থিক বিবরণীর অংশ নয়?",
+      "options": {
+        "a": "আয় বিবরণী",
+        "b": "নগদ প্রবাহ বিবরণী",
+        "c": "মূল্য সংযোজন বিবরণী",
+        "d": "আর্থিক অবস্থার বিবরণী"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "হিসাববিজ্ঞানের 'হিসাববিজ্ঞান পরিচিতি ও হিসাবচক্র' নীতিমালা অনুযায়ী সঠিক উত্তর 'মূল্য সংযোজন বিবরণী'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    }
+  ]
+}

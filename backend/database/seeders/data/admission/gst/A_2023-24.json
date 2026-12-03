@@ -1,0 +1,151 @@
+{
+  "institution_code": "gst",
+  "unit_code": "A",
+  "session": "2023-24",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%B2%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%AA%E0%A6%B0%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A7%81%E0%A6%B0-%E0%A6%AE%E0%A6%A1%E0%A7%87%E0%A6%B2-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "রেডিয়ামের অর্ধজীবন $1590$ বছর। এর গড় জীবন কত বছর?",
+      "options": {
+        "a": "$2294$",
+        "b": "$2290$",
+        "c": "$2300$",
+        "d": "$2304$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$2294$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "গতিবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি দেওয়াল ঘড়ির মিনিটের কাঁটার দৈর্ঘ্য $18$ cm হলে, এর কৌণিক বেগ কত?",
+      "options": {
+        "a": "$1.74 \\times 10^{-3}$ rad s$^{-1}$",
+        "b": "$2.74 \\times 10^{-3}$ rad s$^{-1}$",
+        "c": "$1.47 \\times 10^{-3}$ rad s$^{-1}$",
+        "d": "$2.47 \\times 10^{-3}$ rad s$^{-1}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'গতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$1.74 \\times 10^{-3}$ rad s$^{-1}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "গতিবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "$250$ m উঁচু একটি ঝর্ণা থেকে পানি মাটিতে পড়ে অনুভূমিকভাবে নির্দিষ্ট গতিবেগে গড়িয়ে যাচ্ছে। শক্তির অপচয় অগ্রাহ্য করলে পানির বেগ কত?",
+      "options": {
+        "a": "$100$ ms$^{-1}$",
+        "b": "$90$ ms$^{-1}$",
+        "c": "$80$ ms$^{-1}$",
+        "d": "$70$ ms$^{-1}$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'গতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$70$ ms$^{-1}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "গাছ থেকে $2$ kg ভরের একটি নারিকেল সোজা নিচের দিকে পড়ছে। বাতাসের বাধা $8.6$ N হলে নারিকেলটির ত্বরণ কত?",
+      "options": {
+        "a": "$5.5$ ms$^{-2}$",
+        "b": "$4.5$ ms$^{-2}$",
+        "c": "$14.5$ ms$^{-2}$",
+        "d": "$-14.5$ ms$^{-2}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$5.5$ ms$^{-2}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একজন সাইকেল আরোহী ঘণ্টায় $24$ km বেগে $30$ m ব্যাসার্ধের একটি বৃত্তাকার পথে মোড় নিচ্ছে। তাকে উলম্বের সাথে কত কোণে হেলে থাকতে হবে?",
+      "options": {
+        "a": "$\\tan^{-1}(0.15)$",
+        "b": "$\\tan^{-1}(0.015)$",
+        "c": "$\\tan^{-1}(0.115)$",
+        "d": "$\\tan^{-1}(0.215)$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$\\tan^{-1}(0.15)$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "প্রতি সেকেন্ডে $10$ লিটার পানি $10$ m উপরে তোলার জন্য কত ক্ষমতার পাম্প প্রয়োজন হবে?",
+      "options": {
+        "a": "$980$ J",
+        "b": "$998$ J",
+        "c": "$980$ W",
+        "d": "$998$ W"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$980$ W' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

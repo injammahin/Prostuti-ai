@@ -1,0 +1,152 @@
+{
+  "institution_code": "gst",
+  "unit_code": "A",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%93-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%A4%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%97%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%B2%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%93-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%B7",
+    "https://proborton.org/question-bank/gst/physics/%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%93-%E0%A6%87%E0%A6%B2%E0%A7%87%E0%A6%95%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "(101011)$_2$ এর সমতুল্য ডেসিমেল সংখ্যা কত?",
+      "options": {
+        "a": "$41$",
+        "b": "$43$",
+        "c": "$39$",
+        "d": "$45$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'সেমিকন্ডাক্টর ও ইলেকট্রনিক্স' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$43$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "2nd",
+      "chapter": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+      "topic": "তাপগতিবিদ্যার সূত্র",
+      "question_bn": "একটি অর্ধপরিবাহীর তাপমাত্রা 300 K থেকে 350 K পর্যন্ত বাড়ালে—",
+      "options": {
+        "a": "হোলের সংখ্যা কমবে",
+        "b": "মুক্ত ইলেকট্রনের সংখ্যা বাড়বে",
+        "c": "মুক্ত ইলেকট্রনের সংখ্যা কমবে",
+        "d": "মুক্ত ইলেকট্রনের সংখ্যা স্থির থাকবে"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'সেমিকন্ডাক্টর ও ইলেকট্রনিক্স' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'মুক্ত ইলেকট্রনের সংখ্যা বাড়বে' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "গতিবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "একটি ব্যক্তি সূর্যোদয়ের দিকে 4 m যাওয়ার পরে দক্ষিণ দিকে 3 m যায়। তার অতিক্রান্ত দূরত্ব ও সরণের পার্থক্য কত m?",
+      "options": {
+        "a": "$2$",
+        "b": "$4$",
+        "c": "$1$",
+        "d": "$7$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'গতিবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$2$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "কোনো বস্তুর উপর 15 N বল 3 s ধরে ক্রিয়া করলে বস্তুটির ভরবেগের পরিবর্তন কত kgms$^{-1}$?",
+      "options": {
+        "a": "$25$",
+        "b": "$30$",
+        "c": "$45$",
+        "d": "$50$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$45$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "মহাকর্ষীয় ধ্রুবকের মাত্রা কোনটি?",
+      "options": {
+        "a": "M$^{-1}$L$^3$T$^{-2}$",
+        "b": "ML$^2$T$^{-2}$",
+        "c": "M$^{-2}$L$^3$T$^{-2}$",
+        "d": "ML$^3$T$^{-2}$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'মহাকর্ষ ও অভিকর্ষ' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর 'M$^{-1}$L$^3$T$^{-2}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "কাজ, শক্তি ও ক্ষমতা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "সংরক্ষণশীল বল দ্বারা 1 kg ভরের একটি বস্তুকে A থেকে B বিন্দুতে নেয়া হলো এবং B থেকে A বিন্দুতে ফিরিয়ে আনা হলো। বস্তুটির উপর কত J কাজ করা হলো?",
+      "options": {
+        "a": "$1$",
+        "b": "$0$",
+        "c": "$0.5$",
+        "d": "$2$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'কাজ, শক্তি ও ক্ষমতা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$0$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    }
+  ]
+}

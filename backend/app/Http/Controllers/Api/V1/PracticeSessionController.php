@@ -7,6 +7,7 @@ use App\Http\Requests\AnswerQuestionRequest;
 use App\Http\Requests\StartPracticeRequest;
 use App\Http\Resources\QuestionResource;
 use App\Models\ActivityLog;
+use App\Models\AdmissionUnit;
 use App\Models\Exam;
 use App\Models\PracticeSession;
 use App\Models\Question;
@@ -34,6 +35,7 @@ class PracticeSessionController extends Controller
             Subject::query()->firstWhere('slug', $request->validated('subject')),
             (int) ($request->validated('count') ?? 20),
             $request->validated('paper'),
+            $request->validated('unit') ? AdmissionUnit::query()->find($request->validated('unit')) : null,
         );
 
         $what = collect([$session->subject?->name, $session->exam?->name])->filter()->join(' · ') ?: 'mixed subjects';
@@ -136,6 +138,11 @@ class PracticeSessionController extends Controller
             'mode' => $session->mode,
             'exam' => $session->exam?->only(['slug', 'name', 'name_bn']),
             'subject' => $session->subject?->only(['slug', 'name', 'name_bn']),
+            // Admission portal: the unit the session is for, so the page can lead back to it.
+            'unit' => $session->admissionUnit ? [
+                ...$session->admissionUnit->only(['id', 'name_en', 'name_bn']),
+                'institution' => $session->admissionUnit->institution?->only(['code', 'short_en', 'short_bn', 'name_en', 'name_bn']),
+            ] : null,
             'total' => $session->total,
             'finished' => $session->isFinished(),
             'questions' => $questions->map(function (Question $question) use ($answers): array {

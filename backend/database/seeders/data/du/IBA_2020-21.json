@@ -1,0 +1,39 @@
+{
+  "institution_code": "du",
+  "unit_code": "IBA",
+  "session": "2020-21",
+  "exam_date": null,
+  "total_marks": 100,
+  "duration_min": 90,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton+genmcq",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/dhaka-university/সাধারণ-গণিত/2020/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "কোনো ছাত্রাবাসে ৬৫% ছাত্র মাছ পছন্দ করে, ৫৫% ছাত্র সবজি পছন্দ করে এবং ৪০% ছাত্র উভয়টি পছন্দ করে। কত শতাংশ ছাত্র কোনোটিই পছন্দ করে না? ( In a hostel, 65% students like fish, 55% vegetables, and 40% both fish and vegetables. What percentage of the students like none?)",
+      "options": {
+        "a": "৩৫% (35%)",
+        "b": "85% ( 45%)",
+        "c": "৬০% (60%)",
+        "d": "২০% (20%)"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '২০% (20%)' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    }
+  ]
+}

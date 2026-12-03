@@ -1,0 +1,196 @@
+{
+  "institution_code": "agri",
+  "unit_code": "AGRI",
+  "session": "2021-22",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A6%97%E0%A6%A4-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%9C%E0%A7%88%E0%A6%AC-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/chemistry/%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%97%E0%A6%A4-%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A7%9F%E0%A6%A8",
+    "https://proborton.org/question-bank/agri-cluster/physics/%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%B2%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+    "https://proborton.org/question-bank/agri-cluster/physics/%E0%A6%AD%E0%A7%8C%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%A8"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোনটি জলীয় দ্রবণে $OH^-$ আয়ন প্রদান করে?",
+      "options": {
+        "a": "$Al(OH)_3$",
+        "b": "$Fe(OH)_3$",
+        "c": "$Cr(OH)_3$",
+        "d": "$NH_4OH$"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$NH_4OH$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$PH_4^+$ আয়নে কতটি ইলেকট্রন বিদ্যমান?",
+      "options": {
+        "a": "$20$",
+        "b": "$19$",
+        "c": "$18$",
+        "d": "$15$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$18$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোনটি অধিক স্থিতিশীল?",
+      "options": {
+        "a": "$d^5s^2$",
+        "b": "$d^9s^2$",
+        "c": "$d^{10}s^1$",
+        "d": "$f^{13}s^2$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$d^{10}s^1$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "গুণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোন অরবিটালের ইলেকট্রনের ঘনত্ব সর্বাধিক?",
+      "options": {
+        "a": "$2p$",
+        "b": "$1s$",
+        "c": "$2s$",
+        "d": "$3s$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "রসায়নের 'গুণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$1s$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "জৈব রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "কোনটি নিউক্লিওফাইল?",
+      "options": {
+        "a": "$H_2O$",
+        "b": "$AlCl_3$",
+        "c": "$NH_4^+$",
+        "d": "$NO_2^+$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'জৈব রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$H_2O$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Chemistry",
+      "paper": "1st",
+      "chapter": "পরিমাণগত রসায়ন",
+      "topic": "রসায়নের মৌলিক নীতি",
+      "question_bn": "$5\\% NaOH$-এর $100 \\text{ mL}$ দ্রবণে কত গ্রাম $NaOH$ থাকে?",
+      "options": {
+        "a": "$5$",
+        "b": "$25$",
+        "c": "$40$",
+        "d": "$50$"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "রসায়নের 'পরিমাণগত রসায়ন' অধ্যায়ের বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর হলো '$5$'।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "ভৌত আলোকবিজ্ঞান",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্যের পাল্লা কত?",
+      "options": {
+        "a": "$(8 - 4) \\times 10^{-7} \\text{ m}$",
+        "b": "$(7 - 4) \\times 10^{-7} \\text{ m}$",
+        "c": "$(10 - 4) \\times 10^{-10} \\text{ m}$",
+        "d": "$(4 - 1) \\times 10^{-7} \\text{ m}$"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'ভৌত আলোকবিজ্ঞান' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$(7 - 4) \\times 10^{-7} \\text{ m}$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Physics",
+      "paper": "1st",
+      "chapter": "নিউটনীয় বলবিদ্যা",
+      "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
+      "question_bn": "ক্রিয়া ও প্রতিক্রিয়া বলের মধ্যবর্তী কোণ কত?",
+      "options": {
+        "a": "$0^\\circ$",
+        "b": "$90^\\circ$",
+        "c": "$180^\\circ$",
+        "d": "$360^\\circ$"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "পদার্থবিজ্ঞানের 'নিউটনীয় বলবিদ্যা' অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '$180^\\circ$' পাওয়া যায়।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    }
+  ]
+}

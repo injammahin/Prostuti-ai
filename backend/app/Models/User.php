@@ -42,9 +42,6 @@ class User extends Authenticatable implements FilamentUser
     /** HSC groups, which decide the admission units and subjects. */
     public const HSC_GROUPS = ['science', 'humanities', 'business'];
 
-    /** Admission tests a student can aim for (same keys as the admission portal's list in frontend/src/lib/admission.js). */
-    public const ADMISSION_TARGETS = ['du', 'gst', 'ru', 'cu', 'ju', 'ku', 'engineering', 'medical', 'agriculture'];
-
     /**
      * The admin email from .env, lower-cased ("" when not set).
      */

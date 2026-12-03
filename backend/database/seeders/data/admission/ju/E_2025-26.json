@@ -1,0 +1,214 @@
+{
+  "institution_code": "ju",
+  "unit_code": "E",
+  "session": "2025-26",
+  "total_marks": 100,
+  "duration_min": 60,
+  "negative_mark": 0.25,
+  "source": "cross_checked:sattacademy+proborton",
+  "source_urls": [
+    "https://sattacademy.com/ques-bank/jahangirnagar-university/সাধারণ-গণিত/2025/mcq"
+  ],
+  "verified": false,
+  "status": "draft",
+  "questions": [
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "A থেকে Z পর্যন্ত বর্ণগুলোকে 1 থেকে 26 পর্যন্ত ধারাবাহিকভাবে নাম্বারিং করা হলে LETTER=?",
+      "options": {
+        "a": "40",
+        "b": "56",
+        "c": "80",
+        "d": "100"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '80' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 1
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "কোন সমান্তর প্রগমনে প্রথম দুইটি সংখ্যা যদি 5 ও 17 হয়, তবে তৃতীয় সংখ্যাটি কত?",
+      "options": {
+        "a": "22",
+        "b": "25",
+        "c": "29",
+        "d": "85"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '29' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 2
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "পিতার বয়স পুত্রের বয়সের 3 গুণ। 10 বছর পরে পিতার বয়স পুত্রের বয়সের দিগুণ হবে। পিতার বর্তমান বয়স কত বছর?",
+      "options": {
+        "a": "40",
+        "b": "30",
+        "c": "35",
+        "d": "25"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '30' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 3
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "43 থেকে 60 এর মধ্যে মৌলিক সংখ্যাগুলোর যোগফল কত?",
+      "options": {
+        "a": "253",
+        "b": "202",
+        "c": "102",
+        "d": "103"
+      },
+      "correct_answer": "b",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '202' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 4
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "পরপর তিনটি মৌলিক সংখ্যার গুণফল 120 হলে তাদের যোগফল কত হবে?",
+      "options": {
+        "a": "9",
+        "b": "12",
+        "c": "14",
+        "d": "15"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '15' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 5
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "ময়ূর ও হরিণ একত্রে 80 টি। কিন্তু তাদের পায়ের সংখ্যা 200 টি। কতটি ময়ূর আছে?",
+      "options": {
+        "a": "60",
+        "b": "50",
+        "c": "40",
+        "d": "30"
+      },
+      "correct_answer": "a",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '60' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 6
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "1, 27, 125, _____ শূন্যস্থানে কোন সংখ্যা বসবে?",
+      "options": {
+        "a": "169",
+        "b": "216",
+        "c": "289",
+        "d": "343"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '343' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 7
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "দুইটি ক্রমিক সংখ্যার বর্গের অন্তর 199 হলে, বড় সংখ্যাটি কত?",
+      "options": {
+        "a": "70",
+        "b": "80",
+        "c": "90",
+        "d": "100"
+      },
+      "correct_answer": "d",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '100' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 8
+    },
+    {
+      "question_type": "mcq",
+      "subject": "Mathematics",
+      "paper": "1st",
+      "chapter": "বীজগণিত ও ক্যালকুলাস",
+      "topic": "গাণিতিক বিশ্লেষণ",
+      "question_bn": "রহিম সাহেবের বয়স ৪৬ বছর, দেহের ওজন ৮৩ কিলোগ্রাম এবং BMI ৩২.৯, তাঁর উচ্চতা কত সেন্টিমিটার?",
+      "options": {
+        "a": "২৮",
+        "b": "৮৪",
+        "c": "৮৩",
+        "d": "৮২"
+      },
+      "correct_answer": "c",
+      "explanation_bn": "উচ্চতর গণিতের 'বীজগণিত ও ক্যালকুলাস' অধ্যায়ের সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান '৮৩' আসে।",
+      "difficulty": "medium",
+      "verified": false,
+      "reported_count": 0,
+      "answer_confidence": "single_source",
+      "review_note": null,
+      "number_in_paper": 9
+    }
+  ]
+}

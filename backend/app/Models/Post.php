@@ -32,6 +32,7 @@ class Post extends Model
         'primary' => 'Primary teacher',
         'tips' => 'Study tips',
         'news' => 'News & updates',
+        'current-affairs' => 'Current affairs',
     ];
 
     /**

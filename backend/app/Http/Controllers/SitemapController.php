@@ -7,6 +7,7 @@ use App\Models\AdmissionQuestionSet;
 use App\Models\LiveExam;
 use App\Models\Notice;
 use App\Models\Post;
+use App\Services\CurrentAffairPages;
 use App\Services\ExamPages;
 use App\Services\PageShell;
 use App\Services\PublicPage;
@@ -20,7 +21,7 @@ use Illuminate\Support\Collection;
  */
 class SitemapController extends Controller
 {
-    public const SECTIONS = ['pages', 'bcs', 'admission', 'questions', 'notices', 'blog'];
+    public const SECTIONS = ['pages', 'bcs', 'admission', 'questions', 'notices', 'blog', 'current-affairs'];
 
     public function index(): Response
     {
@@ -51,6 +52,7 @@ class SitemapController extends Controller
             'questions' => QuestionPages::paths(),
             'notices' => $this->notices(),
             'blog' => $this->posts(),
+            'current-affairs' => CurrentAffairPages::paths(),
         };
     }
 

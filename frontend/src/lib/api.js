@@ -227,6 +227,10 @@ export const shareLinksApi = {
   show: (slug) => api(`/share-links/${encodeURIComponent(slug)}`),
 }
 
+export const currentAffairsApi = {
+  week: (week) => api(`/current-affairs${week ? `?week=${encodeURIComponent(week)}` : ""}`),
+}
+
 export const noticesApi = {
   list: () => api("/notices"),
   show: (slug) => api(`/notices/${encodeURIComponent(slug)}`),

@@ -31,6 +31,7 @@ import {
   faFire,
   faBolt,
   faUserTie,
+  faEarthAsia,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -68,6 +69,7 @@ const groups = [
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
+      { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
     ],
   },
   {
@@ -110,6 +112,7 @@ const titles = {
   "/app/bcs-papers": "papers",
   "/app/topic-map": "topicMap",
   "/app/notices": "notices",
+  "/app/current-affairs": "currentAffairs",
   "/app/progress": "progress",
   "/app/plan": "planner",
   "/app/notebook": "notebook",

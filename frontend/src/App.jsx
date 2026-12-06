@@ -79,6 +79,7 @@ const UniUniversity = a(() => import("@/pages/uni/University"))
 const UniUnit = a(() => import("@/pages/uni/Unit"))
 const UniPractice = a(() => import("@/pages/uni/Practice"))
 const UniPaper = a(() => import("@/pages/uni/Paper"))
+const CurrentAffairs = a(() => import("@/pages/shared/CurrentAffairs"))
 const Practice = a(() => import("@/pages/app/Practice"))
 const QuestionBank = a(() => import("@/pages/app/QuestionBank"))
 const Flashcards = a(() => import("@/pages/app/Flashcards"))
@@ -260,6 +261,8 @@ function AppRoutes() {
           <Route path="live-exam/:slug" element={<LiveExamDetail />} />
           <Route path="contact" element={<ServerPage />} />
           <Route path="questions/*" element={<ServerPage />} />
+          <Route path="current-affairs" element={<ServerPage />} />
+          <Route path="current-affairs/*" element={<ServerPage />} />
           <Route path="calendar" element={<Calendar />} />
           <Route path="exams" element={<Exams />} />
           <Route path="exams/:slug" element={<ExamDetail />} />
@@ -317,6 +320,7 @@ function AppRoutes() {
           <Route path="notebook" element={<MembersOnly><Notebook /></MembersOnly>} />
           <Route path="notices" element={<Notices inApp />} />
           <Route path="notices/:slug" element={<NoticeDetail inApp />} />
+          <Route path="current-affairs" element={<CurrentAffairs />} />
           <Route path="calendar" element={<Calendar inApp />} />
           <Route path="exams" element={<Exams inApp />} />
           <Route path="exams/:slug" element={<ExamDetail inApp />} />
@@ -334,6 +338,7 @@ function AppRoutes() {
           <Route path="model-tests" element={<UniModelTests />} />
           <Route path="notices" element={<UniNotices />} />
           <Route path="notices/:slug" element={<NoticeDetail inApp base="/uni/notices" />} />
+          <Route path="current-affairs" element={<CurrentAffairs />} />
           <Route path="universities" element={<UniUniversities />} />
           <Route path="universities/:code" element={<UniUniversity />} />
           <Route path="units/:id" element={<UniUnit />} />

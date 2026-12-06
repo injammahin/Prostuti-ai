@@ -6,6 +6,7 @@ use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AiVivaController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\CatalogController;
+use App\Http\Controllers\Api\V1\CurrentAffairController;
 use App\Http\Controllers\Api\V1\DailyQuizController;
 use App\Http\Controllers\Api\V1\LiveExamController;
 use App\Http\Controllers\Api\V1\MistakeController;
@@ -62,6 +63,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('admission/du/{unitSlug}', [AdmissionController::class, 'duUnit'])->name('admission.du.unit');
     Route::get('admission/du/{unitSlug}/{session}', [AdmissionController::class, 'duPaper'])->name('admission.du.paper');
     Route::get('admission/subject/{subjectSlug}/{chapter?}', [AdmissionController::class, 'subjectChapter'])->where('chapter', '.*')->name('admission.subject.chapter');
+    Route::get('current-affairs', [CurrentAffairController::class, 'index'])->name('current-affairs');
     Route::get('notices', [NoticeController::class, 'index'])->name('notices');
     Route::get('notices/{slug}', [NoticeController::class, 'show'])->name('notices.show');
     Route::get('pages', [PageController::class, 'show'])->name('pages');

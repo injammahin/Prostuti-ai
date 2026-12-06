@@ -15,6 +15,8 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('notices/category/{category}', 'serverPage')->name('notices.category');
     Route::get('notices/{slug}', 'serverPage')->name('notice');
     Route::get('contact', 'serverPage')->name('contact');
+    Route::get('current-affairs', 'serverPage')->name('current-affairs');
+    Route::get('current-affairs/{page}', 'serverPage')->where('page', 'week/\d{4}-\d{2}-\d{2}|[a-z0-9-]+')->name('current-affairs.page');
     Route::get('questions/{page}', 'serverPage')->name('question');
     Route::get('calendar', 'calendar')->name('calendar');
     Route::get('exams', 'exams')->name('exams');

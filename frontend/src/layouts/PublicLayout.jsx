@@ -23,6 +23,7 @@ const socials = [
 const links = [
   ["/daily", "dailyQuiz"],
   ["/notices", "notices"],
+  ["/current-affairs", "currentAffairs"],
   ["/calendar", "calendar"],
   ["/exams", "exams"],
   ["/bcs", "bcsPapers"],
@@ -196,6 +197,7 @@ export default function PublicLayout() {
               <p className="mb-3.5 font-semibold text-foreground">{L("Stay updated", "আপডেট থাকুন")}</p>
               <ul className="space-y-2.5 text-muted-foreground">
                 <li><Link to="/notices" className="transition-colors hover:text-primary">{L("Notice board", "নোটিশ বোর্ড")}</Link></li>
+                <li><Link to="/current-affairs" className="transition-colors hover:text-primary">{L("Weekly current affairs", "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি")}</Link></li>
                 <li><Link to="/blog" className="transition-colors hover:text-primary">{t("blog")}</Link></li>
                 <li><Link to="/about" className="transition-colors hover:text-primary">{L("About bd3schools", "bd3schools সম্পর্কে")}</Link></li>
                 <li><Link to="/contact" className="transition-colors hover:text-primary">{L("Contact & report", "যোগাযোগ ও ভুল জানান")}</Link></li>

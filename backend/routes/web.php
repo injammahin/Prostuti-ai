@@ -15,7 +15,7 @@ Route::get('/robots.txt', function () {
     }
 
     $site = config('app.frontend_url', 'https://bd3schools.com');
-    $txt = "User-agent: *\nAllow: /\nAllow: /blog\nAllow: /blog/*\nAllow: /notices\nAllow: /notices/*\nAllow: /age-calculator\nAllow: /live-exams\nAllow: /live-exam/*\nAllow: /bcs-topic-map\nAllow: /exams/*\nAllow: /bcs/*\nAllow: /admission\nAllow: /admission/*\nAllow: /downloads/*\nAllow: /covers/*\nDisallow: /admin\nDisallow: /api/\nDisallow: /app\nDisallow: /app/*\n\nSitemap: {$site}/sitemap.xml\n";
+    $txt = "User-agent: *\nAllow: /\nAllow: /blog\nAllow: /blog/*\nAllow: /notices\nAllow: /notices/*\nAllow: /current-affairs\nAllow: /current-affairs/*\nAllow: /age-calculator\nAllow: /live-exams\nAllow: /live-exam/*\nAllow: /bcs-topic-map\nAllow: /exams/*\nAllow: /bcs/*\nAllow: /admission\nAllow: /admission/*\nAllow: /downloads/*\nAllow: /covers/*\nDisallow: /admin\nDisallow: /api/\nDisallow: /app\nDisallow: /app/*\n\nSitemap: {$site}/sitemap.xml\n";
 
     return response($txt, 200, [
         'Content-Type' => 'text/plain; charset=utf-8',

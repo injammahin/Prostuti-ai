@@ -9,6 +9,7 @@ import {
   faGear,
   faGraduationCap,
   faChevronRight,
+  faEarthAsia,
 } from "@fortawesome/free-solid-svg-icons"
 import { PortalLayout } from "@/layouts/AppLayout"
 import { useApp } from "@/lib/app-context"
@@ -30,6 +31,7 @@ const groups = [
       { to: "/uni/subjects", key: "uni-subjects", label: ["My subjects", "আমার বিষয়"], hint: ["Subjects of your group's units", "আপনার ইউনিটের বিষয়"], icon: faBookOpen },
       { to: "/uni/model-tests", key: "uni-tests", label: ["Model tests", "মডেল টেস্ট"], hint: ["Timed tests for Science, Arts & Commerce", "বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষার মডেল টেস্ট"], icon: faStopwatch },
       { to: "/uni/notices", key: "uni-notices", label: ["Admission notices", "ভর্তি বিজ্ঞপ্তি"], hint: ["Circulars, dates and results", "বিজ্ঞপ্তি, তারিখ ও ফলাফল"], icon: faBullhorn },
+      { to: "/uni/current-affairs", key: "uni-current-affairs", label: ["Current affairs", "সাম্প্রতিক বিষয়াবলি"], hint: ["National & international, every Sunday", "জাতীয় ও আন্তর্জাতিক, প্রতি রবিবার"], icon: faEarthAsia },
     ],
   },
   {

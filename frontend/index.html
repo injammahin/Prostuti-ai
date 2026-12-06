@@ -49,6 +49,21 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
 
+    <!-- Google Analytics 4 (only on the live site). Page views are sent by the app on every route change (App.jsx PageTracker). -->
+    <script>
+      if (/(^|\.)bd3schools\.com$/.test(location.hostname)) {
+        window.GA_ID = "G-H880WWZ40N"
+        window.dataLayer = window.dataLayer || []
+        window.gtag = function () { dataLayer.push(arguments) }
+        gtag("js", new Date())
+        gtag("config", GA_ID, { send_page_view: false })
+        var ga = document.createElement("script")
+        ga.async = true
+        ga.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID
+        document.head.appendChild(ga)
+      }
+    </script>
+
     <!-- JSON-LD: who runs the site and what it is -->
     <script type="application/ld+json">
     {

@@ -216,7 +216,11 @@ function PageTracker() {
     if (lastPath.current === pathname) return
     const referrer = lastPath.current === null ? document.referrer : undefined
     lastPath.current = pathname
-    const t = setTimeout(() => siteApi.trackPageView(pathname, referrer), 1200)
+    const t = setTimeout(() => {
+      siteApi.trackPageView(pathname, referrer)
+      // Google Analytics: one page_view per route, sent after the page has set its title.
+      window.gtag?.("event", "page_view", { page_location: location.href, page_path: pathname, page_title: document.title })
+    }, 1200)
     return () => clearTimeout(t)
   }, [pathname])
   return null

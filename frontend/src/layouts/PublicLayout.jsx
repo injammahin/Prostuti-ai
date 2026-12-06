@@ -4,7 +4,7 @@ import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faBars, faArrowRight, faEnvelope } from "@fortawesome/free-solid-svg-icons"
+import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook } from "@fortawesome/free-brands-svg-icons"
 import { Button } from "@/components/ui/button"
 import { Logo } from "@/components/shared"
@@ -20,16 +20,66 @@ const socials = [
   ...(CONTACT_EMAIL ? [["Email", faEnvelope, `mailto:${CONTACT_EMAIL}`]] : []),
 ]
 
-const links = [
+/** Header links; the practice ones sit together in one dropdown. The blog is in the footer. */
+const practiceLinks = [
   ["/daily", "dailyQuiz"],
+  ["/model-tests", "tests"],
+  ["/live-exams", "liveExams"],
+]
+const headerLinks = [
   ["/notices", "notices"],
   ["/current-affairs", "currentAffairs"],
   ["/calendar", "calendar"],
   ["/exams", "exams"],
   ["/bcs", "bcsPapers"],
-  ["/model-tests", "tests"],
-  ["/blog", "blog"],
 ]
+/** The phone menu lists everything flat. */
+const links = [...practiceLinks, ...headerLinks, ["/blog", "blog"]]
+
+const navLinkClass = ({ isActive }) =>
+  cn(
+    "relative shrink-0 rounded-full px-3 py-2 text-sm font-semibold whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground 2xl:px-3.5",
+    isActive && "text-primary after:absolute after:inset-x-3 after:-bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary 2xl:after:inset-x-3.5"
+  )
+
+function PracticeMenu() {
+  const { t, L } = useApp()
+  const { pathname } = useLocation()
+  const [open, setOpen] = useState(false)
+  const active = practiceLinks.some(([to]) => pathname === to || pathname.startsWith(`${to}/`))
+
+  useEffect(() => setOpen(false), [pathname])
+
+  return (
+    <div className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      <button
+        onClick={() => setOpen((o) => !o)}
+        aria-expanded={open}
+        className={cn(navLinkClass({ isActive: active }), "inline-flex items-center gap-1.5")}
+      >
+        {L("Practice", "অনুশীলন")}
+        <FontAwesomeIcon icon={faChevronDown} className={cn("text-[10px] transition-transform", open && "rotate-180")} />
+      </button>
+      {open && (
+        <div className="absolute top-full left-1/2 z-50 -translate-x-1/2 pt-2">
+          <div className="min-w-48 rounded-2xl border bg-popover p-1.5 shadow-lg">
+            {practiceLinks.map(([to, k]) => (
+              <NavLink
+                key={to}
+                to={to}
+                className={({ isActive }) =>
+                  cn("block rounded-xl px-3 py-2 text-sm font-semibold whitespace-nowrap transition-colors hover:bg-muted", isActive ? "text-primary" : "text-muted-foreground hover:text-foreground")
+                }
+              >
+                {t(k)}
+              </NavLink>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
 
 /** The phone menu's code comes when it is about to be opened. */
 const loadMenu = () => import("@/components/MobileMenu")
@@ -85,17 +135,9 @@ export default function PublicLayout() {
         <div className="relative mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:h-[4.5rem]">
           <Logo />
           <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-0.5 whitespace-nowrap xl:flex">
-            {links.map(([to, k]) => (
-              <NavLink
-                key={to}
-                to={to}
-                className={({ isActive }) =>
-                  cn(
-                    "relative shrink-0 rounded-full px-3 py-2 text-sm font-semibold whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground 2xl:px-3.5",
-                    isActive && "text-primary after:absolute after:inset-x-3 after:-bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary 2xl:after:inset-x-3.5"
-                  )
-                }
-              >
+            <PracticeMenu />
+            {headerLinks.map(([to, k]) => (
+              <NavLink key={to} to={to} className={navLinkClass}>
                 {t(k)}
               </NavLink>
             ))}

@@ -40,8 +40,8 @@ class PublicPageController extends Controller
 
             return new PublicPage(
                 path: '/',
-                title: 'Free BCS, Special Medical BCS, NSI, Petrobangla & Govt Job Prep | bd3schools',
-                description: 'Free BCS General, Special BCS (Medical), Petrobangla, NSI, NTRCA, Primary & Bank job exam prep in Bangladesh. বিসিএস প্রশ্ন সমাধান, সাপ্তাহিক লাইভ পরীক্ষা, বয়স ক্যালকুলেটর ও চাকরির নোটিশ।',
+                title: 'বিসিএস, সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি ফ্রি | bd3schools',
+                description: 'বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট, সাপ্তাহিক সাম্প্রতিক বিষয়াবলি ও চাকরির নোটিশ। Free BCS, govt job & university admission prep in Bangladesh.',
                 view: 'seo.home',
                 viewData: [
                     'content' => $content,

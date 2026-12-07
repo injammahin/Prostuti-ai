@@ -21,4 +21,14 @@
         <h2 class="mt-8 text-lg font-bold">একই বিষয়ের আরও প্রশ্ন</h2>
         <ul class="mt-3 space-y-2">@foreach ($related as $other)<li><a href="{{ $other['path'] }}" class="text-primary">{{ $other['title'] }}</a></li>@endforeach</ul>
     @endif
+    <section class="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+        <h2 class="text-lg font-bold">এই ধরনের প্রশ্ন অনুশীলন করুন (Practise more)</h2>
+        <ul class="mt-3 grid gap-2 text-[0.95rem] sm:grid-cols-2">
+            <li><a href="{{ $paper['path'] }}" class="font-semibold text-primary">{{ $paper['name_bn'] }}-এর সব প্রশ্ন ও সমাধান →</a></li>
+            @if ($question['subject']['path'])<li><a href="{{ $question['subject']['path'] }}" class="font-semibold text-primary">{{ $question['subject']['name_bn'] }}: বিগত সব প্রশ্ন →</a></li>@endif
+            <li><a href="/model-tests" class="font-semibold text-primary">ফ্রি মডেল টেস্ট দিন (Model tests) →</a></li>
+            <li><a href="/daily" class="font-semibold text-primary">আজকের ১০ প্রশ্নের কুইজ (Daily quiz) →</a></li>
+            <li><a href="/current-affairs" class="font-semibold text-primary">সাপ্তাহিক সাম্প্রতিক বিষয়াবলি →</a></li>
+        </ul>
+    </section>
 </article>

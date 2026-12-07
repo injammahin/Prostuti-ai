@@ -29,7 +29,7 @@ const practiceLinks = [
 const headerLinks = [
   ["/notices", "notices"],
   ["/current-affairs", "currentAffairs"],
-  ["/calendar", "calendar"],
+  ["/admission", "admission"],
   ["/exams", "exams"],
   ["/bcs", "bcsPapers"],
 ]
@@ -212,6 +212,7 @@ export default function PublicLayout() {
             <div className="text-sm lg:col-span-2">
               <p className="mb-3.5 font-semibold text-foreground">{L("Prepare", "প্রস্তুতি")}</p>
               <ul className="space-y-2.5 text-muted-foreground">
+                <li><Link to="/admission" className="transition-colors hover:text-primary">{L("University admission", "বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি")}</Link></li>
                 <li><Link to="/bcs" className="transition-colors hover:text-primary">{L("BCS questions", "বিসিএস প্রশ্ন ও সমাধান")}</Link></li>
                 <li><Link to="/exams/bcs-medical" className="transition-colors hover:text-primary">{L("Special BCS (Medical)", "স্পেশাল বিসিএস (মেডিকেল)")}</Link></li>
                 <li><Link to="/exams/petrobangla" className="transition-colors hover:text-primary">{L("Petrobangla", "পেট্রোবাংলা")}</Link></li>

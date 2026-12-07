@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\Storage;
 class ShareImage
 {
     /** Pages without a picture of their own use their section's. */
-    private const SECTIONS = ['bcs', 'notices', 'blog', 'ntrca', 'primary-teacher', 'bank-jobs', 'questions'];
+    private const SECTIONS = ['bcs', 'notices', 'blog', 'ntrca', 'primary-teacher', 'bank-jobs', 'questions', 'current-affairs', 'admission'];
 
     public static function forPath(string $path): ?string
     {

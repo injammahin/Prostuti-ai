@@ -4,7 +4,7 @@
         <div class="relative mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:h-[4.5rem]">
             <a href="/" class="text-[1.25rem] font-extrabold tracking-[-0.03em]">bd3schools</a>
             <nav class="ml-auto hidden items-center gap-0.5 whitespace-nowrap xl:flex" aria-label="Main">
-                @foreach (['/daily' => 'Daily quiz', '/notices' => 'Notices', '/calendar' => 'Calendar', '/exams' => 'Exams', '/bcs' => 'BCS questions', '/model-tests' => 'Model tests', '/blog' => 'Blog'] as $href => $label)
+                @foreach (['/daily' => 'Daily quiz', '/model-tests' => 'Model tests', '/notices' => 'Notices', '/current-affairs' => 'Current affairs', '/admission' => 'University admission', '/exams' => 'Exams', '/bcs' => 'BCS questions'] as $href => $label)
                     <a href="{{ $href }}" class="shrink-0 rounded-full px-3 py-2 text-sm font-semibold whitespace-nowrap text-muted-foreground">{{ $label }}</a>
                 @endforeach
             </nav>
@@ -13,7 +13,7 @@
     <main class="flex-1">{!! $page->content() !!}</main>
     <footer class="mt-16 border-t">
         <nav class="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-2 px-4 py-8 text-sm text-muted-foreground" aria-label="Footer">
-            @foreach (['/bcs' => 'BCS questions & solutions', '/ntrca' => 'NTRCA', '/primary-teacher' => 'Primary Teacher', '/bank-jobs' => 'Bank jobs', '/model-tests' => 'Model tests', '/exams' => 'Exam syllabus & marks', '/notices' => 'Notice board', '/calendar' => 'Exam calendar', '/blog' => 'Blog', '/about' => 'About bd3schools', '/contact' => 'Contact', '/privacy' => 'Privacy policy', '/terms' => 'Terms'] as $href => $label)
+            @foreach (['/bcs' => 'BCS questions & solutions', '/ntrca' => 'NTRCA', '/primary-teacher' => 'Primary Teacher', '/bank-jobs' => 'Bank jobs', '/admission' => 'University admission (ভর্তি প্রস্তুতি)', '/current-affairs' => 'Weekly current affairs (সাম্প্রতিক বিষয়াবলি)', '/model-tests' => 'Model tests', '/daily' => 'Daily quiz', '/live-exams' => 'Live exams', '/exams' => 'Exam syllabus & marks', '/notices' => 'Notice board', '/calendar' => 'Exam calendar', '/blog' => 'Blog', '/about' => 'About bd3schools', '/contact' => 'Contact', '/privacy' => 'Privacy policy', '/terms' => 'Terms'] as $href => $label)
                 <a href="{{ $href }}">{{ $label }}</a>
             @endforeach
             <a href="mailto:bd3schools@gmail.com">bd3schools@gmail.com</a>

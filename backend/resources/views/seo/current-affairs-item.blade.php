@@ -23,5 +23,17 @@
         <h2 class="mt-8 text-lg font-bold">এই সপ্তাহের আরও প্রশ্ন</h2>
         <ul class="mt-3 space-y-2">@foreach ($related as $other)<li><a href="{{ $other->path() }}" class="text-primary">{{ $other->question }}</a></li>@endforeach</ul>
     @endif
-    <p class="mt-6"><a href="{{ \App\Services\CurrentAffairPages::HUB }}" class="font-semibold text-primary">সব সাম্প্রতিক বিষয়াবলি →</a></p>
+    <section class="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+        <h2 class="text-lg font-bold">আরও অনুশীলন করুন (Practise more)</h2>
+        <ul class="mt-3 grid gap-2 text-[0.95rem] sm:grid-cols-2">
+            <li><a href="{{ $weekPath }}" class="font-semibold text-primary">এই সপ্তাহের সব প্রশ্ন →</a></li>
+            <li><a href="{{ \App\Services\CurrentAffairPages::HUB }}" class="font-semibold text-primary">সব সপ্তাহের সাম্প্রতিক বিষয়াবলি →</a></li>
+            <li><a href="/model-tests" class="font-semibold text-primary">ফ্রি মডেল টেস্ট দিন →</a></li>
+            @if ($item->scope === 'national')
+                <li><a href="/bcs/subject/bangladesh-affairs" class="font-semibold text-primary">বিসিএস বাংলাদেশ বিষয়াবলির বিগত প্রশ্ন →</a></li>
+            @else
+                <li><a href="/bcs/subject/international-affairs" class="font-semibold text-primary">বিসিএস আন্তর্জাতিক বিষয়াবলির বিগত প্রশ্ন →</a></li>
+            @endif
+        </ul>
+    </section>
 </article>

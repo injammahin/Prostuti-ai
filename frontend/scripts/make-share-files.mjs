@@ -76,12 +76,22 @@ async function pictures(chrome) {
   const logo = `data:image/png;base64,${readFileSync(path.join(PUBLIC, "icon-192.png")).toString("base64")}`
   mkdirSync(path.join(PUBLIC, "og"), { recursive: true })
   const jobs = [
-    ["home", "বিসিএস ও সরকারি চাকরির ফ্রি প্রস্তুতি", "Free BCS & Govt Job Exam Preparation in Bangladesh"],
+    ["home", "বিসিএস, সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি", "Free BCS, Govt Job & University Admission Preparation"],
     ["notices", "সরকারি চাকরির বিজ্ঞপ্তি ও নোটিশ", "Govt Job Circulars, Exam Dates & Results"],
     ["questions", "বিসিএস প্রশ্ন, উত্তর ও ব্যাখ্যা", "BCS Questions with Answers and Explanations"],
     ["blog", "বিসিএস প্রস্তুতি ব্লগ ও গাইড", "BCS Preparation Blog & Guides"],
+    ["current-affairs", "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: জাতীয় ও আন্তর্জাতিক", "Weekly Current Affairs, Bangladesh & World"],
+    ["admission", "বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি: বিগত প্রশ্ন ও সমাধান", "University Admission Questions & Practice"],
+    ["about", "bd3schools সম্পর্কে: ফ্রি পরীক্ষা প্রস্তুতি প্ল্যাটফর্ম", "About bd3schools"],
+    ["daily", "আজকের ১০ প্রশ্নের ফ্রি কুইজ", "Daily Quiz for BCS & Govt Job Exams"],
+    ["live-exams", "সাপ্তাহিক লাইভ পরীক্ষা ও মেধাতালিকা", "Weekly Live Exams with Merit List"],
+    ["calendar", "সরকারি চাকরির পরীক্ষার ক্যালেন্ডার", "Govt Job Exam Calendar"],
+    ["exams", "চাকরির পরীক্ষার সিলেবাস ও নম্বর বণ্টন", "Exam Syllabus & Marks Distribution"],
   ]
-  const pages = ["/ntrca", "/primary-teacher", "/bank-jobs", "/model-tests", ...(await addresses("/sitemap-bcs.xml")), ...(await addresses("/sitemap-blog.xml"))]
+  // A picture for each current affairs week and each university; single questions use their section's picture.
+  const weeks = (await addresses("/sitemap-current-affairs.xml")).filter((a) => a.startsWith("/current-affairs/week/"))
+  const universities = (await addresses("/sitemap-admission.xml")).filter((a) => /^\/admission\/[a-z0-9-]+$/.test(a))
+  const pages = ["/ntrca", "/primary-teacher", "/bank-jobs", "/model-tests", ...(await addresses("/sitemap-bcs.xml")), ...(await addresses("/sitemap-blog.xml")), ...weeks, ...universities]
   for (const address of pages) jobs.push([address.slice(1).replaceAll("/", "-"), ...(await heading(address))])
 
   await chrome.send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 1, mobile: false })

@@ -60,10 +60,10 @@ export default function Landing() {
   }
 
   useSeo({
-    title: "Free BCS & Govt Job Exam Preparation | বিসিএস প্রস্তুতি – bd3schools",
-    description: "Free BCS, NTRCA, Primary & bank job exam prep in Bangladesh. বিসিএস প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।",
+    title: "বিসিএস, সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি ফ্রি | bd3schools",
+    description: "বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট, সাপ্তাহিক সাম্প্রতিক বিষয়াবলি ও চাকরির নোটিশ। Free BCS, govt job & university admission prep in Bangladesh.",
     keywords: "bcs question solution, 10th to 50th bcs question solution, বিসিএস প্রশ্ন সমাধান, bcs question bank, bcs preliminary question with answer, bcs model test online, govt job exam bangladesh, bd3schools",
-    image: "/icon-512.png",
+    image: "/og/home.png",
   })
 
   return (

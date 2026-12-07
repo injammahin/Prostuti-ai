@@ -195,10 +195,13 @@ function OpenBcsPapers() {
   return <Navigate to={`/app${pathname}`} replace />
 }
 
-/** The job portal's home; students preparing for university admission are sent to their own portal. */
+/**
+ * The job portal's home; signed-in students preparing for university admission are sent to their own portal.
+ * Guests always start here: the university portal is one click away in the menu.
+ */
 function JobHome() {
-  const { user } = useApp()
-  if (user?.track === "university") return <Navigate to="/uni" replace />
+  const { user, isGuest } = useApp()
+  if (!isGuest && user?.track === "university") return <Navigate to="/uni" replace />
   return <Today />
 }
 

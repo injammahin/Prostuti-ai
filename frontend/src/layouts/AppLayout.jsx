@@ -288,6 +288,8 @@ function UserMenu({ showName, portal }) {
   // first, so a student without one answers those questions.
   const switchPortal = () => {
     const { track, to } = portal.switchTo
+    // Guests just visit the other portal; nothing is saved for them.
+    if (isGuest) return nav(to)
     if (track === "university" && !user?.admission?.group) return nav("/onboarding", { state: { track } })
     set({ user: { ...user, track } })
     authApi.updateMe({ track }).then(({ data }) => set({ user: data })).catch(() => {})

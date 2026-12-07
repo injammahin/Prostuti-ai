@@ -7,7 +7,7 @@ import { createRequire } from 'node:module'
 import { faqs, features, steps } from './src/content/landing.js'
 import { CONTACT_ADDRESS, FACEBOOK_PAGE } from './src/content/contact.js'
 import { daily } from './src/content/daily.js'
-import { PAGES, UPDATED } from './src/content/legal.js'
+import { ABOUT, PAGES, UPDATED } from './src/content/legal.js'
 import { exams } from './src/lib/data.js'
 
 /** Writes seo-content.json next to index.html: Laravel uses it to put the same texts into the first HTML. */
@@ -20,7 +20,7 @@ function seoContent(env) {
       outDir = path.resolve(config.root, config.build.outDir)
     },
     closeBundle: () => {
-      writeFileSync(path.join(outDir, 'seo-content.json'), JSON.stringify({ faqs, features, steps, daily, exams, contact: { email: env.VITE_CONTACT_EMAIL || CONTACT_ADDRESS, facebook: env.VITE_FACEBOOK_URL || FACEBOOK_PAGE }, legal: { updated: UPDATED, pages: PAGES } }))
+      writeFileSync(path.join(outDir, 'seo-content.json'), JSON.stringify({ faqs, features, steps, daily, exams, contact: { email: env.VITE_CONTACT_EMAIL || CONTACT_ADDRESS, facebook: env.VITE_FACEBOOK_URL || FACEBOOK_PAGE }, legal: { updated: UPDATED, pages: PAGES, about: ABOUT } }))
     },
   }
 }

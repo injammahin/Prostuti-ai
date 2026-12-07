@@ -36,6 +36,21 @@ class PublicPagesTest extends TestCase
         parent::tearDown();
     }
 
+    public function test_the_about_page_says_who_we_are_with_contact_and_faq_data(): void
+    {
+        $built = json_decode((string) File::get(base_path('../frontend/dist/seo-content.json')), true);
+        File::put("{$this->folder}/seo-content.json", json_encode([...$built, 'contact' => ['email' => 'hello@bd3schools.test', 'facebook' => 'https://www.facebook.com/bd3schools']]));
+
+        $html = $this->get('/about')->assertOk()->getContent();
+
+        $this->assertStringContainsString('"@type":"Organization"', $html);
+        $this->assertStringContainsString('"sameAs":["https://www.facebook.com/bd3schools"]', $html);
+        $this->assertStringContainsString('"@type":"FAQPage"', $html);
+        $this->assertStringContainsString('Is bd3schools safe and legitimate?', $html);
+        $this->assertStringContainsString('free university admission preparation', $html);
+        $this->assertStringContainsString('mailto:hello@bd3schools.test', $html);
+    }
+
     public function test_an_article_is_complete_in_the_html(): void
     {
         $post = Post::factory()->create(['slug' => 'my-guide', 'title' => 'My <b>guide</b>', 'meta_title' => 'My guide title', 'body' => '<p>The full article text.</p>', 'lang' => 'bn', 'is_published' => true, 'published_at' => now()->subDay()]);

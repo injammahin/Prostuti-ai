@@ -1,6 +1,6 @@
 // About, privacy and terms. Also used by the server for the first HTML (see vite.config.js), so keep this file free of imports.
 
-export const UPDATED = "2026-11-25"
+export const UPDATED = "2026-12-07"
 
 // Each section: [English heading, Bangla heading, [[English, Bangla], …]]
 const privacy = [
@@ -56,7 +56,7 @@ const terms = [
 
 const about = [
   ["What is bd3schools?", "bd3schools কী?", [
-    ["bd3schools (bd3schools.com) is a free online exam preparation website in Bangladesh. It helps students prepare for the BCS, NTRCA teacher registration, Primary Assistant Teacher, combined bank and Bangladesh Bank exams.", "bd3schools (bd3schools.com) বাংলাদেশের একটি ফ্রি অনলাইন পরীক্ষা প্রস্তুতির ওয়েবসাইট। বিসিএস, এনটিআরসিএ শিক্ষক নিবন্ধন, প্রাথমিক সহকারী শিক্ষক, সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক পরীক্ষার প্রস্তুতিতে সাহায্য করে।"],
+    ["bd3schools (bd3schools.com) is a free online exam preparation website in Bangladesh. It helps students prepare for the BCS, NTRCA teacher registration, Primary Assistant Teacher, combined bank and Bangladesh Bank exams, and now for public university admission tests too.", "bd3schools (bd3schools.com) বাংলাদেশের একটি ফ্রি অনলাইন পরীক্ষা প্রস্তুতির ওয়েবসাইট। বিসিএস, এনটিআরসিএ শিক্ষক নিবন্ধন, প্রাথমিক সহকারী শিক্ষক, সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক পরীক্ষার পাশাপাশি এখন পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার প্রস্তুতিতেও সাহায্য করে।"],
     ["It is a website, not a school or a school district, and has no connection with schools in other countries.", "এটি একটি ওয়েবসাইট, কোনো স্কুল বা স্কুল ডিস্ট্রিক্ট নয়; অন্য কোনো দেশের স্কুলের সঙ্গে এর সম্পর্ক নেই।"],
   ]],
   ["What you will find here", "এখানে যা পাবেন", [
@@ -77,8 +77,58 @@ const about = [
   ]],
 ]
 
+// The About page's own layout: each text is [English, Bangla].
+export const ABOUT = {
+  tagline: ["Free exam preparation for government jobs and university admission in Bangladesh", "বাংলাদেশের সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি"],
+  intro: [
+    "bd3schools (bd3schools.com) is a free online preparation platform for Bangladeshi students and job seekers. Practise real previous questions with answers and explanations, take timed model tests, read verified job notices and stay up to date with weekly current affairs, in Bangla and English.",
+    "bd3schools (bd3schools.com) বাংলাদেশের শিক্ষার্থী ও চাকরিপ্রার্থীদের জন্য একটি ফ্রি অনলাইন প্রস্তুতি প্ল্যাটফর্ম। ব্যাখ্যাসহ বিগত বছরের আসল প্রশ্ন অনুশীলন, সময় ধরে মডেল টেস্ট, যাচাই করা চাকরির নোটিশ এবং সাপ্তাহিক সাম্প্রতিক বিষয়াবলি, বাংলা ও ইংরেজিতে।",
+  ],
+  launch: {
+    title: ["New: free university admission preparation", "নতুন: বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি, সম্পূর্ণ ফ্রি"],
+    text: [
+      "bd3schools is no longer only for job exams. HSC students can now prepare for public university admission tests for free: previous questions of each university by unit and session, laid out like the real question paper, with practice tests, subject-wise study and admission notices.",
+      "bd3schools এখন শুধু চাকরির পরীক্ষার জন্য নয়। এইচএসসি শিক্ষার্থীরাও এখন সম্পূর্ণ ফ্রিতে পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার প্রস্তুতি নিতে পারবেন: প্রতিটি বিশ্ববিদ্যালয়ের ইউনিট ও সেশন অনুযায়ী আসল প্রশ্নপত্রের মতো সাজানো বিগত প্রশ্ন, অনুশীলন টেস্ট, বিষয়ভিত্তিক পড়া ও ভর্তি বিজ্ঞপ্তি।",
+    ],
+    points: [
+      ["Science, Arts and Commerce", "বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষা"],
+      ["Questions by university, unit and session", "বিশ্ববিদ্যালয়, ইউনিট ও সেশন অনুযায়ী প্রশ্ন"],
+      ["Countdown to your admission tests", "ভর্তি পরীক্ষার কাউন্টডাউন"],
+    ],
+    link: ["/admission", ["Start admission preparation", "ভর্তি প্রস্তুতি শুরু করুন"]],
+  },
+  highlights: [
+    [["100% free", "১০০% ফ্রি"], ["No fee to practise, ever", "অনুশীলনে কোনো ফি নেই"]],
+    [["10th–50th BCS", "১০ম–৫০তম বিসিএস"], ["Previous questions solved", "বিগত প্রশ্নের সমাধান"]],
+    [["Every Sunday", "প্রতি রবিবার"], ["New current affairs", "নতুন সাম্প্রতিক বিষয়াবলি"]],
+    [["বাংলা + English", "বাংলা + English"], ["Use it in either language", "যেকোনো ভাষায় ব্যবহার"]],
+  ],
+  offers: [
+    ["book", ["Previous questions", "বিগত প্রশ্ন"], ["BCS, bank, NTRCA, primary teacher and NSI papers with the correct answer and a short explanation.", "বিসিএস, ব্যাংক, এনটিআরসিএ, প্রাথমিক শিক্ষক ও এনএসআই প্রশ্ন, সঠিক উত্তর ও সংক্ষিপ্ত ব্যাখ্যাসহ।"], "/bcs"],
+    ["timer", ["Model tests & live exams", "মডেল টেস্ট ও লাইভ পরীক্ষা"], ["Full tests with a real timer and negative marking, and weekly live exams with a merit list.", "আসল সময় ও নেগেটিভ মার্কিংসহ পূর্ণ পরীক্ষা এবং মেধাতালিকাসহ সাপ্তাহিক লাইভ পরীক্ষা।"], "/model-tests"],
+    ["bell", ["Job notices", "চাকরির নোটিশ"], ["Government job circulars with posts, last date, fee and the link to the official circular.", "পদ, শেষ তারিখ, ফি ও অফিসিয়াল বিজ্ঞপ্তির লিংকসহ সরকারি চাকরির বিজ্ঞপ্তি।"], "/notices"],
+    ["globe", ["Weekly current affairs", "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি"], ["National and international events as questions and answers, with the source, every Sunday.", "জাতীয় ও আন্তর্জাতিক ঘটনা প্রশ্নোত্তর আকারে, সূত্রসহ, প্রতি রবিবার।"], "/current-affairs"],
+    ["cap", ["University admission", "বিশ্ববিদ্যালয় ভর্তি"], ["Previous admission questions of public universities by unit and session, with practice.", "পাবলিক বিশ্ববিদ্যালয়ের ইউনিট ও সেশন অনুযায়ী বিগত ভর্তি প্রশ্ন ও অনুশীলন।"], "/admission"],
+    ["bolt", ["Daily quiz", "প্রতিদিনের কুইজ"], ["Ten new questions every day, no sign-up needed.", "প্রতিদিন ১০টি নতুন প্রশ্ন, সাইন আপ ছাড়াই।"], "/daily"],
+  ],
+  promises: [
+    [["We never ask for money to apply for a job", "চাকরির আবেদনের জন্য আমরা কখনো টাকা চাই না"], ["bd3schools does not take applications or fees for any job. Apply only on the official portal named in the circular (for example Teletalk).", "bd3schools কোনো চাকরির আবেদন বা ফি নেয় না। শুধু বিজ্ঞপ্তিতে উল্লেখিত অফিসিয়াল পোর্টালে (যেমন টেলিটক) আবেদন করুন।"]],
+    [["Every notice links to its official source", "প্রতিটি নোটিশে অফিসিয়াল সূত্রের লিংক"], ["Notices are written from the official circular, and the circular itself is linked so you can check it.", "নোটিশ অফিসিয়াল বিজ্ঞপ্তি থেকে লেখা হয়, এবং মিলিয়ে দেখার জন্য মূল বিজ্ঞপ্তির লিংক দেওয়া থাকে।"]],
+    [["Your data is not sold", "আপনার তথ্য বিক্রি হয় না"], ["We use your account only to save your progress. You can delete your account any time from Settings.", "আপনার অ্যাকাউন্ট শুধু অগ্রগতি সংরক্ষণে ব্যবহার হয়। সেটিংস থেকে যেকোনো সময় অ্যাকাউন্ট মুছতে পারবেন।"]],
+    [["Independent", "স্বাধীন প্ল্যাটফর্ম"], ["bd3schools is not part of BPSC, NTRCA, DPE, Bangladesh Bank, any university or any ministry.", "bd3schools বিপিএসসি, এনটিআরসিএ, ডিপিই, বাংলাদেশ ব্যাংক, কোনো বিশ্ববিদ্যালয় বা মন্ত্রণালয়ের অংশ নয়।"]],
+  ],
+  faq: [
+    [["Is bd3schools free?", "bd3schools কি ফ্রি?"], ["Yes. Practice, model tests, notices, the daily quiz and current affairs are free.", "হ্যাঁ। অনুশীলন, মডেল টেস্ট, নোটিশ, প্রতিদিনের কুইজ ও সাম্প্রতিক বিষয়াবলি সবই ফ্রি।"]],
+    [["Is bd3schools safe and legitimate?", "bd3schools কি নিরাপদ ও বিশ্বস্ত?"], ["Yes. bd3schools is a study website: it does not sell jobs, take application fees or ask for payment details. Notices link to the official circular, and you can reach us by email or on Facebook.", "হ্যাঁ। bd3schools একটি পড়াশোনার ওয়েবসাইট: এটি চাকরি বিক্রি করে না, আবেদন ফি নেয় না এবং পেমেন্টের তথ্য চায় না। নোটিশে অফিসিয়াল বিজ্ঞপ্তির লিংক থাকে, এবং ইমেইল বা ফেসবুকে আমাদের সঙ্গে যোগাযোগ করা যায়।"]],
+    [["Does bd3schools help with university admission?", "bd3schools কি বিশ্ববিদ্যালয় ভর্তির প্রস্তুতিতে সাহায্য করে?"], ["Yes. Besides job exams, bd3schools now has a free university admission section with previous admission questions by university, unit and session, practice tests and admission notices.", "হ্যাঁ। চাকরির পরীক্ষার পাশাপাশি bd3schools-এ এখন ফ্রি বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি আছে: বিশ্ববিদ্যালয়, ইউনিট ও সেশন অনুযায়ী বিগত ভর্তি প্রশ্ন, অনুশীলন টেস্ট ও ভর্তি বিজ্ঞপ্তি।"]],
+    [["Is bd3schools a government website?", "bd3schools কি সরকারি ওয়েবসাইট?"], ["No. It is an independent preparation website. Always confirm dates on the official website before applying.", "না। এটি একটি স্বাধীন প্রস্তুতির ওয়েবসাইট। আবেদনের আগে সবসময় অফিসিয়াল ওয়েবসাইটে তারিখ মিলিয়ে নিন।"]],
+    [["Is bd3schools connected with any school?", "bd3schools কি কোনো স্কুলের সঙ্গে যুক্ত?"], ["No. bd3schools is a Bangladeshi website for exam preparation. It is not a school or school district and has no connection with schools in other countries.", "না। bd3schools বাংলাদেশের একটি পরীক্ষা প্রস্তুতির ওয়েবসাইট। এটি কোনো স্কুল বা স্কুল ডিস্ট্রিক্ট নয়, এবং অন্য কোনো দেশের স্কুলের সঙ্গে এর সম্পর্ক নেই।"]],
+    [["I found a wrong answer. What should I do?", "ভুল উত্তর পেলে কী করব?"], ["Press \"Report a wrong answer\" under the question, or write to us. We check every report and correct the page.", "প্রশ্নের নিচে \"ভুল জানান\" চাপুন, অথবা আমাদের লিখুন। প্রতিটি রিপোর্ট যাচাই করে পাতাটি ঠিক করা হয়।"]],
+  ],
+}
+
 export const PAGES = {
-  about: { sections: about, title: ["About bd3schools", "bd3schools সম্পর্কে"], seo: "About Us & How We Verify Answers | আমাদের সম্পর্কে | bd3schools", description: "bd3schools is a free online exam preparation website in Bangladesh for BCS, NTRCA, Primary and bank jobs. How we verify answers." },
+  about: { sections: about, title: ["About bd3schools", "bd3schools সম্পর্কে"], seo: "About Us & How We Verify Answers | আমাদের সম্পর্কে | bd3schools", description: "bd3schools is a free exam preparation website in Bangladesh for BCS, bank, NTRCA and primary jobs, and now university admission. Who we are and how we verify answers." },
   privacy: { sections: privacy, title: ["Privacy policy", "গোপনীয়তা নীতি"], seo: "Privacy Policy | গোপনীয়তা নীতি | bd3schools", description: "What bd3schools collects about you, why, and how to see or delete it. bd3schools-এর গোপনীয়তা নীতি।" },
   terms: { sections: terms, title: ["Terms of use", "ব্যবহারের শর্তাবলি"], seo: "Terms of Use | ব্যবহারের শর্তাবলি | bd3schools", description: "The terms for using bd3schools, the free exam preparation website. bd3schools ব্যবহারের শর্তাবলি।" },
 }

@@ -283,8 +283,13 @@ class PublicPageController extends Controller
         $key = trim($request->path(), '/');
 
         return $this->page($request, function () use ($key): ?PublicPage {
-            $legal = PageShell::content()['legal'] ?? null;
+            $content = PageShell::content();
+            $legal = $content['legal'] ?? null;
             $section = $legal['pages'][$key] ?? null;
+
+            if ($section && $key === 'about' && isset($legal['about'])) {
+                return $this->aboutPage($section, $legal, $content['contact'] ?? []);
+            }
 
             return $section ? new PublicPage(
                 path: "/{$key}",
@@ -295,6 +300,53 @@ class PublicPageController extends Controller
                 crumbs: ['Home' => '/', $section['title'][0] => "/{$key}"],
             ) : null;
         });
+    }
+
+    /**
+     * The About page, with who we are for search engines: the organization (its email and Facebook page), and the
+     * common questions such as "is bd3schools free / safe?".
+     *
+     * @param  array<string, mixed>  $section
+     * @param  array<string, mixed>  $legal
+     * @param  array{email?: string|null, facebook?: string|null}  $contact
+     */
+    private function aboutPage(array $section, array $legal, array $contact): PublicPage
+    {
+        $about = $legal['about'];
+        $email = $contact['email'] ?? null;
+        $facebook = $contact['facebook'] ?? null;
+
+        return new PublicPage(
+            path: '/about',
+            title: $section['seo'],
+            description: $section['description'],
+            view: 'seo.about',
+            viewData: ['section' => $section, 'about' => $about, 'updated' => $legal['updated'], 'email' => $email, 'facebook' => $facebook],
+            jsonLd: [
+                array_filter([
+                    '@type' => 'Organization',
+                    '@id' => PublicPage::absolute('/#organization'),
+                    'name' => 'bd3schools',
+                    'url' => PublicPage::absolute('/'),
+                    'logo' => PublicPage::absolute('/logo-mark.png'),
+                    'description' => $about['intro'][0],
+                    'email' => $email,
+                    'sameAs' => array_values(array_filter([$facebook])),
+                    'areaServed' => 'BD',
+                    'contactPoint' => $email ? ['@type' => 'ContactPoint', 'contactType' => 'customer support', 'email' => $email, 'availableLanguage' => ['Bengali', 'English']] : null,
+                ]),
+                ['@type' => 'AboutPage', 'url' => PublicPage::absolute('/about'), 'name' => $section['title'][0], 'about' => ['@id' => PublicPage::absolute('/#organization')]],
+                [
+                    '@type' => 'FAQPage',
+                    'mainEntity' => array_map(fn (array $item): array => [
+                        '@type' => 'Question',
+                        'name' => $item[0][0],
+                        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item[1][0]],
+                    ], $about['faq']),
+                ],
+            ],
+            crumbs: ['Home' => '/', $section['title'][0] => '/about'],
+        );
     }
 
     /**

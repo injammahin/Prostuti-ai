@@ -1,0 +1,67 @@
+@php $verify = collect($section['sections'])->firstWhere(0, 'How we verify answers'); @endphp
+<div class="mx-auto max-w-5xl px-4 py-6 md:py-10">
+    @include('seo.partials.crumbs')
+
+    <section class="rounded-3xl bg-[#1b63a8] px-6 py-10 text-white md:px-12 md:py-14">
+        <p class="text-sm font-semibold uppercase text-sky-100">{{ $section['title'][0] }}</p>
+        <h1 class="mt-2 max-w-3xl text-[1.7rem] leading-tight font-extrabold md:text-[2.5rem]">{{ $about['tagline'][0] }}</h1>
+        <p class="mt-4 max-w-3xl leading-relaxed">{{ $about['intro'][0] }}</p>
+        <p class="bn mt-3 max-w-3xl leading-relaxed text-sky-50" lang="bn">{{ $about['intro'][1] }}</p>
+    </section>
+
+    <ul class="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
+        @foreach ($about['highlights'] as [$big, $small])
+            <li class="card p-4 text-center"><strong class="block text-lg text-primary">{{ $big[0] }}</strong><span class="text-sm text-muted-foreground">{{ $small[0] }}</span></li>
+        @endforeach
+    </ul>
+
+    <section class="card mt-10 p-6 md:p-9">
+        <p class="text-xs font-bold text-amber-700">NEW · নতুন</p>
+        <h2 class="mt-1 text-xl font-extrabold">{{ $about['launch']['title'][0] }}</h2>
+        <p class="mt-2 leading-relaxed">{{ $about['launch']['text'][0] }}</p>
+        <p class="bn mt-2 leading-relaxed text-muted-foreground" lang="bn">{{ $about['launch']['text'][1] }}</p>
+        <ul class="mt-3 list-disc pl-5">@foreach ($about['launch']['points'] as $point)<li>{{ $point[0] }}</li>@endforeach</ul>
+        <a href="{{ $about['launch']['link'][0] }}" class="mt-4 inline-block font-semibold text-primary">{{ $about['launch']['link'][1][0] }} →</a>
+    </section>
+
+    <h2 class="mt-12 text-2xl font-extrabold">What you get, for free</h2>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        @foreach ($about['offers'] as [$icon, $name, $text, $to])
+            <a href="{{ $to }}" class="card block p-5"><h3 class="font-bold">{{ $name[0] }}</h3><p class="mt-1 text-sm text-muted-foreground">{{ $text[0] }}</p></a>
+        @endforeach
+    </div>
+
+    @if ($verify)
+        <h2 class="mt-12 text-2xl font-extrabold">{{ $verify[0] }}</h2>
+        <ol class="mt-4 list-decimal space-y-2 pl-5 leading-relaxed">@foreach ($verify[2] as $item)<li>{{ $item[0] }}</li>@endforeach</ol>
+    @endif
+
+    <h2 class="mt-12 text-2xl font-extrabold">Our promises to you</h2>
+    <div class="mt-5 grid gap-4 md:grid-cols-2">
+        @foreach ($about['promises'] as [$head, $text])
+            <div class="card p-5"><h3 class="font-bold">{{ $head[0] }}</h3><p class="mt-1 text-sm text-muted-foreground">{{ $text[0] }}</p></div>
+        @endforeach
+    </div>
+
+    <h2 class="mt-12 text-2xl font-extrabold">Common questions</h2>
+    <div class="mt-5 space-y-3">
+        @foreach ($about['faq'] as [$question, $answer])
+            <div class="card p-5">
+                <h3 class="font-semibold">{{ $question[0] }}</h3>
+                <p class="mt-2 leading-relaxed">{{ $answer[0] }}</p>
+                <p class="bn mt-1 text-sm text-muted-foreground" lang="bn">{{ $question[1] }} {{ $answer[1] }}</p>
+            </div>
+        @endforeach
+    </div>
+
+    <section class="card mt-12 p-6 text-center md:p-10">
+        <h2 class="text-2xl font-extrabold">Talk to us</h2>
+        <p class="mt-2 text-muted-foreground">Questions, a wrong answer, or an idea for the site? We read every message.</p>
+        <p class="mt-4 space-x-4">
+            @if ($email)<a href="mailto:{{ $email }}" class="font-semibold text-primary">{{ $email }}</a>@endif
+            @if ($facebook)<a href="{{ $facebook }}" rel="noreferrer" class="font-semibold text-primary">Facebook: bd3schools</a>@endif
+        </p>
+    </section>
+
+    <p class="mt-6 text-center text-xs text-muted-foreground">Last updated: {{ \Illuminate\Support\Carbon::parse($updated)->format('j F Y') }}</p>
+</div>

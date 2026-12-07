@@ -3,6 +3,8 @@
 use App\Http\Controllers\AdminImpersonationController;
 use App\Http\Controllers\NoticePreviewController;
 use App\Http\Controllers\NoticeShareImageController;
+use App\Models\User;
+use Illuminate\Foundation\Http\Middleware\ValidateCsrfToken;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/robots.txt', function () {
@@ -30,6 +32,13 @@ Route::get('/admin/notice-preview/{notice}', NoticePreviewController::class)
 Route::get('/admin/login-as/{user}', AdminImpersonationController::class)
     ->middleware(['signed', 'throttle:20,1,login-as'])
     ->name('admin.login-as');
+
+// The link at the bottom of admin emails (GET), and Gmail's one-click unsubscribe button (POST).
+Route::match(['get', 'post'], '/email/unsubscribe/{user}', function (User $user) {
+    $user->forceFill(['emails_unsubscribed_at' => $user->emails_unsubscribed_at ?? now()])->save();
+
+    return response('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unsubscribed</title><body style="font-family:sans-serif;max-width:460px;margin:15vh auto;padding:0 20px;text-align:center;color:#0f172a"><h1 style="font-size:22px">আপনাকে আর ইমেইল পাঠানো হবে না</h1><p style="color:#64748b">You will not get these emails again. <a href="'.e(config('app.frontend_url')).'" style="color:#1b63a8">bd3schools.com</a></p></body>');
+})->middleware(['signed', 'throttle:20,1,unsubscribe'])->withoutMiddleware(ValidateCsrfToken::class)->name('email.unsubscribe');
 
 Route::middleware('auth')->controller(NoticeShareImageController::class)->group(function () {
     Route::get('/admin/share-images', 'index')->name('share-images.index');

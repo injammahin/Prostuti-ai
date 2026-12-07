@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Users\Tables;
 
+use App\Filament\Resources\Users\Actions\EmailStudentsAction;
 use App\Filament\Resources\Users\Schemas\UserForm;
 use App\Filament\Resources\Users\UserResource;
 use App\Models\User;
@@ -12,6 +13,7 @@ use Filament\Actions\ViewAction;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Carbon;
@@ -71,6 +73,24 @@ class UsersTable
                 SelectFilter::make('main_exam')
                     ->label('Preparing for')
                     ->options(UserForm::EXAMS),
+                // Students who have not been back: pick them, then "Send email".
+                SelectFilter::make('inactive')
+                    ->label('Not active for')
+                    ->options([1 => '1+ day', 3 => '3+ days', 7 => '7+ days', 14 => '14+ days', 30 => '30+ days'])
+                    ->query(function (Builder $query, array $data): Builder {
+                        if (blank($data['value'] ?? null)) {
+                            return $query;
+                        }
+
+                        $since = now()->subDays((int) $data['value']);
+
+                        return $query
+                            ->where(fn (Builder $q): Builder => $q->whereNull('last_login_at')->orWhere('last_login_at', '<', $since))
+                            ->whereDoesntHave('tokens', fn (Builder $tokens): Builder => $tokens->where('name', 'web')->where('last_used_at', '>=', $since));
+                    }),
+                TernaryFilter::make('emails_unsubscribed_at')
+                    ->label('Email unsubscribed')
+                    ->nullable(),
             ])
             ->recordActions([
                 UserResource::loginAsAction(),
@@ -78,6 +98,7 @@ class UsersTable
                 EditAction::make(),
             ])
             ->toolbarActions([
+                EmailStudentsAction::make(),
                 BulkActionGroup::make([
                     DeleteBulkAction::make(),
                 ]),

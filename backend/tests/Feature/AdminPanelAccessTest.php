@@ -3,6 +3,8 @@
 namespace Tests\Feature;
 
 use App\Filament\Pages\Auth\Login;
+use App\Filament\Resources\Users\Pages\ListUsers;
+use App\Http\Controllers\AdminImpersonationController;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\URL;
@@ -19,6 +21,18 @@ class AdminPanelAccessTest extends TestCase
 
         $this->actingAs($admin)->get('/admin')->assertOk();
         $this->actingAs($admin)->get('/admin/users')->assertOk();
+    }
+
+    public function test_the_users_list_shows_when_a_student_last_used_the_site_not_when_they_signed_in(): void
+    {
+        $admin = User::factory()->admin()->create();
+        $student = User::factory()->create(['last_login_at' => now()->subDays(10)]);
+        $student->createToken('web')->accessToken->forceFill(['last_used_at' => now()->subMinutes(5)])->save();
+        $student->createToken(AdminImpersonationController::TOKEN_NAME)->accessToken->forceFill(['last_used_at' => now()])->save();
+
+        $this->actingAs($admin);
+        Livewire::test(ListUsers::class)
+            ->assertTableColumnFormattedStateSet('tokens_max_last_used_at', '5 minutes ago', $student);
     }
 
     public function test_students_cannot_open_the_panel(): void

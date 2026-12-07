@@ -13,12 +13,15 @@ use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Carbon;
 
 class UsersTable
 {
     public static function configure(Table $table): Table
     {
         return $table
+            ->modifyQueryUsing(fn (Builder $query): Builder => $query->withMax(['tokens' => fn (Builder $tokens): Builder => $tokens->where('name', 'web')], 'last_used_at'))
             ->defaultSort('created_at', 'desc')
             ->columns([
                 TextColumn::make('name')
@@ -47,10 +50,14 @@ class UsersTable
                     ->boolean()
                     ->getStateUsing(fn (User $record): bool => $record->google_id !== null)
                     ->toggleable(),
-                TextColumn::make('last_login_at')
+                // Signing in sets last_login_at, but students stay signed in for weeks: every request they make
+                // stamps their token's last_used_at, so the later of the two is when they were last on the site. Only
+                // their own sign-in tokens ("web") count, not the admin's "Log in as".
+                TextColumn::make('tokens_max_last_used_at')
                     ->label('Last active')
+                    ->getStateUsing(fn (User $record): ?Carbon => collect([$record->last_login_at, $record->tokens_max_last_used_at ? Carbon::parse($record->tokens_max_last_used_at) : null])->filter()->max())
                     ->since()
-                    ->sortable()
+                    ->sortable(query: fn (Builder $query, string $direction): Builder => $query->orderBy('tokens_max_last_used_at', $direction)->orderBy('last_login_at', $direction))
                     ->placeholder('Never'),
                 TextColumn::make('created_at')
                     ->label('Joined')

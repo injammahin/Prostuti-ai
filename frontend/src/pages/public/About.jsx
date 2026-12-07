@@ -14,7 +14,7 @@ import {
   faChevronDown,
   faStar,
 } from "@fortawesome/free-solid-svg-icons"
-import { faFacebook } from "@fortawesome/free-brands-svg-icons"
+import { faFacebook, faLinkedin } from "@fortawesome/free-brands-svg-icons"
 import { Crumbs } from "@/components/shared"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
@@ -28,7 +28,7 @@ export default function About() {
   const { L, fmtDate } = useApp()
   const { title, seo, description, sections } = PAGES.about
   const verify = sections.find(([heading]) => heading === "How we verify answers")
-  const { launch } = ABOUT
+  const { launch, founder } = ABOUT
 
   useSeo({ title: seo, description })
 
@@ -102,6 +102,34 @@ export default function About() {
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{L(...text)}</p>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Who is behind it */}
+      <section className="mt-12">
+        <h2 className="text-2xl font-extrabold">{L("Who is behind bd3schools", "bd3schools-এর পেছনে কে")}</h2>
+        <div className="card mt-5 flex flex-col items-center gap-6 rounded-3xl p-6 text-center md:flex-row md:items-start md:p-8 md:text-left">
+          <img
+            src={founder.photo}
+            alt={founder.name}
+            width="160"
+            height="160"
+            loading="lazy"
+            className="size-36 shrink-0 rounded-3xl object-cover shadow-lg ring-4 ring-primary/15 md:size-40"
+          />
+          <div className="min-w-0">
+            <h3 className="text-xl font-extrabold">{founder.name}</h3>
+            <p className="mt-0.5 font-semibold text-primary">{L(...founder.role)}</p>
+            <p className="mt-3 leading-relaxed text-foreground/80">{L(...founder.bio)}</p>
+            <a
+              href={founder.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#0a66c2] px-4 py-2 text-sm font-semibold text-white shadow transition hover:bg-[#004182]"
+            >
+              <FontAwesomeIcon icon={faLinkedin} /> {L("View on LinkedIn", "লিংকডইনে দেখুন")}
+            </a>
+          </div>
         </div>
       </section>
 

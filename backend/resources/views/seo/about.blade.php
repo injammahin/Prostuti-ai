@@ -31,6 +31,21 @@
         @endforeach
     </div>
 
+    @isset($about['founder'])
+        @php $founder = $about['founder']; @endphp
+        <h2 class="mt-12 text-2xl font-extrabold">Who is behind bd3schools</h2>
+        <section class="card mt-5 flex flex-col gap-6 p-6 md:flex-row md:p-8">
+            <img src="{{ $founder['photo'] }}" alt="{{ $founder['name'] }}" width="160" height="160" loading="lazy" class="size-36 shrink-0 rounded-3xl object-cover">
+            <div>
+                <h3 class="text-xl font-extrabold">{{ $founder['name'] }}</h3>
+                <p class="font-semibold text-primary">{{ $founder['role'][0] }}</p>
+                <p class="mt-3 leading-relaxed">{{ $founder['bio'][0] }}</p>
+                <p class="bn mt-2 leading-relaxed text-muted-foreground" lang="bn">{{ $founder['bio'][1] }}</p>
+                <a href="{{ $founder['linkedin'] }}" rel="noreferrer" class="mt-3 inline-block font-semibold text-primary">{{ $founder['name'] }} on LinkedIn →</a>
+            </div>
+        </section>
+    @endisset
+
     @if ($verify)
         <h2 class="mt-12 text-2xl font-extrabold">{{ $verify[0] }}</h2>
         <ol class="mt-4 list-decimal space-y-2 pl-5 leading-relaxed">@foreach ($verify[2] as $item)<li>{{ $item[0] }}</li>@endforeach</ol>

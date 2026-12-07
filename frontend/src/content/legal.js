@@ -97,6 +97,16 @@ export const ABOUT = {
     ],
     link: ["/admission", ["Start admission preparation", "ভর্তি প্রস্তুতি শুরু করুন"]],
   },
+  founder: {
+    name: "Mahin Nur",
+    role: ["Founder & Developer, bd3schools", "প্রতিষ্ঠাতা ও ডেভেলপার, bd3schools"],
+    photo: "/team/mahin-nur.jpg",
+    linkedin: "https://www.linkedin.com/in/in-jam-ifta-khar-nur-89063820a/",
+    bio: [
+      "Mahin Nur built bd3schools to give every student in Bangladesh, in a village or a city, the same quality of exam preparation for free. He designs and develops the platform himself and oversees how questions, answers and notices are checked before they go live.",
+      "মাহিন নূর bd3schools তৈরি করেছেন, যাতে গ্রাম বা শহর, বাংলাদেশের প্রতিটি শিক্ষার্থী বিনামূল্যে একই মানের পরীক্ষা প্রস্তুতি পায়। তিনি নিজেই প্ল্যাটফর্মটি ডিজাইন ও ডেভেলপ করেন এবং প্রশ্ন, উত্তর ও নোটিশ প্রকাশের আগে যাচাইয়ের কাজ তত্ত্বাবধান করেন।",
+    ],
+  },
   highlights: [
     [["100% free", "১০০% ফ্রি"], ["No fee to practise, ever", "অনুশীলনে কোনো ফি নেই"]],
     [["10th–50th BCS", "১০ম–৫০তম বিসিএস"], ["Previous questions solved", "বিগত প্রশ্নের সমাধান"]],

@@ -49,6 +49,10 @@ class PublicPagesTest extends TestCase
         $this->assertStringContainsString('Is bd3schools safe and legitimate?', $html);
         $this->assertStringContainsString('free university admission preparation', $html);
         $this->assertStringContainsString('mailto:hello@bd3schools.test', $html);
+        $this->assertStringContainsString('"founder":{"@id":"https://bd3schools.com/about#founder"}', $html);
+        $this->assertStringContainsString('"@type":"Person"', $html);
+        $this->assertStringContainsString('linkedin.com/in/in-jam-ifta-khar-nur-89063820a', $html);
+        $this->assertStringContainsString('/team/mahin-nur.jpg', $html);
     }
 
     public function test_an_article_is_complete_in_the_html(): void

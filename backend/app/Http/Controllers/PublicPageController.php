@@ -315,6 +315,16 @@ class PublicPageController extends Controller
         $about = $legal['about'];
         $email = $contact['email'] ?? null;
         $facebook = $contact['facebook'] ?? null;
+        $founder = isset($about['founder']) ? [
+            '@type' => 'Person',
+            '@id' => PublicPage::absolute('/about#founder'),
+            'name' => $about['founder']['name'],
+            'jobTitle' => $about['founder']['role'][0],
+            'image' => PublicPage::absolute($about['founder']['photo']),
+            'description' => $about['founder']['bio'][0],
+            'sameAs' => [$about['founder']['linkedin']],
+            'worksFor' => ['@id' => PublicPage::absolute('/#organization')],
+        ] : null;
 
         return new PublicPage(
             path: '/about',
@@ -334,7 +344,9 @@ class PublicPageController extends Controller
                     'sameAs' => array_values(array_filter([$facebook])),
                     'areaServed' => 'BD',
                     'contactPoint' => $email ? ['@type' => 'ContactPoint', 'contactType' => 'customer support', 'email' => $email, 'availableLanguage' => ['Bengali', 'English']] : null,
+                    'founder' => $founder ? ['@id' => $founder['@id']] : null,
                 ]),
+                ...($founder ? [$founder] : []),
                 ['@type' => 'AboutPage', 'url' => PublicPage::absolute('/about'), 'name' => $section['title'][0], 'about' => ['@id' => PublicPage::absolute('/#organization')]],
                 [
                     '@type' => 'FAQPage',

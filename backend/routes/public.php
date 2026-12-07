@@ -18,6 +18,8 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('current-affairs', 'serverPage')->name('current-affairs');
     Route::get('current-affairs/{page}', 'serverPage')->where('page', 'week/\d{4}-\d{2}-\d{2}|[a-z0-9-]+')->name('current-affairs.page');
     Route::get('questions/{page}', 'serverPage')->name('question');
+    Route::get('admission', 'serverPage')->name('admission');
+    Route::get('admission/{page}', 'serverPage')->where('page', '[A-Za-z0-9_-]+(/[A-Za-z0-9._-]+){0,2}')->name('admission.page');
     Route::get('calendar', 'calendar')->name('calendar');
     Route::get('exams', 'exams')->name('exams');
     Route::get('exams/{slug}', 'exam')->name('exam');

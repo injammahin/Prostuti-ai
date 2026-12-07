@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Filament\Resources\AdmissionInstitutions\Pages\EditAdmissionInstitution;
 use App\Filament\Resources\AdmissionInstitutions\Pages\ListAdmissionInstitutions;
 use App\Models\AdmissionInstitution;
+use App\Models\AdmissionQuestionSet;
 use App\Models\AdmissionUnit;
 use App\Models\Question;
 use App\Models\Subject;
@@ -20,6 +21,22 @@ class AdmissionPortalTest extends TestCase
     private function unit(string $institution, string $code): AdmissionUnit
     {
         return AdmissionUnit::query()->whereRelation('institution', 'code', $institution)->where('code', $code)->firstOrFail();
+    }
+
+    public function test_search_engines_get_every_admission_page_as_html_not_a_404(): void
+    {
+        $unit = $this->unit('ru', 'A');
+        AdmissionQuestionSet::query()->forceCreate(['admission_unit_id' => $unit->id, 'session' => '2025-26', 'status' => AdmissionQuestionSet::STATUS_PUBLISHED]);
+        $question = Question::factory()->create(['admission_unit_id' => $unit->id, 'admission_session' => '2025-26', 'number_in_paper' => 1]);
+
+        $this->get('/admission')->assertOk()->assertSee('/admission/ru', false);
+        $this->get('/admission/ru')->assertOk()->assertSee('/admission/ru/A', false);
+        $this->get('/admission/ru/A')->assertOk()->assertSee('/admission/ru/A/2025-26', false);
+        $this->get('/admission/ru/A/2025-26')->assertOk()->assertSee(strip_tags($question->body))->assertDontSee('noindex');
+
+        $this->get('/admission/nowhere')->assertNotFound();
+        $this->get('/admission/ru/no-unit')->assertNotFound();
+        $this->get('/admission/ru/A/1999-00')->assertNotFound();
     }
 
     public function test_the_2026_27_universities_clusters_and_units_are_loaded(): void

@@ -110,8 +110,9 @@ class SitemapController extends Controller
             }
         }
 
+        // Only sessions whose questions are on the site: an upcoming session's empty page is not for search results.
         $sets = AdmissionQuestionSet::query()
-            ->where(fn ($q) => $q->where('status', AdmissionQuestionSet::STATUS_PUBLISHED)->orWhere('source', 'template'))
+            ->where('status', AdmissionQuestionSet::STATUS_PUBLISHED)
             ->with('unit.institution')
             ->get();
 

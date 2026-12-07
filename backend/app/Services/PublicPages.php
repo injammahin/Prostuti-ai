@@ -40,6 +40,7 @@ class PublicPages
             (bool) preg_match('#^/notices/category/([a-z0-9-]+)$#', $path, $matches) => NoticePages::list($matches[1], $page),
             str_starts_with($path, '/notices/') => NoticePages::show(substr($path, strlen('/notices/'))),
             str_starts_with($path, '/questions/') => QuestionPages::resolve($path),
+            $path === AdmissionPages::HUB || str_starts_with($path, AdmissionPages::HUB.'/') => AdmissionPages::resolve($path),
             $path === CurrentAffairPages::HUB || str_starts_with($path, CurrentAffairPages::HUB.'/') => CurrentAffairPages::resolve($path),
             $path === '/contact' => self::contact(),
             default => ExamPages::resolve($path),

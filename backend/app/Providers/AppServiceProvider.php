@@ -3,6 +3,9 @@
 namespace App\Providers;
 
 use App\Http\Responses\AdminLogoutResponse;
+use App\Models\AdmissionInstitution;
+use App\Models\AdmissionQuestionSet;
+use App\Models\AdmissionUnit;
 use App\Models\CurrentAffair;
 use App\Models\Exam;
 use App\Models\ModelTest;
@@ -48,7 +51,7 @@ class AppServiceProvider extends ServiceProvider
      */
     private function refreshPublicPages(): void
     {
-        foreach ([CurrentAffair::class, Post::class, Notice::class, Exam::class, ModelTest::class, Question::class, Subject::class] as $model) {
+        foreach ([AdmissionInstitution::class, AdmissionUnit::class, AdmissionQuestionSet::class, CurrentAffair::class, Post::class, Notice::class, Exam::class, ModelTest::class, Question::class, Subject::class] as $model) {
             $model::saved(fn () => PageShell::refresh());
             $model::deleted(fn () => PageShell::refresh());
         }

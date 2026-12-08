@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { Fragment, useEffect, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBullhorn, faXmark, faArrowRight } from "@fortawesome/free-solid-svg-icons"
@@ -50,30 +50,42 @@ export default function AnnouncementBar({ className }) {
   }
 
   const internal = announcement.link?.startsWith("/")
-  const content = (
-    <>
-      <FontAwesomeIcon icon={faBullhorn} className="shrink-0 text-xs opacity-80" />
-      <span className="min-w-0">{announcement.text}</span>
-      {announcement.link && <FontAwesomeIcon icon={faArrowRight} className="shrink-0 text-[0.65rem] transition-transform group-hover:translate-x-0.5" />}
-    </>
-  )
+  // Longer messages scroll for longer, so the speed stays readable.
+  const duration = `${Math.max(18, Math.round(announcement.text.length * 0.22))}s`
+
+  const item = (hidden) => {
+    const content = (
+      <>
+        <FontAwesomeIcon icon={faBullhorn} className="shrink-0 text-xs opacity-80" />
+        <span>{announcement.text}</span>
+        {announcement.link && <FontAwesomeIcon icon={faArrowRight} className="shrink-0 text-[0.65rem]" />}
+      </>
+    )
+    const props = { className: "inline-flex shrink-0 items-center gap-2 pr-16 underline-offset-2", "aria-hidden": hidden || undefined }
+    if (!announcement.link) return <span {...props}>{content}</span>
+    const linkProps = { ...props, className: cn(props.className, "hover:underline"), tabIndex: hidden ? -1 : undefined }
+    return internal ? (
+      <Link to={announcement.link} {...linkProps}>
+        {content}
+      </Link>
+    ) : (
+      <a href={announcement.link} target="_blank" rel="noreferrer" {...linkProps}>
+        {content}
+      </a>
+    )
+  }
 
   return (
-    <div className={cn("relative z-50 px-10 py-2 text-center text-[0.8rem] font-medium md:text-sm", tones[announcement.tone] || tones.info, className)} role="status">
-      {announcement.link ? (
-        internal ? (
-          <Link to={announcement.link} className="group inline-flex items-center justify-center gap-2 underline-offset-2 hover:underline">
-            {content}
-          </Link>
-        ) : (
-          <a href={announcement.link} target="_blank" rel="noreferrer" className="group inline-flex items-center justify-center gap-2 underline-offset-2 hover:underline">
-            {content}
-          </a>
-        )
-      ) : (
-        <span className="inline-flex items-center justify-center gap-2">{content}</span>
-      )}
-      <button onClick={close} aria-label="Close announcement" className="absolute top-1/2 right-2 grid size-7 -translate-y-1/2 place-items-center rounded-full opacity-80 hover:bg-white/15 hover:opacity-100">
+    <div className={cn("relative z-50 overflow-hidden py-2 pr-10 text-[0.8rem] font-medium whitespace-nowrap md:text-sm", tones[announcement.tone] || tones.info, className)} role="status">
+      <div className="overflow-hidden">
+        <div className="marquee flex w-max" style={{ "--marquee-duration": duration }}>
+          {/* Four copies so even a short message fills wide screens; moving by half (two copies) loops seamlessly. */}
+          {[false, true, true, true].map((hidden, i) => (
+            <Fragment key={i}>{item(hidden)}</Fragment>
+          ))}
+        </div>
+      </div>
+      <button onClick={close} aria-label="Close announcement" className={cn("absolute top-1/2 right-2 grid size-7 -translate-y-1/2 place-items-center rounded-full opacity-90 hover:bg-white/15 hover:opacity-100", tones[announcement.tone] || tones.info)}>
         <FontAwesomeIcon icon={faXmark} className="text-xs" />
       </button>
     </div>

@@ -14,7 +14,7 @@
     @else
         <ol class="mt-6 space-y-5">
             @foreach ($questions as $question)
-                <li class="card p-5">
+                <li @if ($question['number_in_paper']) id="q{{ $question['number_in_paper'] }}" @endif class="card p-5">
                     <p class="font-semibold leading-relaxed"><span class="text-primary">{{ \App\Services\Bangla::digits($question['number_in_paper'] ?: $loop->iteration) }}.</span> {{ strip_tags((string) $question['body']) }}</p>
                     @if (! empty($question['options']))
                         <ul class="mt-3 grid gap-2 text-[0.95rem] sm:grid-cols-2">
@@ -29,7 +29,12 @@
                     @if (filled($question['explanation']))
                         <p class="mt-2 text-sm leading-relaxed text-muted-foreground"><strong>ব্যাখ্যা:</strong> {{ strip_tags((string) $question['explanation']) }}</p>
                     @endif
-                    @if (! empty($question['subject']['name_bn']))<p class="mt-2 text-xs text-muted-foreground">বিষয়: {{ $question['subject']['name_bn'] }}</p>@endif
+                    @if (! empty($question['subject']['name_bn']) || isset($pages[$question['id']]))
+                        <p class="mt-2 text-xs text-muted-foreground">
+                            @if (! empty($question['subject']['name_bn']))বিষয়: {{ $question['subject']['name_bn'] }}@endif
+                            @isset($pages[$question['id']])@if (! empty($question['subject']['name_bn'])) · @endif<a href="{{ $pages[$question['id']]['path'] }}" class="font-semibold text-primary">এই প্রশ্নের পাতা</a>@endisset
+                        </p>
+                    @endif
                 </li>
             @endforeach
         </ol>

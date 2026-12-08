@@ -6,7 +6,7 @@ export const ADVERTISE = {
   title: ["Advertise with us", "বিজ্ঞাপন দিন"],
   seo: "Advertise on bd3schools | বিজ্ঞাপন দিন | Reach job & admission candidates",
   description:
-    "Advertise on bd3schools.com and reach 1,200+ daily visitors preparing for BCS, bank, NTRCA, primary and university admission exams in Bangladesh. Banners, sponsored posts and more. Call +880 1978-675507.",
+    "Advertise on bd3schools.com and reach 1,200+ daily visitors (40K+ monthly page views) preparing for BCS, bank, NTRCA, primary and university admission exams in Bangladesh. Banners, sponsored posts and more. Call +880 1978-675507.",
   badge: ["Now accepting advertisers", "এখন বিজ্ঞাপন নেওয়া হচ্ছে"],
   tagline: [
     "Put your brand in front of Bangladesh's most motivated learners",
@@ -19,8 +19,9 @@ export const ADVERTISE = {
   // [value, label]
   stats: [
     ["1,200+", ["Daily visitors", "দৈনিক ভিজিটর"]],
-    ["40,000+", ["Page views", "পেজ ভিউ"]],
-    ["8.2", ["Pages per visit", "প্রতি ভিজিটে পাতা"]],
+    ["40K+", ["Monthly page views", "মাসিক পেজ ভিউ"]],
+    // 40,000 monthly page views ÷ (1,200 daily visitors × 30 days)
+    ["1.1", ["Pages per visit", "প্রতি ভিজিটে পাতা"]],
     ["বাংলা + EN", ["Bilingual audience", "দ্বিভাষিক পাঠক"]],
   ],
   statsNote: ["Figures from our site analytics, December 2026.", "তথ্যসূত্র: আমাদের সাইট অ্যানালিটিক্স, ডিসেম্বর ২০২৬।"],

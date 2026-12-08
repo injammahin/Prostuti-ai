@@ -13,7 +13,7 @@
         <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-amber-400 text-xl" aria-hidden="true">📢</span>
         <span class="min-w-0 flex-1">
             <span class="block font-bold">বিজ্ঞাপন দিতে চান? <span class="font-semibold text-muted-foreground" lang="en">Want to advertise?</span></span>
-            <span class="mt-0.5 block text-sm text-muted-foreground">প্রতিদিন ১,২০০+ শিক্ষার্থী ও চাকরিপ্রার্থীর কাছে পৌঁছান। বিজ্ঞাপনের ধরন ও যোগাযোগ দেখুন।</span>
+            <span class="mt-0.5 block text-sm text-muted-foreground">প্রতিদিন ১,২০০+ ভিজিটর ও মাসে ৪০ হাজার+ পেজ ভিউ: শিক্ষার্থী ও চাকরিপ্রার্থীদের কাছে পৌঁছান। বিজ্ঞাপনের ধরন ও যোগাযোগ দেখুন।</span>
         </span>
         <span class="shrink-0 font-semibold text-primary">→</span>
     </a>

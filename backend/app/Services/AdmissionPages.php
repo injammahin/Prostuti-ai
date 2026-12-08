@@ -60,7 +60,7 @@ class AdmissionPages
 
         return new PublicPage(
             path: $path,
-            title: PublicPage::searchTitle("{$inst['name_bn']} ({$short}) ভর্তি প্রশ্ন ও সমাধান"),
+            title: PublicPage::searchTitle("{$short} ভর্তি প্রশ্ন ও উত্তর সমাধান: {$inst['name_bn']}"),
             description: PublicPage::fit("{$inst['name_bn']} ({$inst['name_en']}) ভর্তি পরীক্ষার ইউনিটভিত্তিক বিগত প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যা, ফ্রি অনুশীলন এবং সর্বশেষ ভর্তি বিজ্ঞপ্তি। {$inst['name_en']} admission question solution.", 160),
             view: 'seo.admission-institution',
             viewData: ['inst' => $inst, 'units' => $data['units'], 'notices' => $data['notices'], 'note' => $data['note'], 'path' => $path],
@@ -85,7 +85,7 @@ class AdmissionPages
 
         return new PublicPage(
             path: $path,
-            title: PublicPage::searchTitle("{$short} {$data['name_bn']} ভর্তি প্রশ্ন সমাধান: বিগত সব বছর"),
+            title: PublicPage::searchTitle("{$short} {$data['name_bn']} প্রশ্ন ও উত্তর সমাধান: বিগত সব বছর"),
             description: PublicPage::fit("{$inst['name_bn']} {$data['name_bn']} ভর্তি পরীক্ষার বিগত প্রশ্ন ও সমাধান".($sessions->isNotEmpty() ? ' ('.$sessions->pluck('session')->take(6)->implode(', ').')' : '').'। সঠিক উত্তর, ব্যাখ্যা ও ফ্রি অনুশীলন।', 160),
             view: 'seo.admission-unit',
             viewData: ['inst' => $inst, 'unit' => $data, 'sessions' => $sessions, 'path' => $path],
@@ -109,7 +109,7 @@ class AdmissionPages
         $path = "{$unitPath}/{$session}";
         $short = $inst['short_bn'] ?: $inst['short_en'] ?: strtoupper($code);
         $questions = collect($data['questions']);
-        $headline = "{$short} {$unit['name_bn']} ভর্তি প্রশ্ন সমাধান {$session}";
+        $headline = "{$short} {$unit['name_bn']} ভর্তি প্রশ্ন ও উত্তর সমাধান {$session}";
         $first = $questions->first();
 
         return new PublicPage(
@@ -117,7 +117,7 @@ class AdmissionPages
             title: PublicPage::searchTitle($headline),
             description: PublicPage::fit("{$inst['name_bn']} {$unit['name_bn']} {$session} সেশনের ভর্তি পরীক্ষার ".($questions->isNotEmpty() ? Bangla::digits($questions->count()).'টি ' : '').'প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যা।'.($first ? ' যেমন: '.strip_tags((string) $first['body']) : ''), 160),
             view: 'seo.admission-paper',
-            viewData: ['inst' => $inst, 'unit' => $unit, 'set' => $data['set'], 'questions' => $questions, 'unitPath' => $unitPath, 'headline' => $headline],
+            viewData: ['inst' => $inst, 'unit' => $unit, 'set' => $data['set'], 'questions' => $questions, 'unitPath' => $unitPath, 'headline' => $headline, 'pages' => QuestionPages::index()],
             lang: 'bn',
             type: 'article',
             // A session whose questions are not added yet is not worth a search result.

@@ -2,6 +2,8 @@
 
 namespace Tests\Feature;
 
+use App\Models\AdmissionQuestionSet;
+use App\Models\AdmissionUnit;
 use App\Models\Exam;
 use App\Models\Notice;
 use App\Models\Post;
@@ -157,13 +159,14 @@ class ExamPagesTest extends TestCase
     {
         $this->paper();
         $long = Question::query()->where('ref', 'bcs41_q4')->firstOrFail();
-        $long->update(['body' => 'বাংলাদেশের রাজধানী কোনটি', 'explanation' => implode(' ', array_fill(0, 45, 'শব্দ'))]);
+        $long->update(['body' => 'বাংলাদেশের রাজধানী কোনটি', 'explanation' => implode(' ', array_fill(0, 15, 'শব্দ'))]);
         $short = Question::query()->where('ref', 'bcs41_q5')->firstOrFail();
 
         preg_match('#<loc>https://bd3schools\.com(/questions/[^<]+)</loc>#', $this->get('/sitemap-questions.xml')->assertOk()->getContent(), $found);
         $this->assertStringStartsWith("/questions/{$long->id}-", $found[1]);
         $html = $this->get($found[1])->assertOk()->getContent();
-        $this->assertStringContainsString('<title>বাংলাদেশের রাজধানী কোনটি | bd3schools</title>', $html);
+        $this->assertStringContainsString('<title>বাংলাদেশের রাজধানী কোনটি – ৪১তম বিসিএস | bd3schools</title>', $html);
+        $this->assertStringContainsString('বাংলাদেশের রাজধানী কোনটি — সঠিক উত্তর: তিন।', $html);
         $this->assertStringContainsString('/bcs/41st-bcs-question-solution#q4', $html);
         $this->get('/bcs/41st-bcs-question-solution')->assertSee($found[1], false);
 
@@ -173,6 +176,36 @@ class ExamPagesTest extends TestCase
         config(['seo.questions_on_hold' => [41]]);
         $this->artisan('cache:clear');
         $this->get($found[1])->assertNotFound();
+    }
+
+    public function test_questions_from_other_real_exams_and_admission_papers_have_pages_but_practice_questions_do_not(): void
+    {
+        $explained = implode(' ', array_fill(0, 16, 'ব্যাখ্যা'));
+        $exam = Exam::factory()->create(['slug' => 'ntrca', 'name' => 'NTRCA']);
+        $ntrca = Question::factory()->create(['exam_id' => $exam->id, 'source' => '17th NTRCA (School)', 'lang' => 'bn', 'body' => 'শিক্ষক নিবন্ধনের একটি প্রশ্ন', 'options' => ['ক', 'খ', 'গ', 'ঘ'], 'answer_index' => 1, 'explanation' => $explained]);
+        $practice = Question::factory()->create(['exam_id' => $exam->id, 'source' => null, 'body' => 'অনুশীলনের প্রশ্ন', 'explanation' => $explained]);
+        $guess = Question::factory()->create(['exam_id' => $exam->id, 'source' => 'Petrobangla Upcoming Exam Analysis', 'body' => 'সম্ভাব্য প্রশ্ন', 'explanation' => $explained]);
+        $unit = AdmissionUnit::query()->whereRelation('institution', 'code', 'ru')->where('code', 'A')->firstOrFail();
+        AdmissionQuestionSet::query()->forceCreate(['admission_unit_id' => $unit->id, 'session' => '2025-26', 'status' => AdmissionQuestionSet::STATUS_PUBLISHED]);
+        $admission = Question::factory()->create(['admission_unit_id' => $unit->id, 'admission_session' => '2025-26', 'number_in_paper' => 7, 'lang' => 'bn', 'body' => 'ভর্তি পরীক্ষার একটি প্রশ্ন', 'explanation' => $explained]);
+        $unpublished = Question::factory()->create(['admission_unit_id' => $unit->id, 'admission_session' => '2024-25', 'body' => 'অপ্রকাশিত সেটের প্রশ্ন', 'explanation' => $explained]);
+
+        $sitemap = $this->get('/sitemap-questions.xml')->assertOk()->getContent();
+        foreach ([$practice, $guess, $unpublished] as $none) {
+            $this->assertStringNotContainsString("/questions/{$none->id}-", $sitemap);
+        }
+
+        preg_match("#/questions/{$ntrca->id}-[^<]+#", $sitemap, $found);
+        $this->get($found[0])->assertOk()
+            ->assertSee('<title>শিক্ষক নিবন্ধনের একটি প্রশ্ন – ১৭তম শিক্ষক নিবন্ধন | bd3schools</title>', false)
+            ->assertSee('href="/ntrca"', false)
+            ->assertSee('সঠিক উত্তর: খ) খ', false);
+
+        preg_match("#/questions/{$admission->id}-[^<]+#", $sitemap, $found);
+        $this->get($found[0])->assertOk()
+            ->assertSee('/admission/ru/A/2025-26#q7', false)
+            ->assertSee('ভর্তি পরীক্ষার একটি প্রশ্ন');
+        $this->get('/admission/ru/A/2025-26')->assertOk()->assertSee($found[0], false);
     }
 
     public function test_a_subject_page_has_notes_instead_of_the_full_explanations(): void

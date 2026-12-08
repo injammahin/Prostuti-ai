@@ -26,7 +26,7 @@
     @php $number = 0; @endphp
     @foreach ($groups as $questions)
         <h3 class="mt-6 text-lg font-bold">{{ $questions->first()['subject']['name_bn'] }} <span class="text-muted-foreground" lang="en">({{ $questions->first()['subject']['name'] }})</span></h3>
-        <ol class="mt-2">@foreach ($questions as $question)@include('seo.partials.question', ['question' => [...$question, 'number' => ++$number], 'tag' => 'h4'])@endforeach</ol>
+        <ol class="mt-2">@foreach ($questions as $question)@include('seo.partials.question', ['question' => [...$question, 'number' => ++$number], 'tag' => 'h4', 'linkPage' => true])@endforeach</ol>
     @endforeach
 
     <section class="no-print">

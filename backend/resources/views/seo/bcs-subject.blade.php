@@ -10,7 +10,7 @@
     <p class="mt-3 leading-relaxed">আমাদের সংগ্রহে এই বিষয়ের {{ $bn(number_format($total)) }}টি বিসিএস প্রশ্ন আছে। নিচে {{ $bn(count($questions)) }}টি প্রশ্ন, সঠিক উত্তর ও এক লাইনের নোট দেওয়া হলো, নতুন বিসিএস থেকে পুরোনো। পূর্ণ ব্যাখ্যা সংশ্লিষ্ট বিসিএসের পাতায় আছে।</p>
     @include('seo.partials.share', ['path' => \App\Services\ExamPages::subjectPath($subject->slug), 'title' => "বিসিএস {$subject->name_bn} প্রশ্ন সমাধান"])
 
-    <ol class="mt-6">@foreach ($questions as $question)@include('seo.partials.question', ['tag' => 'h2'])@endforeach</ol>
+    <ol class="mt-6">@foreach ($questions as $question)@include('seo.partials.question', ['tag' => 'h2', 'linkPage' => true])@endforeach</ol>
 
     <section class="no-print">
         <h2 class="mt-9 text-lg font-bold">কোন বিসিএসে কয়টি প্রশ্ন</h2>

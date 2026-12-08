@@ -35,23 +35,23 @@ class ExamPages
             'name' => 'NTRCA',
             'h1' => 'এনটিআরসিএ শিক্ষক নিবন্ধন প্রশ্ন ও প্রস্তুতি',
             'h1_en' => 'NTRCA Teacher Registration Questions & Preparation',
-            'title' => 'এনটিআরসিএ প্রশ্ন সমাধান | NTRCA Question & Syllabus | bd3schools',
-            'description' => 'এনটিআরসিএ শিক্ষক নিবন্ধনের প্রশ্ন, উত্তর, ব্যাখ্যা, সিলেবাস ও নোটিশ। Free NTRCA questions with answers and syllabus.',
+            'title' => 'শিক্ষক নিবন্ধন প্রশ্ন ও উত্তর সমাধান | NTRCA Question Solution',
+            'description' => 'এনটিআরসিএ ১৩তম–১৮তম শিক্ষক নিবন্ধন পরীক্ষার (স্কুল ও কলেজ) বিগত প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যা, সিলেবাস ও নোটিশ। Free NTRCA question solution.',
         ],
         'primary-teacher' => [
             'exams' => ['primary-teacher'],
             'name' => 'Primary teacher',
             'h1' => 'প্রাথমিক সহকারী শিক্ষক নিয়োগ প্রশ্ন ও প্রস্তুতি',
             'h1_en' => 'Primary Assistant Teacher Questions & Preparation',
-            'title' => 'প্রাথমিক শিক্ষক প্রশ্ন সমাধান | Primary Teacher Question | bd3schools',
-            'description' => 'প্রাথমিক সহকারী শিক্ষক নিয়োগের প্রশ্ন, উত্তর, ব্যাখ্যা ও নোটিশ। Free Primary teacher questions with answers and syllabus.',
+            'title' => 'প্রাথমিক শিক্ষক নিয়োগ প্রশ্ন ও উত্তর সমাধান | Primary Question',
+            'description' => 'প্রাথমিক সহকারী শিক্ষক নিয়োগ পরীক্ষার ২০১৯–২০২৪ সালের বিভিন্ন ধাপের প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যা, সিলেবাস ও নোটিশ। Free Primary teacher question solution.',
         ],
         'bank-jobs' => [
             'exams' => ['combined-bank', 'bangladesh-bank'],
             'name' => 'Bank jobs',
             'h1' => 'ব্যাংক নিয়োগ পরীক্ষার প্রশ্ন ও প্রস্তুতি',
             'h1_en' => 'Bank Job Exam Questions & Preparation',
-            'title' => 'ব্যাংক নিয়োগ প্রশ্ন সমাধান | Bank Job Question Solution | bd3schools',
+            'title' => 'ব্যাংক নিয়োগ পরীক্ষার প্রশ্ন ও উত্তর সমাধান | Bank Job Question',
             'description' => 'সমন্বিত ব্যাংক ও বাংলাদেশ ব্যাংক পরীক্ষার প্রশ্ন, উত্তর, ব্যাখ্যা, নম্বর বণ্টন ও নোটিশ। Free bank job questions with answers and syllabus.',
         ],
     ];
@@ -166,12 +166,12 @@ class ExamPages
         $explained = $questions->filter(self::isExplained(...));
         $latest = (int) config('bcs_papers.latest');
         $latestBn = Bangla::ordinal($latest);
-        $title = "বিসিএস প্রশ্ন ব্যাংক ও সমাধান | BCS Question Bank 10th–{$latest}th | bd3schools";
-        $description = "১০ম থেকে {$latestBn} বিসিএস প্রিলিমিনারি প্রশ্ন সমাধান। Free BCS previous questions with answers, by exam and by subject, plus the syllabus.";
+        $title = "বিসিএস প্রশ্ন ব্যাংক: ১০ম–{$latestBn} বিসিএস প্রশ্ন ও উত্তর সমাধান";
+        $description = "১০ম থেকে {$latestBn} বিসিএস প্রিলিমিনারির সব প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যা, সাল ও বিষয়ভিত্তিক। Free BCS question bank with answers, by exam and by subject.";
 
         return new PublicPage(
             path: '/bcs',
-            title: $title,
+            title: PublicPage::searchTitle($title),
             description: $description,
             view: 'seo.bcs',
             viewData: [
@@ -222,8 +222,8 @@ class ExamPages
         $post = Post::query()->published()->where('slug', 'like', "{$number}%-bcs-question-solution-pdf")->first();
         $image = $post?->toWebsite()['cover_image'];
         $pdf = self::pdf($number);
-        $title = "{$paper['name_bn']} প্রশ্ন সমাধান".($pdf ? ' PDF' : '')." | {$paper['name']} Question Solution | bd3schools";
-        $description = "{$paper['name_bn']} প্রিলিমিনারির {$count}টি প্রশ্ন, সঠিক উত্তর ".($with === 'ব্যাখ্যাসহ' ? 'ও ব্যাখ্যা' : 'ও বিষয়ভিত্তিক তালিকা').'।'
+        $title = PublicPage::searchTitle("{$paper['name_bn']} প্রশ্ন ও উত্তর সমাধান".($pdf ? ' PDF' : '')." | {$paper['name']} Question Solution");
+        $description = "{$paper['name_bn']} প্রিলিমিনারি পরীক্ষার {$count}টি প্রশ্নের সঠিক উত্তর ".($with === 'ব্যাখ্যাসহ' ? 'ও ব্যাখ্যাসহ সমাধান' : 'ও বিষয়ভিত্তিক তালিকা').($pdf ? ', PDF সহ' : '').'।'
             ." Free {$paper['name']} question solution".($paper['year'] ? " ({$paper['year']})" : '').' with answers'.($pdf ? ' and PDF.' : '.');
         $numbers = PastPapers::numbers();
 
@@ -282,7 +282,7 @@ class ExamPages
 
         $path = "/bcs/subject/{$address}";
         $count = Bangla::digits($questions->count());
-        $description = "বিসিএস {$subject->name_bn}: {$count}টি বিগত প্রশ্ন, সঠিক উত্তর ও সংক্ষিপ্ত নোট। Free BCS {$subject->name} questions with answers.";
+        $description = "বিসিএস প্রিলিমিনারির {$subject->name_bn} অংশের {$count}টি বিগত প্রশ্ন, সঠিক উত্তর ও সংক্ষিপ্ত ব্যাখ্যা, কোন বিসিএসে এসেছে সহ। Free BCS {$subject->name} questions with answers.";
 
         return new PublicPage(
             path: $path,
@@ -324,7 +324,7 @@ class ExamPages
 
         return new PublicPage(
             path: "/{$address}",
-            title: $hub['title'],
+            title: PublicPage::searchTitle($hub['title']),
             description: $hub['description'],
             view: 'seo.hub',
             viewData: [
@@ -419,9 +419,9 @@ class ExamPages
 
     private static function subjectTitle(Subject $subject): string
     {
-        $title = "বিসিএস {$subject->name_bn} প্রশ্ন সমাধান | BCS {$subject->name} Questions";
+        $title = "বিসিএস {$subject->name_bn} প্রশ্ন ও উত্তর: বিগত সব বছর | BCS {$subject->name}";
 
-        foreach (["BCS {$subject->name} | বিসিএস {$subject->name_bn} প্রশ্ন", "BCS {$subject->name} | {$subject->name_bn}"] as $shorter) {
+        foreach (["বিসিএস {$subject->name_bn} প্রশ্ন ও উত্তর | BCS {$subject->name}", "BCS {$subject->name} | বিসিএস {$subject->name_bn} প্রশ্ন", "BCS {$subject->name} | {$subject->name_bn}"] as $shorter) {
             $title = mb_strlen($title) <= 62 ? $title : $shorter;
         }
 
@@ -431,7 +431,7 @@ class ExamPages
     /**
      * The first sentence of an explanation, as a one-line note.
      */
-    private static function note(?string $explanation): ?string
+    public static function note(?string $explanation): ?string
     {
         $text = str((string) $explanation)->replaceMatches('/[•◉●▪]|^\s*[-–*]\s*/mu', ' ')->squish()->toString();
         $sentence = preg_split('/(?<=[।?!])\s|(?<=\.)\s(?=[A-Z\x{0980}-\x{09FF}])/u', $text, 2)[0] ?? '';

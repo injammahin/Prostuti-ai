@@ -53,6 +53,23 @@ class PublicPagesTest extends TestCase
         $this->assertStringContainsString('"@type":"Person"', $html);
         $this->assertStringContainsString('linkedin.com/in/in-jam-ifta-khar-nur-89063820a', $html);
         $this->assertStringContainsString('/team/mahin-nur.jpg', $html);
+        $this->assertStringContainsString('href="/advertise"', $html);
+        $this->assertStringContainsString('href="/advertise"', $this->get('/contact')->assertOk()->getContent());
+    }
+
+    public function test_the_advertise_page_shows_audience_numbers_and_how_to_reach_us(): void
+    {
+        $built = json_decode((string) File::get(base_path('../frontend/dist/seo-content.json')), true);
+        File::put("{$this->folder}/seo-content.json", json_encode([...$built, 'contact' => ['email' => 'ads@bd3schools.test', 'phone' => '+880 1978-675507']]));
+
+        $html = $this->get('/advertise')->assertOk()->getContent();
+
+        $this->assertStringContainsString('<link rel="canonical" data-server href="https://bd3schools.com/advertise"', $html);
+        $this->assertStringContainsString('1,200+', $html);
+        $this->assertStringContainsString('tel:+8801978675507', $html);
+        $this->assertStringContainsString('mailto:ads@bd3schools.test', $html);
+        $this->assertStringContainsString('"contactType":"advertising"', $html);
+        $this->assertStringContainsString('https://bd3schools.com/advertise', $this->get('/sitemap-pages.xml')->getContent());
     }
 
     public function test_an_article_is_complete_in_the_html(): void

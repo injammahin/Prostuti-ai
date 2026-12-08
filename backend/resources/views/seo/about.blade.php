@@ -75,6 +75,7 @@
         <p class="mt-4 space-x-4">
             @if ($email)<a href="mailto:{{ $email }}" class="font-semibold text-primary">{{ $email }}</a>@endif
             @if ($facebook)<a href="{{ $facebook }}" rel="noreferrer" class="font-semibold text-primary">Facebook: bd3schools</a>@endif
+            <a href="/advertise" class="font-semibold text-primary">Advertise with us</a>
         </p>
     </section>
 

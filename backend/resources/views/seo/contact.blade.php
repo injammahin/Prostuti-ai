@@ -9,6 +9,14 @@
             @if ($facebook)<li>ফেসবুক (Facebook): <a href="{{ $facebook }}" target="_blank" rel="noopener" class="font-semibold text-primary">bd3schools</a></li>@endif
         </ul>
     @endif
+    <a href="/advertise" class="card mt-6 flex items-center gap-4 border-l-4 border-l-amber-400 p-5 transition hover:shadow-md">
+        <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-amber-400 text-xl" aria-hidden="true">📢</span>
+        <span class="min-w-0 flex-1">
+            <span class="block font-bold">বিজ্ঞাপন দিতে চান? <span class="font-semibold text-muted-foreground" lang="en">Want to advertise?</span></span>
+            <span class="mt-0.5 block text-sm text-muted-foreground">প্রতিদিন ১,২০০+ শিক্ষার্থী ও চাকরিপ্রার্থীর কাছে পৌঁছান। বিজ্ঞাপনের ধরন ও যোগাযোগ দেখুন।</span>
+        </span>
+        <span class="shrink-0 font-semibold text-primary">→</span>
+    </a>
     <form data-report class="card mt-6 space-y-4 p-5 md:p-6" id="report">
         <h2 class="text-lg font-bold">ভুল উত্তর জানান (Report a wrong answer)</h2>
         <p data-report-question hidden class="rounded-xl bg-muted px-4 py-3 text-sm">প্রশ্ন নম্বর (Question ID): <b></b></p>

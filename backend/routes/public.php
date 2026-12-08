@@ -36,6 +36,7 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('model-tests', 'serverPage')->name('model-tests');
     Route::get('quiz', 'serverPage')->name('quiz');
     Route::get('about', 'legal')->name('about');
+    Route::get('advertise', 'advertise')->name('advertise');
     Route::get('privacy', 'legal')->name('privacy');
     Route::get('terms', 'legal')->name('terms');
 

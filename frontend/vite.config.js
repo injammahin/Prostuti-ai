@@ -5,7 +5,8 @@ import tailwindcss from '@tailwindcss/vite'
 import { writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { faqs, features, steps } from './src/content/landing.js'
-import { CONTACT_ADDRESS, FACEBOOK_PAGE } from './src/content/contact.js'
+import { CONTACT_ADDRESS, CONTACT_PHONE, FACEBOOK_PAGE } from './src/content/contact.js'
+import { ADVERTISE } from './src/content/advertise.js'
 import { daily } from './src/content/daily.js'
 import { ABOUT, PAGES, UPDATED } from './src/content/legal.js'
 import { exams } from './src/lib/data.js'
@@ -20,7 +21,7 @@ function seoContent(env) {
       outDir = path.resolve(config.root, config.build.outDir)
     },
     closeBundle: () => {
-      writeFileSync(path.join(outDir, 'seo-content.json'), JSON.stringify({ faqs, features, steps, daily, exams, contact: { email: env.VITE_CONTACT_EMAIL || CONTACT_ADDRESS, facebook: env.VITE_FACEBOOK_URL || FACEBOOK_PAGE }, legal: { updated: UPDATED, pages: PAGES, about: ABOUT } }))
+      writeFileSync(path.join(outDir, 'seo-content.json'), JSON.stringify({ faqs, features, steps, daily, exams, contact: { email: env.VITE_CONTACT_EMAIL || CONTACT_ADDRESS, facebook: env.VITE_FACEBOOK_URL || FACEBOOK_PAGE, phone: CONTACT_PHONE }, advertise: ADVERTISE, legal: { updated: UPDATED, pages: PAGES, about: ABOUT } }))
     },
   }
 }

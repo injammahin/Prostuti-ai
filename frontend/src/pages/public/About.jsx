@@ -186,7 +186,7 @@ export default function About() {
         <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
           {L("Questions, a wrong answer, or an idea for the site? We read every message.", "প্রশ্ন, ভুল উত্তর বা নতুন কোনো আইডিয়া? প্রতিটি বার্তা আমরা পড়ি।")}
         </p>
-        <div className="mx-auto mt-6 grid max-w-xl gap-3 sm:grid-cols-2">
+        <div className="mx-auto mt-6 grid max-w-3xl gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {CONTACT_EMAIL && (
             <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-3 rounded-2xl border p-4 text-left transition hover:border-primary/40 hover:shadow-md">
               <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary"><FontAwesomeIcon icon={faEnvelope} /></span>
@@ -205,6 +205,13 @@ export default function About() {
               </span>
             </a>
           )}
+          <Link to="/advertise" className="flex items-center gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-left transition hover:border-amber-400 hover:shadow-md dark:border-amber-800 dark:bg-amber-950/30">
+            <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-amber-400 text-[#0b1f3a]"><FontAwesomeIcon icon={faBullhorn} /></span>
+            <span className="min-w-0">
+              <span className="block text-xs text-muted-foreground">{L("For brands", "ব্র্যান্ডের জন্য")}</span>
+              <span className="block font-semibold">{L("Advertise with us", "বিজ্ঞাপন দিন")}</span>
+            </span>
+          </Link>
         </div>
         <Link to="/contact" className="mt-5 inline-block text-sm font-semibold text-primary hover:underline">
           {L("Report a wrong answer →", "ভুল উত্তর জানান →")}

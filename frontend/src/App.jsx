@@ -63,6 +63,7 @@ const DuPaper = p(() => import("@/pages/public/DuPaper"))
 const AdmissionSubjectChapter = p(() => import("@/pages/public/AdmissionSubjectChapter"))
 const Legal = p(() => import("@/pages/public/Legal"))
 const About = p(() => import("@/pages/public/About"))
+const Advertise = p(() => import("@/pages/public/Advertise"))
 const Login = p(() => import("@/pages/auth/Login"))
 const Onboarding = a(() => import("@/pages/auth/Onboarding"))
 const Prepare = p(() => import("@/pages/auth/Prepare"))
@@ -280,6 +281,7 @@ function AppRoutes() {
           <Route path="model-tests" element={<ServerPage />} />
           <Route path="quiz" element={<Navigate to="/daily" replace />} />
           <Route path="about" element={<About />} />
+          <Route path="advertise" element={<Advertise />} />
           <Route path="privacy" element={<Legal page="privacy" />} />
           <Route path="terms" element={<Legal page="terms" />} />
           <Route path="doctors" element={<Navigate to="/exams" replace />} />

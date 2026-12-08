@@ -78,6 +78,7 @@ class SitemapController extends Controller
             '/daily' => null,
             '/exams' => null,
             '/contact' => null,
+            ...(isset($content['advertise']) ? ['/advertise' => Carbon::parse($content['advertise']['updated'])] : []),
             ...LiveExam::query()->published()->orderByDesc('starts_at')->get(['slug', 'updated_at'])->mapWithKeys(fn (LiveExam $e): array => ["/live-exam/{$e->slug}" => $e->updated_at]),
             ...collect($content['exams'] ?? [])->mapWithKeys(fn (array $exam): array => ["/exams/{$exam['slug']}" => null]),
             ...ExamPages::paths()->reject(fn (Carbon $changed, string $path): bool => $path === '/bcs' || str_starts_with($path, '/bcs/')),

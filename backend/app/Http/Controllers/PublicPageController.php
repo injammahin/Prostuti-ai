@@ -303,6 +303,43 @@ class PublicPageController extends Controller
     }
 
     /**
+     * "Advertise with us": audience numbers, ad formats and how to reach us, for brands looking at the site.
+     */
+    public function advertise(Request $request): Response|RedirectResponse
+    {
+        return $this->page($request, function (): ?PublicPage {
+            $content = PageShell::content();
+            $advertise = $content['advertise'] ?? null;
+            $contact = $content['contact'] ?? [];
+
+            return $advertise ? new PublicPage(
+                path: '/advertise',
+                title: $advertise['seo'],
+                description: $advertise['description'],
+                view: 'seo.advertise',
+                viewData: ['advertise' => $advertise, 'email' => $contact['email'] ?? null, 'phone' => $contact['phone'] ?? null],
+                jsonLd: [
+                    array_filter([
+                        '@type' => 'Organization',
+                        '@id' => PublicPage::absolute('/#organization'),
+                        'name' => 'bd3schools',
+                        'url' => PublicPage::absolute('/'),
+                        'contactPoint' => array_filter([
+                            '@type' => 'ContactPoint',
+                            'contactType' => 'advertising',
+                            'telephone' => isset($contact['phone']) ? str_replace([' ', '-'], '', $contact['phone']) : null,
+                            'email' => $contact['email'] ?? null,
+                            'availableLanguage' => ['Bengali', 'English'],
+                        ]),
+                    ]),
+                    ['@type' => 'WebPage', 'url' => PublicPage::absolute('/advertise'), 'name' => $advertise['title'][0], 'about' => ['@id' => PublicPage::absolute('/#organization')]],
+                ],
+                crumbs: ['Home' => '/', $advertise['title'][0] => '/advertise'],
+            ) : null;
+        });
+    }
+
+    /**
      * The About page, with who we are for search engines: the organization (its email and Facebook page), and the
      * common questions such as "is bd3schools free / safe?".
      *

@@ -244,6 +244,7 @@ export default function PublicLayout() {
                 <li><Link to="/blog" className="transition-colors hover:text-primary">{t("blog")}</Link></li>
                 <li><Link to="/about" className="transition-colors hover:text-primary">{L("About bd3schools", "bd3schools সম্পর্কে")}</Link></li>
                 <li><Link to="/contact" className="transition-colors hover:text-primary">{L("Contact & report", "যোগাযোগ ও ভুল জানান")}</Link></li>
+                <li><Link to="/advertise" className="transition-colors hover:text-primary">{L("Advertise with us", "বিজ্ঞাপন দিন")}</Link></li>
                 <li><Link to="/privacy" className="transition-colors hover:text-primary">{L("Privacy policy", "গোপনীয়তা নীতি")}</Link></li>
                 <li><Link to="/terms" className="transition-colors hover:text-primary">{L("Terms", "শর্তাবলি")}</Link></li>
               </ul>

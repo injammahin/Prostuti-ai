@@ -16,24 +16,17 @@ function load() {
     if (data.mainExam === "bcs-health") {
       data.mainExam = "bcs-general"
     }
-    // Follow the browser until the visitor picks a language. (Older saves stored "en" without a choice; "bn" was always a choice.)
-    if (data.lang === "bn") data.langChosen ??= true
-    if (!data.langChosen) data.lang = browserLang()
+    // Bangla until the visitor picks a language. (Older saves stored a language without a choice.)
+    if (!data.langChosen) data.lang = "bn"
     return data
   } catch {
-    return { lang: browserLang() }
+    return { lang: "bn" }
   }
-}
-
-/** English unless the visitor's browser is set to Bangla. */
-function browserLang() {
-  const preferred = navigator.languages?.[0] || navigator.language || "en"
-  return preferred.toLowerCase().startsWith("bn") ? "bn" : "en"
 }
 
 const defaults = {
   palette: "blue", // "blue" | "green"
-  lang: "en",
+  lang: "bn", // Bangla on the first visit; the visitor can switch to English
   langChosen: false, // true once the visitor picks a language themselves
   fontSize: 16,
   user: null, // { id, name, email, phone, is_admin, ... } | { guest: true, name: "Guest" }

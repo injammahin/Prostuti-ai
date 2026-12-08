@@ -177,7 +177,7 @@ export default function PublicLayout() {
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
         <div className="mx-auto max-w-6xl px-4 py-12">
           <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
-            <div className="lg:col-span-5">
+            <div className="lg:col-span-4">
               <Logo />
               <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
                 {L(
@@ -223,7 +223,7 @@ export default function PublicLayout() {
               </ul>
             </div>
 
-            <div className="text-sm lg:col-span-3">
+            <div className="text-sm lg:col-span-2">
               <p className="mb-3.5 font-semibold text-foreground">{L("Tools & Practice", "টুলস ও অনুশীলন")}</p>
               <ul className="space-y-2.5 text-muted-foreground">
                 <li><Link to="/model-tests" className="transition-colors hover:text-primary">{L("Model tests", "মডেল টেস্ট")}</Link></li>
@@ -233,6 +233,17 @@ export default function PublicLayout() {
                 <li><Link to="/bcs-topic-map" className="transition-colors hover:text-primary">{L("BCS topic frequency map", "বিসিএস টপিক ম্যাপ")}</Link></li>
                 <li><Link to="/exams" className="transition-colors hover:text-primary">{L("Exam syllabus & marks", "সিলেবাস ও নম্বর বণ্টন")}</Link></li>
                 <li><Link to="/calendar" className="transition-colors hover:text-primary">{L("Exam calendar", "পরীক্ষার ক্যালেন্ডার")}</Link></li>
+              </ul>
+            </div>
+
+            <div className="text-sm lg:col-span-2">
+              <p className="mb-3.5 font-semibold text-foreground">{L("Others", "অন্যান্য")}</p>
+              <ul className="space-y-2.5 text-muted-foreground">
+                <li><Link to="/ajker-tarikh" className="transition-colors hover:text-primary">{L("Today's date", "আজকের তারিখ")}</Link></li>
+                <li><Link to="/holidays-2027" className="transition-colors hover:text-primary">{L("Holiday list 2027", "সরকারি ছুটির তালিকা ২০২৭")}</Link></li>
+                <li><Link to="/calendar-2027" className="transition-colors hover:text-primary">{L("Calendar 2027", "ক্যালেন্ডার ২০২৭")}</Link></li>
+                <li><Link to="/districts" className="transition-colors hover:text-primary">{L("64 districts", "৬৪ জেলার তথ্য")}</Link></li>
+                <li><Link to="/pdf-library" className="transition-colors hover:text-primary">{L("Free PDF library", "ফ্রি PDF লাইব্রেরি")}</Link></li>
               </ul>
             </div>
 

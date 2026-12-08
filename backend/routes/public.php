@@ -35,6 +35,12 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('bank-jobs', 'serverPage')->name('bank-jobs');
     Route::get('model-tests', 'serverPage')->name('model-tests');
     Route::get('quiz', 'serverPage')->name('quiz');
+    Route::get('holidays-2027', 'serverPage')->name('holidays');
+    Route::get('calendar-2027', 'serverPage')->name('year-calendar');
+    Route::get('ajker-tarikh', 'serverPage')->name('today');
+    Route::get('pdf-library', 'serverPage')->name('pdf-library');
+    Route::get('districts', 'serverPage')->name('districts');
+    Route::get('districts/{district}', 'serverPage')->where('district', '[a-z-]+')->name('district');
     Route::get('about', 'legal')->name('about');
     Route::get('advertise', 'advertise')->name('advertise');
     Route::get('privacy', 'legal')->name('privacy');

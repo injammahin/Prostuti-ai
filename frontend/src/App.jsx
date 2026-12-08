@@ -279,6 +279,12 @@ function AppRoutes() {
           <Route path="primary-teacher" element={<ServerPage />} />
           <Route path="bank-jobs" element={<ServerPage />} />
           <Route path="model-tests" element={<ServerPage />} />
+          <Route path="holidays-2027" element={<ServerPage />} />
+          <Route path="calendar-2027" element={<ServerPage />} />
+          <Route path="ajker-tarikh" element={<ServerPage />} />
+          <Route path="pdf-library" element={<ServerPage />} />
+          <Route path="districts" element={<ServerPage />} />
+          <Route path="districts/:district" element={<ServerPage />} />
           <Route path="quiz" element={<Navigate to="/daily" replace />} />
           <Route path="about" element={<About />} />
           <Route path="advertise" element={<Advertise />} />

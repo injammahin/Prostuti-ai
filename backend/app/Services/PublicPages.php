@@ -43,6 +43,7 @@ class PublicPages
             $path === AdmissionPages::HUB || str_starts_with($path, AdmissionPages::HUB.'/') => AdmissionPages::resolve($path),
             $path === CurrentAffairPages::HUB || str_starts_with($path, CurrentAffairPages::HUB.'/') => CurrentAffairPages::resolve($path),
             $path === '/contact' => self::contact(),
+            in_array($path, ReferencePages::PATHS, true) || str_starts_with($path, '/districts/') => ReferencePages::resolve($path),
             default => ExamPages::resolve($path),
         };
     }

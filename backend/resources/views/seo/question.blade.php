@@ -15,6 +15,7 @@
     </section>
     <h2 class="mt-6 text-lg font-bold">ব্যাখ্যা (Explanation)</h2>
     <p class="mt-2 leading-relaxed break-words whitespace-pre-line">{{ trim($question['explanation']) }}</p>
+    @include('seo.partials.signin', ['topic' => "{$paper['name']} {$paper['name_bn']}"])
     <dl class="mt-6 grid gap-3 text-sm sm:grid-cols-2">
         <div class="card p-4"><dt class="text-muted-foreground">যে পরীক্ষায় এসেছে (Exam)</dt><dd class="mt-1">@if ($paper['anchor'])<a href="{{ $paper['anchor'] }}" class="font-semibold text-primary">{{ $paper['name_bn'] }} ({{ $paper['name'] }}{{ $paper['year'] && ! str_contains($paper['name'], (string) $paper['year']) ? ", {$paper['year']}" : '' }})</a>@else{{ $paper['name_bn'] }} ({{ $paper['name'] }})@endif @foreach ($question['also'] as $other), <a href="{{ $other['path'] }}" class="font-semibold text-primary">{{ $other['name'] }}</a>@endforeach</dd></div>
         <div class="card p-4"><dt class="text-muted-foreground">বিষয় (Subject)</dt><dd class="mt-1">@if ($question['subject']['path'])<a href="{{ $question['subject']['path'] }}" class="font-semibold text-primary">{{ $question['subject']['name_bn'] }} ({{ $question['subject']['name'] }})</a>@else{{ $question['subject']['name_bn'] }} ({{ $question['subject']['name'] }})@endif</dd></div>

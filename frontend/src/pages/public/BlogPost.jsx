@@ -11,6 +11,7 @@ import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 import ShareButtons from "@/components/ShareButtons"
 import { PostCard } from "@/components/BlogCards"
+import PrepSignIn from "@/components/PrepSignIn"
 
 function fileSize(bytes) {
   if (!bytes) return ""
@@ -115,6 +116,12 @@ function Article({ slug }) {
   }
 
   const isBn = post.lang === "bn"
+  // Guests are asked to sign in just before the article's second section, or after it when it is short.
+  const at = [...post.body.matchAll(/<h2[\s>]/gi)][1]?.index ?? post.body.length
+  const before = post.body.slice(0, at)
+  // Only between top-level blocks: a heading inside a box can't be split from it.
+  const nested = (before.match(/<(div|section|article|aside|details|blockquote)[\s>]/gi) || []).length !== (before.match(/<\/(div|section|article|aside|details|blockquote)>/gi) || []).length
+  const parts = nested ? [post.body, ""] : [before, post.body.slice(at)]
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 md:py-10">
@@ -151,7 +158,9 @@ function Article({ slug }) {
 
         {post.cover_image && <img src={post.cover_image} alt={post.title} className="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover" />}
 
-        <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: post.body }} />
+        <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[0] }} />
+        <PrepSignIn topic={[post.title, ...(post.tags || [])].join(" ")} className="no-print my-8" />
+        {parts[1] && <div className={cn("article", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[1] }} />}
 
         {post.attachments?.length > 0 && (
           <section className="mt-10">

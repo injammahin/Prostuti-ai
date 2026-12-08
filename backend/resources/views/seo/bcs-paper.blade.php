@@ -29,6 +29,7 @@
         <img src="{{ $image }}" @if ($srcset) srcset="{{ $srcset }}" sizes="(min-width: 896px) 864px, 94vw" @endif alt="{{ $paper['name_bn'] }} প্রশ্ন সমাধান" width="1200" height="670" loading="lazy" decoding="async" class="no-print mt-7 aspect-[1200/670] w-full rounded-2xl object-cover">
     @endif
 
+    @include('seo.partials.signin', ['topic' => $paper['name'], 'class' => 'mt-8'])
     <h2 class="mt-9 text-xl font-bold">{{ $paper['name_bn'] }} প্রশ্ন ও উত্তর ({{ $paper['name'] }} questions and answers)</h2>
     <ol class="mt-3">@foreach ($questions as $question)@include('seo.partials.question', ['showSubject' => true, 'linkPage' => true])@endforeach</ol>
 

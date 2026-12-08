@@ -19,6 +19,7 @@
         @if ($item->source_url)<div class="card p-4 sm:col-span-2"><dt class="text-muted-foreground">সূত্র (Source)</dt><dd class="mt-1"><a href="{{ $item->source_url }}" rel="nofollow noopener" target="_blank" class="font-semibold text-primary break-all">{{ $item->source_name ?: parse_url($item->source_url, PHP_URL_HOST) }}</a></dd></div>@endif
     </dl>
     @include('seo.partials.share', ['path' => $item->path(), 'title' => $item->question])
+    @include('seo.partials.signin', ['topic' => 'current affairs'])
     @if ($related->isNotEmpty())
         <h2 class="mt-8 text-lg font-bold">এই সপ্তাহের আরও প্রশ্ন</h2>
         <ul class="mt-3 space-y-2">@foreach ($related as $other)<li><a href="{{ $other->path() }}" class="text-primary">{{ $other->question }}</a></li>@endforeach</ul>

@@ -22,6 +22,7 @@
         <p class="mt-3"><a href="/model-tests" class="font-semibold text-primary">সব মডেল টেস্ট দেখুন</a></p>
     @endif
 
+    @include('seo.partials.signin', ['topic' => "{$hub['name']} {$hub['h1']}", 'class' => 'mt-8'])
     <h2 class="mt-9 text-xl font-bold">প্রশ্ন, উত্তর ও ব্যাখ্যা (questions with answers)</h2>
     @php $number = 0; @endphp
     @foreach ($groups as $questions)

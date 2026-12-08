@@ -128,7 +128,7 @@ class NoticePages
             return null;
         }
 
-        [$name, $nameBn] = $category ? Notice::CATEGORIES[$category] : ['Govt Job', 'সরকারি চাকরির'];
+        [$name, $nameBn] = $category ? Notice::CATEGORIES[$category] : ['Govt', 'সরকারি চাকরির'];
         $part = $page > 1 ? " – Page {$page}" : '';
         $address = fn (int $number): string => PublicPages::address('/notices', ['category' => $category, 'page' => $number]);
 

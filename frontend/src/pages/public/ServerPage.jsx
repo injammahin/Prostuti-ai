@@ -1,6 +1,8 @@
-import { useEffect } from "react"
+import { useEffect, useState } from "react"
+import { createPortal } from "react-dom"
 import { useLocation } from "react-router"
 import { PageLoader } from "@/components/Loaders"
+import PrepSignIn from "@/components/PrepSignIn"
 import ServerContent from "@/components/ServerContent"
 import { EmptyState } from "@/components/shared"
 import { Button } from "@/components/ui/button"
@@ -31,16 +33,21 @@ export default function ServerPage({ lang = "bn", children }) {
   )
 
   const ready = !!(element || data)
+  // Places in the page where guests are asked to sign in (<div data-signin="what the page is about">).
+  const [slots, setSlots] = useState([])
   useEffect(() => {
     if (!ready) return
     preparePage()
     openTarget(location.hash)
+    setSlots([...document.querySelectorAll("main [data-signin]")])
   }, [ready, location.hash, address])
+  const prompts = slots.filter((slot) => slot.isConnected).map((slot, index) => createPortal(<PrepSignIn topic={slot.dataset.signin} />, slot, `signin-${address}-${index}`))
 
   if (element)
     return (
       <>
         {content({ element })}
+        {prompts}
         {children}
       </>
     )
@@ -48,6 +55,7 @@ export default function ServerPage({ lang = "bn", children }) {
     return (
       <>
         {content({ html: data.html })}
+        {prompts}
         {children}
       </>
     )

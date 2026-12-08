@@ -141,7 +141,17 @@ class PublicPagesTest extends TestCase
             ->assertSee('href="/notices/category/'.$notice->section().'"', false)
             ->assertSee('বাংলা সারাংশ')
             ->assertSee('https://bpsc.gov.bd/x');
-        $this->get('/notices')->assertOk()->assertSee('পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December');
+        $this->get('/notices')->assertOk()->assertSee('পরীক্ষা ১১ ডিসেম্বর | Exam on 11 December')
+            ->assertSee('<title>Govt Job Circular 2026 | সরকারি চাকরির নিয়োগ বিজ্ঞপ্তি | bd3schools</title>', false);
+    }
+
+    public function test_a_notice_has_a_place_where_the_website_asks_guests_to_sign_in_for_its_exam(): void
+    {
+        $notice = Notice::factory()->create(['title' => 'NSI Assistant Director circular']);
+
+        $html = $this->get("/notices/{$notice->slug}")->assertOk()->getContent();
+
+        $this->assertMatchesRegularExpression('#<div data-signin="[^"]*NSI Assistant Director circular[^"]*" class="no-print mt-6 empty:hidden"></div>#', $html);
     }
 
     public function test_every_public_page_has_its_own_title_h1_and_canonical(): void

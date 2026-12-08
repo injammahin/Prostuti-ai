@@ -166,6 +166,8 @@
             @endif
         </section>
 
+        @include('seo.partials.signin', ['topic' => implode(' ', array_filter([$notice['title'] ?? null, $notice['title_bn'] ?? null, $notice['org'] ?? null, $notice['exam'] ?? null]))])
+
         {{-- Posts --}}
         @if ($notice['posts'])
             <section class="mt-6">

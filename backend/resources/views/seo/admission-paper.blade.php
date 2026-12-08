@@ -12,6 +12,7 @@
     @if ($questions->isEmpty())
         <p class="mt-6 rounded-xl border bg-secondary/50 p-5">এই সেশনের প্রশ্ন শীঘ্রই যোগ করা হবে। <a href="{{ $unitPath }}" class="font-semibold text-primary">অন্য সেশনের প্রশ্ন দেখুন →</a></p>
     @else
+        @include('seo.partials.signin', ['topic' => "admission {$inst['name_bn']} {$unit['name_bn']}"])
         <ol class="mt-6 space-y-5">
             @foreach ($questions as $question)
                 <li @if ($question['number_in_paper']) id="q{{ $question['number_in_paper'] }}" @endif class="card p-5">

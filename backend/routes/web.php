@@ -4,6 +4,7 @@ use App\Http\Controllers\AdminImpersonationController;
 use App\Http\Controllers\NoticePreviewController;
 use App\Http\Controllers\NoticeShareImageController;
 use App\Models\User;
+use App\Services\IndexNow;
 use Illuminate\Foundation\Http\Middleware\ValidateCsrfToken;
 use Illuminate\Support\Facades\Route;
 
@@ -24,6 +25,13 @@ Route::get('/robots.txt', function () {
         'Cache-Control' => 'public, max-age=86400',
     ]);
 });
+
+// IndexNow checks this file to confirm the site is ours before it accepts the pages we send.
+Route::get('/{indexNowKey}.txt', function (string $indexNowKey) {
+    abort_unless(IndexNow::enabled() && hash_equals((string) config('services.indexnow.key'), $indexNowKey), 404);
+
+    return response($indexNowKey, 200, ['Content-Type' => 'text/plain; charset=utf-8', 'Cache-Control' => 'public, max-age=86400']);
+})->where('indexNowKey', '[A-Za-z0-9-]{8,128}')->name('indexnow.key');
 
 Route::get('/admin/notice-preview/{notice}', NoticePreviewController::class)
     ->middleware('throttle:60,1,notice-preview')

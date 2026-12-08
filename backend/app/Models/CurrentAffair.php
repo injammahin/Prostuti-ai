@@ -2,10 +2,12 @@
 
 namespace App\Models;
 
+use App\Observers\IndexNowObserver;
 use App\Services\Bangla;
 use App\Services\CurrentAffairPages;
 use Database\Factories\CurrentAffairFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -14,6 +16,7 @@ use Illuminate\Support\Carbon;
 /**
  * One current affairs question: national or international, in the week (Sunday to Saturday) it happened.
  */
+#[ObservedBy(IndexNowObserver::class)]
 #[Fillable(['slug', 'week_start', 'scope', 'topic', 'question', 'answer', 'detail', 'question_en', 'answer_en', 'event_date', 'source_name', 'source_url', 'position', 'is_published'])]
 class CurrentAffair extends Model
 {

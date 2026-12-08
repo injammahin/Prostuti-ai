@@ -42,9 +42,11 @@ class SitemapController extends Controller
     }
 
     /**
+     * The pages of one sitemap section; the IndexNow command sends them too.
+     *
      * @return Collection<string, Carbon|null> path => last change, where known
      */
-    private function urls(string $section): Collection
+    public function urls(string $section): Collection
     {
         return match ($section) {
             'pages' => $this->pages(),

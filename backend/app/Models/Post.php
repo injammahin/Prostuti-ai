@@ -2,10 +2,12 @@
 
 namespace App\Models;
 
+use App\Observers\IndexNowObserver;
 use App\Services\ExamPages;
 use Database\Factories\PostFactory;
 use Filament\Forms\Components\RichEditor\RichContentRenderer;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -15,6 +17,7 @@ use Illuminate\Support\Str;
 /**
  * A blog article shown on the website (/blog), written in the admin panel.
  */
+#[ObservedBy(IndexNowObserver::class)]
 #[Fillable(['slug', 'title', 'category', 'lang', 'excerpt', 'body', 'cover_image', 'author', 'tags', 'attachments', 'is_featured', 'meta_title', 'meta_description', 'published_at', 'is_published'])]
 class Post extends Model
 {

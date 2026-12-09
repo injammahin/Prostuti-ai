@@ -85,19 +85,19 @@
                                     <img src="{{ $place['image']['src'] }}" alt="{{ $place['name'] }}, {{ $district['name_bn'] }}" width="{{ $place['image']['width'] }}" height="{{ $place['image']['height'] }}" loading="lazy" decoding="async" class="size-full object-cover transition duration-500 group-hover:scale-105">
                                     <span class="absolute top-3 left-3 grid size-9 place-items-center rounded-full bg-white/90 text-sm font-extrabold text-primary shadow">{{ Bangla::digits($loop->iteration) }}</span>
                                 </div>
-                            @else
-                                <div class="hero flex aspect-[16/7] items-end p-5">
-                                    <span class="grid size-9 place-items-center rounded-full bg-white/90 text-sm font-extrabold text-primary">{{ Bangla::digits($loop->iteration) }}</span>
-                                </div>
                             @endif
                             <figcaption class="p-5">
-                                <h3 class="text-lg font-extrabold">{{ $place['name'] }}</h3>
+                                <h3 class="flex items-start gap-3 text-lg font-extrabold">
+                                    @if (empty($place['image']))<span class="grid size-8 shrink-0 place-items-center rounded-full bg-primary/10 text-sm text-primary">{{ Bangla::digits($loop->iteration) }}</span>@endif
+                                    <span>{{ $place['name'] }}</span>
+                                </h3>
                                 @if (! empty($place['summary']))
                                     <p class="mt-2 leading-relaxed text-muted-foreground">{{ $place['summary'] }}</p>
                                 @endif
                                 <p class="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
                                     @if (! empty($place['image']))<span>{!! $credit($place['image']) !!}</span>@endif
                                     @if (! empty($place['url']))<a href="{{ $place['url'] }}" target="_blank" rel="noopener" class="underline">উইকিপিডিয়ায় আরও পড়ুন</a>@endif
+                                    <a href="https://www.google.com/maps/search/?api=1&query={{ urlencode($place['name'].', '.$district['name'].', Bangladesh') }}" target="_blank" rel="noopener nofollow" class="underline">ম্যাপে দেখুন</a>
                                 </p>
                             </figcaption>
                         </figure>

@@ -44,6 +44,7 @@ class PublicPages
             $path === CurrentAffairPages::HUB || str_starts_with($path, CurrentAffairPages::HUB.'/') => CurrentAffairPages::resolve($path),
             $path === '/contact' => self::contact(),
             in_array($path, ReferencePages::PATHS, true) || str_starts_with($path, '/districts/') => ReferencePages::resolve($path),
+            $path === '/study-abroad' || str_starts_with($path, '/study-abroad/') => StudyAbroadPages::resolve($path),
             default => ExamPages::resolve($path),
         };
     }

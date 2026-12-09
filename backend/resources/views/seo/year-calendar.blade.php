@@ -53,8 +53,8 @@
     <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         @foreach ($months as $index => $month)
             @php $isCurrent = $now->year === $year && $now->month === $index + 1; @endphp
-            <section id="month-{{ $index + 1 }}" @class(['scroll-mt-24 overflow-hidden rounded-2xl border bg-card shadow-[0_16px_36px_-24px_rgba(10,26,51,.55)] transition hover:-translate-y-0.5', 'ring-2 ring-amber-400' => $isCurrent]) aria-label="{{ $month['name'] }} {{ $yearBn }}">
-                <header class="relative overflow-hidden bg-gradient-to-r {{ $gradients[$index] }} px-4 py-3 text-white">
+            <section id="month-{{ $index + 1 }}" @class(['scroll-mt-24 rounded-2xl border bg-card shadow-[0_16px_36px_-24px_rgba(10,26,51,.55)] transition hover:-translate-y-0.5', 'ring-2 ring-amber-400' => $isCurrent]) aria-label="{{ $month['name'] }} {{ $yearBn }}">
+                <header class="relative overflow-hidden rounded-t-2xl bg-gradient-to-r {{ $gradients[$index] }} px-4 py-3 text-white">
                     <span class="absolute -top-3 -right-1 text-6xl leading-none font-black opacity-15" aria-hidden="true">{{ Bangla::digits($index + 1) }}</span>
                     <h2 class="relative text-lg font-extrabold">{{ $month['name'] }} <span class="text-sm font-semibold text-white/80" lang="en">{{ $month['english'] }} {{ $year }}</span></h2>
                     <p class="relative text-xs font-semibold text-white/85">{{ $month['bangla'] }}</p>
@@ -68,8 +68,9 @@
                     @endfor
                     @foreach ($month['days'] as $day)
                         @php $isToday = $isCurrent && $now->day === $day['day']; @endphp
-                        <span @if ($day['holiday']) title="{{ $day['holiday'] }}" @endif @class([
-                            'relative flex aspect-square flex-col items-center justify-center rounded-lg leading-none transition',
+                        <span @if ($day['holiday']) tabindex="0" aria-label="{{ Bangla::digits($day['day']) }} {{ $month['name'] }}: {{ $day['holiday'] }}" @endif @class([
+                            'group/day relative flex aspect-square flex-col items-center justify-center rounded-lg leading-none transition outline-none',
+                            'cursor-help hover:z-20 hover:scale-110 focus:z-20 focus:scale-110' => $day['holiday'],
                             'bg-gradient-to-br from-rose-400 to-pink-600 font-bold text-white shadow-[0_6px_14px_-6px_rgba(225,29,72,.7)]' => $day['holiday'],
                             'bg-sky-50 text-sky-900 dark:bg-sky-950 dark:text-sky-100' => ! $day['holiday'] && $day['weekday'] >= 5,
                             'hover:bg-muted' => ! $day['holiday'] && $day['weekday'] < 5,
@@ -77,16 +78,12 @@
                         ])>
                             <span class="text-[0.95rem] font-semibold">{{ Bangla::digits($day['day']) }}</span>
                             <span @class(['mt-0.5 max-w-full truncate px-0.5 text-[0.6rem]', 'text-white/85' => $day['holiday'], 'font-bold text-primary' => ! $day['holiday'] && $day['banglaMonth'], 'text-muted-foreground' => ! $day['holiday'] && ! $day['banglaMonth']])>{{ $day['banglaMonth'] ?? Bangla::digits($day['bangla']) }}</span>
+                            @if ($day['holiday'])
+                                <span class="pointer-events-none absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-[12rem] -translate-x-1/2 translate-y-1 rounded-lg bg-[#0a1a33] px-2.5 py-1.5 text-[11px] leading-snug font-semibold whitespace-normal text-white opacity-0 shadow-xl transition group-hover/day:translate-y-0 group-hover/day:opacity-100 group-focus/day:translate-y-0 group-focus/day:opacity-100" role="tooltip">{{ $day['holiday'] }}<span class="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-[#0a1a33]" aria-hidden="true"></span></span>
+                            @endif
                         </span>
                     @endforeach
                 </div>
-                @if ($month['holidays']->isNotEmpty())
-                    <ul class="space-y-1.5 border-t bg-muted/30 px-4 py-3 text-sm">
-                        @foreach ($month['holidays'] as $holiday)
-                            <li class="flex items-center gap-2"><span class="grid size-7 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-rose-400 to-pink-600 text-xs font-bold text-white">{{ Bangla::digits($holiday['carbon']->day) }}</span><span>{{ $holiday['bn'] }}</span></li>
-                        @endforeach
-                    </ul>
-                @endif
             </section>
         @endforeach
     </div>

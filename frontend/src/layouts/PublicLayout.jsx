@@ -246,6 +246,7 @@ export default function PublicLayout() {
                 <li><Link to="/holidays-2027" className="transition-colors hover:text-primary">{L("Holiday list 2027", "সরকারি ছুটির তালিকা ২০২৭")}</Link></li>
                 <li><Link to="/calendar-2027" className="transition-colors hover:text-primary">{L("Calendar 2027", "ক্যালেন্ডার ২০২৭")}</Link></li>
                 <li><Link to="/districts" className="transition-colors hover:text-primary">{L("64 districts", "৬৪ জেলার তথ্য")}</Link></li>
+                <li><Link to="/study-abroad" className="transition-colors hover:text-primary">{L("Study abroad", "বিদেশে উচ্চশিক্ষা")}</Link></li>
                 <li><Link to="/pdf-library" className="transition-colors hover:text-primary">{L("Free PDF library", "ফ্রি PDF লাইব্রেরি")}</Link></li>
               </ul>
             </div>

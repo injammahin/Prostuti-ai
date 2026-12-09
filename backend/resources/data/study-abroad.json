@@ -1,0 +1,1298 @@
+{
+ "checked": "2026-12-09",
+ "countries": [
+  {
+   "slug": "canada",
+   "flag": "🇨🇦",
+   "name_bn": "কানাডা",
+   "in_bn": "কানাডায়",
+   "of_bn": "কানাডার",
+   "name_en": "Canada",
+   "tagline": "মানসম্মত শিক্ষা, পড়ার সময় কাজের সুযোগ ও পড়া শেষে কাজের অনুমতি (PGWP)।",
+   "intakes": [
+    "সেপ্টেম্বর (Fall, প্রধান ইনটেক)",
+    "জানুয়ারি (Winter)",
+    "মে (Summer, সীমিত কোর্স)"
+   ],
+   "facts": [
+    {
+     "label": "আর্থিক সামর্থ্যের প্রমাণ",
+     "value": "বছরে CAD 23,448 (টিউশন ও যাতায়াত বাদে, ১ জন; কুইবেকের বাইরে, ১ সেপ্টেম্বর ২০২৬ থেকে আবেদনে)",
+     "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    {
+     "label": "স্টাডি পারমিট ফি",
+     "value": "CAD 150",
+     "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+    },
+    {
+     "label": "প্রভিন্সিয়াল অ্যাটেস্টেশন লেটার (PAL/TAL)",
+     "value": "বেশির ভাগ ক্ষেত্রে লাগে",
+     "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+    },
+    {
+     "label": "পড়ার সময় ক্যাম্পাসের বাইরে কাজ",
+     "value": "টার্ম চলাকালীন সপ্তাহে সর্বোচ্চ ২৪ ঘণ্টা; নির্ধারিত ছুটিতে সীমা নেই",
+     "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+    }
+   ],
+   "requirements": [
+    "অফার লেটার: কানাডার একটি Designated Learning Institution (DLI) থেকে",
+    "প্রভিন্সিয়াল/টেরিটোরিয়াল অ্যাটেস্টেশন লেটার (বেশির ভাগ ক্ষেত্রে)",
+    "নির্ধারিত অঙ্কের আর্থিক সামর্থ্যের প্রমাণ (ব্যাংক স্টেটমেন্ট, স্পনসরের কাগজ ইত্যাদি)",
+    "ইংরেজি দক্ষতার স্কোর (IELTS/PTE ইত্যাদি) — বিশ্ববিদ্যালয় ও কোর্স অনুযায়ী আলাদা",
+    "শিক্ষাগত সনদ ও ট্রান্সক্রিপ্ট, পাসপোর্ট"
+   ],
+   "steps": [
+    "DLI তালিকা থেকে বিশ্ববিদ্যালয়/কলেজ বাছাই করে আবেদন ও অফার লেটার সংগ্রহ",
+    "প্রয়োজন হলে PAL/TAL সংগ্রহ (প্রতিষ্ঠান সাধারণত ব্যবস্থা করে)",
+    "আর্থিক প্রমাণ ও অন্যান্য কাগজ প্রস্তুত",
+    "IRCC-র ওয়েবসাইটে অনলাইনে স্টাডি পারমিটের আবেদন ও ফি জমা",
+    "বায়োমেট্রিক্স দেওয়া (ঢাকার ভিসা অ্যাপ্লিকেশন সেন্টারে)",
+    "সিদ্ধান্তের অপেক্ষা; অনুমোদন পেলে পাসপোর্ট জমা"
+   ],
+   "work_after": "পড়া শেষে যোগ্য হলে Post-Graduation Work Permit (PGWP) পাওয়া যায়; যোগ্যতার শর্ত (প্রোগ্রাম, ভাষা দক্ষতা ইত্যাদি) সময়ে সময়ে বদলায়, তাই IRCC-র PGWP পাতা দেখে নিন।",
+   "work_after_source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html",
+   "universities": [
+    "University of Toronto",
+    "University of British Columbia",
+    "McGill University",
+    "University of Waterloo",
+    "University of Alberta",
+    "University of Manitoba",
+    "Memorial University of Newfoundland",
+    "University of Saskatchewan"
+   ],
+   "mistakes": [
+    "DLI তালিকার বাইরে কোনো প্রতিষ্ঠানে ভর্তি হওয়া",
+    "আর্থিক প্রমাণে হঠাৎ বড় জমা দেখানো, উৎস ব্যাখ্যা না থাকা",
+    "স্টাডি প্ল্যানে কোর্স বাছাইয়ের যুক্তি অস্পষ্ট রাখা",
+    "ভুয়া বা লাইসেন্সবিহীন এজেন্টের ওপর ভরসা করা"
+   ],
+   "links": [
+    [
+     "IRCC: স্টাডি পারমিট",
+     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+    ],
+    [
+     "DLI তালিকা",
+     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html"
+    ],
+    [
+     "EduCanada (সরকারি পোর্টাল)",
+     "https://www.educanada.ca"
+    ]
+   ],
+   "faq": [
+    [
+     "বাংলাদেশ থেকে কানাডায় পড়তে কত টাকা ব্যাংকে দেখাতে হয়?",
+     "IRCC অনুযায়ী ১ সেপ্টেম্বর ২০২৬ থেকে করা আবেদনে কুইবেকের বাইরে একজন শিক্ষার্থীকে টিউশন ও যাতায়াত খরচের বাইরে বছরে CAD 23,448 দেখাতে হয়। টাকার অঙ্ক বিনিময় হার অনুযায়ী বদলায়।"
+    ],
+    [
+     "কানাডায় পড়ার সময় সপ্তাহে কত ঘণ্টা কাজ করা যায়?",
+     "যোগ্য শিক্ষার্থীরা টার্ম চলাকালীন ক্যাম্পাসের বাইরে সপ্তাহে সর্বোচ্চ ২৪ ঘণ্টা এবং নির্ধারিত ছুটিতে সীমা ছাড়া কাজ করতে পারেন।"
+    ],
+    [
+     "কানাডার স্টাডি পারমিটের ফি কত?",
+     "স্টাডি পারমিটের আবেদন ফি CAD 150; বায়োমেট্রিক্সের ফি আলাদা।"
+    ],
+    [
+     "PAL কী, সবার কি লাগে?",
+     "PAL (Provincial Attestation Letter) প্রদেশ থেকে দেওয়া একটি চিঠি; IRCC-র মতে বেশির ভাগ আবেদনে এটি লাগে। আপনার প্রতিষ্ঠান থেকে জেনে নিন।"
+    ]
+   ],
+   "cost_facts": [
+    0,
+    1
+   ],
+   "work": {
+    "text": "টার্ম চলাকালীন ক্যাম্পাসের বাইরে সপ্তাহে সর্বোচ্চ ২৪ ঘণ্টা; শীত/গ্রীষ্মের মতো নির্ধারিত ছুটিতে ঘণ্টার সীমা নেই। যে প্রোগ্রামে নির্ধারিত ছুটি নেই, সেখানে সপ্তাহে ২৪ ঘণ্টা।",
+    "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+   },
+   "pr": [
+    [
+     "Post-Graduation Work Permit (PGWP)",
+     "পড়া শেষে যোগ্য হলে কাজের অনুমতি; শর্ত সময়ে সময়ে বদলায়।",
+     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html"
+    ],
+    [
+     "Canadian Experience Class (Express Entry)",
+     "আবেদনের আগের ৩ বছরে কানাডায় অন্তত ১ বছর বা মোট ১,৫৬০ ঘণ্টা (সপ্তাহে ৩০ ঘণ্টা) দক্ষ পেশায় (TEER 0, 1, 2 বা 3) বেতনভুক্ত কাজ; চারটি ভাষা-দক্ষতায় ন্যূনতম স্কোর; শিক্ষাগত যোগ্যতার আলাদা শর্ত নেই।",
+     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html"
+    ]
+   ],
+   "uni_search": [
+    "DLI তালিকা (IRCC)",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html"
+   ],
+   "calc": {
+    "currency": "CAD",
+    "fees": [
+     [
+      "স্টাডি পারমিট ফি",
+      150
+     ]
+    ],
+    "living_year": 23448
+   }
+  },
+  {
+   "slug": "australia",
+   "flag": "🇦🇺",
+   "name_bn": "অস্ট্রেলিয়া",
+   "in_bn": "অস্ট্রেলিয়ায়",
+   "of_bn": "অস্ট্রেলিয়ার",
+   "name_en": "Australia",
+   "tagline": "বিশ্বমানের বিশ্ববিদ্যালয়, পড়ার সময় কাজের অনুমতি ও পড়া শেষে Temporary Graduate ভিসা।",
+   "intakes": [
+    "ফেব্রুয়ারি (Semester 1, প্রধান)",
+    "জুলাই (Semester 2)",
+    "কিছু প্রতিষ্ঠানে নভেম্বর/ট্রাইমেস্টার"
+   ],
+   "facts": [
+    {
+     "label": "ভিসার ধরন",
+     "value": "Student visa (subclass 500)",
+     "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+    },
+    {
+     "label": "পড়ার সময় কাজ",
+     "value": "কোর্স চলাকালীন প্রতি দুই সপ্তাহে (fortnight) সর্বোচ্চ ৪৮ ঘণ্টা",
+     "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+    },
+    {
+     "label": "পড়া শেষে ভিসা (subclass 485)",
+     "value": "আবেদনের সময় বয়স সাধারণত ৩৫ বা কম হতে হয় (কিছু ব্যতিক্রম আছে)",
+     "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+    },
+    {
+     "label": "ভিসা ফি, ইংরেজি স্কোর ও আর্থিক প্রমাণ",
+     "value": "সময়ে সময়ে বদলায় — আবেদনের আগে স্বরাষ্ট্র বিভাগের অফিসিয়াল পাতায় দেখুন",
+     "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    }
+   ],
+   "requirements": [
+    "CRICOS-নিবন্ধিত কোর্সে ভর্তি ও Confirmation of Enrolment (CoE)",
+    "Genuine Student (GS) শর্ত পূরণ — কেন এই কোর্স ও দেশ তা পরিষ্কার ব্যাখ্যা",
+    "ইংরেজি দক্ষতার প্রমাণ (IELTS Academic, PTE ইত্যাদি)",
+    "আর্থিক সামর্থ্যের প্রমাণ",
+    "Overseas Student Health Cover (OSHC) স্বাস্থ্যবিমা",
+    "স্বাস্থ্য পরীক্ষা ও চারিত্রিক সনদ (প্রয়োজন হলে)"
+   ],
+   "steps": [
+    "CRICOS-নিবন্ধিত কোর্স বেছে আবেদন ও অফার লেটার",
+    "টিউশন ফির অংশ ও OSHC পরিশোধ করে CoE সংগ্রহ",
+    "ImmiAccount-এ অনলাইনে subclass 500 ভিসার আবেদন",
+    "বায়োমেট্রিক্স ও স্বাস্থ্য পরীক্ষা (চাইলে)",
+    "সিদ্ধান্তের অপেক্ষা"
+   ],
+   "work_after": "যোগ্য স্নাতকেরা Temporary Graduate visa (subclass 485) নিতে পারেন; কত দিন থাকা যাবে তা ডিগ্রি ও পরিস্থিতির ওপর নির্ভর করে।",
+   "work_after_source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485",
+   "universities": [
+    "The University of Melbourne",
+    "The University of Sydney",
+    "Australian National University",
+    "UNSW Sydney",
+    "Monash University",
+    "The University of Queensland",
+    "University of Adelaide",
+    "Western Sydney University"
+   ],
+   "mistakes": [
+    "Genuine Student বক্তব্য দুর্বল বা কপি করা",
+    "আর্থিক প্রমাণের উৎস পরিষ্কার না করা",
+    "পড়াশোনার আগের কাজের/পড়ার ধারাবাহিকতার সঙ্গে কোর্সের মিল না থাকা",
+    "লাইসেন্সবিহীন এজেন্টের ভুয়া কাগজ"
+   ],
+   "links": [
+    [
+     "Home Affairs: Student visa (500)",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    ],
+    [
+     "Study Australia (সরকারি পোর্টাল)",
+     "https://www.studyaustralia.gov.au"
+    ],
+    [
+     "CRICOS কোর্স তালিকা",
+     "https://cricos.education.gov.au"
+    ]
+   ],
+   "faq": [
+    [
+     "অস্ট্রেলিয়ায় পড়ার সময় কত ঘণ্টা কাজ করা যায়?",
+     "Study Australia অনুযায়ী কোর্স চলাকালীন প্রতি দুই সপ্তাহে সর্বোচ্চ ৪৮ ঘণ্টা কাজ করা যায়।"
+    ],
+    [
+     "অস্ট্রেলিয়ার স্টুডেন্ট ভিসার জন্য IELTS কত লাগে?",
+     "ভিসা ও বিশ্ববিদ্যালয় দুটোরই আলাদা ন্যূনতম স্কোর থাকে এবং তা বদলায়। স্বরাষ্ট্র বিভাগের subclass 500 পাতা ও আপনার বিশ্ববিদ্যালয়ের শর্ত মিলিয়ে নিন।"
+    ],
+    [
+     "Genuine Student (GS) শর্ত কী?",
+     "আপনি সত্যিই পড়াশোনার উদ্দেশ্যে যাচ্ছেন — কোর্স, প্রতিষ্ঠান ও দেশ বাছাইয়ের কারণ এবং ভবিষ্যৎ পরিকল্পনা প্রশ্নের উত্তরে ব্যাখ্যা করতে হয়।"
+    ],
+    [
+     "পড়া শেষে অস্ট্রেলিয়ায় থাকা যায়?",
+     "যোগ্য হলে Temporary Graduate visa (subclass 485) নেওয়া যায়; আবেদনের সময় বয়স সাধারণত ৩৫ বা কম হতে হয়।"
+    ]
+   ],
+   "cost_facts": [
+    3
+   ],
+   "work": {
+    "text": "কোর্স চলাকালীন প্রতি দুই সপ্তাহে (fortnight) সর্বোচ্চ ৪৮ ঘণ্টা। মাস্টার্স বাই রিসার্চ বা ডক্টরাল ডিগ্রির শিক্ষার্থীরা কোর্স শুরুর পর ঘণ্টার সীমা ছাড়া কাজ করতে পারেন।",
+    "source": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500"
+   },
+   "pr": [
+    [
+     "Temporary Graduate visa (subclass 485)",
+     "আবেদনের সময় বয়স সাধারণত ৩৫ বা কম; এই ভিসায় ঘণ্টার সীমা ছাড়া কাজ করা যায়। Post-Vocational স্ট্রিমে সর্বোচ্চ ১৮ মাস; Post-Higher Education স্ট্রিমে মেয়াদ ডিগ্রি ও পরিস্থিতির ওপর নির্ভর করে।",
+     "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+    ],
+    [
+     "দক্ষ অভিবাসন (SkillSelect)",
+     "স্থায়ী বসবাসের জন্য দক্ষ অভিবাসন ভিসাগুলোতে SkillSelect-এর মাধ্যমে আগ্রহ জানাতে হয়; পয়েন্ট, পেশার তালিকা ও শর্ত অফিসিয়াল পাতায় দেখুন।",
+     "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect"
+    ]
+   ],
+   "uni_search": [
+    "CRICOS কোর্স ও প্রতিষ্ঠান খুঁজুন",
+    "https://cricos.education.gov.au"
+   ],
+   "calc": {
+    "currency": "AUD",
+    "fees": []
+   }
+  },
+  {
+   "slug": "usa",
+   "flag": "🇺🇸",
+   "name_bn": "যুক্তরাষ্ট্র",
+   "in_bn": "যুক্তরাষ্ট্রে",
+   "of_bn": "যুক্তরাষ্ট্রের",
+   "name_en": "USA",
+   "tagline": "সবচেয়ে বেশি বিশ্ববিদ্যালয়ের বিকল্প, গবেষণা ও ফান্ডিংয়ের সুযোগ, পড়া শেষে OPT।",
+   "intakes": [
+    "আগস্ট/সেপ্টেম্বর (Fall, প্রধান)",
+    "জানুয়ারি (Spring)",
+    "কিছু প্রোগ্রামে মে/জুন (Summer)"
+   ],
+   "facts": [
+    {
+     "label": "ভিসার ধরন",
+     "value": "F-1 student visa (I-20 লাগে)",
+     "source": "https://studyinthestates.dhs.gov"
+    },
+    {
+     "label": "SEVIS I-901 ফি",
+     "value": "USD 350 (F ভিসা)",
+     "source": "https://www.ice.gov/sevis/i901"
+    },
+    {
+     "label": "পড়ার সময় কাজ",
+     "value": "ক্লাস চলাকালীন ক্যাম্পাসে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা",
+     "source": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states"
+    },
+    {
+     "label": "পড়া শেষে কাজ (OPT)",
+     "value": "সর্বোচ্চ ১২ মাস; যোগ্য STEM ডিগ্রিতে আরও ২৪ মাস বাড়ানো যায়",
+     "source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students"
+    },
+    {
+     "label": "ভিসা আবেদন ফি",
+     "value": "ঢাকার মার্কিন দূতাবাসের অফিসিয়াল পাতায় দেখুন (ফি বদলায়)",
+     "source": "https://bd.usembassy.gov/visas/"
+    }
+   ],
+   "requirements": [
+    "SEVP-অনুমোদিত প্রতিষ্ঠানে ভর্তি ও Form I-20",
+    "SEVIS I-901 ফি পরিশোধ",
+    "অনলাইন DS-160 ফরম",
+    "পুরো পড়ার খরচ বহনের আর্থিক প্রমাণ (I-20-এ লেখা অঙ্ক)",
+    "ঢাকার মার্কিন দূতাবাসে ভিসা সাক্ষাৎকার"
+   ],
+   "steps": [
+    "SEVP-অনুমোদিত বিশ্ববিদ্যালয়ে আবেদন ও ভর্তি",
+    "I-20 সংগ্রহ",
+    "I-901 SEVIS ফি পরিশোধ",
+    "DS-160 পূরণ ও ভিসা ফি জমা",
+    "দূতাবাসে সাক্ষাৎকারের তারিখ নেওয়া ও সাক্ষাৎকার",
+    "অনুমোদন হলে পাসপোর্টে ভিসা"
+   ],
+   "work_after": "পড়া শেষে OPT-তে সর্বোচ্চ ১২ মাস কাজ করা যায়; যোগ্য STEM ডিগ্রিধারীরা আরও ২৪ মাস বাড়াতে পারেন।",
+   "work_after_source": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+   "universities": [
+    "Arizona State University",
+    "University of Texas at Arlington",
+    "Texas A&M University",
+    "University of Florida",
+    "Purdue University",
+    "University of Illinois Urbana-Champaign",
+    "Georgia Institute of Technology",
+    "University of Houston"
+   ],
+   "mistakes": [
+    "সাক্ষাৎকারে পড়ার পরিকল্পনা ও দেশে ফেরার কারণ (ties) পরিষ্কার না বলা",
+    "I-20-এর অঙ্কের সঙ্গে আর্থিক কাগজের মিল না থাকা",
+    "ভুল বা অসম্পূর্ণ DS-160",
+    "অ্যাক্রেডিটেশনবিহীন প্রতিষ্ঠানে ভর্তি"
+   ],
+   "links": [
+    [
+     "Study in the States (DHS)",
+     "https://studyinthestates.dhs.gov"
+    ],
+    [
+     "I-901 SEVIS ফি",
+     "https://www.ice.gov/sevis/i901"
+    ],
+    [
+     "ঢাকার মার্কিন দূতাবাস: ভিসা",
+     "https://bd.usembassy.gov/visas/"
+    ],
+    [
+     "EducationUSA",
+     "https://educationusa.state.gov"
+    ]
+   ],
+   "faq": [
+    [
+     "SEVIS ফি কত?",
+     "ICE-এর অফিসিয়াল পাতা অনুযায়ী F বা M ভিসা আবেদনকারীর I-901 SEVIS ফি USD 350।"
+    ],
+    [
+     "আমেরিকায় পড়ার সময় কাজ করা যায়?",
+     "F-1 শিক্ষার্থীরা ক্লাস চলাকালীন ক্যাম্পাসে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা কাজ করতে পারেন; ক্যাম্পাসের বাইরে কাজের জন্য আলাদা অনুমতি লাগে।"
+    ],
+    [
+     "OPT কত দিনের?",
+     "USCIS অনুযায়ী সর্বোচ্চ ১২ মাস; যোগ্য STEM ডিগ্রিতে ২৪ মাসের এক্সটেনশন পাওয়া যায়।"
+    ],
+    [
+     "F-1 ভিসার সাক্ষাৎকার কোথায় হয়?",
+     "বাংলাদেশিদের সাক্ষাৎকার ঢাকার মার্কিন দূতাবাসে হয়; তারিখ ও ফির সর্বশেষ তথ্য দূতাবাসের ওয়েবসাইটে দেখুন।"
+    ]
+   ],
+   "cost_facts": [
+    1,
+    4
+   ],
+   "work": {
+    "text": "F-1 শিক্ষার্থীরা ক্লাস চলাকালীন ক্যাম্পাসে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা কাজ করতে পারেন। ক্যাম্পাসের বাইরে কাজ (CPT/OPT ইত্যাদি) কেবল আলাদা অনুমোদন নিয়ে।",
+    "source": "https://studyinthestates.dhs.gov/students/work/working-in-the-united-states"
+   },
+   "pr": [
+    [
+     "Optional Practical Training (OPT)",
+     "পড়া শেষে সর্বোচ্চ ১২ মাস; যোগ্য STEM ডিগ্রিতে আরও ২৪ মাস।",
+     "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students"
+    ],
+    [
+     "H-1B (দক্ষ পেশা)",
+     "বছরে ৬৫,০০০টি ভিসার সীমা, সঙ্গে যুক্তরাষ্ট্রের মাস্টার্স বা উচ্চতর ডিগ্রিধারীদের জন্য আরও ২০,০০০টি। প্রথমে সর্বোচ্চ ৩ বছর, বাড়িয়ে মোট ৬ বছর। ২১ সেপ্টেম্বর ২০২৫ থেকে যুক্তরাষ্ট্রের বাইরে থাকা কিছু আবেদনকারীর পিটিশনে USD 100,000 পরিশোধের শর্ত আছে — বিস্তারিত USCIS-এ দেখুন।",
+     "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+    ]
+   ],
+   "uni_search": [
+    "SEVP-অনুমোদিত স্কুল খুঁজুন",
+    "https://studyinthestates.dhs.gov/school-search"
+   ],
+   "calc": {
+    "currency": "USD",
+    "fees": [
+     [
+      "SEVIS I-901 ফি",
+      350
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "uk",
+   "flag": "🇬🇧",
+   "name_bn": "যুক্তরাজ্য",
+   "in_bn": "যুক্তরাজ্যে",
+   "of_bn": "যুক্তরাজ্যের",
+   "name_en": "UK",
+   "tagline": "কম সময়ে ডিগ্রি (১ বছরের মাস্টার্স), বিশ্বখ্যাত বিশ্ববিদ্যালয় ও পড়া শেষে Graduate visa।",
+   "intakes": [
+    "সেপ্টেম্বর/অক্টোবর (প্রধান)",
+    "জানুয়ারি/ফেব্রুয়ারি",
+    "কিছু কোর্সে মে"
+   ],
+   "facts": [
+    {
+     "label": "স্টুডেন্ট ভিসা ফি (যুক্তরাজ্যের বাইরে থেকে)",
+     "value": "£558",
+     "source": "https://www.gov.uk/student-visa"
+    },
+    {
+     "label": "জীবনযাত্রার খরচের প্রমাণ",
+     "value": "লন্ডনে মাসে £1,570, লন্ডনের বাইরে মাসে £1,203 — সর্বোচ্চ ৯ মাসের জন্য",
+     "source": "https://www.gov.uk/student-visa/money"
+    },
+    {
+     "label": "Immigration Health Surcharge",
+     "value": "শিক্ষার্থীদের বছরে £776",
+     "source": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+    },
+    {
+     "label": "Graduate visa",
+     "value": "৩১ ডিসেম্বর ২০২৬ পর্যন্ত আবেদনে ২ বছর; ১ জানুয়ারি ২০২৭ থেকে আবেদনে ১৮ মাস; পিএইচডিতে ৩ বছর",
+     "source": "https://www.gov.uk/graduate-visa"
+    },
+    {
+     "label": "যক্ষ্মা (TB) পরীক্ষা",
+     "value": "বাংলাদেশ থেকে ৬ মাসের বেশি থাকার আবেদনে লাগে",
+     "source": "https://www.gov.uk/tb-test-visa"
+    }
+   ],
+   "requirements": [
+    "লাইসেন্সধারী স্টুডেন্ট স্পনসরের কাছ থেকে CAS (Confirmation of Acceptance for Studies)",
+    "ইংরেজি দক্ষতার প্রমাণ (স্পনসরের শর্ত অনুযায়ী)",
+    "নির্ধারিত অঙ্কের আর্থিক প্রমাণ (নিয়ম অনুযায়ী নির্দিষ্ট সময় ব্যাংকে থাকা)",
+    "TB পরীক্ষার সনদ",
+    "পাসপোর্ট ও শিক্ষাগত কাগজ"
+   ],
+   "steps": [
+    "লাইসেন্সধারী বিশ্ববিদ্যালয়ে আবেদন ও আনকন্ডিশনাল অফার",
+    "CAS সংগ্রহ",
+    "TB পরীক্ষা (অনুমোদিত ক্লিনিকে)",
+    "GOV.UK-তে অনলাইন আবেদন, ভিসা ফি ও IHS পরিশোধ",
+    "ভিসা অ্যাপ্লিকেশন সেন্টারে বায়োমেট্রিক্স",
+    "সিদ্ধান্তের অপেক্ষা"
+   ],
+   "work_after": "যোগ্য হলে Graduate visa: ৩১ ডিসেম্বর ২০২৬ পর্যন্ত আবেদনে ২ বছর, ১ জানুয়ারি ২০২৭ থেকে আবেদনে ১৮ মাস, পিএইচডিতে ৩ বছর।",
+   "work_after_source": "https://www.gov.uk/graduate-visa",
+   "universities": [
+    "University of Oxford",
+    "University of Cambridge",
+    "Imperial College London",
+    "University of Manchester",
+    "University of Birmingham",
+    "University of Leeds",
+    "Coventry University",
+    "University of Hertfordshire"
+   ],
+   "mistakes": [
+    "ব্যাংকে টাকা নির্দিষ্ট সময় ধরে না রাখা",
+    "CAS-এর তথ্যের সঙ্গে কাগজের অমিল",
+    "TB সনদ ছাড়া আবেদন",
+    "স্পনসর লাইসেন্স যাচাই না করে ভর্তি"
+   ],
+   "links": [
+    [
+     "GOV.UK: Student visa",
+     "https://www.gov.uk/student-visa"
+    ],
+    [
+     "স্টুডেন্ট স্পনসর তালিকা",
+     "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students"
+    ],
+    [
+     "GOV.UK: Graduate visa",
+     "https://www.gov.uk/graduate-visa"
+    ]
+   ],
+   "faq": [
+    [
+     "যুক্তরাজ্যের স্টুডেন্ট ভিসার ফি কত?",
+     "GOV.UK অনুযায়ী যুক্তরাজ্যের বাইরে থেকে আবেদনের ফি £558; এর সঙ্গে Immigration Health Surcharge (শিক্ষার্থীদের বছরে £776) দিতে হয়।"
+    ],
+    [
+     "UK স্টুডেন্ট ভিসায় ব্যাংকে কত টাকা দেখাতে হয়?",
+     "টিউশন ফির বাকি অংশের সঙ্গে জীবনযাত্রার খরচ: লন্ডনে মাসে £1,570, লন্ডনের বাইরে মাসে £1,203, সর্বোচ্চ ৯ মাসের জন্য।"
+    ],
+    [
+     "UK Graduate visa কত দিনের?",
+     "৩১ ডিসেম্বর ২০২৬ পর্যন্ত আবেদনে ২ বছর; ১ জানুয়ারি ২০২৭ থেকে আবেদনে ১৮ মাস; পিএইচডি ডিগ্রিতে ৩ বছর।"
+    ],
+    [
+     "বাংলাদেশ থেকে UK যেতে TB টেস্ট লাগে?",
+     "হ্যাঁ, ৬ মাসের বেশি থাকার ভিসায় অনুমোদিত ক্লিনিক থেকে TB পরীক্ষার সনদ লাগে।"
+    ]
+   ],
+   "cost_facts": [
+    0,
+    1,
+    2
+   ],
+   "work": {
+    "text": "কাজ করা যাবে কি না এবং কত ঘণ্টা, তা নির্ভর করে আপনি কী পড়ছেন ও টার্ম চলছে কি না তার ওপর। আপনার অনুমতি ভিসা ভিনিয়েট/eVisa-তে লেখা থাকে — GOV.UK-এর পাতায় শর্ত দেখুন।",
+    "source": "https://www.gov.uk/student-visa/work"
+   },
+   "pr": [
+    [
+     "Graduate visa",
+     "৩১ ডিসেম্বর ২০২৬ পর্যন্ত আবেদনে ২ বছর; ১ জানুয়ারি ২০২৭ থেকে আবেদনে ১৮ মাস; পিএইচডিতে ৩ বছর।",
+     "https://www.gov.uk/graduate-visa"
+    ],
+    [
+     "Skilled Worker visa",
+     "অনুমোদিত নিয়োগকর্তার চাকরির অফার ও Certificate of Sponsorship লাগে; ন্যূনতম বেতন সাধারণত বছরে £41,700 বা পেশার \"going rate\" — যেটি বেশি (কিছু ক্ষেত্রে কম)। সর্বোচ্চ ৫ বছর পর্যন্ত।",
+     "https://www.gov.uk/skilled-worker-visa"
+    ]
+   ],
+   "uni_search": [
+    "লাইসেন্সধারী স্টুডেন্ট স্পনসর তালিকা",
+    "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students"
+   ],
+   "calc": {
+    "currency": "GBP",
+    "fees": [
+     [
+      "স্টুডেন্ট ভিসা ফি",
+      558
+     ]
+    ],
+    "yearly": [
+     [
+      "Immigration Health Surcharge",
+      776
+     ]
+    ],
+    "monthly": {
+     "london": 1570,
+     "outside": 1203
+    },
+    "months": 9
+   }
+  },
+  {
+   "slug": "germany",
+   "flag": "🇩🇪",
+   "name_bn": "জার্মানি",
+   "in_bn": "জার্মানিতে",
+   "of_bn": "জার্মানির",
+   "name_en": "Germany",
+   "tagline": "অধিকাংশ সরকারি বিশ্ববিদ্যালয়ে টিউশন ফি নেই বা খুব কম, ইংরেজিতে অনেক মাস্টার্স প্রোগ্রাম।",
+   "intakes": [
+    "অক্টোবর (Winter semester, প্রধান)",
+    "এপ্রিল (Summer semester, সীমিত প্রোগ্রাম)"
+   ],
+   "facts": [
+    {
+     "label": "জাতীয় (ন্যাশনাল) ভিসা ফি",
+     "value": "€75 (অপ্রাপ্তবয়স্ক €37.50); সরকারি তহবিলের স্কলারশিপধারীদের ফি লাগে না",
+     "source": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "label": "কাগজ যাচাই ফি (প্রয়োজন হলে)",
+     "value": "অতিরিক্ত ৩৫,০০০ টাকা",
+     "source": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "label": "২০২৭ থেকে আবেদন পদ্ধতি",
+     "value": "১ জানুয়ারি ২০২৭ থেকে স্টুডেন্ট ভিসার আবেদন Consular Services Portal (digital.diplo.de)-এ; পুরোনো ওয়েটিং লিস্ট ২০২৬-এর শেষে বন্ধ",
+     "source": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "label": "প্রসেসিং সময়",
+     "value": "শিক্ষার্থীদের ক্ষেত্রে প্রায় ৪ সপ্তাহ (অপেক্ষার সময় বাদে)",
+     "source": "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    },
+    {
+     "label": "আর্থিক প্রমাণ",
+     "value": "ব্লকড অ্যাকাউন্ট, ব্যাংক গ্যারান্টি, অভিভাবকের আয়ের প্রমাণ বা Declaration of Commitment — নির্ধারিত অঙ্ক অফিসিয়াল পাতায় দেখুন",
+     "source": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/-/606850"
+    }
+   ],
+   "cost_facts": [
+    0,
+    1,
+    4
+   ],
+   "requirements": [
+    "জার্মান বিশ্ববিদ্যালয়ের ভর্তি/অ্যাডমিশন লেটার",
+    "আর্থিক সামর্থ্যের প্রমাণ (ব্লকড অ্যাকাউন্ট বা অন্যান্য স্বীকৃত উপায়)",
+    "স্বাস্থ্যবিমা",
+    "প্রোগ্রাম অনুযায়ী ইংরেজি বা জার্মান ভাষার সনদ",
+    "শিক্ষাগত সনদ, ট্রান্সক্রিপ্ট ও পাসপোর্ট"
+   ],
+   "steps": [
+    "DAAD-এর ডেটাবেস থেকে প্রোগ্রাম বাছাই",
+    "বিশ্ববিদ্যালয়ে সরাসরি বা uni-assist-এর মাধ্যমে আবেদন",
+    "অ্যাডমিশন লেটার পাওয়ার পর আর্থিক প্রমাণ প্রস্তুত",
+    "১ জানুয়ারি ২০২৭ থেকে Consular Services Portal-এ অনলাইনে ভিসার আবেদন",
+    "ঢাকার জার্মান দূতাবাসে নির্ধারিত সময়ে উপস্থিতি ও বায়োমেট্রিক্স",
+    "জার্মানিতে পৌঁছে ঠিকানা নিবন্ধন ও রেসিডেন্স পারমিট"
+   ],
+   "work_after": "পড়া শেষে চাকরি খোঁজার জন্য রেসিডেন্স পারমিট পাওয়া যায় এবং চাকরি পেলে কাজের অনুমতিতে বদলানো যায়। মেয়াদ ও শর্ত Make it in Germany (সরকারি পোর্টাল)-এ দেখুন।",
+   "work_after_source": "https://www.make-it-in-germany.com/en/visa-residence/types/job-search-graduates",
+   "work": {
+    "text": "পড়ার সময় বছরে নির্দিষ্টসংখ্যক পূর্ণ দিন বা অর্ধদিন কাজ করা যায়। জার্মান পররাষ্ট্র দপ্তরের FAQ-তে সংখ্যাটি দেওয়া আছে; আইন সংশোধনে এটি বদলাতে পারে, তাই আবেদনের সময় মিলিয়ে নিন।",
+    "source": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/-/606850"
+   },
+   "pr": [
+    [
+     "চাকরি খোঁজার রেসিডেন্স পারমিট",
+     "পড়া শেষে জার্মানিতে থেকে চাকরি খোঁজা যায়; চাকরি পেলে কাজের রেসিডেন্স পারমিট বা EU Blue Card-এ যাওয়া যায়।",
+     "https://www.make-it-in-germany.com/en/visa-residence/types/job-search-graduates"
+    ]
+   ],
+   "universities": [
+    "Technical University of Munich",
+    "LMU Munich",
+    "Heidelberg University",
+    "RWTH Aachen University",
+    "TU Berlin",
+    "University of Freiburg",
+    "TU Dresden",
+    "University of Stuttgart"
+   ],
+   "uni_search": [
+    "DAAD: International Programmes",
+    "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/"
+   ],
+   "mistakes": [
+    "দূতাবাসের অ্যাপয়েন্টমেন্ট ও সময়সূচি হিসাব না করে দেরিতে আবেদন",
+    "আর্থিক প্রমাণের অঙ্ক বা ধরন ভুল হওয়া",
+    "চাকরির বাজারের জন্য জার্মান ভাষা একেবারেই না শেখা",
+    "অ্যাক্রেডিটেশন না দেখে বেসরকারি প্রতিষ্ঠানে ভর্তি"
+   ],
+   "links": [
+    [
+     "জার্মান দূতাবাস ঢাকা: ন্যাশনাল ভিসা",
+     "https://dhaka.diplo.de/bd-en/service/2682868-2682868"
+    ],
+    [
+     "পররাষ্ট্র দপ্তর: স্টুডেন্ট ভিসা FAQ",
+     "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/-/606850"
+    ],
+    [
+     "DAAD",
+     "https://www.daad.de/en/"
+    ],
+    [
+     "Make it in Germany",
+     "https://www.make-it-in-germany.com/en/"
+    ]
+   ],
+   "faq": [
+    [
+     "জার্মানির স্টুডেন্ট ভিসার ফি কত?",
+     "ঢাকার জার্মান দূতাবাস অনুযায়ী ন্যাশনাল ভিসার ফি €75; সরকারি তহবিলের স্কলারশিপধারীদের ফি লাগে না। কাগজ যাচাই প্রয়োজন হলে অতিরিক্ত ৩৫,০০০ টাকা লাগে।"
+    ],
+    [
+     "২০২৭ সালে জার্মান স্টুডেন্ট ভিসার আবেদন কোথায় করতে হবে?",
+     "দূতাবাসের ঘোষণা অনুযায়ী ১ জানুয়ারি ২০২৭ থেকে আবেদন Consular Services Portal (digital.diplo.de)-এ অনলাইনে করতে হবে।"
+    ],
+    [
+     "জার্মান স্টুডেন্ট ভিসা পেতে কত দিন লাগে?",
+     "দূতাবাস অনুযায়ী শিক্ষার্থীদের প্রসেসিং সময় প্রায় ৪ সপ্তাহ, অ্যাপয়েন্টমেন্টের অপেক্ষার সময় বাদে।"
+    ],
+    [
+     "ব্লকড অ্যাকাউন্টে কত টাকা রাখতে হয়?",
+     "অঙ্কটি সরকার নির্ধারণ করে এবং প্রায় প্রতি বছর বদলায়। জার্মান পররাষ্ট্র দপ্তরের অফিসিয়াল পাতায় সর্বশেষ অঙ্ক দেখুন।"
+    ]
+   ],
+   "calc": {
+    "currency": "EUR",
+    "fees": [
+     [
+      "ন্যাশনাল ভিসা ফি",
+      75
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "malaysia",
+   "flag": "🇲🇾",
+   "name_bn": "মালয়েশিয়া",
+   "in_bn": "মালয়েশিয়ায়",
+   "of_bn": "মালয়েশিয়ার",
+   "name_en": "Malaysia",
+   "tagline": "তুলনামূলক কম খরচ, কাছের দেশ, EMGS-এর মাধ্যমে সহজ অনলাইন স্টুডেন্ট পাস প্রক্রিয়া।",
+   "intakes": [
+    "প্রতিষ্ঠানভেদে বছরে একাধিক ইনটেক — অফার লেটারে দেওয়া তারিখ দেখুন"
+   ],
+   "facts": [
+    {
+     "label": "EMGS নতুন আবেদন ফি (সরকারি বিশ্ববিদ্যালয়)",
+     "value": "MYR 1,728 (শর্ট কোর্সে MYR 864); প্রসেসিং ফির ওপর ৮% সার্ভিস ট্যাক্স",
+     "source": "https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees"
+    },
+    {
+     "label": "অন্যান্য ফি",
+     "value": "মেডিকেল স্ক্রিনিং MYR 250, স্টুডেন্ট পাস MYR 60, eVAL MYR 159, বাংলাদেশিদের মাল্টিপল এন্ট্রি ভিসা MYR 20",
+     "source": "https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees"
+    },
+    {
+     "label": "প্রসেসিং সময়",
+     "value": "সম্পূর্ণ আবেদনে ১৪ কর্মদিবস (ক্লায়েন্ট চার্টার)",
+     "source": "https://educationmalaysia.gov.my/get-in-touch/faq"
+    },
+    {
+     "label": "পড়ার সময় কাজ",
+     "value": "শুধু সেমিস্টার বিরতি বা ৭ দিনের বেশি ছুটিতে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা, ইমিগ্রেশনের পূর্বানুমতি নিয়ে",
+     "source": "https://educationmalaysia.gov.my/get-in-touch/faq"
+    },
+    {
+     "label": "পড়া শেষে",
+     "value": "Graduate Pass-এ অতিরিক্ত ১২ মাস কাজের সুযোগ",
+     "source": "https://educationmalaysia.gov.my/"
+    }
+   ],
+   "cost_facts": [
+    0,
+    1
+   ],
+   "requirements": [
+    "মালয়েশিয়ার স্বীকৃত প্রতিষ্ঠানের অফার লেটার",
+    "পাসপোর্ট ও শিক্ষাগত কাগজ",
+    "EMGS-এ অনলাইন আবেদন ও ফি",
+    "পৌঁছানোর ৭ কর্মদিবসের মধ্যে প্যানেল ক্লিনিকে মেডিকেল স্ক্রিনিং"
+   ],
+   "steps": [
+    "প্রতিষ্ঠান বাছাই ও অফার লেটার গ্রহণ",
+    "EMGS ওয়েবসাইট/অ্যাপে বা প্রতিষ্ঠানের মাধ্যমে আবেদন",
+    "eVAL (ভিসা অনুমোদন পত্র) সংগ্রহ",
+    "বাংলাদেশ থেকে ভিসা নিয়ে মালয়েশিয়ায় প্রবেশ",
+    "পৌঁছানোর ৭ কর্মদিবসের মধ্যে মেডিকেল স্ক্রিনিং",
+    "পাসপোর্টে স্টুডেন্ট পাস (সাধারণত ১ বছর মেয়াদি, পরে নবায়ন)"
+   ],
+   "work_after": "Graduate Pass-এ পড়া শেষে অতিরিক্ত ১২ মাস কাজ বা চাকরি খোঁজার সুযোগ রয়েছে (Education Malaysia অনুযায়ী)।",
+   "work_after_source": "https://educationmalaysia.gov.my/",
+   "work": {
+    "text": "শুধু সেমিস্টার বিরতি বা ৭ দিনের বেশি ছুটিতে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা কাজ করা যায়, আর এর জন্য ইমিগ্রেশন বিভাগের পূর্বানুমতি লাগে। ক্লাস চলাকালীন নিয়মিত কাজের অনুমতি নেই।",
+    "source": "https://educationmalaysia.gov.my/get-in-touch/faq"
+   },
+   "pr": [
+    [
+     "Graduate Pass",
+     "পড়া শেষে ১২ মাস থেকে চাকরি খোঁজা/কাজ; স্থায়ী বসবাসের সরাসরি কোনো স্টুডেন্ট রুট নেই — চাকরির ভিত্তিতে আলাদা পাস লাগে।",
+     "https://educationmalaysia.gov.my/"
+    ]
+   ],
+   "universities": [
+    "Universiti Malaya",
+    "Universiti Putra Malaysia",
+    "Universiti Kebangsaan Malaysia",
+    "Universiti Sains Malaysia",
+    "Universiti Teknologi Malaysia",
+    "Taylor's University",
+    "Monash University Malaysia",
+    "Asia Pacific University (APU)"
+   ],
+   "uni_search": [
+    "Education Malaysia (EMGS)",
+    "https://educationmalaysia.gov.my/"
+   ],
+   "mistakes": [
+    "EMGS-নিবন্ধিত নয় এমন প্রতিষ্ঠানে ভর্তি",
+    "পড়ার ভিসায় ক্লাস চলাকালীন কাজ করা (অবৈধ)",
+    "পৌঁছানোর পর সময়মতো মেডিকেল স্ক্রিনিং না করা",
+    "দালালের মাধ্যমে \"কাজের ভিসা\" ভেবে স্টুডেন্ট পাস নেওয়া"
+   ],
+   "links": [
+    [
+     "EMGS: ফি ক্যালকুলেটর",
+     "https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees"
+    ],
+    [
+     "EMGS: সাধারণ প্রশ্ন",
+     "https://educationmalaysia.gov.my/get-in-touch/faq"
+    ],
+    [
+     "Education Malaysia",
+     "https://educationmalaysia.gov.my/"
+    ]
+   ],
+   "faq": [
+    [
+     "মালয়েশিয়ার স্টুডেন্ট ভিসার খরচ কত?",
+     "EMGS অনুযায়ী সরকারি বিশ্ববিদ্যালয়ে নতুন আবেদনের ফি MYR 1,728 (প্রসেসিং ফিতে ৮% ট্যাক্স), সঙ্গে মেডিকেল স্ক্রিনিং MYR 250, স্টুডেন্ট পাস MYR 60, eVAL MYR 159 ও বাংলাদেশিদের ভিসা ফি MYR 20। কোর্স ফি আলাদা।"
+    ],
+    [
+     "মালয়েশিয়ায় পড়ার সময় কাজ করা যায়?",
+     "শুধু সেমিস্টার বিরতি বা ৭ দিনের বেশি ছুটিতে সপ্তাহে সর্বোচ্চ ২০ ঘণ্টা, ইমিগ্রেশনের পূর্বানুমতি নিয়ে।"
+    ],
+    [
+     "EMGS আবেদন প্রসেস হতে কত দিন লাগে?",
+     "সম্পূর্ণ আবেদনে ক্লায়েন্ট চার্টার অনুযায়ী ১৪ কর্মদিবস।"
+    ]
+   ],
+   "calc": {
+    "currency": "MYR",
+    "fees": [
+     [
+      "EMGS নতুন আবেদন (সরকারি বিশ্ববিদ্যালয়)",
+      1728
+     ],
+     [
+      "মেডিকেল স্ক্রিনিং",
+      250
+     ],
+     [
+      "স্টুডেন্ট পাস",
+      60
+     ],
+     [
+      "eVAL",
+      159
+     ],
+     [
+      "ভিসা (বাংলাদেশ)",
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "slug": "japan",
+   "flag": "🇯🇵",
+   "name_bn": "জাপান",
+   "in_bn": "জাপানে",
+   "of_bn": "জাপানের",
+   "name_en": "Japan",
+   "tagline": "প্রযুক্তি ও গবেষণায় শক্তিশালী, MEXT সরকারি বৃত্তি, পড়ার সময় অনুমতি নিয়ে কাজ।",
+   "intakes": [
+    "এপ্রিল (প্রধান)",
+    "সেপ্টেম্বর/অক্টোবর",
+    "ভাষা স্কুল: এপ্রিল, জুলাই, অক্টোবর বা জানুয়ারি"
+   ],
+   "facts": [
+    {
+     "label": "পড়ার সময় কাজ",
+     "value": "অনুমতি নিয়ে সপ্তাহে সর্বোচ্চ ২৮ ঘণ্টা; লম্বা ছুটিতে দিনে সর্বোচ্চ ৮ ঘণ্টা",
+     "source": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/"
+    },
+    {
+     "label": "পড়া শেষে চাকরি খোঁজা",
+     "value": "\"Designated Activities\" স্ট্যাটাসে সর্বোচ্চ ১ বছর (৬ মাস + একবার নবায়ন)",
+     "source": "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/"
+    },
+    {
+     "label": "ভিসার ধাপ",
+     "value": "আগে Certificate of Eligibility (CoE), তারপর দূতাবাসে ভিসা",
+     "source": "https://www.studyinjapan.go.jp/en/planning/flow-chart/schedule.html"
+    },
+    {
+     "label": "ইনটেক",
+     "value": "বিশ্ববিদ্যালয়: এপ্রিল / সেপ্টেম্বর বা অক্টোবর",
+     "source": "https://www.studyinjapan.go.jp/en/planning/flow-chart/schedule.html"
+    }
+   ],
+   "cost_facts": [],
+   "requirements": [
+    "জাপানি প্রতিষ্ঠানের ভর্তির অনুমতি",
+    "Certificate of Eligibility (সাধারণত প্রতিষ্ঠান আবেদন করে)",
+    "আর্থিক সামর্থ্যের প্রমাণ",
+    "প্রোগ্রাম অনুযায়ী জাপানি (JLPT) বা ইংরেজি দক্ষতা",
+    "পাসপোর্ট ও শিক্ষাগত কাগজ"
+   ],
+   "steps": [
+    "প্রতিষ্ঠান বাছাই ও আবেদন",
+    "ভর্তির অনুমতি",
+    "প্রতিষ্ঠানের মাধ্যমে Certificate of Eligibility",
+    "ঢাকায় জাপান দূতাবাসে ভিসার আবেদন",
+    "জাপানে পৌঁছে রেসিডেন্স কার্ড",
+    "কাজ করতে চাইলে ইমিগ্রেশন থেকে অনুমতি"
+   ],
+   "work_after": "পড়া শেষে \"Designated Activities\" স্ট্যাটাসে সর্বোচ্চ ১ বছর চাকরি খোঁজা যায়; চাকরি পেলে কাজের রেসিডেন্স স্ট্যাটাসে বদলাতে হয়।",
+   "work_after_source": "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/",
+   "work": {
+    "text": "ইমিগ্রেশন থেকে \"অনুমতি\" নিয়ে সপ্তাহে সর্বোচ্চ ২৮ ঘণ্টা কাজ করা যায়; লম্বা ছুটিতে দিনে সর্বোচ্চ ৮ ঘণ্টা। অনুমতি ছাড়া কাজ করা নিষেধ।",
+    "source": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/"
+   },
+   "pr": [
+    [
+     "চাকরি খোঁজা (Designated Activities)",
+     "৬ মাস, একবার নবায়নে মোট ১ বছর।",
+     "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/"
+    ],
+    [
+     "কাজের রেসিডেন্স স্ট্যাটাস",
+     "চাকরি পেলে Student থেকে কাজের উপযুক্ত স্ট্যাটাসে পরিবর্তনের আবেদন।",
+     "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/"
+    ]
+   ],
+   "universities": [
+    "The University of Tokyo",
+    "Kyoto University",
+    "Osaka University",
+    "Tohoku University",
+    "Nagoya University",
+    "Kyushu University",
+    "Hokkaido University",
+    "Ritsumeikan Asia Pacific University"
+   ],
+   "uni_search": [
+    "Study in Japan (JASSO)",
+    "https://www.studyinjapan.go.jp/en/"
+   ],
+   "mistakes": [
+    "অনুমতি ছাড়া বা ২৮ ঘণ্টার বেশি কাজ করা",
+    "ভাষা স্কুলকে \"কাজের ভিসা\" হিসেবে দেখা",
+    "আর্থিক প্রমাণের উৎস ব্যাখ্যা না থাকা",
+    "CoE-এর সময়সূচি না বুঝে দেরিতে আবেদন"
+   ],
+   "links": [
+    [
+     "Study in Japan (JASSO)",
+     "https://www.studyinjapan.go.jp/en/"
+    ],
+    [
+     "পার্ট-টাইম কাজের নিয়ম",
+     "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/"
+    ],
+    [
+     "পড়া শেষে ইমিগ্রেশন",
+     "https://www.studyinjapan.go.jp/en/work-in-japan/immigration-procedures/"
+    ]
+   ],
+   "faq": [
+    [
+     "জাপানে পড়ার সময় কত ঘণ্টা কাজ করা যায়?",
+     "JASSO অনুযায়ী অনুমতি নিয়ে সপ্তাহে সর্বোচ্চ ২৮ ঘণ্টা; লম্বা ছুটিতে দিনে সর্বোচ্চ ৮ ঘণ্টা।"
+    ],
+    [
+     "জাপানে পড়া শেষে চাকরি খোঁজা যায়?",
+     "হ্যাঁ, \"Designated Activities\" স্ট্যাটাসে ৬ মাস, একবার নবায়নে সর্বোচ্চ ১ বছর।"
+    ],
+    [
+     "জাপানে কখন ভর্তি হওয়া যায়?",
+     "বিশ্ববিদ্যালয়ে এপ্রিল বা সেপ্টেম্বর/অক্টোবরে; ভাষা স্কুলে এপ্রিল, জুলাই, অক্টোবর বা জানুয়ারিতে।"
+    ]
+   ],
+   "calc": {
+    "currency": "JPY",
+    "fees": []
+   }
+  },
+  {
+   "slug": "south-korea",
+   "flag": "🇰🇷",
+   "name_bn": "দক্ষিণ কোরিয়া",
+   "in_bn": "দক্ষিণ কোরিয়ায়",
+   "of_bn": "দক্ষিণ কোরিয়ার",
+   "name_en": "South Korea",
+   "tagline": "প্রযুক্তিনির্ভর বিশ্ববিদ্যালয়, GKS সরকারি বৃত্তি ও পড়া শেষে চাকরি খোঁজার ভিসা।",
+   "intakes": [
+    "মার্চ (Spring, প্রধান)",
+    "সেপ্টেম্বর (Fall)"
+   ],
+   "facts": [
+    {
+     "label": "ভিসার ধরন",
+     "value": "ডিগ্রির জন্য D-2 (যেমন ব্যাচেলর: D-2-2); পড়া শেষে চাকরি খোঁজায় D-10",
+     "source": "https://www.visa.go.kr/openPage.do?MENU_ID=10102"
+    },
+    {
+     "label": "আর্থিক প্রমাণ ও কাজের ঘণ্টা",
+     "value": "ভাষা দক্ষতা ও স্তর অনুযায়ী আলাদা এবং প্রায়ই বদলায় — অফিসিয়াল ভিসা পোর্টালে দেখুন",
+     "source": "https://www.visa.go.kr/openPage.do?MENU_ID=10102"
+    }
+   ],
+   "cost_facts": [
+    1
+   ],
+   "requirements": [
+    "কোরিয়ান বিশ্ববিদ্যালয়ের ভর্তির প্রমাণপত্র",
+    "আর্থিক সামর্থ্যের প্রমাণ",
+    "শিক্ষাগত সনদ (প্রয়োজনে সত্যায়িত)",
+    "প্রোগ্রাম অনুযায়ী TOPIK বা ইংরেজি স্কোর",
+    "পাসপোর্ট"
+   ],
+   "steps": [
+    "বিশ্ববিদ্যালয় বাছাই ও আবেদন",
+    "ভর্তির প্রমাণপত্র সংগ্রহ",
+    "কাগজ সত্যায়ন ও আর্থিক প্রমাণ প্রস্তুত",
+    "কোরিয়ান দূতাবাস/ভিসা পোর্টালে D-2 ভিসার আবেদন",
+    "কোরিয়ায় পৌঁছে Alien Registration"
+   ],
+   "work_after": "পড়া শেষে চাকরি খোঁজার জন্য D-10 ভিসার ব্যবস্থা আছে; মেয়াদ ও শর্ত অফিসিয়াল ভিসা পোর্টালে দেখুন।",
+   "work_after_source": "https://www.visa.go.kr/openPage.do?MENU_ID=10102",
+   "work": {
+    "text": "D-2 শিক্ষার্থীরা অনুমতি নিয়ে পার্ট-টাইম কাজ করতে পারেন; কত ঘণ্টা — তা ভাষা দক্ষতা (TOPIK) ও পড়ার স্তরের ওপর নির্ভর করে এবং সময়ে সময়ে বদলায়। অনুমতি ছাড়া কাজ করা নিষেধ।",
+    "source": "https://www.visa.go.kr/openPage.do?MENU_ID=10102"
+   },
+   "pr": [
+    [
+     "D-10 চাকরি খোঁজার ভিসা",
+     "পড়া শেষে কোরিয়ায় থেকে চাকরি খোঁজা; চাকরি পেলে কাজের ভিসায় পরিবর্তন।",
+     "https://www.visa.go.kr/openPage.do?MENU_ID=10102"
+    ]
+   ],
+   "universities": [
+    "Seoul National University",
+    "KAIST",
+    "Korea University",
+    "Yonsei University",
+    "POSTECH",
+    "Sungkyunkwan University",
+    "Hanyang University",
+    "Kyung Hee University"
+   ],
+   "uni_search": [
+    "Study in Korea (সরকারি পোর্টাল)",
+    "https://www.studyinkorea.go.kr/"
+   ],
+   "mistakes": [
+    "অনুমতি ছাড়া পার্ট-টাইম কাজ",
+    "ভাষা কোর্সের নামে \"কাজের ভিসা\" প্রতিশ্রুতিতে বিশ্বাস",
+    "সত্যায়িত কাগজ ছাড়া আবেদন",
+    "বিশ্ববিদ্যালয়ের ভিসা-রেটিং/স্বীকৃতি না দেখা"
+   ],
+   "links": [
+    [
+     "Korea Visa Portal",
+     "https://www.visa.go.kr/openPage.do?MENU_ID=10102"
+    ],
+    [
+     "Study in Korea",
+     "https://www.studyinkorea.go.kr/"
+    ],
+    [
+     "Korea Immigration Service",
+     "https://www.immigration.go.kr/immigration_eng/index.do"
+    ]
+   ],
+   "faq": [
+    [
+     "কোরিয়ায় পড়তে কোন ভিসা লাগে?",
+     "ডিগ্রি প্রোগ্রামের জন্য D-2 স্টুডেন্ট ভিসা (যেমন ব্যাচেলরে D-2-2)।"
+    ],
+    [
+     "কোরিয়ায় পড়া শেষে থাকা যায়?",
+     "চাকরি খোঁজার জন্য D-10 ভিসা আছে; শর্ত Korea Visa Portal-এ দেখুন।"
+    ],
+    [
+     "কোরিয়ায় ইনটেক কখন?",
+     "সাধারণত মার্চ (Spring) ও সেপ্টেম্বর (Fall)।"
+    ]
+   ],
+   "calc": {
+    "currency": "KRW",
+    "fees": []
+   }
+  }
+ ],
+ "scholarships": [
+  {
+   "slug": "chevening",
+   "name": "Chevening Scholarship",
+   "country": "uk",
+   "level": "মাস্টার্স (১ বছর)",
+   "covers": "সম্পূর্ণ অর্থায়িত (fully-funded)",
+   "bd": "হ্যাঁ, বাংলাদেশ যোগ্য দেশের তালিকায়",
+   "status": "২০২৭–২৮ সালের আবেদন বন্ধ হয়ে গেছে",
+   "url": "https://www.chevening.org/scholarship/bangladesh/"
+  },
+  {
+   "slug": "commonwealth",
+   "name": "Commonwealth Master's Scholarship",
+   "country": "uk",
+   "level": "এক বছরের টট মাস্টার্স (MBA নয়)",
+   "covers": "পূর্ণ টিউশন, বিমানভাড়া ও মাসিক £1,712 (লন্ডনে £2,000) ভাতা",
+   "bd": "হ্যাঁ; ন্যূনতম 2:1 সমমানের ফল ও নমিনেটরের মাধ্যমে আবেদন",
+   "status": "২০২৭/২৮ সালের আবেদন ২০ অক্টোবর ২০২৬-এ বন্ধ; ফল জুলাই ২০২৭-এর মধ্যে",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+  },
+  {
+   "slug": "mext",
+   "name": "MEXT (Japanese Government) Scholarship",
+   "country": "japan",
+   "level": "রিসার্চ (মাস্টার্স/পিএইচডি, ৩৫ বছরের কম), আন্ডারগ্র্যাজুয়েট (২৫ বছরের কম) ও অন্যান্য",
+   "covers": "রিসার্চ শিক্ষার্থীদের টিউশন মওকুফ ও মাসিক ¥143,000–145,000",
+   "bd": "দূতাবাস বা বিশ্ববিদ্যালয়ের সুপারিশে; দেশভেদে ধরন আলাদা",
+   "status": "সময়সূচি জাপান দূতাবাস/বিশ্ববিদ্যালয়ের ঘোষণায় দেখুন",
+   "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+  },
+  {
+   "slug": "mis",
+   "name": "Malaysia International Scholarship (MIS)",
+   "country": "malaysia",
+   "level": "পোস্টগ্র্যাজুয়েট",
+   "covers": "অফিসিয়াল গাইডলাইনে দেখুন",
+   "bd": "যোগ্য দেশের তালিকা গাইডলাইনে দেখুন",
+   "status": "২০২৬/২০২৭ সালের আবেদন বন্ধ",
+   "url": "https://biasiswa.mohe.gov.my/INTER/"
+  },
+  {
+   "slug": "fulbright",
+   "name": "Fulbright Foreign Student Program",
+   "country": "usa",
+   "level": "মাস্টার্স/পিএইচডি",
+   "covers": "অফিসিয়াল পাতায় দেখুন",
+   "bd": "ঢাকার মার্কিন দূতাবাসের ঘোষণা দেখুন",
+   "status": "সময়সূচি দূতাবাসের ঘোষণায়",
+   "url": "https://bd.usembassy.gov/"
+  },
+  {
+   "slug": "daad",
+   "name": "DAAD Scholarships",
+   "country": "germany",
+   "level": "মাস্টার্স, পিএইচডি ও গবেষণা",
+   "covers": "প্রোগ্রামভেদে আলাদা",
+   "bd": "DAAD-এর স্কলারশিপ ডেটাবেসে দেশ বেছে দেখুন",
+   "status": "প্রোগ্রামভেদে আলাদা সময়সূচি",
+   "url": "https://www.daad.de/en/studying-in-germany/scholarships/"
+  },
+  {
+   "slug": "gks",
+   "name": "Global Korea Scholarship (GKS)",
+   "country": "south-korea",
+   "level": "আন্ডারগ্র্যাজুয়েট ও গ্র্যাজুয়েট",
+   "covers": "অফিসিয়াল পাতায় দেখুন",
+   "bd": "দূতাবাস বা বিশ্ববিদ্যালয় ট্র্যাক — বার্ষিক নির্দেশিকা দেখুন",
+   "status": "বার্ষিক নির্দেশিকা অনুযায়ী",
+   "url": "https://www.studyinkorea.go.kr/"
+  }
+ ],
+ "tests": {
+  "ielts": {
+   "name": "IELTS",
+   "full": "International English Language Testing System",
+   "summary": "যুক্তরাজ্য, অস্ট্রেলিয়া, কানাডাসহ প্রায় সব দেশের বিশ্ববিদ্যালয় ও ভিসায় গ্রহণযোগ্য ইংরেজি পরীক্ষা।",
+   "facts": [
+    [
+     "স্কোর স্কেল",
+     "ব্যান্ড ০–৯; ওভারঅল ব্যান্ড চার অংশের গড়, নিকটতম অর্ধ-ব্যান্ডে রাউন্ড (.25 হলে উপরের অর্ধে, .75 হলে উপরের পূর্ণ ব্যান্ডে)",
+     "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+    ],
+    [
+     "মোট সময় (Academic)",
+     "২ ঘণ্টা ৪৫ মিনিট: Listening প্রায় ৩০ মিনিট, Reading ৬০ মিনিট, Writing ৬০ মিনিট, Speaking ১১–১৪ মিনিট",
+     "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+    ],
+    [
+     "মেয়াদ",
+     "ফল সাধারণত পরীক্ষার পর ২ বছর গ্রহণযোগ্য হিসেবে বিবেচনার সুপারিশ",
+     "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+    ],
+    [
+     "ফি (বাংলাদেশ)",
+     "ব্রিটিশ কাউন্সিল বা IDP-র বাংলাদেশ পাতায় সর্বশেষ ফি দেখুন",
+     "https://www.britishcouncil.org.bd/en/exam/ielts"
+    ]
+   ],
+   "tips": [
+    "Listening-এ গড়ে ৪০টির মধ্যে ১৬টি সঠিকে ব্যান্ড ৫, ২৩টিতে ৬, ৩০টিতে ৭, ৩৫টিতে ৮ (ielts.org-এর গড় হিসাব)।",
+    "Academic Reading-এ গড়ে ১৫টিতে ব্যান্ড ৫, ২৩টিতে ৬, ৩০টিতে ৭, ৩৫টিতে ৮।",
+    "ভিসার জন্য (যেমন UK) কখনো আলাদা অনুমোদিত সংস্করণ লাগে — আবেদনের আগে নিশ্চিত হোন।"
+   ],
+   "links": [
+    [
+     "IELTS (অফিসিয়াল)",
+     "https://ielts.org"
+    ],
+    [
+     "ব্রিটিশ কাউন্সিল বাংলাদেশ",
+     "https://www.britishcouncil.org.bd/en/exam/ielts"
+    ],
+    [
+     "IDP IELTS বাংলাদেশ",
+     "https://ielts.idp.com/bangladesh"
+    ]
+   ]
+  },
+  "pte": {
+   "name": "PTE Academic",
+   "full": "Pearson Test of English Academic",
+   "summary": "কম্পিউটারভিত্তিক ইংরেজি পরীক্ষা; দ্রুত ফল পাওয়া যায়, অস্ট্রেলিয়া ও যুক্তরাজ্যে বহুল গ্রহণযোগ্য।",
+   "facts": [
+    [
+     "স্কোর স্কেল",
+     "১০–৯০ (Global Scale of English)",
+     "https://www.pearsonpte.com/pte-academic"
+    ],
+    [
+     "সময় ও অংশ",
+     "মোট প্রায় ২ ঘণ্টা: Speaking ও Writing ৭৬–৮৪ মিনিট, Reading ২৩–৩০ মিনিট, Listening ৩১–৩৯ মিনিট",
+     "https://www.pearsonpte.com/pte-academic"
+    ],
+    [
+     "ফল",
+     "সাধারণত ২ কর্মদিবসে; কিছু ক্ষেত্রে ৫ কর্মদিবস পর্যন্ত",
+     "https://www.pearsonpte.com/pte-academic"
+    ],
+    [
+     "মেয়াদ",
+     "পরীক্ষার তারিখ থেকে ২ বছর",
+     "https://www.pearsonpte.com/pte-academic"
+    ],
+    [
+     "ফি (বাংলাদেশ)",
+     "দেশভেদে আলাদা — Pearson-এর ফি পাতায় বাংলাদেশ বেছে দেখুন",
+     "https://www.pearsonpte.com/pte-academic/test-centers-and-fees"
+    ]
+   ],
+   "tips": [
+    "পরীক্ষা পুরোটাই কম্পিউটারে, তাই টাইপিং ও মাইক্রোফোনে কথা বলার অনুশীলন করুন।",
+    "আপনার লক্ষ্য বিশ্ববিদ্যালয় PTE গ্রহণ করে কি না আগে দেখে নিন।"
+   ],
+   "links": [
+    [
+     "PTE Academic (অফিসিয়াল)",
+     "https://www.pearsonpte.com/pte-academic"
+    ],
+    [
+     "টেস্ট সেন্টার ও ফি",
+     "https://www.pearsonpte.com/pte-academic/test-centers-and-fees"
+    ]
+   ]
+  },
+  "duolingo": {
+   "name": "Duolingo English Test",
+   "full": "Duolingo English Test (DET)",
+   "summary": "বাসা থেকে অনলাইনে দেওয়া যায় এমন ইংরেজি পরীক্ষা; অনেক বিশ্ববিদ্যালয় ভর্তিতে গ্রহণ করে, তবে ভিসায় সব দেশ নেয় না।",
+   "facts": [
+    [
+     "কোথায় দেবেন",
+     "নিজের কম্পিউটারে অনলাইনে",
+     "https://englishtest.duolingo.com/applicants"
+    ],
+    [
+     "ফি, সময় ও স্কোর",
+     "অফিসিয়াল পাতায় সর্বশেষ তথ্য দেখুন",
+     "https://englishtest.duolingo.com/applicants"
+    ]
+   ],
+   "tips": [
+    "ভর্তির আগে নিশ্চিত হোন আপনার বিশ্ববিদ্যালয় ও প্রোগ্রাম DET গ্রহণ করে।",
+    "ভিসার জন্য ইংরেজি স্কোর লাগলে (যেমন UK, অস্ট্রেলিয়া) সেই দেশের স্বীকৃত পরীক্ষার তালিকা দেখুন।",
+    "শান্ত ঘর, ভালো ইন্টারনেট ও ওয়েবক্যাম লাগে; নিয়ম ভাঙলে ফল বাতিল হতে পারে।"
+   ],
+   "links": [
+    [
+     "Duolingo English Test (অফিসিয়াল)",
+     "https://englishtest.duolingo.com/applicants"
+    ]
+   ]
+  },
+  "gre": {
+   "name": "GRE General Test",
+   "full": "Graduate Record Examinations",
+   "summary": "যুক্তরাষ্ট্রসহ বিভিন্ন দেশের গ্র্যাজুয়েট প্রোগ্রামে ভর্তিতে চাওয়া হয় এমন পরীক্ষা (সব প্রোগ্রামে বাধ্যতামূলক নয়)।",
+   "facts": [
+    [
+     "ফি",
+     "USD 249 (৪টি প্রোগ্রামে স্কোর পাঠানো অন্তর্ভুক্ত; কিছু দেশে সামান্য আলাদা)",
+     "https://www.gre.org/"
+    ],
+    [
+     "সময়",
+     "১ ঘণ্টা ৫৮ মিনিট",
+     "https://www.gre.org/"
+    ],
+    [
+     "মেয়াদ ও পুনরায় পরীক্ষা",
+     "স্কোর ৫ বছর বৈধ; প্রতি ২১ দিনে একবার, ১২ মাসে সর্বোচ্চ ৫ বার",
+     "https://www.gre.org/"
+    ]
+   ],
+   "tips": [
+    "আপনার প্রোগ্রাম GRE চায় কি না দেখুন — অনেক প্রোগ্রাম এখন ঐচ্ছিক রেখেছে।",
+    "ফান্ডিং (TA/RA) প্রতিযোগিতায় ভালো স্কোর সহায়ক হতে পারে।"
+   ],
+   "links": [
+    [
+     "GRE (অফিসিয়াল)",
+     "https://www.gre.org/"
+    ]
+   ]
+  }
+ }
+}

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useRef } from "react"
+import StudyToolMount from "@/components/StudyToolMount"
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from "react-router"
 import { authApi, BACKEND_URL, blogApi, landingSource, modelTestsApi, pastPapersApi, siteApi, tokenStore } from "@/lib/api"
 import { prefetchApi } from "@/lib/use-api"
@@ -300,6 +301,9 @@ function AppRoutes() {
           <Route path="pdf-library" element={<ServerPage />} />
           <Route path="districts" element={<ServerPage />} />
           <Route path="districts/:district" element={<ServerPage />} />
+          <Route path="study-abroad" element={<ServerPage />} />
+          <Route path="study-abroad/tools/:tool" element={<ServerPage><StudyToolMount /></ServerPage>} />
+          <Route path="study-abroad/*" element={<ServerPage />} />
           <Route path="quiz" element={<Navigate to="/daily" replace />} />
           <Route path="about" element={<About />} />
           <Route path="advertise" element={<Advertise />} />

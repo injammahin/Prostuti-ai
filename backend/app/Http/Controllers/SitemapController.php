@@ -13,6 +13,7 @@ use App\Services\PageShell;
 use App\Services\PublicPage;
 use App\Services\QuestionPages;
 use App\Services\ReferencePages;
+use App\Services\StudyAbroadPages;
 use Illuminate\Http\Response;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
@@ -82,6 +83,7 @@ class SitemapController extends Controller
             '/exams' => null,
             '/contact' => null,
             ...ReferencePages::paths(),
+            ...StudyAbroadPages::paths(),
             ...(isset($content['advertise']) ? ['/advertise' => Carbon::parse($content['advertise']['updated'])] : []),
             ...LiveExam::query()->published()->orderByDesc('starts_at')->get(['slug', 'updated_at'])->mapWithKeys(fn (LiveExam $e): array => ["/live-exam/{$e->slug}" => $e->updated_at]),
             ...collect($content['exams'] ?? [])->mapWithKeys(fn (array $exam): array => ["/exams/{$exam['slug']}" => null]),

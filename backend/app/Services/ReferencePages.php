@@ -274,7 +274,8 @@ class ReferencePages
         ];
         $media = self::media()[$slug] ?? [];
         $hero = $media['hero'] ?? null;
-        $places = collect($district['places'])->map(fn (string $place): array => ['name' => $place, ...($media['places'][$place] ?? [])]);
+        $places = collect($district['places'])->map(fn (string $place): array => ['name' => $place, ...($media['places'][$place] ?? [])])
+            ->sortBy(fn (array $place): bool => empty($place['image']))->values();
         $area = isset($media['area_km2']) ? Bangla::digits(number_format($media['area_km2'], 2)) : null;
         $population = isset($media['population']) ? Bangla::digits(number_format($media['population'])) : null;
         $populationYear = isset($media['population_year']) ? Bangla::digits((string) $media['population_year']) : null;
@@ -366,7 +367,7 @@ class ReferencePages
      * @param  list<array{string, string}>  $faq
      * @return array<string, mixed>
      */
-    private static function faqLd(array $faq): array
+    public static function faqLd(array $faq): array
     {
         return [
             '@type' => 'FAQPage',

@@ -1,6 +1,6 @@
 <div class="bn mx-auto max-w-5xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.crumbs')
-    @include('seo.partials.study-hero', ['kicker' => 'Study Abroad Guide · বাংলাদেশি শিক্ষার্থীদের জন্য', 'heading' => 'বিদেশে উচ্চশিক্ষা — সম্পূর্ণ গাইড', 'lead' => 'ভিসার খরচ, ব্যাংক ব্যালান্স, প্রয়োজনীয় কাগজ, স্কলারশিপ, পড়ার সময় কাজ ও পড়া শেষে থাকার সুযোগ — প্রতিটি তথ্য সংশ্লিষ্ট দেশের অফিসিয়াল সূত্র থেকে, লিংকসহ।'])
+    @include('seo.partials.study-hero', ['kicker' => 'Study Abroad Guide · Bangladesh', 'heading' => 'বিদেশে উচ্চশিক্ষা — সম্পূর্ণ গাইড', 'lead' => 'ভিসার খরচ, ব্যাংক ব্যালান্স, প্রয়োজনীয় কাগজ, স্কলারশিপ, পড়ার সময় কাজ ও পড়া শেষে থাকার সুযোগ — প্রতিটি তথ্য সংশ্লিষ্ট দেশের অফিসিয়াল সূত্র থেকে, লিংকসহ।'])
 
     <h2 class="mt-12 text-xl font-extrabold text-slate-900 md:text-2xl">দেশভিত্তিক গাইড</h2>
     <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

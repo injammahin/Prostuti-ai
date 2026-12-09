@@ -11,7 +11,7 @@
         @endif
     </section>
 
-    <ul class="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
+    <ul class="mt-4 grid grid-cols-3 gap-3">
         @foreach ($advertise['stats'] as [$value, $label])
             <li class="card p-4 text-center"><strong class="block text-2xl text-primary">{{ $value }}</strong><span class="text-sm text-muted-foreground">{{ $label[0] }} · <span lang="bn">{{ $label[1] }}</span></span></li>
         @endforeach

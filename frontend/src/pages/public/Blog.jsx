@@ -11,6 +11,7 @@ import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 import { LeadPost, PostCard } from "@/components/BlogCards"
+import { useSearchLog } from "@/lib/use-search-log"
 
 export default function Blog() {
   const { L } = useApp()
@@ -41,6 +42,7 @@ export default function Blog() {
         (!needle || `${p.title} ${p.excerpt} ${(p.tags || []).join(" ")}`.toLowerCase().includes(needle))
     )
   }, [posts, category, q])
+  useSearchLog(q, "blog", list.length)
 
   const [lead, ...rest] = list
   const filtering = category !== "all" || q.trim() !== ""

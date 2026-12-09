@@ -267,25 +267,59 @@ class ReferencePages
             ["{$district['name_bn']} জেলায় কয়টি উপজেলা?", "{$district['name_bn']} জেলায় {$count}টি উপজেলা: ".collect($district['upazilas'])->pluck('name_bn')->implode(', ').'।'],
             ["{$district['name_bn']} জেলার দর্শনীয় স্থান কী কী?", implode(', ', $district['places']).'।'],
         ];
-        $neighbours = collect($data['districts'])->where('division', $district['division'])->where('slug', '!=', $slug)->values();
+        $media = self::media()[$slug] ?? [];
+        $hero = $media['hero'] ?? null;
+        $places = collect($district['places'])->map(fn (string $place): array => ['name' => $place, ...($media['places'][$place] ?? [])]);
+        $area = isset($media['area_km2']) ? Bangla::digits(number_format($media['area_km2'], 2)) : null;
+        $population = isset($media['population']) ? Bangla::digits(number_format($media['population'])) : null;
+        $populationYear = isset($media['population_year']) ? Bangla::digits((string) $media['population_year']) : null;
+        if ($area) {
+            $faq[] = ["{$district['name_bn']} জেলার আয়তন কত?", "{$district['name_bn']} জেলার আয়তন প্রায় {$area} বর্গকিলোমিটার।"];
+        }
+        if ($population) {
+            $faq[] = ["{$district['name_bn']} জেলার জনসংখ্যা কত?", "{$district['name_bn']} জেলার জনসংখ্যা ".($populationYear ? "{$populationYear} সালের হিসাবে " : '')."প্রায় {$population} জন।"];
+        }
+        $neighbours = collect($data['districts'])->where('division', $district['division'])->where('slug', '!=', $slug)
+            ->map(fn (array $other): array => [...$other, 'thumb' => self::media()[$other['slug']]['hero']['thumb'] ?? null])->values();
+        $imageLd = fn (array $image, string $name): array => [
+            '@type' => 'ImageObject',
+            'contentUrl' => PublicPage::absolute($image['src']),
+            'name' => $name,
+            'creditText' => $image['author'],
+            'creator' => ['@type' => 'Person', 'name' => $image['author']],
+            'copyrightNotice' => "{$image['author']}, {$image['license']}",
+            'license' => $image['license_url'] ?? $image['file_url'],
+            'acquireLicensePage' => $image['file_url'],
+        ];
 
         return new PublicPage(
             path: $path,
-            title: PublicPage::searchTitle("{$district['name_bn']} জেলা: ইতিহাস, দর্শনীয় স্থান ও উপজেলা | {$district['name']}"),
-            description: PublicPage::fit("{$district['name_bn']} জেলার তথ্য: {$division['name_bn']} বিভাগের এই জেলায় {$count}টি উপজেলা। দর্শনীয় স্থান: ".implode(', ', array_slice($district['places'], 0, 4)).'। ইতিহাস ও সাধারণ জ্ঞান।', 160),
+            title: PublicPage::searchTitle("{$district['name_bn']} জেলা: দর্শনীয় স্থান, ইতিহাস, উপজেলা ও তথ্য | {$district['name']}"),
+            description: PublicPage::fit("{$district['name_bn']} জেলার দর্শনীয় স্থান ছবিসহ: ".implode(', ', array_slice($district['places'], 0, 3))."। {$division['name_bn']} বিভাগের এই জেলার ইতিহাস, {$count}টি উপজেলা".($area ? ", আয়তন {$area} বর্গকিমি" : '').' ও পরীক্ষার তথ্য।', 160),
             view: 'seo.district',
-            viewData: ['district' => $district, 'division' => $division, 'neighbours' => $neighbours, 'faq' => $faq, 'count' => $count],
+            viewData: ['district' => $district, 'division' => $division, 'neighbours' => $neighbours, 'faq' => $faq, 'count' => $count, 'media' => $media, 'hero' => $hero, 'places' => $places, 'area' => $area, 'population' => $population, 'populationYear' => $populationYear],
             lang: 'bn',
             type: 'article',
+            image: $hero['src'] ?? null,
             jsonLd: [
-                [
-                    '@type' => 'Place',
+                array_filter([
+                    '@type' => ['Place', 'AdministrativeArea'],
                     'name' => "{$district['name_bn']} জেলা ({$district['name']} District)",
+                    'alternateName' => "{$district['name']} District",
+                    'description' => $district['about'],
                     'url' => PublicPage::absolute($path),
+                    'image' => $hero ? $imageLd($hero, "{$district['name_bn']} জেলা") : null,
                     'geo' => ['@type' => 'GeoCoordinates', 'latitude' => $district['lat'], 'longitude' => $district['lon']],
                     'containedInPlace' => ['@type' => 'AdministrativeArea', 'name' => "{$division['name']} Division, Bangladesh"],
-                    'sameAs' => [$district['website']],
-                ],
+                    'containsPlace' => $places->map(fn (array $place): array => array_filter([
+                        '@type' => 'TouristAttraction',
+                        'name' => $place['name'],
+                        'description' => $place['summary'] ?? null,
+                        'image' => isset($place['image']) ? $imageLd($place['image'], $place['name']) : null,
+                        'sameAs' => $place['url'] ?? null,
+                    ]))->all(),
+                    'sameAs' => array_values(array_filter([$district['website'], $media['intro_url'] ?? null, isset($media['wikidata']) ? "https://www.wikidata.org/wiki/{$media['wikidata']}" : null])),
+                ]),
                 self::faqLd($faq),
             ],
             crumbs: ['Home' => '/', '৬৪ জেলা' => '/districts', "{$district['name_bn']} জেলা" => $path],
@@ -323,5 +357,19 @@ class ReferencePages
         static $data;
 
         return $data ??= json_decode((string) file_get_contents(resource_path('data/districts.json')), true);
+    }
+
+    /**
+     * Photos (Wikimedia Commons, with author and licence), area, population and Wikipedia intros per district slug.
+     *
+     * @return array<string, array<string, mixed>>
+     */
+    public static function media(): array
+    {
+        static $media;
+
+        $file = resource_path('data/district-media.json');
+
+        return $media ??= is_file($file) ? json_decode((string) file_get_contents($file), true) : [];
     }
 }

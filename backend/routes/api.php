@@ -90,6 +90,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('ai/viva/tts', [AiVivaController::class, 'tts'])->middleware('throttle:60,1,ai-viva-tts')->name('ai.viva.tts');
     Route::post('reports', [ReportController::class, 'store'])->middleware('throttle:10,1,reports')->name('reports.store');
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
+    Route::post('search-log', [TrackingController::class, 'search'])->middleware('throttle:60,1,search-log')->name('search-log');
 
     Route::prefix('practice/sessions')->name('practice.')->middleware('throttle:120,1,practice')->group(function () {
         Route::post('/', [PracticeSessionController::class, 'store'])->name('store');

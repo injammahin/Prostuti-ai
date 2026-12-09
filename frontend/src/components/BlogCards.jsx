@@ -11,7 +11,7 @@ const smallCover = (url) => url.replace(/^\/covers\/bcs\/([^/]+)\.jpg$/, "/cover
 
 function Cover({ post, className }) {
   return post.cover_image ? (
-    <img src={smallCover(post.cover_image)} alt="" width="640" height="357" loading="lazy" decoding="async" className={cn("w-full object-cover", className)} />
+    <img src={smallCover(post.cover_image)} alt={post.title} width="640" height="357" loading="lazy" decoding="async" className={cn("w-full object-cover", className)} />
   ) : (
     <div className={cn("hero grid w-full place-items-center", className)}>
       <FontAwesomeIcon icon={faNewspaper} className="text-4xl text-white/40" />

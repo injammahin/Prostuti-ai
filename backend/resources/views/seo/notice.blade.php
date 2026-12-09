@@ -231,7 +231,7 @@
             <section class="mt-6">
                 <h2 class="{{ $sectionTitle }}">{!! $icon('document', 'size-5 text-primary') !!} Official circular <span class="bn font-semibold text-muted-foreground" lang="bn">(মূল বিজ্ঞপ্তি)</span></h2>
                 @if ($circular['image'])
-                    <a href="{{ $circular['url'] }}" target="_blank" rel="noopener" class="mt-3 block overflow-hidden rounded-2xl border"><img src="{{ $circular['url'] }}" alt="{{ $notice['heading'] ?? $notice['title'] }} – official circular" loading="lazy" decoding="async" class="w-full"></a>
+                    <a href="{{ $circular['url'] }}" target="_blank" rel="noopener" class="mt-3 block overflow-hidden rounded-2xl border"><img src="{{ $circular['url'] }}" alt="{{ $notice['heading'] ?? $notice['title'] }} – অফিসিয়াল নিয়োগ বিজ্ঞপ্তি" loading="lazy" decoding="async" class="w-full"></a>
                 @else
                     <a href="{{ $circular['url'] }}" target="_blank" rel="noopener" class="{{ $button }} mt-3 w-full border bg-card sm:w-auto">{!! $icon('document') !!} Download the circular (PDF)</a>
                 @endif

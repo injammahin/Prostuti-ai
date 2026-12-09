@@ -7,7 +7,7 @@ const privacy = [
   ["What we collect", "আমরা যা সংগ্রহ করি", [
     ["Account: your name, email address and, if you add it, your mobile number. If you sign in with Google, we also receive your Google account ID and profile picture. Passwords are stored only in encrypted (hashed) form.", "অ্যাকাউন্ট: আপনার নাম, ইমেইল এবং দিলে মোবাইল নম্বর। গুগল দিয়ে সাইন ইন করলে গুগল অ্যাকাউন্ট আইডি ও প্রোফাইল ছবি। পাসওয়ার্ড শুধু এনক্রিপ্ট (হ্যাশ) করা অবস্থায় থাকে।"],
     ["Study records: the questions you answer, your test results, mistakes and the exam you are preparing for.", "পড়াশোনার তথ্য: আপনার উত্তর, পরীক্ষার ফল, ভুল এবং কোন পরীক্ষার প্রস্তুতি নিচ্ছেন।"],
-    ["Visits: the pages opened, where you came from, your device type and browser, and a random ID kept in your browser so we can count visitors.", "ভিজিট: কোন পাতা দেখলেন, কোথা থেকে এলেন, ডিভাইস ও ব্রাউজারের ধরন এবং দর্শক গোনার জন্য ব্রাউজারে রাখা একটি এলোমেলো আইডি।"],
+    ["Visits: the pages opened, where you came from, your device type and browser, and a random ID kept in your browser so we can count visitors. What you type in the site's search boxes is saved too, so we can add what people look for.", "ভিজিট: কোন পাতা দেখলেন, কোথা থেকে এলেন, ডিভাইস ও ব্রাউজারের ধরন এবং দর্শক গোনার জন্য ব্রাউজারে রাখা একটি এলোমেলো আইডি। সাইটের সার্চ বক্সে যা খোঁজেন তাও সংরক্ষণ করা হয়, যাতে মানুষ যা খোঁজে তা আমরা যোগ করতে পারি।"],
     ["Activity log: actions such as signing in or starting a practice, with your IP address, to keep the service safe.", "কার্যকলাপের লগ: সাইন ইন বা অনুশীলন শুরুর মতো কাজ ও আইপি ঠিকানা, সেবা নিরাপদ রাখার জন্য।"],
     ["Reports: what you write when you report a mistake in a question or notice.", "রিপোর্ট: প্রশ্ন বা নোটিশের ভুল জানাতে আপনি যা লেখেন।"],
   ]],

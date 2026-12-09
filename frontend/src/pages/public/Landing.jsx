@@ -148,7 +148,7 @@ export default function Landing() {
 
           {/* Illustration composition */}
           <div className="relative mx-auto w-full max-w-[26.5rem]">
-            <Illustration name="desk" priority circle={false} className="aspect-square w-full" alt="Student preparing at a desk" />
+            <Illustration name="desk" priority circle={false} className="aspect-square w-full" alt="বিসিএস ও সরকারি চাকরির পরীক্ষার প্রস্তুতি নিচ্ছেন একজন শিক্ষার্থী" />
 
 
             <div className="float-slow absolute top-[4%] -right-1 flex items-center gap-2.5 rounded-2xl border border-white/80 bg-white/90 p-3 shadow-lift backdrop-blur-md sm:-right-6 dark:border-border dark:bg-card/90">
@@ -294,7 +294,7 @@ export default function Landing() {
       {/* How it works */}
       <section className="mx-auto max-w-6xl px-4 pt-16 md:pt-24">
         <div className="grid items-center gap-10 lg:grid-cols-2">
-          <Illustration name="think" circle={false} className="mx-auto aspect-square w-full max-w-[22rem]" alt="Student planning her study" />
+          <Illustration name="think" circle={false} className="mx-auto aspect-square w-full max-w-[22rem]" alt="পড়াশোনার রুটিন ও প্রস্তুতির পরিকল্পনা করছেন একজন শিক্ষার্থী" />
           <div>
             <Pill tone="primary" className="px-3 py-1">{L("How it works", "যেভাবে কাজ করে")}</Pill>
             <h2 className="mt-3 text-[1.75rem] leading-tight font-extrabold md:text-4xl">{L("Three steps to a better score", "ভালো স্কোরের তিন ধাপ")}</h2>

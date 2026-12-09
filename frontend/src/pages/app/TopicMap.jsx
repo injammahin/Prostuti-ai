@@ -11,6 +11,7 @@ import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
+import { useSearchLog } from "@/lib/use-search-log"
 
 /** One blue scale (the site's primary colour) for every heat level. */
 function heatClass(count) {
@@ -83,6 +84,7 @@ export default function TopicMap({ publicView = false }) {
       return true
     })
   }, [data, selectedSubject, search])
+  useSearchLog(search, "topics", filteredTopics.length)
 
   const recentPapers = useMemo(() => {
     const list = data?.papers ?? []

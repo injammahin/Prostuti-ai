@@ -11,6 +11,7 @@ import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
 import { useNoticesVersion } from "@/lib/notices-store"
 import { useSeo } from "@/lib/seo"
+import { useSearchLog } from "@/lib/use-search-log"
 
 const typeFilters = [
   { value: "all", label: "All", bn: "সব" },
@@ -54,6 +55,7 @@ export default function Notices({ inApp = false }) {
       ),
     [type, exam, mine, q, followed, noticesVersion]
   )
+  useSearchLog(q, "notices", list.length)
 
   const body = (
     <>

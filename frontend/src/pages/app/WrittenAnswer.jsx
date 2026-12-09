@@ -154,7 +154,7 @@ export default function WrittenAnswer() {
           <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
             {photos.map((p, i) => (
               <div key={i} className="relative aspect-[3/4] overflow-hidden rounded-xl border bg-muted">
-                <img src={p.url} alt={`Page ${i + 1}`} className="size-full object-cover" />
+                <img src={p.url} alt={`পৃষ্ঠা ${i + 1}`} className="size-full object-cover" />
                 <span className="absolute bottom-1 left-1 rounded-full bg-black/60 px-2 text-xs text-white">p{i + 1}</span>
                 <button
                   onClick={() => setPhotos(photos.filter((_, j) => j !== i))}

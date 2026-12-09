@@ -27,6 +27,7 @@ import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
 import { COMPLETE_SHARE, examLink } from "@/lib/papers"
 import { cn } from "@/lib/utils"
+import { useSearchLog } from "@/lib/use-search-log"
 
 /** Printed BCS papers label options ক খ গ ঘ, even for English questions. */
 const LETTERS = ["ক", "খ", "গ", "ঘ", "ঙ"]
@@ -126,6 +127,7 @@ export default function PaperSolutions() {
     }
     return list
   }, [questions, subject, searchQuery])
+  useSearchLog(searchQuery, "papers", filteredQuestions.length)
 
   /** Consecutive questions of the same subject form one section, like the printed paper's parts. */
   const sections = useMemo(() => {

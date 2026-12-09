@@ -30,6 +30,7 @@ import { exams } from "@/lib/data"
 import { questionBankApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
+import { useSearchLog } from "@/lib/use-search-log"
 
 const LETTERS = ["ক", "খ", "গ", "ঘ", "ঙ"]
 
@@ -61,6 +62,7 @@ export default function QuestionBank() {
 
   const [loading, setLoading] = useState(true)
   const [loadingMore, setLoadingMore] = useState(false)
+  useSearchLog(searchQuery, "question-bank", loading ? null : meta.total)
   const [error, setError] = useState(null)
 
   const [showAnswers, setShowAnswers] = useState(true)

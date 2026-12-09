@@ -6,9 +6,11 @@ use App\Http\Controllers\Controller;
 use App\Models\ActivityLog;
 use App\Models\DailyQuizAttempt;
 use App\Models\PageView;
+use App\Models\SearchLog;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\Validation\Rule;
 
 class TrackingController extends Controller
 {
@@ -37,6 +39,33 @@ class TrackingController extends Controller
             'referrer' => $this->externalReferrer($validated['referrer'] ?? null, $request),
             'device' => PageView::deviceFrom($userAgent),
             'browser' => PageView::browserFrom($userAgent),
+        ]);
+
+        return response()->noContent();
+    }
+
+    /**
+     * Record what a visitor searched for and how many results they got.
+     */
+    public function search(Request $request): Response
+    {
+        $validated = $request->validate([
+            'query' => ['required', 'string', 'min:2', 'max:120'],
+            'source' => ['required', 'string', Rule::in(array_keys(SearchLog::SOURCES))],
+            'results' => ['nullable', 'integer', 'min:0'],
+            'visitor_id' => ['nullable', 'string', 'max:36'],
+            'path' => ['nullable', 'string', 'max:255'],
+        ]);
+
+        $user = $request->user('sanctum') ?? $request->user('web');
+        if ($user?->isHiddenFromAnalytics() || $this->isAutomated($request)) {
+            return response()->noContent();
+        }
+
+        SearchLog::query()->create([
+            ...$validated,
+            'normalized' => SearchLog::normalize($validated['query']),
+            'user_id' => $user?->id,
         ]);
 
         return response()->noContent();

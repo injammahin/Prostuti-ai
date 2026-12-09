@@ -59,7 +59,8 @@ class ReferencePagesTest extends TestCase
             ->assertSee('কক্সবাজার জেলা')
             ->assertSee('টেকনাফ')
             ->assertSee('<link rel="canonical" data-server href="https://bd3schools.com/districts/coxs-bazar" />', false)
-            ->assertSee('"@type":"Place"', false);
+            ->assertSee('"@type":["Place","AdministrativeArea"]', false)
+            ->assertSee('"@type":"TouristAttraction"', false);
 
         $this->get('/districts')->assertOk()->assertSee('/districts/chapainawabganj', false);
         $this->get('/districts/nope')->assertNotFound()->assertSee('পাতাটি খুঁজে পাওয়া যায়নি');

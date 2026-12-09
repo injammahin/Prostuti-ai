@@ -9,6 +9,7 @@ import { notices } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
 import { useNoticesVersion } from "@/lib/notices-store"
 import ServerPage from "@/pages/public/ServerPage"
+import { useSearchLog } from "@/lib/use-search-log"
 
 /** The public notice board: Laravel's list, with a search through the newest notices. */
 export default function NoticeBoard() {
@@ -20,6 +21,7 @@ export default function NoticeBoard() {
     return words ? notices.filter((n) => [n.title, n.title_bn, n.org, n.post, n.summary, n.summary_bn].join(" ").toLowerCase().includes(words)) : null
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, version])
+  useSearchLog(q, "notices", found ? found.length : null)
 
   return (
     <>

@@ -27,6 +27,7 @@ import { useApp } from "@/lib/app-context"
 import { questionSearchApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
+import { useSearchLog } from "@/lib/use-search-log"
 
 const LETTERS = ["ক", "খ", "গ", "ঘ", "ঙ"]
 const QUICK_QUERIES = ["সুরবালা", "Article 70", "Binary", "বাগধারা", "সন্ধি", "Liberation War"]
@@ -54,6 +55,7 @@ export default function QuestionSearch({ publicView = false }) {
   const [loading, setLoading] = useState(true)
   const [loadingMore, setLoadingMore] = useState(false)
   const [error, setError] = useState(null)
+  useSearchLog(query, window.location.pathname.startsWith("/app") ? "app" : "questions", loading ? null : meta.total + notices.length)
 
   const [showAnswers, setShowAnswers] = useState(true)
   const [allExplanations, setAllExplanations] = useState(false)

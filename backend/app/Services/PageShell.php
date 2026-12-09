@@ -92,7 +92,11 @@ class PageShell
     public static function refresh(): void
     {
         Cache::forever(self::VERSION_KEY, (int) Cache::get(self::VERSION_KEY, 1) + 1);
+        self::$changed = true;
     }
+
+    /** Set when content changed during this request: the web server's page cache is cleared too (see PageCache). */
+    public static bool $changed = false;
 
     public static function render(PublicPage $page): string
     {

@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\TopicFrequencyController;
+use App\Http\Middleware\PageCache;
 use App\Models\LiveExam;
 use App\Models\Post;
 use App\Services\ExamPages;
@@ -457,12 +458,24 @@ class PublicPageController extends Controller
             ->header('Cache-Control', 'no-cache');
     }
 
+    /**
+     * A public page, the same for every visitor: LiteSpeed may serve it for 10 minutes without running PHP (cleared
+     * at once when content changes, see PageCache), and a browser that already has it gets a short "not modified".
+     */
     private function respond(string $html, int $status = 200): Response
     {
-        return response($html, $status)
+        $response = response($html, $status)
             ->header('Content-Type', 'text/html; charset=utf-8')
-            ->header('Cache-Control', 'no-cache');
+            ->header('Cache-Control', 'no-cache')
+            ->header('X-LiteSpeed-Cache-Control', 'public,max-age='.self::SERVER_CACHE_SECONDS)
+            ->header('X-LiteSpeed-Tag', PageCache::TAG);
+        $response->setEtag(md5($html));
+        $response->isNotModified(request());
+
+        return $response;
     }
+
+    private const SERVER_CACHE_SECONDS = 600;
 
     /**
      * @return Collection<int, array<string, mixed>>

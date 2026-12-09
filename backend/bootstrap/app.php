@@ -3,6 +3,7 @@
 use App\Http\Controllers\PublicPageController;
 use App\Http\Middleware\BlockBadBots;
 use App\Http\Middleware\FastApiResponses;
+use App\Http\Middleware\PageCache;
 use App\Services\PageShell;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -29,6 +30,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->api(append: FastApiResponses::class);
         // Scrapers and SEO crawlers get a 403 before any work is done (Cloudflare's backup).
         $middleware->prepend(BlockBadBots::class);
+        $middleware->append(PageCache::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

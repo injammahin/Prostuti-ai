@@ -10,7 +10,8 @@
     {{-- Hero: the district's photo, full width --}}
     <header class="relative isolate overflow-hidden bg-[#0b1f3a] text-white">
         @if ($hero)
-            <img src="{{ $hero['src'] }}" alt="{{ $district['name_bn'] }} জেলা – {{ $district['name'] }} District, Bangladesh" width="{{ $hero['width'] }}" height="{{ $hero['height'] }}" fetchpriority="high" decoding="async" class="absolute inset-0 -z-10 size-full object-cover">
+            @php($small = str_replace('.webp', '-800.webp', $hero['src']))
+            <img src="{{ $hero['src'] }}" @if ($hero['width'] >= 1200) srcset="{{ $small }} 800w, {{ $hero['src'] }} {{ $hero['width'] }}w" sizes="(min-width: 1024px) 1024px, 100vw" @endif alt="{{ $district['name_bn'] }} জেলা – {{ $district['name'] }} District, Bangladesh" width="{{ $hero['width'] }}" height="{{ $hero['height'] }}" fetchpriority="high" decoding="async" class="absolute inset-0 -z-10 size-full object-cover">
             <div class="absolute inset-0 -z-10 bg-gradient-to-t from-[#06142a] via-[#06142a]/60 to-[#06142a]/10" aria-hidden="true"></div>
         @else
             <div class="hero absolute inset-0 -z-10" aria-hidden="true"></div>

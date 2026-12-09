@@ -1,3 +1,8 @@
+# LiteSpeed page cache: public pages that send X-LiteSpeed-Cache-Control are served without running PHP.
+<IfModule LiteSpeed>
+    CacheLookup on
+</IfModule>
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes

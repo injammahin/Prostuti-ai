@@ -3,41 +3,77 @@
 
     $yearBn = Bangla::digits($year);
     $weekdays = ['রবি', 'সোম', 'মঙ্গল', 'বুধ', 'বৃহঃ', 'শুক্র', 'শনি'];
+    $now = \App\Services\Calendars::today();
+    $gradients = ['from-sky-500 to-blue-700', 'from-rose-500 to-pink-600', 'from-amber-400 to-orange-600', 'from-red-500 to-rose-700', 'from-emerald-500 to-teal-700', 'from-cyan-500 to-sky-700', 'from-indigo-500 to-blue-800', 'from-teal-500 to-emerald-700', 'from-violet-500 to-purple-700', 'from-orange-400 to-amber-700', 'from-fuchsia-500 to-pink-700', 'from-blue-600 to-indigo-800'];
+    $holidayTotal = $months->sum(fn ($month) => $month['holidays']->count());
 @endphp
 <div class="bn mx-auto max-w-6xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.crumbs')
 
-    <section class="hero rounded-3xl px-6 py-9 md:px-10 md:py-12">
-        <p class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold">ইংরেজি · বাংলা তারিখ · সরকারি ছুটি</p>
-        <h1 class="mt-4 text-[1.9rem] leading-tight font-extrabold md:text-[2.7rem]">{{ $yearBn }} সালের ক্যালেন্ডার</h1>
-        <p class="mt-1 text-lg font-semibold text-white/85" lang="en">Bangladesh Calendar {{ $year }} with holidays</p>
-        <p class="mt-4 max-w-2xl leading-relaxed text-white/90">১২ মাসের প্রতিটি দিনের সঙ্গে বাংলা তারিখ (বঙ্গাব্দ) এবং সব সরকারি ছুটি রঙ দিয়ে চিহ্নিত। ছুটির দিনে কার্সর রাখলে বা ট্যাপ করলে উপলক্ষ দেখবেন।</p>
-        <div class="mt-6 flex flex-wrap gap-3 text-sm">
-            <span class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 font-semibold text-foreground"><span class="size-3 rounded-full bg-rose-500"></span> সরকারি ছুটি</span>
-            <span class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 font-semibold text-foreground"><span class="size-3 rounded-full bg-sky-200"></span> শুক্র ও শনিবার</span>
-            <a href="/holidays-{{ $year }}" class="inline-flex items-center rounded-full bg-amber-400 px-3 py-1.5 font-bold text-[#0b1f3a]">ছুটির পূর্ণ তালিকা →</a>
+    {{-- Hero --}}
+    <section class="relative isolate overflow-hidden rounded-[28px] bg-[#0a1a33] px-6 py-10 text-white shadow-[0_30px_60px_-30px_rgba(10,26,51,.8)] md:px-12 md:py-14">
+        <div class="absolute -top-24 -left-20 -z-10 size-80 rounded-full bg-sky-500/35 blur-3xl" aria-hidden="true"></div>
+        <div class="absolute -right-16 -bottom-28 -z-10 size-96 rounded-full bg-fuchsia-500/25 blur-3xl" aria-hidden="true"></div>
+        <div class="absolute inset-0 -z-10 bg-[linear-gradient(rgba(255,255,255,.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.05)_1px,transparent_1px)] [background-size:36px_36px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" aria-hidden="true"></div>
+        <div class="grid items-center gap-10 md:grid-cols-[1.2fr_1fr]">
+            <div>
+                <p class="inline-flex rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-bold backdrop-blur">ইংরেজি · বাংলা তারিখ · সরকারি ছুটি</p>
+                <h1 class="mt-5 text-[2.2rem] leading-tight font-extrabold md:text-[3.1rem]"><span class="bg-gradient-to-r from-amber-200 to-rose-300 bg-clip-text text-transparent">{{ $yearBn }}</span> সালের ক্যালেন্ডার</h1>
+                <p class="mt-2 text-lg font-semibold text-white/80" lang="en">Bangladesh Calendar {{ $year }} with holidays</p>
+                <p class="mt-4 max-w-xl leading-relaxed text-white/85">১২ মাসের প্রতিটি দিনের সঙ্গে বাংলা তারিখ (বঙ্গাব্দ) এবং সব সরকারি ছুটি রঙ দিয়ে চিহ্নিত। ছুটির দিনে কার্সর রাখলে বা ট্যাপ করলে উপলক্ষ দেখবেন।</p>
+                <div class="mt-6 flex flex-wrap gap-2 text-sm">
+                    <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 font-semibold backdrop-blur"><span class="size-3 rounded-full bg-gradient-to-br from-rose-400 to-pink-600"></span> সরকারি ছুটি</span>
+                    <span class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 font-semibold backdrop-blur"><span class="size-3 rounded-full bg-sky-300"></span> শুক্র ও শনিবার</span>
+                    <a href="/holidays-{{ $year }}" class="inline-flex items-center rounded-full bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-1.5 font-bold text-[#0a1a33] shadow-lg transition hover:-translate-y-0.5">ছুটির পূর্ণ তালিকা →</a>
+                </div>
+            </div>
+            {{-- Months at a glance --}}
+            <nav class="grid grid-cols-4 gap-2" aria-label="মাস">
+                @foreach ($months as $index => $month)
+                    <a href="#month-{{ $index + 1 }}" class="group relative overflow-hidden rounded-xl border border-white/15 bg-white/10 px-2 py-2.5 text-center backdrop-blur transition hover:-translate-y-0.5 hover:bg-white/20">
+                        <span class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r {{ $gradients[$index] }}" aria-hidden="true"></span>
+                        <span class="block text-sm font-extrabold">{{ $month['name'] }}</span>
+                        <span class="block text-[11px] text-white/70">{{ $month['holidays']->count() ? Bangla::digits($month['holidays']->count()).'টি ছুটি' : 'ছুটি নেই' }}</span>
+                    </a>
+                @endforeach
+            </nav>
         </div>
     </section>
 
+    <ul class="relative z-10 -mt-6 grid grid-cols-3 gap-3 px-2 md:px-6">
+        @foreach ([['১২', 'মাস', 'from-sky-500 to-blue-700'], [Bangla::digits($months->sum(fn ($month) => $month['days']->count())), 'দিন', 'from-emerald-400 to-teal-700'], [Bangla::digits($holidayTotal), 'সরকারি ছুটি', 'from-rose-500 to-pink-600']] as [$value, $label, $gradient])
+            <li class="relative overflow-hidden rounded-2xl border border-white/70 bg-white/90 p-4 text-center shadow-[0_1px_0_rgba(255,255,255,.8)_inset,0_18px_40px_-22px_rgba(10,26,51,.45)] backdrop-blur dark:border-border dark:bg-card">
+                <span class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r {{ $gradient }}" aria-hidden="true"></span>
+                <strong class="block bg-gradient-to-br {{ $gradient }} bg-clip-text text-3xl font-black text-transparent md:text-4xl">{{ $value }}</strong>
+                <span class="text-sm font-semibold text-muted-foreground">{{ $label }}</span>
+            </li>
+        @endforeach
+    </ul>
+
     <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        @foreach ($months as $month)
-            <section class="card overflow-hidden p-0" aria-label="{{ $month['name'] }} {{ $yearBn }}">
-                <header class="flex items-baseline justify-between gap-2 border-b bg-primary/5 px-4 py-3">
-                    <h2 class="text-lg font-extrabold">{{ $month['name'] }} <span class="text-sm font-semibold text-muted-foreground" lang="en">{{ $month['english'] }}</span></h2>
-                    <span class="text-xs font-semibold text-primary">{{ $month['bangla'] }}</span>
+        @foreach ($months as $index => $month)
+            @php $isCurrent = $now->year === $year && $now->month === $index + 1; @endphp
+            <section id="month-{{ $index + 1 }}" @class(['scroll-mt-24 overflow-hidden rounded-2xl border bg-card shadow-[0_16px_36px_-24px_rgba(10,26,51,.55)] transition hover:-translate-y-0.5', 'ring-2 ring-amber-400' => $isCurrent]) aria-label="{{ $month['name'] }} {{ $yearBn }}">
+                <header class="relative overflow-hidden bg-gradient-to-r {{ $gradients[$index] }} px-4 py-3 text-white">
+                    <span class="absolute -top-3 -right-1 text-6xl leading-none font-black opacity-15" aria-hidden="true">{{ Bangla::digits($index + 1) }}</span>
+                    <h2 class="relative text-lg font-extrabold">{{ $month['name'] }} <span class="text-sm font-semibold text-white/80" lang="en">{{ $month['english'] }} {{ $year }}</span></h2>
+                    <p class="relative text-xs font-semibold text-white/85">{{ $month['bangla'] }}</p>
                 </header>
                 <div class="grid grid-cols-7 gap-1 p-3 text-center">
-                    @foreach ($weekdays as $index => $weekday)
-                        <span @class(['pb-1 text-[0.7rem] font-bold', 'text-rose-600' => $index >= 5, 'text-muted-foreground' => $index < 5])>{{ $weekday }}</span>
+                    @foreach ($weekdays as $dayIndex => $weekday)
+                        <span @class(['pb-1 text-[0.7rem] font-bold', 'text-rose-600' => $dayIndex >= 5, 'text-muted-foreground' => $dayIndex < 5])>{{ $weekday }}</span>
                     @endforeach
                     @for ($blank = 0; $blank < $month['offset']; $blank++)
                         <span></span>
                     @endfor
                     @foreach ($month['days'] as $day)
+                        @php $isToday = $isCurrent && $now->day === $day['day']; @endphp
                         <span @if ($day['holiday']) title="{{ $day['holiday'] }}" @endif @class([
-                            'relative flex aspect-square flex-col items-center justify-center rounded-lg leading-none',
-                            'bg-rose-500 font-bold text-white' => $day['holiday'],
-                            'bg-sky-100 text-sky-900' => ! $day['holiday'] && $day['weekday'] >= 5,
+                            'relative flex aspect-square flex-col items-center justify-center rounded-lg leading-none transition',
+                            'bg-gradient-to-br from-rose-400 to-pink-600 font-bold text-white shadow-[0_6px_14px_-6px_rgba(225,29,72,.7)]' => $day['holiday'],
+                            'bg-sky-50 text-sky-900 dark:bg-sky-950 dark:text-sky-100' => ! $day['holiday'] && $day['weekday'] >= 5,
+                            'hover:bg-muted' => ! $day['holiday'] && $day['weekday'] < 5,
+                            'ring-2 ring-amber-400 ring-offset-1' => $isToday,
                         ])>
                             <span class="text-[0.95rem] font-semibold">{{ Bangla::digits($day['day']) }}</span>
                             <span @class(['mt-0.5 max-w-full truncate px-0.5 text-[0.6rem]', 'text-white/85' => $day['holiday'], 'font-bold text-primary' => ! $day['holiday'] && $day['banglaMonth'], 'text-muted-foreground' => ! $day['holiday'] && ! $day['banglaMonth']])>{{ $day['banglaMonth'] ?? Bangla::digits($day['bangla']) }}</span>
@@ -45,9 +81,9 @@
                     @endforeach
                 </div>
                 @if ($month['holidays']->isNotEmpty())
-                    <ul class="space-y-1 border-t px-4 py-3 text-sm">
+                    <ul class="space-y-1.5 border-t bg-muted/30 px-4 py-3 text-sm">
                         @foreach ($month['holidays'] as $holiday)
-                            <li class="flex gap-2"><span class="w-8 shrink-0 font-bold text-rose-600">{{ Bangla::digits($holiday['carbon']->day) }}</span><span>{{ $holiday['bn'] }}</span></li>
+                            <li class="flex items-center gap-2"><span class="grid size-7 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-rose-400 to-pink-600 text-xs font-bold text-white">{{ Bangla::digits($holiday['carbon']->day) }}</span><span>{{ $holiday['bn'] }}</span></li>
                         @endforeach
                     </ul>
                 @endif

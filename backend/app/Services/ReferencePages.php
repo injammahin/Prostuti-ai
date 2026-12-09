@@ -37,7 +37,7 @@ class ReferencePages
      */
     public static function paths(): Collection
     {
-        $data = Carbon::parse('2026-12-08');
+        $data = Carbon::parse('2026-12-09');
 
         return collect([
             '/holidays-2027' => $data,
@@ -89,7 +89,7 @@ class ReferencePages
 
         return new PublicPage(
             path: "/holidays-{$year}",
-            title: PublicPage::searchTitle("সরকারি ছুটির তালিকা {$yearBn} | Govt Holiday List {$year} Bangladesh"),
+            title: PublicPage::searchTitle("সরকারি ছুটির তালিকা {$yearBn}: ঈদের ছুটি কবে, মোট কত দিন"),
             description: "{$yearBn} সালের সরকারি ছুটির পূর্ণ তালিকা: মোট ".Bangla::digits($holidays->count()).' দিন, ঈদুল ফিতর ও ঈদুল আজহার ছুটি, তারিখ, বার ও বাংলা তারিখসহ। Bangladesh government holiday list '.$year.'.',
             view: 'seo.holidays',
             viewData: [
@@ -103,7 +103,8 @@ class ReferencePages
             ],
             lang: 'bn',
             jsonLd: [
-                PublicPage::article("/holidays-{$year}", "সরকারি ছুটির তালিকা {$yearBn}", "বাংলাদেশের {$yearBn} সালের সরকারি ছুটির তালিকা", '2026-11-05T00:00:00+06:00', '2026-12-08T00:00:00+06:00', null, 'bn'),
+                PublicPage::article("/holidays-{$year}", "সরকারি ছুটির তালিকা {$yearBn}", "বাংলাদেশের {$yearBn} সালের সরকারি ছুটির তালিকা", '2026-11-05T00:00:00+06:00', '2026-12-09T00:00:00+06:00', null, 'bn'),
+                self::holidayItemList($holidays, "Govt Holiday List {$year}"),
                 self::faqLd($faq),
             ],
             crumbs: ['Home' => '/', "ছুটির তালিকা {$yearBn}" => "/holidays-{$year}"],
@@ -144,12 +145,12 @@ class ReferencePages
 
         return new PublicPage(
             path: "/calendar-{$year}",
-            title: PublicPage::searchTitle("{$yearBn} সালের ক্যালেন্ডার: সরকারি ছুটি ও বাংলা তারিখসহ | Calendar {$year}"),
+            title: PublicPage::searchTitle("ক্যালেন্ডার {$yearBn}: বাংলা তারিখ ও সরকারি ছুটিসহ"),
             description: "{$yearBn} সালের পূর্ণ ক্যালেন্ডার: ১২ মাসের তারিখ, বার, বাংলা তারিখ ও সব সরকারি ছুটি এক পাতায়। Bangladesh calendar {$year} with government holidays and Bangla dates.",
             view: 'seo.year-calendar',
             viewData: ['year' => $year, 'months' => $months],
             lang: 'bn',
-            jsonLd: [PublicPage::article("/calendar-{$year}", "{$yearBn} সালের ক্যালেন্ডার", "বাংলাদেশের {$yearBn} সালের ক্যালেন্ডার", '2026-12-08T00:00:00+06:00', '2026-12-08T00:00:00+06:00', null, 'bn')],
+            jsonLd: [PublicPage::article("/calendar-{$year}", "{$yearBn} সালের ক্যালেন্ডার", "বাংলাদেশের {$yearBn} সালের ক্যালেন্ডার", '2026-12-08T00:00:00+06:00', '2026-12-09T00:00:00+06:00', null, 'bn'), self::holidayItemList(self::holidayList(), "Calendar {$year}: holidays")],
             crumbs: ['Home' => '/', "ক্যালেন্ডার {$yearBn}" => "/calendar-{$year}"],
         );
     }
@@ -161,6 +162,7 @@ class ReferencePages
         $hijri = Calendars::hijri($today);
         $gregorian = Calendars::gregorian($today);
         $week = collect(range(1, 7))->map(fn (int $days): array => [
+            'date' => $today->copy()->addDays($days),
             'gregorian' => Calendars::gregorian($today->copy()->addDays($days)),
             'bangla' => Calendars::bangla($today->copy()->addDays($days))['text'],
             'hijri' => Calendars::hijri($today->copy()->addDays($days))['text'] ?? null,
@@ -173,7 +175,7 @@ class ReferencePages
 
         return new PublicPage(
             path: '/ajker-tarikh',
-            title: PublicPage::searchTitle('আজকের তারিখ: বাংলা, ইংরেজি ও আরবি তারিখ | Today\'s Date'),
+            title: PublicPage::searchTitle("আজকের তারিখ {$gregorian}: আজ বাংলা ও আরবি কত তারিখ"),
             description: "আজ {$gregorian}; বাংলা {$bangla['text']}".($hijri ? "; হিজরি {$hijri['text']}" : '').'। আজকের বাংলা, ইংরেজি ও আরবি তারিখ এক সঙ্গে।',
             view: 'seo.today',
             viewData: [
@@ -186,7 +188,10 @@ class ReferencePages
                 'next' => self::holidayList()->first(fn (array $holiday): bool => $holiday['carbon']->gte($today)),
             ],
             lang: 'bn',
-            jsonLd: [self::faqLd($faq)],
+            jsonLd: [
+                PublicPage::article('/ajker-tarikh', "আজকের তারিখ: {$gregorian}", "আজ {$gregorian}", $today->copy()->startOfDay()->toIso8601String(), $today->copy()->startOfDay()->toIso8601String(), null, 'bn'),
+                self::faqLd($faq),
+            ],
             crumbs: ['Home' => '/', 'আজকের তারিখ' => '/ajker-tarikh'],
         );
     }
@@ -324,6 +329,26 @@ class ReferencePages
             ],
             crumbs: ['Home' => '/', '৬৪ জেলা' => '/districts', "{$district['name_bn']} জেলা" => $path],
         );
+    }
+
+    /**
+     * The holidays as a list search engines can read.
+     *
+     * @param  Collection<int, array<string, mixed>>  $holidays
+     * @return array<string, mixed>
+     */
+    private static function holidayItemList(Collection $holidays, string $name): array
+    {
+        return [
+            '@type' => 'ItemList',
+            'name' => $name,
+            'numberOfItems' => $holidays->count(),
+            'itemListElement' => $holidays->values()->map(fn (array $holiday, int $index): array => [
+                '@type' => 'ListItem',
+                'position' => $index + 1,
+                'name' => "{$holiday['bn']} – {$holiday['day_bn']} ({$holiday['weekday']})",
+            ])->all(),
+        ];
     }
 
     /**

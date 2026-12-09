@@ -1,4 +1,5 @@
 import { Link, Navigate, useParams } from "react-router"
+import AdSlot from "@/components/AdSlot"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faArrowLeft, faClock, faFilePdf, faFileArrowDown, faBookOpen, faRotateRight, faNewspaper } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
@@ -159,9 +160,11 @@ function Article({ slug }) {
         {post.cover_image && <img src={post.cover_image} alt={post.title} className="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover" />}
 
         <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[0] }} />
+        <AdSlot />
         <PrepSignIn topic={[post.title, ...(post.tags || [])].join(" ")} className="no-print my-8" />
         {parts[1] && <div className={cn("article", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[1] }} />}
 
+        {parts[1] && <AdSlot />}
         {post.attachments?.length > 0 && (
           <section className="mt-10">
             <h2 className="text-lg font-bold">{L("Downloads", "ডাউনলোড")}</h2>

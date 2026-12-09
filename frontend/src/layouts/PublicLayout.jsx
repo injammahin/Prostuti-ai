@@ -168,12 +168,13 @@ export default function PublicLayout() {
       {MobileMenu && <MobileMenu open={open} onOpenChange={setOpen} links={links} />}
 
       <main className="flex-1">
+        <AdSlot key={`${pathname}-top`} className="mt-4" />
         <div key={pathname} className={pageAddress({ pathname, search }) === serverPage.path ? undefined : "rise"}>
           <Suspense fallback={<FirstPage />}>
             <Outlet />
           </Suspense>
         </div>
-        <AdSlot key={pathname} pathname={pathname} />
+        <AdSlot key={`${pathname}-end`} />
       </main>
 
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">

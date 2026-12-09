@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react"
+import { Fragment, useMemo, useState } from "react"
+import AdSlot from "@/components/AdSlot"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faMagnifyingGlass, faXmark, faNewspaper, faRotateRight } from "@fortawesome/free-solid-svg-icons"
 import { Input } from "@/components/ui/input"
@@ -113,8 +114,11 @@ export default function Blog() {
             <>
               {!filtering && lead && <LeadPost post={lead} L={L} />}
               <div className={cn("grid gap-5 sm:grid-cols-2 lg:grid-cols-3", !filtering && "mt-6")}>
-                {(filtering ? list : rest).map((p) => (
-                  <PostCard key={p.slug} post={p} L={L} />
+                {(filtering ? list : rest).map((p, i) => (
+                  <Fragment key={p.slug}>
+                    <PostCard post={p} L={L} />
+                    {i % 6 === 5 && <AdSlot className="col-span-full my-2" />}
+                  </Fragment>
                 ))}
               </div>
             </>

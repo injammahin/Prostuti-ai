@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react"
+import { Fragment, useMemo, useState } from "react"
+import AdSlot from "@/components/AdSlot"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCalculator, faMagnifyingGlass, faXmark } from "@fortawesome/free-solid-svg-icons"
@@ -44,7 +45,7 @@ export default function NoticeBoard() {
       </div>
       {found ? (
         <div className="mx-auto max-w-3xl space-y-3 px-4 py-6">
-          {found.length ? found.map((n) => <NoticeCard key={n.slug} n={n} />) : <EmptyState icon={<FontAwesomeIcon icon={faMagnifyingGlass} />} title={L("No notices match", "কোনো নোটিশ পাওয়া যায়নি")} />}
+          {found.length ? found.map((n, i) => <Fragment key={n.slug}><NoticeCard n={n} />{i % 5 === 4 && <AdSlot className="my-2" />}</Fragment>) : <EmptyState icon={<FontAwesomeIcon icon={faMagnifyingGlass} />} title={L("No notices match", "কোনো নোটিশ পাওয়া যায়নি")} />}
         </div>
       ) : (
         <ServerPage lang="en" />

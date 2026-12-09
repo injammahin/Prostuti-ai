@@ -1,6 +1,6 @@
 // About, privacy and terms. Also used by the server for the first HTML (see vite.config.js), so keep this file free of imports.
 
-export const UPDATED = "2026-12-07"
+export const UPDATED = "2026-12-09"
 
 // Each section: [English heading, Bangla heading, [[English, Bangla], …]]
 const privacy = [
@@ -12,22 +12,50 @@ const privacy = [
     ["Reports: what you write when you report a mistake in a question or notice.", "রিপোর্ট: প্রশ্ন বা নোটিশের ভুল জানাতে আপনি যা লেখেন।"],
   ]],
   ["How we use it", "যেভাবে ব্যবহার করি", [
-    ["To run your account, show your progress, suggest what to practise, fix mistakes and improve the site. We do not sell your information and do not show advertising based on it.", "আপনার অ্যাকাউন্ট চালাতে, অগ্রগতি দেখাতে, কী অনুশীলন করবেন জানাতে, ভুল সংশোধন ও সাইট উন্নত করতে। আমরা আপনার তথ্য বিক্রি করি না এবং এর ভিত্তিতে বিজ্ঞাপন দেখাই না।"],
+    ["To run your account, show your progress, suggest what to practise, fix mistakes in questions and notices, keep the site secure and improve it.", "আপনার অ্যাকাউন্ট চালাতে, অগ্রগতি দেখাতে, কী অনুশীলন করবেন জানাতে, প্রশ্ন ও নোটিশের ভুল ঠিক করতে, সাইট নিরাপদ রাখতে ও উন্নত করতে।"],
+    ["We do not sell your personal information, and we do not share your answers, scores or account details with advertisers.", "আমরা আপনার ব্যক্তিগত তথ্য বিক্রি করি না এবং আপনার উত্তর, স্কোর বা অ্যাকাউন্টের তথ্য বিজ্ঞাপনদাতাদের দিই না।"],
   ]],
   ["Services that help us", "যেসব সেবা ব্যবহার করি", [
     ["Email provider: sends sign-up and password codes to your email address.", "ইমেইল সেবা: সাইন আপ ও পাসওয়ার্ডের কোড পাঠায়।"],
     ["Google: sign-in (only if you choose it) and the fonts on the site.", "গুগল: সাইন ইন (আপনি চাইলে) এবং সাইটের ফন্ট।"],
     ["AI provider: when you use “Ask AI”, the question and your message are sent to an AI service to write the answer. Please don't type personal details there.", "এআই সেবা: “এআই-কে জিজ্ঞেস করুন” ব্যবহার করলে প্রশ্ন ও আপনার লেখা উত্তর তৈরির জন্য একটি এআই সেবায় পাঠানো হয়। সেখানে ব্যক্তিগত তথ্য লিখবেন না।"],
+    ["Google AdSense: shows the ads on the site (see “Advertising”).", "গুগল অ্যাডসেন্স: সাইটে বিজ্ঞাপন দেখায় (“বিজ্ঞাপন” অংশ দেখুন)।"],
+    ["Cloudflare: protects the site from bots and attacks and makes it load faster. It may process your IP address and set security cookies for this.", "ক্লাউডফ্লেয়ার: বট ও আক্রমণ থেকে সাইট রক্ষা করে এবং দ্রুত লোড করে। এজন্য আপনার আইপি ঠিকানা ব্যবহার ও নিরাপত্তা কুকি রাখতে পারে।"],
   ]],
-  ["Your browser", "আপনার ব্রাউজার", [
-    ["We keep your sign-in, language, bookmarks and study routine in your browser's storage. Clearing site data removes them.", "আপনার সাইন ইন, ভাষা, বুকমার্ক ও পড়ার রুটিন ব্রাউজারে রাখা হয়। সাইট ডেটা মুছলে সেগুলো মুছে যায়।"],
+  ["Cookies and browser storage", "কুকি ও ব্রাউজার স্টোরেজ", [
+    ["Essential: keeping you signed in and remembering your language, bookmarks and study routine.", "প্রয়োজনীয়: সাইন ইন রাখা এবং ভাষা, বুকমার্ক ও পড়ার রুটিন মনে রাখা।"],
+    ["Visitor counting: a random ID used to count unique visitors. It does not contain your name or email.", "দর্শক গণনা: আলাদা দর্শক গোনার একটি এলোমেলো আইডি। এতে আপনার নাম বা ইমেইল থাকে না।"],
+    ["Security: detecting bots and protecting the site.", "নিরাপত্তা: বট শনাক্ত করা ও সাইট রক্ষা।"],
+    ["Advertising: cookies set by Google and its partners to show and measure ads.", "বিজ্ঞাপন: বিজ্ঞাপন দেখাতে ও পরিমাপ করতে গুগল ও তার অংশীদারদের কুকি।"],
+    ["You can clear or block cookies in your browser settings. Clearing site data signs you out and removes saved bookmarks and preferences on that device.", "ব্রাউজারের সেটিংস থেকে কুকি মুছতে বা বন্ধ করতে পারবেন। সাইট ডেটা মুছলে সাইন আউট হয়ে যাবেন এবং ওই ডিভাইসে সংরক্ষিত বুকমার্ক ও পছন্দ মুছে যাবে।"],
+  ]],
+  ["Advertising", "বিজ্ঞাপন", [
+    ["bd3schools is 100% free. To keep it free, we show ads served by Google AdSense.", "bd3schools সম্পূর্ণ ফ্রি। ফ্রি রাখতে আমরা Google AdSense-এর বিজ্ঞাপন দেখাই।"],
+    ["Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites.", "গুগলসহ তৃতীয় পক্ষের বিক্রেতারা এই ও অন্যান্য ওয়েবসাইটে আপনার আগের ভিজিটের ভিত্তিতে বিজ্ঞাপন দেখাতে কুকি ব্যবহার করে।"],
+    ["Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.", "বিজ্ঞাপন কুকির মাধ্যমে গুগল ও তার অংশীদাররা এই সাইট এবং/অথবা ইন্টারনেটের অন্যান্য সাইটে আপনার ভিজিটের ভিত্তিতে বিজ্ঞাপন দেখাতে পারে।"],
+    ["You can opt out of personalised advertising at Google Ads Settings: https://adssettings.google.com", "ব্যক্তিগতকৃত বিজ্ঞাপন বন্ধ করতে Google Ads Settings দেখুন: https://adssettings.google.com"],
+    ["You can also opt out of some third-party vendors' use of cookies for personalised advertising at https://www.aboutads.info/choices", "কিছু তৃতীয় পক্ষের ব্যক্তিগতকৃত বিজ্ঞাপনের কুকি বন্ধ করতে পারবেন: https://www.aboutads.info/choices"],
+    ["How Google uses information from sites that use its services: https://policies.google.com/technologies/partner-sites", "গুগলের সেবা ব্যবহারকারী সাইটের তথ্য গুগল যেভাবে ব্যবহার করে: https://policies.google.com/technologies/partner-sites"],
+    ["We never show ads inside live exams or practice sessions, and we do not promote coaching centres.", "লাইভ পরীক্ষা বা অনুশীলনের ভেতরে আমরা কখনো বিজ্ঞাপন দেখাই না এবং কোচিং সেন্টারের প্রচার করি না।"],
   ]],
   ["Deleting your account", "অ্যাকাউন্ট মুছে ফেলা", [
     ["You can delete your account any time in Settings. Your profile, answers, results, mistakes and activity log are removed permanently. Visit counts and mistake reports stay, without any link to you. Copies in backups disappear as the backups are replaced.", "সেটিংস থেকে যেকোনো সময় অ্যাকাউন্ট মুছতে পারবেন। প্রোফাইল, উত্তর, ফল, ভুল ও কার্যকলাপের লগ স্থায়ীভাবে মুছে যায়। ভিজিটের সংখ্যা ও ভুলের রিপোর্ট থাকে, তবে আপনার সঙ্গে কোনো সংযোগ ছাড়া। ব্যাকআপের কপি ব্যাকআপ বদলানোর সঙ্গে মুছে যায়।"],
     ["You can also view and correct your name and mobile number in Settings.", "সেটিংসে আপনার নাম ও মোবাইল নম্বর দেখতে ও ঠিক করতে পারবেন।"],
   ]],
+  ["Data security", "তথ্যের নিরাপত্তা", [
+    ["We use HTTPS encryption, hashed passwords and access controls to protect your data. No system is completely secure, but we work to keep your information safe.", "আপনার তথ্য রক্ষায় আমরা HTTPS এনক্রিপশন, হ্যাশ করা পাসওয়ার্ড ও প্রবেশ নিয়ন্ত্রণ ব্যবহার করি। কোনো ব্যবস্থাই সম্পূর্ণ নিরাপদ নয়, তবে আমরা আপনার তথ্য সুরক্ষিত রাখতে কাজ করি।"],
+  ]],
+  ["Children", "শিশু", [
+    ["bd3schools is meant for students preparing for job and university admission exams. We do not knowingly collect personal information from children under 13. If you believe a child has given us personal information, contact us and we will delete it.", "bd3schools চাকরি ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার প্রস্তুতির জন্য। আমরা জেনেশুনে ১৩ বছরের কম বয়সী শিশুর ব্যক্তিগত তথ্য সংগ্রহ করি না। কোনো শিশু তথ্য দিয়েছে মনে হলে আমাদের জানান, আমরা তা মুছে দেব।"],
+  ]],
+  ["Independence", "স্বাধীন প্ল্যাটফর্ম", [
+    ["bd3schools is an independent website. It is not affiliated with BPSC, NTRCA, DPE, Bangladesh Bank or any government ministry.", "bd3schools একটি স্বাধীন ওয়েবসাইট। বিপিএসসি, এনটিআরসিএ, ডিপিই, বাংলাদেশ ব্যাংক বা কোনো সরকারি মন্ত্রণালয়ের সঙ্গে যুক্ত নয়।"],
+  ]],
   ["Changes", "পরিবর্তন", [
-    ["If this policy changes, we will update this page and its date.", "এই নীতি বদলালে এই পাতা ও তারিখ হালনাগাদ করা হবে।"],
+    ["We may update this policy from time to time. Changes will be posted on this page with a new “Last updated” date.", "আমরা সময়ে সময়ে এই নীতি হালনাগাদ করতে পারি। পরিবর্তন এই পাতায় নতুন তারিখসহ প্রকাশ করা হবে।"],
+  ]],
+  ["Contact us", "যোগাযোগ", [
+    ["Questions about this policy or your data: email bd3schools@gmail.com or use https://bd3schools.com/contact", "এই নীতি বা আপনার তথ্য নিয়ে প্রশ্ন থাকলে ইমেইল করুন bd3schools@gmail.com অথবা https://bd3schools.com/contact"],
   ]],
 ]
 

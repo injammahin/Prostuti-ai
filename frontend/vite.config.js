@@ -68,6 +68,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, __dirname, 'VITE_')
   const src = `${__dirname.replaceAll('\\', '/')}/src/`
   const apiOrigin = new URL(env.VITE_API_URL || 'http://localhost:8000').origin
+  env.VITE_ADSENSE_CLIENT ??= 'ca-pub-9156167329232138'
 
   return {
     plugins: [
@@ -77,6 +78,16 @@ export default defineConfig(({ mode }) => {
       seoContent(env),
       // Lets the browser open the connection to the API while the page is still loading.
       { name: 'api-origin', transformIndexHtml: { order: 'pre', handler: (html) => html.replace('%VITE_API_ORIGIN%', apiOrigin) } },
+      // AdSense: the ownership meta tag on every page and ads.txt, only when VITE_ADSENSE_CLIENT is set.
+      {
+        name: 'adsense',
+        transformIndexHtml: (html) => env.VITE_ADSENSE_CLIENT ? html.replace('</head>', `    <meta name="google-adsense-account" content="${env.VITE_ADSENSE_CLIENT}" />\n  </head>`) : html,
+        generateBundle() {
+          if (env.VITE_ADSENSE_CLIENT) {
+            this.emitFile({ type: 'asset', fileName: 'ads.txt', source: `google.com, ${env.VITE_ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n` })
+          }
+        },
+      },
     ],
     resolve: {
       alias: {

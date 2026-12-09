@@ -69,7 +69,7 @@ export default function Advertise() {
       </section>
 
       {/* Audience numbers */}
-      <div className="-mt-6 grid grid-cols-2 gap-3 px-2 md:grid-cols-4 md:px-6">
+      <div className="mx-auto -mt-6 grid max-w-3xl grid-cols-3 gap-3 px-2 md:px-6">
         {a.stats.map(([value, label]) => (
           <div key={label[0]} className="card relative rounded-2xl p-4 text-center shadow-md">
             <p className="text-2xl font-extrabold text-primary md:text-3xl">{value}</p>

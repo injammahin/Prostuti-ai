@@ -18,6 +18,17 @@ class IndexNow
     /** @var array<string, true> addresses waiting to be sent when the request ends */
     private static array $waiting = [];
 
+    /** What IndexNow's error codes mean (from indexnow.org/documentation). */
+    private const REASONS = [
+        400 => 'bad request',
+        403 => 'key not valid: the key file was not found or does not match INDEXNOW_KEY',
+        422 => 'the addresses do not belong to the host, or the key does not match',
+        429 => 'too many requests: try again later',
+    ];
+
+    /** Why the last submit failed, for the command to show. */
+    public static ?string $problem = null;
+
     /** The application whose end sends them. */
     private static ?object $application = null;
 
@@ -75,10 +86,12 @@ class IndexNow
         }
 
         $sent = true;
+        self::$problem = null;
 
         foreach ($urls->chunk(self::BATCH) as $batch) {
             try {
-                $response = Http::timeout(15)->acceptJson()->post((string) config('services.indexnow.endpoint'), [
+                // A large list can take IndexNow a while to accept.
+                $response = Http::timeout(90)->connectTimeout(15)->asJson()->post((string) config('services.indexnow.endpoint'), [
                     'host' => $host,
                     'key' => $key,
                     'keyLocation' => "{$site}/{$key}.txt",
@@ -87,11 +100,13 @@ class IndexNow
 
                 if (! in_array($response->status(), [200, 202], true)) {
                     $sent = false;
+                    self::$problem = $response->status().' '.(self::REASONS[$response->status()] ?? 'unexpected answer').': '.mb_substr(trim($response->body()), 0, 300);
                     Log::warning('IndexNow refused the addresses', ['status' => $response->status(), 'body' => mb_substr($response->body(), 0, 500)]);
                 }
             } catch (Throwable $e) {
                 $sent = false;
-                Log::warning('IndexNow could not be reached: '.$e->getMessage());
+                self::$problem = 'IndexNow could not be reached: '.$e->getMessage();
+                Log::warning(self::$problem);
             }
         }
 

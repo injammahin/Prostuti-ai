@@ -24,7 +24,7 @@ class TrackingController extends Controller
         ]);
 
         $user = $request->user('sanctum') ?? $request->user('web');
-        if ($user?->isHiddenFromAnalytics()) {
+        if ($user?->isHiddenFromAnalytics() || $this->isAutomated($request)) {
             return response()->noContent();
         }
 
@@ -93,6 +93,34 @@ class TrackingController extends Controller
     }
 
     /**
+     * Bots are answered as usual but not counted, so the dashboard shows real people only:
+     * a bot's user agent, or a call that did not come from our own pages
+     * (browsers always send the page's origin with a POST; spam scripts calling the address directly do not).
+     */
+    private function isAutomated(Request $request): bool
+    {
+        if (PageView::isBot($request->userAgent())) {
+            return true;
+        }
+
+        $from = $request->headers->get('Origin') ?: $request->headers->get('Referer');
+
+        return ! $from || ! in_array(parse_url($from, PHP_URL_HOST), $this->ownHosts($request), true);
+    }
+
+    /**
+     * @return list<string>
+     */
+    private function ownHosts(Request $request): array
+    {
+        return array_values(array_filter([
+            parse_url((string) config('app.frontend_url'), PHP_URL_HOST),
+            parse_url((string) config('seo.site'), PHP_URL_HOST),
+            $request->getHost(),
+        ]));
+    }
+
+    /**
      * Keep only referrers from other websites (where visitors came from).
      */
     private function externalReferrer(?string $referrer, Request $request): ?string
@@ -102,11 +130,7 @@ class TrackingController extends Controller
         }
 
         $host = parse_url($referrer, PHP_URL_HOST);
-        $ownHosts = array_filter([
-            parse_url((string) config('app.frontend_url'), PHP_URL_HOST),
-            $request->getHost(),
-        ]);
 
-        return $host && ! in_array($host, $ownHosts, true) ? $host : null;
+        return $host && ! in_array($host, $this->ownHosts($request), true) ? $host : null;
     }
 }

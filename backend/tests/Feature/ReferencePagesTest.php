@@ -62,7 +62,18 @@ class ReferencePagesTest extends TestCase
             ->assertSee('"@type":"Place"', false);
 
         $this->get('/districts')->assertOk()->assertSee('/districts/chapainawabganj', false);
-        $this->get('/districts/nope')->assertNotFound();
+        $this->get('/districts/nope')->assertNotFound()->assertSee('পাতাটি খুঁজে পাওয়া যায়নি');
+    }
+
+    public function test_any_missing_address_gets_the_websites_own_404_page_but_the_api_gets_json(): void
+    {
+        $this->get('/0123456789abcdef0123456789abcdef.txt')
+            ->assertNotFound()
+            ->assertSee('পাতাটি খুঁজে পাওয়া যায়নি')
+            ->assertSee('/holidays-2027', false)
+            ->assertSee('noindex', false);
+
+        $this->getJson('/api/v1/nothing-here')->assertNotFound()->assertJsonStructure(['message']);
     }
 
     public function test_the_calendar_and_pdf_library_render_and_every_reference_page_is_in_the_sitemap(): void

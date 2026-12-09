@@ -41,7 +41,7 @@ class IndexNowSitemap extends Command
             return self::SUCCESS;
         }
 
-        $this->error('IndexNow refused some pages: see storage/logs/laravel.log');
+        $this->error('IndexNow refused the pages: '.IndexNow::$problem);
 
         return self::FAILURE;
     }

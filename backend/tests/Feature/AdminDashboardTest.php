@@ -33,13 +33,31 @@ class AdminDashboardTest extends TestCase
 
     public function test_page_views_are_recorded(): void
     {
-        $this->postJson(route('api.v1.track'), ['visitor_id' => 'abc-123', 'path' => '/daily', 'referrer' => 'https://www.facebook.com/groups/x'], ['User-Agent' => 'Mozilla/5.0 (Linux; Android 14) Mobile Chrome/120.0'])
+        $this->postJson(route('api.v1.track'), ['visitor_id' => 'abc-123', 'path' => '/daily', 'referrer' => 'https://www.facebook.com/groups/x'], ['User-Agent' => 'Mozilla/5.0 (Linux; Android 14) Mobile Chrome/120.0', 'Origin' => 'https://bd3schools.com'])
             ->assertNoContent();
 
         $view = PageView::query()->sole();
         $this->assertSame('/daily', $view->path);
         $this->assertSame('mobile', $view->device);
         $this->assertSame('www.facebook.com', $view->referrer);
+    }
+
+    public function test_bots_and_scripts_are_not_counted_as_visitors(): void
+    {
+        config(['seo.site' => 'https://bd3schools.com']);
+        $chrome = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+        $visit = fn (array $headers, int $status = 204) => $this->postJson(route('api.v1.track'), ['visitor_id' => 'v-'.uniqid(), 'path' => '/contact'], $headers)->assertStatus($status);
+
+        $visit(['User-Agent' => 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'Origin' => 'https://bd3schools.com']);
+        $visit(['User-Agent' => 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/131.0.0.0 Safari/537.36', 'Origin' => 'https://bd3schools.com'], 403);
+        $visit(['User-Agent' => 'python-requests/2.32.3', 'Origin' => 'https://bd3schools.com'], 403);
+        $visit(['User-Agent' => $chrome]);
+        $visit(['User-Agent' => $chrome, 'Origin' => 'https://spam.example']);
+        $this->assertSame(0, PageView::query()->count());
+
+        $visit(['User-Agent' => $chrome, 'Origin' => 'https://bd3schools.com']);
+        $visit(['User-Agent' => 'Mozilla/5.0 (Linux; Android 10; CUBOT X20) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36', 'Referer' => 'https://bd3schools.com/contact']);
+        $this->assertSame(2, PageView::query()->count());
     }
 
     public function test_actions_are_logged(): void

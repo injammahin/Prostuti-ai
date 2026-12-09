@@ -301,7 +301,8 @@ export const dailyQuizApi = {
 
 export const siteApi = {
   settings: () => api("/settings"),
-  trackPageView: (path, referrer) => api("/track", { method: "POST", silent: true, body: { visitor_id: visitorId(), path, referrer: referrer || undefined } }).catch(() => {}),
+  // Browsers driven by automation software (bots, scrapers, test tools) are not visitors.
+  trackPageView: (path, referrer) => navigator.webdriver ? Promise.resolve() : api("/track", { method: "POST", silent: true, body: { visitor_id: visitorId(), path, referrer: referrer || undefined } }).catch(() => {}),
   dailyQuizCompleted: (score, total, seconds, slot) => {
     const { source, referrer } = landingSource()
     return api("/daily-quiz/complete", { method: "POST", silent: true, body: { score, total, seconds, slot, source, referrer } }).catch(() => {})

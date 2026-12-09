@@ -15,12 +15,15 @@ class IndexNowTest extends TestCase
 
     private const KEY = '0123456789abcdef0123456789abcdef';
 
+    /** @var array{int, string|null} IndexNow's answer: status and body */
+    private array $answer = [202, null];
+
     protected function setUp(): void
     {
         parent::setUp();
 
         config(['services.indexnow.key' => self::KEY, 'seo.site' => 'https://bd3schools.com']);
-        Http::fake(['api.indexnow.org/*' => Http::response(null, 202)]);
+        Http::fake(['api.indexnow.org/*' => fn () => Http::response($this->answer[1], $this->answer[0])]);
     }
 
     /**
@@ -74,6 +77,15 @@ class IndexNowTest extends TestCase
     {
         $this->get('/'.self::KEY.'.txt')->assertOk()->assertContent(self::KEY);
         $this->get('/ffffffffffffffffffffffffffffffff.txt')->assertNotFound();
+    }
+
+    public function test_the_command_says_why_indexnow_refused_the_pages(): void
+    {
+        $this->answer = [403, 'Key not valid'];
+
+        $this->artisan('indexnow:sitemap')
+            ->expectsOutputToContain('403 key not valid')
+            ->assertFailed();
     }
 
     public function test_the_daily_command_sends_only_recently_changed_sitemap_pages(): void

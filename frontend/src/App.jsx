@@ -223,11 +223,26 @@ function PageTracker() {
     const referrer = lastPath.current === null ? document.referrer : undefined
     lastPath.current = pathname
     const t = setTimeout(() => {
-      siteApi.trackPageView(pathname, referrer)
       // Google Analytics: one page_view per route, sent after the page has set its title.
       window.gtag?.("event", "page_view", { page_location: location.href, page_path: pathname, page_title: document.title })
     }, 1200)
-    return () => clearTimeout(t)
+    // Our own visitor count: only once a person has had the page on screen for 3 seconds (bots rarely do).
+    // A page opened in a background tab is counted when it is first looked at.
+    let seen = null
+    const count = () => {
+      if (document.visibilityState !== "visible" || seen) return
+      seen = setTimeout(() => {
+        if (document.visibilityState === "visible") siteApi.trackPageView(pathname, referrer)
+        else seen = null
+      }, 3000)
+    }
+    count()
+    document.addEventListener("visibilitychange", count)
+    return () => {
+      clearTimeout(t)
+      clearTimeout(seen)
+      document.removeEventListener("visibilitychange", count)
+    }
   }, [pathname])
   return null
 }

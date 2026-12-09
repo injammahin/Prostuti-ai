@@ -27,7 +27,7 @@ class PublicPageController extends Controller
     private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*'];
 
     /** Never answered with a web page. */
-    private const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];
+    public const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];
 
     public function home(Request $request): Response|RedirectResponse
     {
@@ -440,13 +440,21 @@ class PublicPageController extends Controller
 
     private function notFound(): Response
     {
-        return $this->respond(PageShell::render(new PublicPage(
+        return self::notFoundPage();
+    }
+
+    /** The website's own "page not found" page, also used for every other missing address (see bootstrap/app.php). */
+    public static function notFoundPage(): Response
+    {
+        return response(PageShell::render(new PublicPage(
             path: '/404',
-            title: 'Page not found | bd3schools',
-            description: 'This page does not exist.',
+            title: 'পাতাটি খুঁজে পাওয়া যায়নি | Page not found | bd3schools',
+            description: 'এই পাতাটি নেই। This page does not exist.',
             view: 'seo.not-found',
             index: false,
-        )), 404);
+        )), 404)
+            ->header('Content-Type', 'text/html; charset=utf-8')
+            ->header('Cache-Control', 'no-cache');
     }
 
     private function respond(string $html, int $status = 200): Response

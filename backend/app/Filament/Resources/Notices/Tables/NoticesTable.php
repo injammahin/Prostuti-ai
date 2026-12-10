@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Notices\Tables;
 
+use App\Filament\Actions\SendPushAction;
 use App\Filament\Resources\Notices\NoticeResource;
 use App\Models\Notice;
 use Filament\Actions\Action;
@@ -79,6 +80,7 @@ class NoticesTable
                 SelectFilter::make('category')->label('Section')->options(array_map(fn (array $names): string => $names[0], Notice::CATEGORIES)),
             ])
             ->recordActions([
+                SendPushAction::make()->visible(SendPushAction::visibleFor())->iconButton()->tooltip('Send push notification'),
                 Action::make('view')
                     ->label('View on site')
                     ->icon(Heroicon::OutlinedArrowTopRightOnSquare)

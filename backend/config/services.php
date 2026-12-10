@@ -57,4 +57,11 @@ return [
         'model' => env('ANTHROPIC_MODEL', 'claude-opus-5-5'),
     ],
 
+    // Web push notifications (VAPID keys: php artisan push:vapid). Off until both keys are set.
+    'webpush' => [
+        'public_key' => env('VAPID_PUBLIC_KEY'),
+        'private_key' => env('VAPID_PRIVATE_KEY'),
+        'subject' => env('VAPID_SUBJECT', 'mailto:bd3schools@gmail.com'),
+    ],
+
 ];

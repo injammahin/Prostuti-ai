@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Observers\IndexNowObserver;
+use App\Observers\NoticePushObserver;
 use App\Services\Bangla;
 use Database\Factories\NoticeFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -19,7 +20,7 @@ use Illuminate\Support\Str;
  * A job circular, exam date, admit card, result or other official update shown on the website.
  * Its dates also feed the "Exam dates" calendar.
  */
-#[ObservedBy(IndexNowObserver::class)]
+#[ObservedBy([IndexNowObserver::class, NoticePushObserver::class])]
 #[Fillable(['slug', 'title', 'title_bn', 'org', 'org_bn', 'exam_id', 'type', 'summary', 'summary_bn', 'meta_description', 'url', 'apply_url', 'published_on', 'apply_from', 'apply_until', 'exam_date', 'verified_on', 'changes', 'is_published', 'category', 'status', 'post_name', 'posts', 'vacancies', 'eligibility', 'age_limit', 'fee', 'how_to_apply', 'attachment'])]
 class Notice extends Model
 {

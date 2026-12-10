@@ -308,6 +308,8 @@ export const siteApi = {
     const device = width < 640 ? "mobile" : width < 1024 ? "tablet" : "desktop"
     return api("/feedback", { method: "POST", body: { path: window.location.pathname, device, visitor_id: visitorId(), ...body } })
   },
+  pushSubscribe: (subscription, topics) => api("/push/subscribe", { method: "POST", silent: true, body: { ...subscription, topics } }),
+  pushUnsubscribe: (endpoint) => api("/push/unsubscribe", { method: "POST", silent: true, body: { endpoint } }).catch(() => {}),
   logSearch: (query, source, results) => navigator.webdriver ? Promise.resolve() : api("/search-log", { method: "POST", silent: true, body: { query, source, results, visitor_id: visitorId(), path: window.location.pathname } }).catch(() => {}),
   dailyQuizCompleted: (score, total, seconds, slot) => {
     const { source, referrer } = landingSource()

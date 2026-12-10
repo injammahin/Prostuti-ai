@@ -23,7 +23,7 @@ const store = {
 
 /** Pages where nothing may interrupt: quizzes, exams and practice. */
 const BUSY = [/^\/daily/, /^\/live-exam\//, /^\/app\/(practice|model-test|test|exam|live|session|daily|flashcards|mistakes|written)/, /^\/uni\/.+\/(practice|test|exam)/, /^\/login/, /^\/signup/, /^\/onboarding/]
-const isBusy = (pathname) => BUSY.some((rule) => rule.test(pathname))
+export const isBusy = (pathname) => BUSY.some((rule) => rule.test(pathname))
 
 function Stars({ value, onChange, size = "text-3xl" }) {
   const [hover, setHover] = useState(0)

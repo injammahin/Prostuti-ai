@@ -16,6 +16,7 @@ use App\Http\Controllers\Api\V1\PageController;
 use App\Http\Controllers\Api\V1\PastPaperController;
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\PracticeSessionController;
+use App\Http\Controllers\Api\V1\PushController;
 use App\Http\Controllers\Api\V1\QuestionBankController;
 use App\Http\Controllers\Api\V1\QuestionSearchController;
 use App\Http\Controllers\Api\V1\ReportController;
@@ -92,6 +93,9 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
     Route::post('search-log', [TrackingController::class, 'search'])->middleware('throttle:60,1,search-log')->name('search-log');
     Route::post('feedback', [TrackingController::class, 'feedback'])->middleware('throttle:10,1,feedback')->name('feedback');
+    Route::post('push/subscribe', [PushController::class, 'subscribe'])->middleware('throttle:20,1,push')->name('push.subscribe');
+    Route::post('push/unsubscribe', [PushController::class, 'unsubscribe'])->middleware('throttle:20,1,push')->name('push.unsubscribe');
+    Route::post('push/click', [PushController::class, 'click'])->middleware('throttle:60,1,push-click')->name('push.click');
 
     Route::prefix('practice/sessions')->name('practice.')->middleware('throttle:120,1,practice')->group(function () {
         Route::post('/', [PracticeSessionController::class, 'store'])->name('store');

@@ -3,6 +3,14 @@
     CacheLookup on
 </IfModule>
 
+# The push service worker must always be fresh, or browsers keep an old copy.
+<Files "sw.js">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-cache, max-age=0"
+        Header set Service-Worker-Allowed "/"
+    </IfModule>
+</Files>
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes

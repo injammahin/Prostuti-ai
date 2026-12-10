@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Posts\Tables;
 
+use App\Filament\Actions\SendPushAction;
 use App\Models\Post;
 use Filament\Actions\Action;
 use Filament\Actions\BulkActionGroup;
@@ -53,6 +54,7 @@ class PostsTable
                 TernaryFilter::make('is_published')->label('On website'),
             ])
             ->recordActions([
+                SendPushAction::make()->visible(SendPushAction::visibleFor())->iconButton()->tooltip('Send push notification'),
                 Action::make('view')
                     ->label('View on site')
                     ->icon(Heroicon::OutlinedArrowTopRightOnSquare)

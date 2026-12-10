@@ -20,3 +20,6 @@ Schedule::command('indexnow:sitemap --days=2')->dailyAt('02:00')->timezone('Asia
 // Weekly Live Exam automation: 1-hour reminder & 30-min post-exam national rank emails.
 Schedule::command('live-exams:send-reminders')->everyFiveMinutes()->withoutOverlapping();
 Schedule::command('live-exams:send-results')->everyFiveMinutes()->withoutOverlapping();
+
+// Web push: morning reminder to browsers that follow the daily quiz.
+Schedule::command('push:daily-quiz')->dailyAt('09:00')->timezone('Asia/Dhaka')->withoutOverlapping();

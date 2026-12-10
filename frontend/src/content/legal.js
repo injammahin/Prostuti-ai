@@ -1,6 +1,6 @@
 // About, privacy and terms. Also used by the server for the first HTML (see vite.config.js), so keep this file free of imports.
 
-export const UPDATED = "2026-12-09"
+export const UPDATED = "2026-12-10"
 
 // Each section: [English heading, Bangla heading, [[English, Bangla], …]]
 const privacy = [
@@ -22,6 +22,10 @@ const privacy = [
     ["AI provider: when you use “Ask AI”, the question and your message are sent to an AI service to write the answer. Please don't type personal details there.", "এআই সেবা: “এআই-কে জিজ্ঞেস করুন” ব্যবহার করলে প্রশ্ন ও আপনার লেখা উত্তর তৈরির জন্য একটি এআই সেবায় পাঠানো হয়। সেখানে ব্যক্তিগত তথ্য লিখবেন না।"],
     ["Google AdSense: shows the ads on the site (see “Advertising”).", "গুগল অ্যাডসেন্স: সাইটে বিজ্ঞাপন দেখায় (“বিজ্ঞাপন” অংশ দেখুন)।"],
     ["Cloudflare: protects the site from bots and attacks and makes it load faster. It may process your IP address and set security cookies for this.", "ক্লাউডফ্লেয়ার: বট ও আক্রমণ থেকে সাইট রক্ষা করে এবং দ্রুত লোড করে। এজন্য আপনার আইপি ঠিকানা ব্যবহার ও নিরাপত্তা কুকি রাখতে পারে।"],
+  ]],
+  ["Push notifications", "পুশ নোটিফিকেশন", [
+    ["If you turn on notifications, your browser gives us a subscription address and keys so we can send alerts about the topics you chose (new notices, results, daily quiz, live exams). We store it with your topics and, if you are signed in, your account. We send at most 3 automatic alerts a day.", "নোটিফিকেশন চালু করলে আপনার ব্রাউজার আমাদের একটি সাবস্ক্রিপশন ঠিকানা ও কি দেয়, যাতে আপনার বেছে নেওয়া বিষয়ে (নতুন বিজ্ঞপ্তি, ফলাফল, প্রতিদিনের কুইজ, লাইভ পরীক্ষা) সতর্কবার্তা পাঠাতে পারি। এটি আপনার বেছে নেওয়া বিষয় এবং সাইন ইন করা থাকলে আপনার অ্যাকাউন্টের সঙ্গে রাখা হয়। দিনে সর্বোচ্চ ৩টি স্বয়ংক্রিয় সতর্কবার্তা পাঠানো হয়।"],
+    ["Turn them off any time from “🔔 Notifications” at the bottom of any page or in your browser's site settings; we then delete the subscription.", "যেকোনো পাতার নিচের “🔔 নোটিফিকেশন” থেকে বা ব্রাউজারের সাইট সেটিংস থেকে যেকোনো সময় বন্ধ করতে পারবেন; তখন সাবস্ক্রিপশনটি মুছে ফেলা হয়।"],
   ]],
   ["Cookies and browser storage", "কুকি ও ব্রাউজার স্টোরেজ", [
     ["Essential: keeping you signed in and remembering your language, bookmarks and study routine.", "প্রয়োজনীয়: সাইন ইন রাখা এবং ভাষা, বুকমার্ক ও পড়ার রুটিন মনে রাখা।"],

@@ -2,8 +2,10 @@
 
 namespace App\Console\Commands;
 
+use App\Jobs\SendPushMessage;
 use App\Mail\LiveExamReminderMail;
 use App\Models\LiveExam;
+use App\Models\PushMessage;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
@@ -38,7 +40,7 @@ class SendLiveExamReminders extends Command
                     $registration->forceFill(['reminder_sent_at' => now()])->save();
                     $sent++;
                 } catch (\Throwable $e) {
-                    Log::warning('Live exam reminder mail failed: ' . $e->getMessage(), [
+                    Log::warning('Live exam reminder mail failed: '.$e->getMessage(), [
                         'live_exam_id' => $exam->id,
                         'email' => $registration->email,
                     ]);
@@ -46,6 +48,17 @@ class SendLiveExamReminders extends Command
             }
 
             $exam->forceFill(['reminder_sent_at' => now()])->save();
+
+            $push = PushMessage::query()->create([
+                'title' => "১ ঘণ্টা পরে লাইভ পরীক্ষা: {$exam->title}",
+                'body' => 'প্রস্তুত হয়ে নিন — সময়মতো যোগ দিয়ে জাতীয় র‍্যাঙ্কে নিজের অবস্থান দেখুন।',
+                'url' => "/live-exam/{$exam->slug}",
+                'topics' => ['live'],
+                'automatic' => true,
+                'source_type' => 'live_exam',
+                'source_id' => $exam->id,
+            ]);
+            SendPushMessage::dispatchSync($push->id);
             $this->info("Sent {$sent} reminder(s) for {$exam->title}");
         }
 

@@ -36,6 +36,7 @@ import {
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
 import { FeedbackButton, ReviewPopup } from "@/components/Feedback"
+import { PushPrompt } from "@/components/PushPrompt"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -721,6 +722,7 @@ function AppFrame({ portal }) {
         <>
           <FeedbackButton className="bottom-20 md:bottom-4" />
           <ReviewPopup />
+          <PushPrompt />
         </>
       )}
 

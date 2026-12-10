@@ -5,6 +5,7 @@ import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
+import { PushPrompt, openPushSettings } from "@/components/PushPrompt"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook } from "@fortawesome/free-brands-svg-icons"
@@ -180,6 +181,7 @@ export default function PublicLayout() {
       </main>
       <FeedbackButton />
       <ReviewPopup />
+      <PushPrompt />
 
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
         <div className="mx-auto max-w-6xl px-4 py-12">
@@ -261,6 +263,7 @@ export default function PublicLayout() {
                 <li><Link to="/notices" className="transition-colors hover:text-primary">{L("Notice board", "নোটিশ বোর্ড")}</Link></li>
                 <li><Link to="/current-affairs" className="transition-colors hover:text-primary">{L("Weekly current affairs", "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি")}</Link></li>
                 <li><Link to="/blog" className="transition-colors hover:text-primary">{t("blog")}</Link></li>
+                <li><button type="button" onClick={openPushSettings} className="transition-colors hover:text-primary">🔔 {L("Notifications", "নোটিফিকেশন")}</button></li>
                 <li><Link to="/about" className="transition-colors hover:text-primary">{L("About bd3schools", "bd3schools সম্পর্কে")}</Link></li>
                 <li><Link to="/contact" className="transition-colors hover:text-primary">{L("Contact & report", "যোগাযোগ ও ভুল জানান")}</Link></li>
                 <li><Link to="/advertise" className="transition-colors hover:text-primary">{L("Advertise with us", "বিজ্ঞাপন দিন")}</Link></li>

@@ -150,8 +150,8 @@ function Modal({ onClose, children, label }) {
   return (
     <div className="bn fixed inset-0 z-[80] flex items-end justify-center bg-slate-950/40 p-3 backdrop-blur-sm sm:items-center" role="dialog" aria-modal="true" aria-label={label} onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div className="relative w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl">
-        <button type="button" onClick={onClose} className="absolute top-3 right-3 grid size-8 place-items-center rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="বন্ধ করুন">✕</button>
         {children}
+        <button type="button" onClick={onClose} className="absolute top-3 right-3 z-10 grid size-9 place-items-center rounded-full text-lg text-slate-500 hover:bg-slate-100 hover:text-slate-800" aria-label="বন্ধ করুন">✕</button>
       </div>
     </div>
   )

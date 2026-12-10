@@ -18,6 +18,7 @@ import { PageHeader, Panel, Bar, SectionTitle, Pill, accuracyTone } from "@/comp
 import { exams } from "@/lib/data"
 import { modelTestsApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
+import { ExamRating } from "@/components/Feedback"
 
 export default function TestResult() {
   const { state } = useLocation()
@@ -152,6 +153,8 @@ export default function TestResult() {
         title="Test Result"
         subtitle={`${testTitle} · Real Exam Simulation · Negative marking: -${negativeMark}`}
       />
+
+      <ExamRating context={testTitle} />
 
       {/* Primary Score Panel */}
       <Panel className="p-5 md:p-6 shadow-sm border-primary/20 bg-gradient-to-br from-card via-card to-primary/3">

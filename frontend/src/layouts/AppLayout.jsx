@@ -35,6 +35,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
+import { FeedbackButton, ReviewPopup } from "@/components/Feedback"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -714,6 +715,14 @@ function AppFrame({ portal }) {
           </Suspense>
         </div>
       </main>
+
+      {/* Feedback and the review popup; never during a test. */}
+      {!immersive && (
+        <>
+          <FeedbackButton className="bottom-20 md:bottom-4" />
+          <ReviewPopup />
+        </>
+      )}
 
       {/* Phone bottom nav */}
       {!immersive && (

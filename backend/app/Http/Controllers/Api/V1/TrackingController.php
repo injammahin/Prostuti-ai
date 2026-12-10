@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Api\V1;
 use App\Http\Controllers\Controller;
 use App\Models\ActivityLog;
 use App\Models\DailyQuizAttempt;
+use App\Models\Feedback;
 use App\Models\PageView;
 use App\Models\SearchLog;
 use Illuminate\Http\JsonResponse;
@@ -65,6 +66,40 @@ class TrackingController extends Controller
         SearchLog::query()->create([
             ...$validated,
             'normalized' => SearchLog::normalize($validated['query']),
+            'user_id' => $user?->id,
+        ]);
+
+        return response()->noContent();
+    }
+
+    /**
+     * A review or feedback from a visitor or student (see Feedback::KINDS). "website" is a hidden field only bots fill.
+     */
+    public function feedback(Request $request): Response
+    {
+        $validated = $request->validate([
+            'kind' => ['required', Rule::in(array_keys(Feedback::KINDS))],
+            'rating' => ['nullable', 'integer', 'between:1,5', Rule::requiredIf(in_array($request->input('kind'), ['site', 'exam'], true))],
+            'helpful' => ['nullable', 'boolean', Rule::requiredIf($request->input('kind') === 'page')],
+            'category' => ['nullable', Rule::in(array_keys(Feedback::CATEGORIES)), Rule::requiredIf($request->input('kind') === 'feedback')],
+            'message' => ['nullable', 'string', 'max:2000', Rule::requiredIf($request->input('kind') === 'feedback')],
+            'email' => ['nullable', 'email', 'max:255'],
+            'context' => ['nullable', 'string', 'max:160'],
+            'path' => ['nullable', 'string', 'max:255'],
+            'device' => ['nullable', Rule::in(['mobile', 'tablet', 'desktop'])],
+            'visitor_id' => ['nullable', 'string', 'max:36'],
+            'website' => ['prohibited'],
+        ]);
+
+        $user = $request->user('sanctum') ?? $request->user('web');
+        if ($this->isAutomated($request)) {
+            return response()->noContent();
+        }
+
+        Feedback::query()->create([
+            ...$validated,
+            'message' => filled($validated['message'] ?? null) ? trim($validated['message']) : null,
+            'email' => $validated['email'] ?? $user?->email,
             'user_id' => $user?->id,
         ]);
 

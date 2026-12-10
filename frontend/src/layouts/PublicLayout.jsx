@@ -4,6 +4,7 @@ import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
+import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook } from "@fortawesome/free-brands-svg-icons"
@@ -174,8 +175,11 @@ export default function PublicLayout() {
             <Outlet />
           </Suspense>
         </div>
+        {pathname !== "/" && <PageHelpful key={`${pathname}-helpful`} className="mt-10" />}
         <AdSlot key={`${pathname}-end`} />
       </main>
+      <FeedbackButton />
+      <ReviewPopup />
 
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
         <div className="mx-auto max-w-6xl px-4 py-12">

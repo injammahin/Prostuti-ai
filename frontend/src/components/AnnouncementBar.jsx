@@ -2,12 +2,8 @@ import { Fragment, useEffect, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBullhorn, faXmark, faArrowRight } from "@fortawesome/free-solid-svg-icons"
-import { siteApi } from "@/lib/api"
+import { loadSettings } from "@/lib/site-settings"
 import { cn } from "@/lib/utils"
-
-// Load the settings once per page load and share them between layouts.
-let settingsPromise = null
-const loadSettings = () => (settingsPromise ||= siteApi.settings().catch(() => null))
 
 const tones = {
   info: "bg-primary text-primary-foreground",

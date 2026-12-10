@@ -35,6 +35,7 @@ import { tr, localDigits } from "@/lib/format"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
+import { ExamRating } from "@/components/Feedback"
 
 const COUNT = 10
 const LETTERS = ["A", "B", "C", "D"]
@@ -477,6 +478,7 @@ ${autoStartUrl}
             {L("No credit card or payment ever · 100% free for all students", "কোনো পেমেন্ট বা সাবস্ক্রিপশন নেই • শিক্ষার্থীদের জন্য চিরকাল ফ্রি")}
           </p>
         </div>
+        <ExamRating context="Daily quiz" />
       </div>
     )
   }

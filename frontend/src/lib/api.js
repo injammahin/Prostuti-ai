@@ -303,6 +303,11 @@ export const siteApi = {
   settings: () => api("/settings"),
   // Browsers driven by automation software (bots, scrapers, test tools) are not visitors.
   trackPageView: (path, referrer) => navigator.webdriver ? Promise.resolve() : api("/track", { method: "POST", silent: true, body: { visitor_id: visitorId(), path, referrer: referrer || undefined } }).catch(() => {}),
+  sendFeedback: (body) => {
+    const width = window.innerWidth
+    const device = width < 640 ? "mobile" : width < 1024 ? "tablet" : "desktop"
+    return api("/feedback", { method: "POST", body: { path: window.location.pathname, device, visitor_id: visitorId(), ...body } })
+  },
   logSearch: (query, source, results) => navigator.webdriver ? Promise.resolve() : api("/search-log", { method: "POST", silent: true, body: { query, source, results, visitor_id: visitorId(), path: window.location.pathname } }).catch(() => {}),
   dailyQuizCompleted: (score, total, seconds, slot) => {
     const { source, referrer } = landingSource()

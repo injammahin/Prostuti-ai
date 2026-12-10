@@ -30,6 +30,9 @@ class Setting extends Model
         'announcement_tone' => 'info',
         'daily_goal' => 20,
         'daily_quiz_size' => 10,
+        // The "rate bd3schools" popup: shown after 3 minutes while on; a new round asks again those who answered before.
+        'review_prompt_enabled' => false,
+        'review_prompt_round' => 1,
     ];
 
     private const CACHE_KEY = 'site-settings';

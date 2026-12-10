@@ -65,7 +65,7 @@ class PublicPagesTest extends TestCase
         $html = $this->get('/advertise')->assertOk()->getContent();
 
         $this->assertStringContainsString('<link rel="canonical" data-server href="https://bd3schools.com/advertise"', $html);
-        $this->assertStringContainsString('1,200+', $html);
+        $this->assertStringContainsString('2K+', $html);
         $this->assertStringContainsString('tel:+8801978675507', $html);
         $this->assertStringContainsString('mailto:ads@bd3schools.test', $html);
         $this->assertStringContainsString('"contactType":"advertising"', $html);

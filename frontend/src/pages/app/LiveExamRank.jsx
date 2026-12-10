@@ -11,6 +11,7 @@ import { useApi } from "@/lib/use-api"
 import { liveExamsApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 import LiveExamList from "@/pages/app/LiveExamList"
+import { ExamRating } from "@/components/Feedback"
 
 function formatDuration(sec) {
   const m = Math.floor((sec || 0) / 60)
@@ -139,6 +140,8 @@ export default function LiveExamRank() {
         title={exam ? L(exam.title, exam.title_bn || exam.title) : L("National Rank", "জাতীয় র‍্যাংক")}
         subtitle={L("Official national merit list & shareable rank card.", "জাতীয় মেধাতালিকা ও শেয়ারযোগ্য র‍্যাংক কার্ড।")}
       />
+
+      {exam && <ExamRating context={`Live exam: ${exam.title}`} />}
 
       {!published && (
         <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-5 text-sm">

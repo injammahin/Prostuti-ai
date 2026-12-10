@@ -24,6 +24,7 @@ class SiteSettingsController extends Controller
                 ]
                 : null,
             'daily_goal' => (int) $settings['daily_goal'],
+            'review_prompt' => $settings['review_prompt_enabled'] ? (int) $settings['review_prompt_round'] : null,
         ]);
     }
 }

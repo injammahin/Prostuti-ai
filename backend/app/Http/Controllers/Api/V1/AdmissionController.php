@@ -167,7 +167,7 @@ class AdmissionController extends Controller
                 'duration_min' => $set->duration_min,
                 'negative_mark' => $set->negative_mark,
             ] : null,
-            'questions' => $questions->map(fn (Question $question): array => [
+            'questions' => $questions->reject(fn (Question $question): bool => $question->hasBrokenOptions())->values()->map(fn (Question $question): array => [
                 'id' => $question->id,
                 'number_in_paper' => $question->number_in_paper,
                 'subject' => $question->subject?->only(['slug', 'name', 'name_bn']),
@@ -175,7 +175,7 @@ class AdmissionController extends Controller
                 'body' => $question->body,
                 'options' => $question->options,
                 'answer_index' => $question->answer_index,
-                'explanation' => $question->explanation,
+                'explanation' => $question->ownExplanation(),
             ])->all(),
         ]]);
     }
@@ -349,6 +349,8 @@ class AdmissionController extends Controller
                 ->orderBy('number_in_paper')
                 ->orderBy('id')
                 ->get()
+                ->reject(fn (Question $q): bool => $q->hasBrokenOptions())
+                ->values()
                 ->map(fn (Question $q): array => [
                     'id' => $q->id,
                     'number_in_paper' => $q->number_in_paper,
@@ -360,7 +362,7 @@ class AdmissionController extends Controller
                     'body' => $q->body,
                     'options' => $q->options,
                     'answer_index' => $q->answer_index,
-                    'explanation' => $q->explanation,
+                    'explanation' => $q->ownExplanation(),
                     'difficulty' => $q->difficulty,
                     'reported_count' => $q->reported_count,
                 ])
@@ -423,7 +425,7 @@ class AdmissionController extends Controller
                 'body' => $q->body,
                 'options' => $q->options,
                 'answer_index' => $q->answer_index,
-                'explanation' => $q->explanation,
+                'explanation' => $q->ownExplanation(),
                 'reported_count' => $q->reported_count,
             ])
             ->all();

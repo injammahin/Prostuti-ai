@@ -42,7 +42,7 @@ class Notice extends Model
     ];
 
     /** Notices published within this many days are marked "New". */
-    public const NEW_FOR_DAYS = 14;
+    public const NEW_FOR_DAYS = 3;
 
     /** Sections of the notice board ([English, Bangla]); each has its own page at /notices/category/{key}. */
     public const CATEGORIES = [

@@ -36,7 +36,10 @@
                 @if ($section = \App\Models\Notice::CATEGORIES[$notice['category'] ?? ''] ?? null)
                     <span class="{{ $pill }} bg-primary/10 text-primary">{{ $section[0] }} · <span class="bn" lang="bn">{{ $section[1] }}</span></span>
                 @endif
-                <span class="{{ $pill }} bg-muted text-muted-foreground">{{ \App\Models\Notice::TYPES[$notice['type']] ?? 'Notice' }}</span>
+                @php($typeLabel = \App\Models\Notice::TYPES[$notice['type']] ?? 'Notice')
+                @unless ($state && str_starts_with($state[0], $typeLabel))
+                    <span class="{{ $pill }} bg-muted text-muted-foreground">{{ $typeLabel }}</span>
+                @endunless
                 @if ($state)
                     <span class="{{ $pill }} {{ $statusTone }}">{{ $state[0] }}</span>
                 @endif

@@ -64,8 +64,9 @@ class QuestionPages
             return Question::query()->live()
                 ->where(fn ($query) => $query->whereNotNull('admission_unit_id')->orWhere(fn ($query) => $query->whereNotNull('source')->where('source', '!=', '')))
                 ->orderByDesc('id')
-                ->get(['id', 'ref', 'source', 'exam_id', 'admission_unit_id', 'admission_session', 'number_in_paper', 'subject_id', 'body', 'explanation', 'updated_at'])
+                ->get(['id', 'ref', 'source', 'exam_id', 'admission_unit_id', 'admission_session', 'number_in_paper', 'subject_id', 'body', 'options', 'answer_index', 'explanation', 'updated_at'])
                 ->filter(fn (Question $question): bool => self::isFromAnExam($question, $bcs, $published)
+                    && ! $question->hasBrokenOptions()
                     && self::words($question->ownExplanation()) >= self::ENOUGH_WORDS)
                 ->unique(fn (Question $question): string => PastPapers::textKey($question->body))
                 ->mapWithKeys(function (Question $question) use (&$titles): array {

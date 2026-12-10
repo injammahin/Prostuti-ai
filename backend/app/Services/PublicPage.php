@@ -30,7 +30,35 @@ class PublicPage
         public array $crumbs = [],
         public array $links = [],
     ) {
-        $this->description = self::fit($description, 160);
+        $this->description = self::sentences($description, 160);
+    }
+
+    /**
+     * For descriptions: whole sentences that fit (when they fill at least half of it), so search results don't show a
+     * sentence cut off with "…"; a single long sentence is shortened at a word.
+     */
+    public static function sentences(string $text, int $length): string
+    {
+        $text = str($text)->squish()->toString();
+
+        if (mb_strlen($text) <= $length) {
+            return $text;
+        }
+
+        preg_match_all('/[^।.!?]+[।.!?]+(?=\s|$)/u', $text, $matches);
+        $kept = '';
+
+        foreach ($matches[0] as $sentence) {
+            $next = trim($kept.' '.trim($sentence));
+
+            if (mb_strlen($next) > $length) {
+                break;
+            }
+
+            $kept = $next;
+        }
+
+        return mb_strlen($kept) >= $length / 2 ? $kept : self::fit($text, $length);
     }
 
     /**

@@ -101,7 +101,7 @@ export default function Landing() {
             <p className="mt-4 max-w-lg text-lg font-semibold md:text-xl">{L("Prepare smarter for BCS & every govt job exam.", "বিসিএস ও সব সরকারি চাকরির প্রস্তুতি এখন আরও স্মার্ট।")}</p>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">
               {L(
-                "Every BCS question solution from the 10th to the 50th, timed model tests, a daily quiz and verified exam dates in one simple app. বিসিএস প্রস্তুতি for your phone, free.",
+                "Every BCS question solution from the 10th to the 50th, timed model tests, a daily quiz and verified exam dates in one simple app. Free, and made for your phone.",
                 "বিসিএস প্রস্তুতি এক অ্যাপে: ১০ম থেকে ৫০তম বিসিএস প্রশ্ন সমাধান (BCS question solution), সময় ধরে মডেল টেস্ট, প্রতিদিনের কুইজ ও যাচাইকৃত পরীক্ষার তারিখ। সম্পূর্ণ ফ্রি।"
               )}
             </p>

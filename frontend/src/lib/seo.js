@@ -35,7 +35,7 @@ function setLink(rel, href) {
  * Sets the page title, description, share preview (Open Graph) and optional
  * structured data for search engines; puts the site defaults back on leave.
  */
-export function useSeo({ title, description, image, type = "website", keywords, author, jsonLd } = {}) {
+export function useSeo({ title, description, image, type = "website", author, jsonLd } = {}) {
   const ld = jsonLd ? JSON.stringify(jsonLd) : ""
   useEffect(() => {
     if (!title) return
@@ -51,7 +51,6 @@ export function useSeo({ title, description, image, type = "website", keywords, 
 
     document.title = fullTitle
     setMeta("name", "description", description)
-    if (keywords) setMeta("name", "keywords", keywords)
     if (author) setMeta("name", "author", author)
     setMeta("property", "og:title", fullTitle)
     setMeta("property", "og:description", description)
@@ -84,7 +83,7 @@ export function useSeo({ title, description, image, type = "website", keywords, 
       document.head.querySelector('link[rel="canonical"]')?.remove()
       script?.remove()
     }
-  }, [title, description, image, type, keywords, author, ld])
+  }, [title, description, image, type, author, ld])
 }
 
 const PRIVATE = /^\/(app|uni|login|signup|onboarding|prepare|bcs-papers)(\/|$)/

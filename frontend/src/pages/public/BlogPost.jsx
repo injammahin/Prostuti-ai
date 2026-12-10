@@ -140,7 +140,7 @@ function Article({ slug }) {
             <div className="flex items-center gap-3">
               <span className="grid size-9 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{post.author.slice(0, 1)}</span>
               <div className="text-sm">
-                <p className="font-semibold">{post.author}</p>
+                <Link to="/about" rel="author" className="font-semibold hover:underline">{post.author}</Link>
                 <p className="text-xs text-muted-foreground">
                   {fmtDate(post.published_at, { day: "numeric", month: "long", year: "numeric" })} ·{" "}
                   {post.updated_at && new Date(post.updated_at).toDateString() !== new Date(post.published_at).toDateString() && new Date(post.updated_at) > new Date(post.published_at) && (

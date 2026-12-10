@@ -7,7 +7,7 @@
             $publishedOn = \Illuminate\Support\Carbon::parse($post['published_at']);
             $updatedOn = $post['updated_at'] ? \Illuminate\Support\Carbon::parse($post['updated_at']) : null;
         @endphp
-        <p class="mt-3 text-xs text-muted-foreground">{{ $post['author'] }} · <time datetime="{{ $post['published_at'] }}">{{ $publishedOn->format('j F Y') }}</time>@if ($updatedOn && $updatedOn->isAfter($publishedOn->copy()->endOfDay())) · Updated <time datetime="{{ $post['updated_at'] }}">{{ $updatedOn->format('j F Y') }}</time>@endif</p>
+        <p class="mt-3 text-xs text-muted-foreground"><a href="/about" class="font-semibold hover:underline" rel="author">{{ $post['author'] }}</a> · <time datetime="{{ $post['published_at'] }}">{{ $publishedOn->format('j F Y') }}</time>@if ($updatedOn && $updatedOn->isAfter($publishedOn->copy()->endOfDay())) · Updated <time datetime="{{ $post['updated_at'] }}">{{ $updatedOn->format('j F Y') }}</time>@endif</p>
         @if ($post['cover_image'])
             <img src="{{ $post['cover_image'] }}" alt="{{ $post['title'] }}" width="1200" height="670" fetchpriority="high" class="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover">
         @endif

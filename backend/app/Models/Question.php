@@ -9,6 +9,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Support\Str;
 
 /**
  * A multiple-choice question. Only questions with status "live" are ever shown to students.
@@ -120,11 +121,33 @@ class Question extends Model
     }
 
     /**
-     * The explanation, unless it was copied from another exam website (it names the site it came from).
+     * Filler written by the import instead of a real explanation ("…অধ্যায়ের মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর '5 ns' পাওয়া যায়"):
+     * it shows no working, so it is treated as no explanation at all.
+     */
+    private const FILLER = '/^\s*(?:পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো|(?:পদার্থবিজ্ঞানের|উচ্চতর গণিতের|রসায়নের|উচ্চমাধ্যমিক জীববিজ্ঞানের|হিসাববিজ্ঞানের|ইংরেজি|বাংলা) .{1,120}?(?:মৌলিক সূত্র ও নীতি প্রয়োগ করে সঠিক উত্তর|সূত্র প্রয়োগ করে ধাপে ধাপে হিসাব করলে সঠিক মান|বিক্রিয়া ও রাসায়নিক নীতি অনুযায়ী সঠিক উত্তর|সঠিক ব্যাকরণ ও প্রয়োগবিধি অনুসারে|প্রমিত ব্যাকরণ\/সাহিত্য তথ্য অনুযায়ী সঠিক উত্তর|অধ্যায় অনুযায়ী সঠিক উত্তর|নীতিমালা অনুযায়ী সঠিক উত্তর))[^।]{0,200}।?\s*$/u';
+
+    /**
+     * The explanation, unless it was copied from another exam website (it names the site it came from) or is filler.
      */
     public function ownExplanation(): ?string
     {
-        return preg_match(self::OTHER_SITES, (string) $this->explanation) ? null : $this->explanation;
+        return self::isOwnExplanation($this->explanation) ? $this->explanation : null;
+    }
+
+    public static function isOwnExplanation(?string $explanation): bool
+    {
+        return filled($explanation) && ! preg_match(self::OTHER_SITES, $explanation) && ! preg_match(self::FILLER, $explanation);
+    }
+
+    /**
+     * Options that can't all be right: two read the same, or the marked answer isn't one of them. Such a question is
+     * kept off the website until it is corrected.
+     */
+    public function hasBrokenOptions(): bool
+    {
+        $options = array_map(fn (mixed $option): string => Str::squish((string) $option), (array) $this->options);
+
+        return count($options) < 2 || count(array_unique($options)) < count($options) || ! isset($options[$this->answer_index]) || in_array('', $options, true);
     }
 
     /**

@@ -53,7 +53,9 @@
         <section id="about" class="mt-10 grid gap-8 lg:grid-cols-[1.6fr_1fr]">
             <div>
                 <h2 class="text-2xl font-extrabold md:text-3xl">{{ $district['name_bn'] }} জেলার পরিচিতি</h2>
-                <p class="mt-4 text-[1.05rem] leading-[1.9]">{{ $district['about'] }}</p>
+                @if (empty($media['intro']))
+                    <p class="mt-4 text-[1.05rem] leading-[1.9]">{{ $district['about'] }}</p>
+                @endif
                 @if (! empty($media['intro']))
                     <p class="mt-4 text-[1.05rem] leading-[1.9]">{{ $media['intro'] }}</p>
                     <p class="mt-2 text-xs text-muted-foreground">সূত্র: <a href="{{ $media['intro_url'] }}" target="_blank" rel="noopener" class="underline">বাংলা উইকিপিডিয়া</a> (CC BY-SA 4.0)</p>

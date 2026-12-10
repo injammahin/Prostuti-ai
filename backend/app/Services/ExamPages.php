@@ -101,7 +101,7 @@ class ExamPages
             return '/daily';
         }
 
-        if (! preg_match('#^/blog/(\d+)(?:st|nd|rd|th)-bcs-question-solution-pdf$#', $path, $matches)
+        if (! preg_match('#^/blog/(\d+)(?:st|nd|rd|th)-bcs-(?:question-solution-pdf|preliminary-question-solution)$#', $path, $matches)
             && ! preg_match('#^/bcs/(\d+)(?:(?:st|nd|rd|th)(?:-bcs(?:-question-solution(?:-pdf)?)?)?)?$#', $path, $matches)) {
             return null;
         }

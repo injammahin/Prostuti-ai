@@ -7,6 +7,7 @@ use App\Models\Feedback;
 use Filament\Actions\Action;
 use Filament\Actions\BulkAction;
 use Filament\Actions\BulkActionGroup;
+use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\ViewAction;
 use Filament\Infolists\Components\TextEntry;
@@ -128,6 +129,9 @@ class FeedbackTable
                     ->color('success')
                     ->visible(fn (Feedback $record): bool => $record->status !== 'done' && $record->message !== null)
                     ->action(fn (Feedback $record) => $record->update(['status' => 'done'])),
+                DeleteAction::make()
+                    ->iconButton()
+                    ->tooltip('Delete'),
             ])
             ->toolbarActions([
                 BulkActionGroup::make([

@@ -1,6 +1,35 @@
-/* bd3schools service worker: only shows push notifications (no offline caching). */
-self.addEventListener("install", () => self.skipWaiting())
+/* bd3schools service worker: app shell cache, offline page, update on request, push notifications. */
+import { cleanupOutdatedCaches, matchPrecache, precacheAndRoute } from "workbox-precaching"
+import { registerRoute } from "workbox-routing"
+import { CacheFirst, NetworkOnly } from "workbox-strategies"
+import { ExpirationPlugin } from "workbox-expiration"
+
+precacheAndRoute(self.__WB_MANIFEST)
+cleanupOutdatedCaches()
+
+// The page asks for this when the user taps "Reload" on the update toast.
+self.addEventListener("message", (event) => {
+  if (event.data?.type === "SKIP_WAITING") self.skipWaiting()
+})
 self.addEventListener("activate", (event) => event.waitUntil(self.clients.claim()))
+
+// Pages always come from the server (Laravel fills them); without a network, the offline page.
+registerRoute(
+  ({ request }) => request.mode === "navigate",
+  async (options) => {
+    try {
+      return await new NetworkOnly().handle(options)
+    } catch {
+      return (await matchPrecache("/offline.html")) || Response.error()
+    }
+  },
+)
+
+// Page files (names change with every build): kept once opened, the oldest dropped first.
+registerRoute(
+  ({ url }) => url.origin === self.location.origin && url.pathname.startsWith("/assets/"),
+  new CacheFirst({ cacheName: "pages", plugins: [new ExpirationPlugin({ maxEntries: 150, maxAgeSeconds: 30 * 24 * 3600 })] }),
+)
 
 self.addEventListener("push", (event) => {
   let data = {}

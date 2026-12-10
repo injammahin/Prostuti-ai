@@ -6,6 +6,7 @@ import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
 import { PushPrompt, openPushSettings } from "@/components/PushPrompt"
+import { InstallBanner, InstallButton } from "@/components/InstallApp"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook } from "@fortawesome/free-brands-svg-icons"
@@ -147,6 +148,7 @@ export default function PublicLayout() {
           </nav>
           <div className="ml-auto flex items-center gap-2">
             <LangToggle className="hidden sm:block" />
+            <InstallButton />
             {user && !isGuest ? (
               <Button asChild className="h-10 px-5">
                 <Link to="/app">
@@ -182,6 +184,7 @@ export default function PublicLayout() {
       <FeedbackButton />
       <ReviewPopup />
       <PushPrompt />
+      <InstallBanner />
 
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
         <div className="mx-auto max-w-6xl px-4 py-12">

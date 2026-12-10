@@ -2,6 +2,7 @@ import path from 'node:path'
 import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { VitePWA } from 'vite-plugin-pwa'
 import { writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { faqs, features, steps } from './src/content/landing.js'
@@ -76,6 +77,37 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       singleIcons(),
       seoContent(env),
+      // Installable app: manifest + service worker (src/sw.js, served as /sw.js, also handles push).
+      VitePWA({
+        strategies: 'injectManifest',
+        srcDir: 'src',
+        filename: 'sw.js',
+        registerType: 'prompt',
+        injectRegister: false, // registered in src/lib/pwa.js
+        manifestFilename: 'site.webmanifest',
+        injectManifest: {
+          // Only the shell every page loads; page files are cached when first opened (see src/sw.js).
+          globPatterns: ['assets/{index,common,react,rolldown-runtime}-*.js', 'assets/*.{css,woff2}', 'offline.html', 'icon-192.png', 'favicon-96.png'],
+          globIgnores: ['index.html'], // Laravel builds each page from it: pages are never served from the cache
+        },
+        manifest: {
+          id: '/',
+          name: 'bd3schools',
+          short_name: 'bd3schools',
+          description: 'বিসিএস ও সরকারি চাকরি একাডেমি — BCS & govt job exam preparation',
+          lang: 'bn',
+          start_url: '/',
+          scope: '/',
+          display: 'standalone',
+          background_color: '#f8fafc',
+          theme_color: '#1d6ca8',
+          icons: [
+            { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+            { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+            { src: '/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          ],
+        },
+      }),
       // Lets the browser open the connection to the API while the page is still loading.
       { name: 'api-origin', transformIndexHtml: { order: 'pre', handler: (html) => html.replace('%VITE_API_ORIGIN%', apiOrigin) } },
       // AdSense: the ownership meta tag on every page and ads.txt, only when VITE_ADSENSE_CLIENT is set.

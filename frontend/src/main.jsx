@@ -4,6 +4,7 @@ import "./index.css"
 import App from "./App.jsx"
 import { listenForPageActions } from "@/lib/page-actions"
 import { serverPage } from "@/lib/server-page"
+import { startPwa } from "@/lib/pwa"
 import AppErrorBoundary, { reloadForUpdate } from "@/components/AppErrorBoundary"
 
 // Browser page translation (common for Bangla pages in Chrome) swaps text nodes React still owns; React's next
@@ -55,5 +56,6 @@ function startAfterPaint() {
 }
 
 listenForPageActions()
+startPwa()
 if (serverPage.content) startAfterPaint()
 else start()

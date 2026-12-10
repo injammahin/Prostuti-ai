@@ -42,8 +42,8 @@ function useInstallAction() {
   return { mode, run, steps: steps && <IosSteps onClose={() => setSteps(false)} /> }
 }
 
-/** Header button: shown only where the site can be installed. */
-export function InstallButton({ className }) {
+/** Install button, shown only where the site can be installed: a round icon, or with its text when `label` is set. */
+export function InstallButton({ className, label = false }) {
   const { L } = useApp()
   const { mode, run, steps } = useInstallAction()
   if (!mode) return null
@@ -51,11 +51,16 @@ export function InstallButton({ className }) {
     <>
       <button
         onClick={run}
-        className={cn("flex h-10 items-center gap-2 rounded-full border border-border px-3 text-sm font-medium hover:bg-muted", className)}
+        className={cn(
+          "flex h-10 shrink-0 items-center justify-center gap-2 rounded-full text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground",
+          label ? "border border-border px-4" : "w-10",
+          className,
+        )}
+        title={L("Install app", "অ্যাপ ইনস্টল করুন")}
         aria-label={L("Install app", "অ্যাপ ইনস্টল করুন")}
       >
         <FontAwesomeIcon icon={faDownload} />
-        <span className="hidden md:inline">{L("Install app", "অ্যাপ ইনস্টল")}</span>
+        {label && <span>{L("Install app", "অ্যাপ ইনস্টল")}</span>}
       </button>
       {steps}
     </>

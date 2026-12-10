@@ -37,6 +37,7 @@ import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
 import { FeedbackButton, ReviewPopup } from "@/components/Feedback"
 import { PushPrompt } from "@/components/PushPrompt"
+import { InstallButton } from "@/components/InstallApp"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -626,6 +627,7 @@ function AppFrame({ portal }) {
           </nav>
           <div className="pb-safe flex items-center gap-2 border-t px-4 py-3">
             <LangToggle />
+            <InstallButton label />
           </div>
         </SheetContent>
       </Sheet>
@@ -678,6 +680,7 @@ function AppFrame({ portal }) {
                 </>
               )}
               <LangToggle className="hidden md:block" />
+              <InstallButton className="hidden md:flex" />
               {portal.alerts && (
                 <Link
                   to={portal.alerts}

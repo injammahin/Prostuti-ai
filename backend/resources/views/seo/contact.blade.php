@@ -1,6 +1,7 @@
 <div class="bn mx-auto max-w-2xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.crumbs')
-    <h1 class="text-[1.5rem] leading-snug font-bold md:text-[2.1rem]">যোগাযোগ ও ভুল উত্তর জানান <span class="block text-lg font-semibold text-muted-foreground md:text-xl">Contact &amp; report a wrong answer</span></h1>
+    <h1 class="text-[1.5rem] leading-snug font-bold md:text-[2.1rem]">যোগাযোগ করুন <span class="block text-lg font-semibold text-muted-foreground md:text-xl">Contact us</span></h1>
+    <p class="mt-4 rounded-xl bg-muted px-4 py-3 leading-relaxed">সাধারণ প্রশ্ন, পার্টনারশিপ বা মতামতের জন্য ইমেইল করুন: <a href="mailto:{{ $email ?: 'bd3schools@gmail.com' }}" class="font-semibold text-primary">{{ $email ?: 'bd3schools@gmail.com' }}</a><span class="mt-1 block text-sm text-muted-foreground" lang="en">General questions, partnerships or feedback: write to us at the email above.</span></p>
     <p class="mt-4 leading-relaxed">কোনো প্রশ্নের উত্তর, ব্যাখ্যা বা নোটিশে ভুল পেলে নিচের ফর্মে জানান। আমরা প্রতিটি বার্তা দেখি, যাচাই করি এবং ভুল থাকলে সেই পাতাতেই ঠিক করি। অন্য যেকোনো বিষয়েও এখানে লিখতে পারেন।</p>
     <p class="mt-2 text-sm leading-relaxed text-muted-foreground" lang="en">Found a mistake in an answer, an explanation or a notice? Tell us with the form below. We read every message, check it, and correct the page itself if something is wrong. You can also write to us about anything else.</p>
     @if ($email || $facebook)

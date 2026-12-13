@@ -16,7 +16,7 @@ class ReviewController extends Controller
      */
     public function index(): JsonResponse
     {
-        $rated = Feedback::query()->whereIn('kind', ['site', 'exam'])->whereNotNull('rating');
+        $rated = Feedback::query()->whereNotNull('rating');
 
         $reviews = Feedback::query()
             ->with('user:id,name')

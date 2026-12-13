@@ -161,26 +161,58 @@ export function FeedbackButton({ className = "bottom-4" }) {
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
   const [category, setCategory] = useState("suggestion")
+  const [rating, setRating] = useState(0)
   const [text, setText] = useState("")
   const [email, setEmail] = useState("")
   const [trap, setTrap] = useState("")
   const [state, send] = useSend()
+  const [hidden, setHidden] = useState(() => {
+    try {
+      return sessionStorage.getItem("bd3schools:feedback-dismissed") === "1"
+    } catch {
+      return false
+    }
+  })
 
   if (isBusy(pathname)) return null
+
+  // The cross hides the button for this visit; it is back on the next visit.
+  const hide = () => {
+    setHidden(true)
+    try {
+      sessionStorage.setItem("bd3schools:feedback-dismissed", "1")
+    } catch {
+      // Private mode: hidden until the page is reloaded.
+    }
+  }
 
   const close = () => {
     setOpen(false)
     if (state === "done") {
       setText("")
       setEmail("")
+      setRating(0)
     }
   }
 
   return (
     <>
-      <button type="button" onClick={() => setOpen(true)} className={cn("bn no-print fixed left-4 z-40", className, " rounded-full border border-slate-200 bg-white/95 px-4 py-2.5 text-sm font-bold text-slate-800 shadow-lg backdrop-blur hover:border-slate-400")}>
-        💬 মতামত দিন
-      </button>
+      {!hidden && (
+        <div className={cn("bn no-print fixed left-4 z-40", className)}>
+          <button type="button" onClick={() => setOpen(true)} className="rounded-full border border-slate-200 bg-white/95 px-4 py-2.5 text-sm font-bold text-slate-800 shadow-lg backdrop-blur hover:border-slate-400">
+            💬 মতামত দিন
+          </button>
+          <button
+            type="button"
+            onClick={hide}
+            aria-label="মতামত বাটন লুকান"
+            title="এই ভিজিটের জন্য বন্ধ করুন"
+            className="absolute -top-1.5 -right-1.5 grid size-5 place-items-center rounded-full border border-slate-200 bg-white text-[10px] leading-none text-slate-500 shadow-sm transition-colors hover:bg-rose-500 hover:text-white"
+          >
+            ✕
+          </button>
+        </div>
+      )}
       {open && (
         <Modal onClose={close} label="মতামত দিন">
           {state === "done" ? (
@@ -193,7 +225,7 @@ export function FeedbackButton({ className = "bottom-4" }) {
             <form
               onSubmit={(e) => {
                 e.preventDefault()
-                if (text.trim().length >= 3) send({ kind: "feedback", category, message: text, email: email || undefined, website: trap })
+                if (text.trim().length >= 3) send({ kind: "feedback", category, rating: rating || undefined, message: text, email: email || undefined, website: trap })
               }}
               className="relative space-y-4"
             >
@@ -207,6 +239,13 @@ export function FeedbackButton({ className = "bottom-4" }) {
                     {label}
                   </button>
                 ))}
+              </div>
+              <div className="rounded-2xl bg-amber-50/70 px-3 py-3 text-center">
+                <p className="text-sm font-semibold text-slate-700">bd3schools-কে রেটিং দিন <span className="font-normal text-slate-500">(ঐচ্ছিক)</span></p>
+                <div className="mt-1.5">
+                  <Stars value={rating} onChange={(star) => setRating(star === rating ? 0 : star)} />
+                </div>
+                <p className="h-5 text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
               </div>
               <textarea rows={4} required minLength={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="বিস্তারিত লিখুন…" aria-label="আপনার মতামত" />
               <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} className={textarea} placeholder="ইমেইল (উত্তর চাইলে — ঐচ্ছিক)" aria-label="ইমেইল" />

@@ -113,7 +113,7 @@ export default defineConfig(({ mode }) => {
       // AdSense: the ownership meta tag on every page and ads.txt, only when VITE_ADSENSE_CLIENT is set.
       {
         name: 'adsense',
-        transformIndexHtml: (html) => env.VITE_ADSENSE_CLIENT ? html.replace('</head>', `    <meta name="google-adsense-account" content="${env.VITE_ADSENSE_CLIENT}" />\n  </head>`) : html,
+        transformIndexHtml: (html) => env.VITE_ADSENSE_CLIENT ? html.replace('</head>', `    <meta name="google-adsense-account" content="${env.VITE_ADSENSE_CLIENT}" />\n    <script id="adsense-js" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${env.VITE_ADSENSE_CLIENT}" crossorigin="anonymous"></script>\n  </head>`) : html,
         generateBundle() {
           if (env.VITE_ADSENSE_CLIENT) {
             this.emitFile({ type: 'asset', fileName: 'ads.txt', source: `google.com, ${env.VITE_ADSENSE_CLIENT.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n` })

@@ -99,7 +99,7 @@
                                 @endif
                                 <p class="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
                                     @if (! empty($place['image']))<span>{!! $credit($place['image']) !!}</span>@endif
-                                    @if (! empty($place['url']))<a href="{{ $place['url'] }}" target="_blank" rel="noopener" class="underline">উইকিপিডিয়ায় আরও পড়ুন</a>@endif
+                                    @if (! empty($place['url']))<a href="{{ $place['url'] }}" target="_blank" rel="noopener" class="underline">{{ str_contains($place['url'], 'wikipedia.org') ? 'উইকিপিডিয়ায় আরও পড়ুন' : 'সূত্র দেখুন' }}</a>@endif
                                     <a href="https://www.google.com/maps/search/?api=1&query={{ urlencode($place['name'].', '.$district['name'].', Bangladesh') }}" target="_blank" rel="noopener nofollow" class="underline">ম্যাপে দেখুন</a>
                                 </p>
                             </figcaption>

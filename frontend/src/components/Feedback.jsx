@@ -225,7 +225,7 @@ export function FeedbackButton({ className = "bottom-4" }) {
             <form
               onSubmit={(e) => {
                 e.preventDefault()
-                if (text.trim().length >= 3) send({ kind: "feedback", category, rating: rating || undefined, message: text, email: email || undefined, website: trap })
+                if (text.trim().length >= (rating ? 5 : 3)) send({ kind: "feedback", category, rating: rating || undefined, message: text, email: email || undefined, website: trap })
               }}
               className="relative space-y-4"
             >
@@ -247,7 +247,7 @@ export function FeedbackButton({ className = "bottom-4" }) {
                 </div>
                 <p className="h-5 text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
               </div>
-              <textarea rows={4} required minLength={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="বিস্তারিত লিখুন…" aria-label="আপনার মতামত" />
+              <textarea rows={4} required minLength={rating ? 5 : 3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder={rating ? "কেন এই রেটিং দিলেন? কারণ লিখুন (আবশ্যক)…" : "বিস্তারিত লিখুন…"} aria-label="আপনার মতামত" />
               <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} className={textarea} placeholder="ইমেইল (উত্তর চাইলে — ঐচ্ছিক)" aria-label="ইমেইল" />
               <Honeypot value={trap} onChange={setTrap} />
               {state === "error" && <p className="text-xs text-rose-600">পাঠানো যায়নি। একটু পরে আবার চেষ্টা করুন।</p>}
@@ -291,8 +291,8 @@ export function ExamRating({ context, className }) {
           {rating > 0 && (
             <div className="mt-3 space-y-2 text-left">
               <p className="text-center text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
-              <input value={text} onChange={(e) => setText(e.target.value)} maxLength={2000} className={textarea} placeholder="এক লাইনে কিছু বলবেন? (ঐচ্ছিক)" aria-label="মন্তব্য" />
-              <button type="button" onClick={() => submit(rating, text)} disabled={state === "sending"} className="w-full rounded-full bg-slate-900 py-2.5 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-60">পাঠান</button>
+              <input value={text} onChange={(e) => setText(e.target.value)} maxLength={2000} className={textarea} placeholder="কেন এই রেটিং? কারণ লিখুন (আবশ্যক)" aria-label="মন্তব্য" required minLength={5} />
+              <button type="button" onClick={() => submit(rating, text.trim())} disabled={text.trim().length < 5 || state === "sending"} className="w-full rounded-full bg-slate-900 py-2.5 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-60">পাঠান</button>
             </div>
           )}
         </>
@@ -357,7 +357,7 @@ export function ReviewPopup() {
         <form
           onSubmit={(e) => {
             e.preventDefault()
-            if (!rating) return
+            if (!rating || text.trim().length < 5) return
             store.set("review-round", round)
             store.set("review-done", 1)
             send({ kind: "site", rating, message: text || undefined, website: trap })
@@ -371,12 +371,12 @@ export function ReviewPopup() {
           </div>
           <Stars value={rating} onChange={setRating} size="text-4xl" />
           <p className="h-5 text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
-          <textarea rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="কী ভালো লাগে, কী উন্নত করা দরকার? (ঐচ্ছিক)" aria-label="রিভিউ" />
+          <textarea rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="কী ভালো লাগে, কী উন্নত করা দরকার? কারণ লিখুন (আবশ্যক)" aria-label="রিভিউ" required minLength={5} />
           <Honeypot value={trap} onChange={setTrap} />
           {state === "error" && <p className="text-xs text-rose-600">পাঠানো যায়নি। আবার চেষ্টা করুন।</p>}
           <div className="flex gap-3">
             <button type="button" onClick={finish} className="flex-1 rounded-full border border-slate-300 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400">পরে</button>
-            <button type="submit" disabled={!rating || state === "sending"} className="flex-[2] rounded-full bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-40">রিভিউ পাঠান</button>
+            <button type="submit" disabled={!rating || text.trim().length < 5 || state === "sending"} className="flex-[2] rounded-full bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-40">রিভিউ পাঠান</button>
           </div>
         </form>
       )}

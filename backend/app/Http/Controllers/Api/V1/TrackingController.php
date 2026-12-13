@@ -82,7 +82,7 @@ class TrackingController extends Controller
             'rating' => ['nullable', 'integer', 'between:1,5', Rule::requiredIf(in_array($request->input('kind'), ['site', 'exam'], true))],
             'helpful' => ['nullable', 'boolean', Rule::requiredIf($request->input('kind') === 'page')],
             'category' => ['nullable', Rule::in(array_keys(Feedback::CATEGORIES)), Rule::requiredIf($request->input('kind') === 'feedback')],
-            'message' => ['nullable', 'string', 'max:2000', Rule::requiredIf($request->input('kind') === 'feedback')],
+            'message' => ['nullable', 'string', 'max:2000', Rule::requiredIf($request->input('kind') === 'feedback' || $request->filled('rating')), Rule::when($request->filled('rating'), ['min:5'])],
             'email' => ['nullable', 'email', 'max:255'],
             'context' => ['nullable', 'string', 'max:160'],
             'path' => ['nullable', 'string', 'max:255'],

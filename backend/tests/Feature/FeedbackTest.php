@@ -27,6 +27,8 @@ class FeedbackTest extends TestCase
     public function test_each_kind_needs_its_own_answer(): void
     {
         $this->sendFeedback(['kind' => 'site'])->assertJsonValidationErrors('rating');
+        $this->sendFeedback(['kind' => 'site', 'rating' => 4])->assertJsonValidationErrors('message');
+        $this->sendFeedback(['kind' => 'exam', 'rating' => 2, 'message' => 'ok'])->assertJsonValidationErrors('message');
         $this->sendFeedback(['kind' => 'page'])->assertJsonValidationErrors('helpful');
         $this->sendFeedback(['kind' => 'feedback'])->assertJsonValidationErrors(['category', 'message']);
         $this->sendFeedback(['kind' => 'exam', 'rating' => 6])->assertJsonValidationErrors('rating');

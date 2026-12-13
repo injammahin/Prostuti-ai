@@ -161,10 +161,13 @@ class PostForm
                                 ->imageEditorAspectRatioOptions(['1.91:1', '16:9', '1:1'])
                                 ->maxSize(4096)
                                 ->helperText('Shown on the blog and when the link is shared on Facebook. Best size 1200 × 630.'),
-                            TextInput::make('author')
-                                ->default('bd3schools Team')
+                            Select::make('author')
+                                ->label('Written by')
+                                ->options(array_combine(Post::AUTHORS, Post::AUTHORS))
+                                ->default('Nowrin')
                                 ->required()
-                                ->maxLength(100),
+                                ->native(false)
+                                ->helperText('Shown on the article with a link to the writer on the About page. Every article also says it was reviewed by Mahin Nur.'),
                             TextInput::make('slug')
                                 ->label('Web address')
                                 ->prefix('/blog/')

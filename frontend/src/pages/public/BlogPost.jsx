@@ -10,6 +10,7 @@ import { movedPost } from "@/lib/bcs"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
+import { ABOUT } from "@/content/legal"
 import ShareButtons from "@/components/ShareButtons"
 import { PostCard } from "@/components/BlogCards"
 import PrepSignIn from "@/components/PrepSignIn"
@@ -42,6 +43,9 @@ function Article({ slug }) {
     ]
   } : null
 
+  const writer = post ? ABOUT.team.find((member) => member.name === post.author) : null
+  const reviewer = ABOUT.team.find((member) => member.slug === "mahin-nur")
+
   const articleSchema = post ? {
     "@type": "Article",
     "@id": `${postUrl}#article`,
@@ -50,7 +54,9 @@ function Article({ slug }) {
     "image": post.cover_image ? (post.cover_image.startsWith("http") ? post.cover_image : `https://bd3schools.com${post.cover_image}`) : "https://bd3schools.com/icon-512.png",
     "datePublished": post.published_at,
     "dateModified": post.updated_at || post.published_at,
-    "author": { "@id": "https://bd3schools.com/#organization" },
+    "author": writer
+      ? { "@type": "Person", "name": writer.name, "jobTitle": writer.role[0], "url": `https://bd3schools.com/about#team-${writer.slug}`, "worksFor": { "@id": "https://bd3schools.com/#organization" } }
+      : { "@id": "https://bd3schools.com/#organization" },
     "publisher": { "@id": "https://bd3schools.com/#organization" },
     "inLanguage": post.lang === "bn" ? "bn-BD" : "en",
     "mainEntityOfPage": postUrl,
@@ -140,7 +146,16 @@ function Article({ slug }) {
             <div className="flex items-center gap-3">
               <span className="grid size-9 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{post.author.slice(0, 1)}</span>
               <div className="text-sm">
-                <Link to="/about" rel="author" className="font-semibold hover:underline">{post.author}</Link>
+                <p>
+                  <Link to={writer ? `/about#team-${writer.slug}` : "/about"} rel="author" className="font-semibold hover:underline">{post.author}</Link>
+                  {writer && <span className="text-muted-foreground"> · {L(...writer.role)}</span>}
+                </p>
+                {reviewer && reviewer.name !== post.author && (
+                  <p className="text-xs text-muted-foreground">
+                    {L("Reviewed by", "যাচাই করেছেন")}{" "}
+                    <Link to={`/about#team-${reviewer.slug}`} className="font-semibold hover:underline">{reviewer.name}</Link>
+                  </p>
+                )}
                 <p className="text-xs text-muted-foreground">
                   {fmtDate(post.published_at, { day: "numeric", month: "long", year: "numeric" })} ·{" "}
                   {post.updated_at && new Date(post.updated_at).toDateString() !== new Date(post.published_at).toDateString() && new Date(post.updated_at) > new Date(post.published_at) && (

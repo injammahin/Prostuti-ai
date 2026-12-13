@@ -4,10 +4,12 @@
         <h1 class="bn mt-3 text-[1.75rem] leading-snug font-bold text-balance md:text-[2.4rem]">{{ $post['title'] }}</h1>
         <p class="bn mt-3 text-base text-muted-foreground md:text-lg">{{ $post['excerpt'] }}</p>
         @php
+            $writer ??= null;
+            $reviewer ??= null;
             $publishedOn = \Illuminate\Support\Carbon::parse($post['published_at']);
             $updatedOn = $post['updated_at'] ? \Illuminate\Support\Carbon::parse($post['updated_at']) : null;
         @endphp
-        <p class="mt-3 text-xs text-muted-foreground"><a href="/about" class="font-semibold hover:underline" rel="author">{{ $post['author'] }}</a> · <time datetime="{{ $post['published_at'] }}">{{ $publishedOn->format('j F Y') }}</time>@if ($updatedOn && $updatedOn->isAfter($publishedOn->copy()->endOfDay())) · Updated <time datetime="{{ $post['updated_at'] }}">{{ $updatedOn->format('j F Y') }}</time>@endif</p>
+        <p class="mt-3 text-xs text-muted-foreground">লিখেছেন <a href="{{ $writer ? '/about#team-'.$writer['slug'] : '/about' }}" class="font-semibold hover:underline" rel="author">{{ $post['author'] }}</a>@if ($writer) ({{ $writer['role'][0] }})@endif @if ($reviewer && $reviewer['name'] !== $post['author'])· যাচাই করেছেন <a href="/about#team-{{ $reviewer['slug'] }}" class="font-semibold hover:underline">{{ $reviewer['name'] }}</a> @endif· <time datetime="{{ $post['published_at'] }}">{{ $publishedOn->format('j F Y') }}</time>@if ($updatedOn && $updatedOn->isAfter($publishedOn->copy()->endOfDay())) · Updated <time datetime="{{ $post['updated_at'] }}">{{ $updatedOn->format('j F Y') }}</time>@endif</p>
         @if ($post['cover_image'])
             <img src="{{ $post['cover_image'] }}" alt="{{ $post['title'] }}" width="1200" height="670" fetchpriority="high" class="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover">
         @endif

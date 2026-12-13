@@ -47,6 +47,7 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('advertise', 'advertise')->name('advertise');
     Route::get('privacy', 'legal')->name('privacy');
     Route::get('terms', 'legal')->name('terms');
+    Route::get('editorial-policy', 'legal')->name('editorial-policy');
 
     Route::fallback('fallback');
 });

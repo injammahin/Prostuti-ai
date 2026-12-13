@@ -46,6 +46,28 @@
         </section>
     @endisset
 
+    @if (! empty($about['team']))
+        <h2 class="mt-12 text-2xl font-extrabold" id="team">Our team</h2>
+        <p class="mt-2 text-muted-foreground">The people who write, check and design everything on bd3schools. <a href="/editorial-policy" class="font-semibold text-primary">How we write and check content →</a></p>
+        <div class="mt-5 grid gap-4 md:grid-cols-2">
+            @foreach ($about['team'] as $member)
+                <article class="card flex gap-4 p-5" id="team-{{ $member['slug'] }}">
+                    @if (! empty($member['photo']))
+                        <img src="{{ $member['photo'] }}" alt="{{ $member['name'] }}" width="56" height="56" loading="lazy" class="size-14 shrink-0 rounded-2xl object-cover">
+                    @else
+                        <span class="grid size-14 shrink-0 place-items-center rounded-2xl bg-primary text-xl font-extrabold text-white" aria-hidden="true">{{ mb_substr($member['name'], 0, 1) }}</span>
+                    @endif
+                    <div>
+                        <h3 class="font-extrabold">{{ $member['name'] }}</h3>
+                        <p class="text-sm font-semibold text-primary">{{ $member['role'][0] }}</p>
+                        <p class="mt-2 text-sm leading-relaxed">{{ $member['bio'][0] }}</p>
+                        <p class="bn mt-1 text-sm leading-relaxed text-muted-foreground" lang="bn">{{ $member['bio'][1] }}</p>
+                    </div>
+                </article>
+            @endforeach
+        </div>
+    @endif
+
     @if ($verify)
         <h2 class="mt-12 text-2xl font-extrabold">{{ $verify[0] }}</h2>
         <ol class="mt-4 list-decimal space-y-2 pl-5 leading-relaxed">@foreach ($verify[2] as $item)<li>{{ $item[0] }}</li>@endforeach</ol>

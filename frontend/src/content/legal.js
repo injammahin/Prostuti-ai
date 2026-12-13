@@ -1,6 +1,6 @@
 // About, privacy and terms. Also used by the server for the first HTML (see vite.config.js), so keep this file free of imports.
 
-export const UPDATED = "2026-12-10"
+export const UPDATED = "2026-12-13"
 
 // Each section: [English heading, Bangla heading, [[English, Bangla], …]]
 const privacy = [
@@ -110,6 +110,32 @@ const about = [
   ]],
 ]
 
+// How content is made and checked: the editorial policy page (/editorial-policy).
+const editorial = [
+  ["Who makes our content", "কারা আমাদের কনটেন্ট তৈরি করেন", [
+    ["Articles, notices, current affairs and question explanations are written by the bd3schools team. Every article shows the name of the team member who wrote it, and you can read about each of us on the About page.", "আর্টিকেল, নোটিশ, সাম্প্রতিক বিষয়াবলি ও প্রশ্নের ব্যাখ্যা লেখেন bd3schools টিম। প্রতিটি আর্টিকেলে লেখকের নাম থাকে, এবং আমাদের প্রত্যেকের পরিচয় “আমাদের সম্পর্কে” পাতায় দেখতে পাবেন।"],
+    ["Before anything is published, it is reviewed by our admin, who is responsible for what appears on the site.", "প্রকাশের আগে প্রতিটি লেখা আমাদের অ্যাডমিন যাচাই করেন, এবং সাইটে যা প্রকাশিত হয় তার দায়িত্ব তাঁর।"],
+  ]],
+  ["Where our information comes from", "আমাদের তথ্যের উৎস", [
+    ["Job notices are written from the official circular, and the circular or the official website is linked on every notice.", "চাকরির নোটিশ অফিসিয়াল বিজ্ঞপ্তি থেকে লেখা হয়, এবং প্রতিটি নোটিশে মূল বিজ্ঞপ্তি বা অফিসিয়াল ওয়েবসাইটের লিংক থাকে।"],
+    ["Current affairs come from official sources and established news outlets, and each item names its source.", "সাম্প্রতিক বিষয়াবলি নেওয়া হয় অফিসিয়াল সূত্র ও প্রতিষ্ঠিত সংবাদমাধ্যম থেকে, এবং প্রতিটি তথ্যের সঙ্গে সূত্রের নাম থাকে।"],
+    ["Answers to previous questions are checked against official answer keys where they exist, and against standard textbooks and reference books.", "বিগত প্রশ্নের উত্তর অফিসিয়াল উত্তরমালা (যেখানে আছে) এবং প্রচলিত পাঠ্যবই ও সহায়ক বইয়ের সঙ্গে মিলিয়ে দেখা হয়।"],
+    ["When something is not confirmed officially, we say so clearly instead of guessing.", "কোনো তথ্য অফিসিয়ালি নিশ্চিত না হলে আমরা অনুমান না করে তা স্পষ্টভাবে জানাই।"],
+  ]],
+  ["Tools we use", "আমরা যেসব টুল ব্যবহার করি", [
+    ["Like most publishers, we use software tools, including AI tools, to help with research, drafting, translation and checking. These tools only assist: a team member reviews, edits and fact-checks everything before it is published, and the team is responsible for it.", "অন্যান্য প্রকাশকের মতো আমরাও গবেষণা, খসড়া, অনুবাদ ও যাচাইয়ে সহায়তার জন্য এআইসহ বিভিন্ন সফটওয়্যার টুল ব্যবহার করি। এসব টুল শুধু সহায়ক: প্রকাশের আগে টিমের একজন সদস্য প্রতিটি লেখা পড়েন, সম্পাদনা করেন ও তথ্য যাচাই করেন, এবং এর দায়িত্ব আমাদের টিমের।"],
+    ["The “Ask AI” helper on the site is clearly labelled. Its answers are generated automatically, so check important facts with the explanation or the official source.", "সাইটের “এআই সহায়ক” স্পষ্টভাবে চিহ্নিত। এর উত্তর স্বয়ংক্রিয়ভাবে তৈরি হয়, তাই গুরুত্বপূর্ণ তথ্য ব্যাখ্যা বা অফিসিয়াল সূত্রের সঙ্গে মিলিয়ে নিন।"],
+  ]],
+  ["Corrections", "ভুল সংশোধন", [
+    ["If you find a mistake, use “Report a wrong answer” under any question or the contact page. We check every report and correct the page itself.", "কোনো ভুল পেলে প্রশ্নের নিচে “ভুল জানান” বা যোগাযোগ পাতা ব্যবহার করুন। প্রতিটি রিপোর্ট যাচাই করে আমরা পাতাটিই ঠিক করে দিই।"],
+    ["Important changes to an article are shown with an “Updated” date.", "আর্টিকেলে গুরুত্বপূর্ণ পরিবর্তন হলে “হালনাগাদ” তারিখ দেখানো হয়।"],
+  ]],
+  ["Independence and advertising", "স্বাধীনতা ও বিজ্ঞাপন", [
+    ["bd3schools is independent and is not part of any government body, university or exam authority.", "bd3schools একটি স্বাধীন প্ল্যাটফর্ম; এটি কোনো সরকারি সংস্থা, বিশ্ববিদ্যালয় বা পরীক্ষা কর্তৃপক্ষের অংশ নয়।"],
+    ["Ads help keep the site free. Advertisers have no say in what we write, and ads are always marked as ads.", "বিজ্ঞাপন সাইটটিকে ফ্রি রাখতে সাহায্য করে। আমরা কী লিখি তাতে বিজ্ঞাপনদাতাদের কোনো ভূমিকা নেই, এবং বিজ্ঞাপন সবসময় বিজ্ঞাপন হিসেবেই চিহ্নিত থাকে।"],
+  ]],
+]
+
 // The About page's own layout: each text is [English, Bangla].
 export const ABOUT = {
   tagline: ["Free exam preparation for government jobs and university admission in Bangladesh", "বাংলাদেশের সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি"],
@@ -140,6 +166,46 @@ export const ABOUT = {
       "মাহিন নূর bd3schools তৈরি করেছেন, যাতে গ্রাম বা শহর, বাংলাদেশের প্রতিটি শিক্ষার্থী বিনামূল্যে একই মানের পরীক্ষা প্রস্তুতি পায়। তিনি নিজেই প্ল্যাটফর্মটি ডিজাইন ও ডেভেলপ করেন এবং প্রশ্ন, উত্তর ও নোটিশ প্রকাশের আগে যাচাইয়ের কাজ তত্ত্বাবধান করেন।",
     ],
   },
+  // The people behind bd3schools, shown on the About page and as authors of articles.
+  team: [
+    {
+      slug: "mahin-nur",
+      name: "Mahin Nur",
+      photo: "/team/mahin-nur.jpg",
+      role: ["Founder & Admin", "প্রতিষ্ঠাতা ও অ্যাডমিন"],
+      bio: [
+        "Runs bd3schools day to day. Mahin reviews every article, notice and answer before it goes live, reads the mistakes students report and decides what the site covers next.",
+        "bd3schools-এর প্রতিদিনের কাজ পরিচালনা করেন। প্রকাশের আগে প্রতিটি আর্টিকেল, নোটিশ ও উত্তর যাচাই করেন, শিক্ষার্থীদের পাঠানো ভুলের রিপোর্ট দেখেন এবং সাইটে নতুন কী যোগ হবে তা ঠিক করেন।",
+      ],
+    },
+    {
+      slug: "nowrin",
+      name: "Nowrin",
+      role: ["Content Writer", "কনটেন্ট রাইটার"],
+      bio: [
+        "Writes study guides, job circular summaries and the weekly current affairs. Nowrin works from official circulars and trusted news sources and keeps older articles up to date.",
+        "প্রস্তুতি গাইড, চাকরির বিজ্ঞপ্তির সারসংক্ষেপ ও সাপ্তাহিক সাম্প্রতিক বিষয়াবলি লেখেন। অফিসিয়াল বিজ্ঞপ্তি ও নির্ভরযোগ্য সংবাদসূত্র থেকে কাজ করেন এবং পুরোনো লেখাগুলো হালনাগাদ রাখেন।",
+      ],
+    },
+    {
+      slug: "injam",
+      name: "Injam",
+      role: ["Content Writer", "কনটেন্ট রাইটার"],
+      bio: [
+        "Writes preparation articles and question explanations for BCS, bank, primary and university admission exams, and corrects the answers students report as wrong.",
+        "বিসিএস, ব্যাংক, প্রাথমিক ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার প্রস্তুতিমূলক আর্টিকেল ও প্রশ্নের ব্যাখ্যা লেখেন, এবং শিক্ষার্থীরা যেসব উত্তর ভুল বলে জানান সেগুলো সংশোধন করেন।",
+      ],
+    },
+    {
+      slug: "parvez",
+      name: "Parvez",
+      role: ["Graphics Designer", "গ্রাফিক্স ডিজাইনার"],
+      bio: [
+        "Designs the article covers, infographics and visuals across bd3schools, so notices and lessons are easy to understand at a glance.",
+        "bd3schools-এর আর্টিকেল কভার, ইনফোগ্রাফিক ও অন্যান্য ভিজ্যুয়াল ডিজাইন করেন, যাতে নোটিশ ও পড়া এক নজরে সহজে বোঝা যায়।",
+      ],
+    },
+  ],
   highlights: [
     [["100% free", "১০০% ফ্রি"], ["No fee to practise, ever", "অনুশীলনে কোনো ফি নেই"]],
     [["10th–50th BCS", "১০ম–৫০তম বিসিএস"], ["Previous questions solved", "বিগত প্রশ্নের সমাধান"]],
@@ -173,5 +239,6 @@ export const ABOUT = {
 export const PAGES = {
   about: { sections: about, title: ["About bd3schools", "bd3schools সম্পর্কে"], seo: "About Us & How We Verify Answers | আমাদের সম্পর্কে | bd3schools", description: "bd3schools is a free exam preparation website in Bangladesh for BCS, bank, NTRCA and primary jobs, and now university admission. Who we are and how we verify answers." },
   privacy: { sections: privacy, title: ["Privacy policy", "গোপনীয়তা নীতি"], seo: "Privacy Policy | গোপনীয়তা নীতি | bd3schools", description: "What bd3schools collects about you, why, and how to see or delete it. bd3schools-এর গোপনীয়তা নীতি।" },
+  "editorial-policy": { sections: editorial, title: ["Editorial policy", "সম্পাদকীয় নীতি"], seo: "Editorial Policy: How We Write & Check Content | সম্পাদকীয় নীতি | bd3schools", description: "Who writes bd3schools content, where the information comes from, how every page is checked before publishing and how we correct mistakes." },
   terms: { sections: terms, title: ["Terms of use", "ব্যবহারের শর্তাবলি"], seo: "Terms of Use | ব্যবহারের শর্তাবলি | bd3schools", description: "The terms for using bd3schools, the free exam preparation website. bd3schools ব্যবহারের শর্তাবলি।" },
 }

@@ -29,7 +29,7 @@ export default function About() {
   const { L, fmtDate } = useApp()
   const { title, seo, description, sections } = PAGES.about
   const verify = sections.find(([heading]) => heading === "How we verify answers")
-  const { launch, founder } = ABOUT
+  const { launch, founder, team } = ABOUT
 
   useSeo({ title: seo, description })
 
@@ -131,6 +131,31 @@ export default function About() {
               <FontAwesomeIcon icon={faLinkedin} /> {L("View on LinkedIn", "লিংকডইনে দেখুন")}
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* The team: each member's card is what article bylines link to */}
+      <section className="mt-12" id="team">
+        <h2 className="text-2xl font-extrabold">{L("Our team", "আমাদের টিম")}</h2>
+        <p className="mt-2 text-muted-foreground">
+          {L("The people who write, check and design everything on bd3schools.", "যাঁরা bd3schools-এর সবকিছু লেখেন, যাচাই করেন ও ডিজাইন করেন।")}{" "}
+          <Link to="/editorial-policy" className="font-semibold text-primary hover:underline">{L("How we write and check content →", "আমরা কীভাবে লিখি ও যাচাই করি →")}</Link>
+        </p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {team.map((member) => (
+            <article key={member.slug} id={`team-${member.slug}`} className="card flex scroll-mt-24 gap-4 p-5">
+              {member.photo ? (
+                <img src={member.photo} alt={member.name} width="56" height="56" loading="lazy" className="size-14 shrink-0 rounded-2xl object-cover" />
+              ) : (
+                <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-primary to-sky-500 text-xl font-extrabold text-white" aria-hidden="true">{member.name.charAt(0)}</span>
+              )}
+              <div className="min-w-0">
+                <h3 className="font-extrabold">{member.name}</h3>
+                <p className="text-sm font-semibold text-primary">{L(...member.role)}</p>
+                <p className="mt-2 text-sm leading-relaxed text-foreground/80">{L(...member.bio)}</p>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 

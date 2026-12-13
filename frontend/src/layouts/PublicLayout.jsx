@@ -272,6 +272,7 @@ export default function PublicLayout() {
                 <li><Link to="/advertise" className="transition-colors hover:text-primary">{L("Advertise with us", "বিজ্ঞাপন দিন")}</Link></li>
                 <li><Link to="/privacy" className="transition-colors hover:text-primary">{L("Privacy policy", "গোপনীয়তা নীতি")}</Link></li>
                 <li><Link to="/terms" className="transition-colors hover:text-primary">{L("Terms", "শর্তাবলি")}</Link></li>
+                <li><Link to="/editorial-policy" className="transition-colors hover:text-primary">{L("Editorial policy", "সম্পাদকীয় নীতি")}</Link></li>
               </ul>
             </div>
           </div>

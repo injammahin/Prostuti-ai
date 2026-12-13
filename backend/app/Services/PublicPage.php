@@ -140,7 +140,7 @@ class PublicPage
     /**
      * @return array<string, mixed>
      */
-    public static function article(string $path, string $headline, string $description, ?string $published, ?string $modified, ?string $image, string $lang, string $type = 'Article', ?string $basedOn = null): array
+    public static function article(string $path, string $headline, string $description, ?string $published, ?string $modified, ?string $image, string $lang, string $type = 'Article', ?string $basedOn = null, ?array $author = null): array
     {
         $organization = ['@id' => config('seo.site').'/#organization'];
 
@@ -154,7 +154,7 @@ class PublicPage
             'datePublished' => $published,
             'dateModified' => $modified ?: $published,
             'inLanguage' => $lang,
-            'author' => $organization,
+            'author' => $author ?? $organization,
             'publisher' => $organization,
             'isBasedOn' => $basedOn,
         ], fn (mixed $value): bool => $value !== null);

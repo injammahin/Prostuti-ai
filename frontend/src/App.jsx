@@ -309,6 +309,7 @@ function AppRoutes() {
           <Route path="advertise" element={<Advertise />} />
           <Route path="privacy" element={<Legal page="privacy" />} />
           <Route path="terms" element={<Legal page="terms" />} />
+          <Route path="editorial-policy" element={<Legal page="editorial-policy" />} />
           <Route path="doctors" element={<Navigate to="/exams" replace />} />
           <Route path="admission" element={<AdmissionHub />} />
           <Route path="admission/subject/:subject/*" element={<AdmissionSubjectChapter />} />

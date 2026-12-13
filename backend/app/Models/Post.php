@@ -21,6 +21,9 @@ use Illuminate\Support\Str;
 #[Fillable(['slug', 'title', 'category', 'lang', 'excerpt', 'body', 'cover_image', 'author', 'tags', 'attachments', 'is_featured', 'meta_title', 'meta_description', 'published_at', 'is_published'])]
 class Post extends Model
 {
+    /** The team members who can be shown as an article's writer (see the About page). */
+    public const AUTHORS = ['Nowrin', 'Injam', 'Mahin Nur', 'Parvez'];
+
     /** @use HasFactory<PostFactory> */
     use HasFactory;
 

@@ -80,18 +80,27 @@ class PublicPageController extends Controller
             $article = $post->toWebsite(withBody: true);
             $related = $this->relatedPosts($post)->map(fn (Post $other): array => $other->toWebsite())->all();
             $path = "/blog/{$slug}";
+            $team = collect(PageShell::content()['legal']['about']['team'] ?? []);
+            $writer = $team->firstWhere('name', $post->author);
+            $reviewer = $team->firstWhere('slug', 'mahin-nur');
 
             return new PublicPage(
                 path: $path,
                 title: PublicPage::searchTitle($article['meta_title']),
                 description: $article['meta_description'],
                 view: 'seo.post',
-                viewData: ['post' => $article, 'related' => $related, 'notices' => NoticePages::forPost($post)],
+                viewData: ['post' => $article, 'related' => $related, 'notices' => NoticePages::forPost($post), 'writer' => $writer, 'reviewer' => $reviewer],
                 lang: $post->lang,
                 type: 'article',
                 image: $article['cover_image'],
                 jsonLd: array_values(array_filter([
-                    PublicPage::article($path, $article['title'], $article['meta_description'], $article['published_at'], $article['updated_at'], $article['cover_image'], $post->lang),
+                    PublicPage::article($path, $article['title'], $article['meta_description'], $article['published_at'], $article['updated_at'], $article['cover_image'], $post->lang, author: $writer ? [
+                        '@type' => 'Person',
+                        'name' => $writer['name'],
+                        'jobTitle' => $writer['role'][0],
+                        'url' => PublicPage::absolute("/about#team-{$writer['slug']}"),
+                        'worksFor' => ['@id' => PublicPage::absolute('/#organization')],
+                    ] : null),
                     ($faq = $post->faq()) ? [
                         '@type' => 'FAQPage',
                         'mainEntity' => array_map(fn (array $item): array => ['@type' => 'Question', 'name' => $item['question'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['answer']]], $faq),

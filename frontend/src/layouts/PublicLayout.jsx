@@ -6,6 +6,8 @@ import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
 import { PushPrompt, openPushSettings } from "@/components/PushPrompt"
+import GuestNewsletter from "@/components/GuestNewsletter"
+import GoogleOneTap from "@/components/GoogleOneTap"
 import { InstallBanner, InstallButton } from "@/components/InstallApp"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
@@ -179,8 +181,10 @@ export default function PublicLayout() {
           </Suspense>
         </div>
         {pathname !== "/" && <PageHelpful key={`${pathname}-helpful`} className="mt-10" />}
+        <GuestNewsletter className="mt-12" />
         <AdSlot key={`${pathname}-end`} />
       </main>
+      <GoogleOneTap />
       <FeedbackButton />
       <ReviewPopup />
       <PushPrompt />

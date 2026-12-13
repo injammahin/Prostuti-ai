@@ -218,6 +218,11 @@ export const modelTestsApi = {
 }
 
 /** Blog articles: list (no body) and one article with related posts. */
+/** The "get updates by email" box for guests. */
+export const subscribeApi = {
+  subscribe: (body) => api("/subscribe", { method: "POST", body, silent: true }),
+}
+
 /** Reviews the admin chose to show on the website, with the average star rating. */
 export const reviewsApi = {
   list: () => api("/reviews", { silent: true }),

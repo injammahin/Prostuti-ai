@@ -55,7 +55,7 @@ class EmailCampaign extends Model
     ];
 
     /** Puts the student's first name in place of {name}. */
-    public static function personalize(string $text, User $user): string
+    public static function personalize(string $text, User|Subscriber $user): string
     {
         $first = Str::before(trim((string) $user->name), ' ') ?: 'শিক্ষার্থী';
 

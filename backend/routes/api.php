@@ -24,6 +24,7 @@ use App\Http\Controllers\Api\V1\ReviewController;
 use App\Http\Controllers\Api\V1\ShareLinkController;
 use App\Http\Controllers\Api\V1\SiteSettingsController;
 use App\Http\Controllers\Api\V1\StatsController;
+use App\Http\Controllers\Api\V1\SubscriberController;
 use App\Http\Controllers\Api\V1\TopicFrequencyController;
 use App\Http\Controllers\Api\V1\TrackingController;
 use Illuminate\Support\Facades\Route;
@@ -94,6 +95,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('track', [TrackingController::class, 'pageView'])->middleware('throttle:120,1,track')->name('track');
     Route::post('search-log', [TrackingController::class, 'search'])->middleware('throttle:60,1,search-log')->name('search-log');
     Route::get('reviews', [ReviewController::class, 'index'])->name('reviews.index');
+    Route::post('subscribe', [SubscriberController::class, 'store'])->middleware('throttle:5,1,subscribe')->name('subscribe');
     Route::post('feedback', [TrackingController::class, 'feedback'])->middleware('throttle:10,1,feedback')->name('feedback');
     Route::post('push/subscribe', [PushController::class, 'subscribe'])->middleware('throttle:20,1,push')->name('push.subscribe');
     Route::post('push/unsubscribe', [PushController::class, 'unsubscribe'])->middleware('throttle:20,1,push')->name('push.unsubscribe');

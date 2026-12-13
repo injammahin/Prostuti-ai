@@ -23,14 +23,21 @@ use Illuminate\Support\Facades\Mail;
  */
 class EmailStudentsAction
 {
-    public static function make(): BulkAction
+    /**
+     * @param  'users'|'subscribers'  $audience
+     */
+    public static function make(string $audience = 'users'): BulkAction
     {
+        $who = $audience === 'subscribers' ? 'subscriber' : 'student';
+
         return BulkAction::make('email')
             ->label('Send email')
             ->icon(Heroicon::OutlinedEnvelope)
             ->color('primary')
-            ->modalHeading(fn (Collection $records): string => 'Email '.$records->count().' selected student'.($records->count() === 1 ? '' : 's'))
-            ->modalDescription('Write {name} anywhere to put in each student\'s first name. Students who unsubscribed are skipped.')
+            ->modalHeading(fn (Collection $records): string => 'Email '.$records->count()." selected {$who}".($records->count() === 1 ? '' : 's'))
+            ->modalDescription($audience === 'subscribers'
+                ? 'Subscribers have no name, so {name} becomes “শিক্ষার্থী”. Subscribers who unsubscribed are skipped.'
+                : 'Write {name} anywhere to put in each student\'s first name. Students who unsubscribed are skipped.')
             ->modalSubmitActionLabel('Send')
             ->modalWidth('2xl')
             ->deselectRecordsAfterCompletion()
@@ -58,9 +65,9 @@ class EmailStudentsAction
                     ->placeholder('/current-affairs  or  https://…')
                     ->helperText('A site page like /current-affairs/week/2026-11-29, or any full link.')
                     ->rule('regex:#^(/|https?://)#'),
-                Toggle::make('test_only')->label('Send a test to me only (not to students)')->default(true),
+                Toggle::make('test_only')->label("Send a test to me only (not to {$who}s)")->default(true),
             ])
-            ->action(function (Collection $records, array $data, BulkAction $action): void {
+            ->action(function (Collection $records, array $data, BulkAction $action) use ($audience, $who): void {
                 $content = Arr::only($data, ['subject', 'heading', 'body', 'button_text', 'button_url']);
 
                 if ($data['test_only']) {
@@ -71,10 +78,10 @@ class EmailStudentsAction
                 }
 
                 $campaign = EmailCampaign::query()->create([...$content, 'recipients' => $records->count(), 'sent_by' => auth()->id()]);
-                SendEmailCampaign::dispatch($campaign->id, $records->modelKeys())->afterResponse();
+                SendEmailCampaign::dispatch($campaign->id, $records->modelKeys(), $audience)->afterResponse();
 
                 Notification::make()->success()
-                    ->title("Sending to {$records->count()} students")
+                    ->title("Sending to {$records->count()} {$who}s")
                     ->body('It goes out in the background. See the results in Students & activity → Email campaigns.')
                     ->send();
             });

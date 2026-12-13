@@ -3,6 +3,7 @@
 namespace App\Mail;
 
 use App\Models\EmailCampaign;
+use App\Models\Subscriber;
 use App\Models\User;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
@@ -19,7 +20,7 @@ class CampaignMail extends Mailable
 {
     use Queueable, SerializesModels;
 
-    public function __construct(public EmailCampaign $campaign, public User $user) {}
+    public function __construct(public EmailCampaign $campaign, public User|Subscriber $user) {}
 
     public function envelope(): Envelope
     {
@@ -52,6 +53,8 @@ class CampaignMail extends Mailable
 
     private function unsubscribeUrl(): string
     {
-        return URL::signedRoute('email.unsubscribe', ['user' => $this->user->id]);
+        return $this->user instanceof Subscriber
+            ? URL::signedRoute('email.unsubscribe-subscriber', ['subscriber' => $this->user->id])
+            : URL::signedRoute('email.unsubscribe', ['user' => $this->user->id]);
     }
 }

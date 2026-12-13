@@ -4,6 +4,7 @@ namespace App\Jobs;
 
 use App\Mail\CampaignMail;
 use App\Models\EmailCampaign;
+use App\Models\Subscriber;
 use App\Models\User;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
@@ -19,9 +20,9 @@ class SendEmailCampaign implements ShouldQueue
     use Queueable;
 
     /**
-     * @param  list<int>  $userIds
+     * @param  list<int>  $userIds  students, or newsletter subscribers when the audience is "subscribers"
      */
-    public function __construct(public int $campaignId, public array $userIds) {}
+    public function __construct(public int $campaignId, public array $userIds, public string $audience = 'users') {}
 
     public function handle(): void
     {
@@ -33,7 +34,9 @@ class SendEmailCampaign implements ShouldQueue
 
         @set_time_limit(0);
 
-        User::query()->whereKey($this->userIds)->orderBy('id')->chunkById(100, function ($users) use ($campaign): void {
+        $model = $this->audience === 'subscribers' ? Subscriber::class : User::class;
+
+        $model::query()->whereKey($this->userIds)->orderBy('id')->chunkById(100, function ($users) use ($campaign): void {
             foreach ($users as $user) {
                 if ($user->emails_unsubscribed_at || blank($user->email)) {
                     $campaign->increment('skipped');
@@ -46,7 +49,7 @@ class SendEmailCampaign implements ShouldQueue
                     $campaign->increment('sent');
                 } catch (\Throwable $e) {
                     $campaign->increment('failed');
-                    Log::warning('Campaign email failed', ['campaign' => $campaign->id, 'user' => $user->id, 'error' => $e->getMessage()]);
+                    Log::warning('Campaign email failed', ['campaign' => $campaign->id, $this->audience => $user->id, 'error' => $e->getMessage()]);
                 }
             }
         });

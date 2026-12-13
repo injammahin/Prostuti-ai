@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faBookOpen, faStopwatch, faFileLines, faHourglassHalf, faMagnifyingGlass, faRotateRight, faCircleInfo } from "@fortawesome/free-solid-svg-icons"
+import { faCircleCheck } from "@fortawesome/free-regular-svg-icons"
+import { faCircleCheck as faCircleCheckSolid, faBookOpen, faStopwatch, faFileLines, faHourglassHalf, faMagnifyingGlass, faRotateRight, faCircleInfo } from "@fortawesome/free-solid-svg-icons"
 import { examLink, paperStatus } from "@/lib/papers"
 import { Button } from "@/components/ui/button"
 import { PageHeader, HeroCard } from "@/components/shared"
@@ -11,10 +12,32 @@ import { pastPapersApi } from "@/lib/api"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
 
+const DONE_KEY = "bd3schools:papers-done"
+
+function readDone() {
+  try {
+    return JSON.parse(localStorage.getItem(DONE_KEY) || "{}") || {}
+  } catch {
+    return {}
+  }
+}
+
 export default function PastPapers() {
   const { L, num, mainExam } = useApp()
   const { data, error, loading, reload } = useApi(() => pastPapersApi.list(mainExam), [mainExam], { key: `past-papers-${mainExam}` })
   const [query, setQuery] = useState("")
+  const [done, setDone] = useState(readDone)
+  // A student ticks the papers they have finished; ticking again clears it. Kept in this browser.
+  const toggleDone = (key) =>
+    setDone((prev) => {
+      const next = { ...prev }
+      if (next[key]) delete next[key]
+      else next[key] = 1
+      try {
+        localStorage.setItem(DONE_KEY, JSON.stringify(next))
+      } catch {}
+      return next
+    })
 
   const isBcs = !mainExam || mainExam === "bcs-general"
   const isBcsLike = isBcs || mainExam === "bcs-medical"
@@ -125,12 +148,15 @@ export default function PastPapers() {
                 const isLatestSpecial = (isBcs && paper.number === 49) || (mainExam === "bcs-medical" && paper.number === 48)
                 const isLatestGeneral = isBcs && paper.number === 50
                 const isHighlight = true
+                const doneKey = `${mainExam || "bcs-general"}:${paper.number}`
+                const isDone = Boolean(done[doneKey])
                 return (
                   <div
                     key={paper.number}
                     className={cn(
                       "card flex flex-col p-4.5 transition-all hover:border-primary/40",
-                      isHighlight && "border-primary/40 bg-gradient-to-br from-primary/3 via-card to-card shadow-sm ring-1 ring-primary/20"
+                      isHighlight && "border-primary/40 bg-gradient-to-br from-primary/3 via-card to-card shadow-sm ring-1 ring-primary/20",
+                      isDone && "border-emerald-500/50 from-emerald-500/5 ring-emerald-500/30"
                     )}
                   >
                     <div className="flex items-start gap-3">
@@ -168,6 +194,19 @@ export default function PastPapers() {
                           </span>
                         </p>
                       </div>
+                      <button
+                        type="button"
+                        onClick={() => toggleDone(doneKey)}
+                        aria-pressed={isDone}
+                        title={isDone ? L("Done. Tap to undo", "শেষ হয়েছে। বাতিল করতে চাপুন") : L("Mark as done", "শেষ হিসেবে চিহ্নিত করুন")}
+                        className={cn(
+                          "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors",
+                          isDone ? "border-emerald-500 bg-emerald-500 text-white hover:bg-emerald-600" : "border-border text-muted-foreground hover:border-emerald-500 hover:text-emerald-600"
+                        )}
+                      >
+                        <FontAwesomeIcon icon={isDone ? faCircleCheckSolid : faCircleCheck} />
+                        {isDone ? L("Done", "শেষ") : L("Mark done", "শেষ করেছি")}
+                      </button>
                     </div>
 
                     <p className="mt-3 text-xs font-medium text-muted-foreground">

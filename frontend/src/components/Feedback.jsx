@@ -263,9 +263,9 @@ export function ExamRating({ context, className }) {
 }
 
 /* ------------------------------------------------------------------ */
-/* 4. The site review popup after 3 minutes (turned on by the admin)    */
+/* 4. The site review popup after 5 minutes (turned on by the admin)    */
 /* ------------------------------------------------------------------ */
-const POPUP_AFTER_MS = 3 * 60 * 1000
+const POPUP_AFTER_MS = 5 * 60 * 1000
 
 export function ReviewPopup() {
   const { pathname } = useLocation()
@@ -281,13 +281,13 @@ export function ReviewPopup() {
   useEffect(() => {
     loadSettings().then((settings) => {
       const current = settings?.review_prompt
-      if (current && store.get("review-round") !== String(current)) setRound(current)
+      if (current && !store.get("review-done") && store.get("review-round") !== String(current)) setRound(current)
     })
   }, [])
 
   // Count the time the visitor actually spends on the site (visible tab), across pages, within this visit.
   useEffect(() => {
-    if (!round || open || sessionStorage.getItem("bd3schools:review-later")) return
+    if (!round || open) return
     const tick = setInterval(() => {
       if (document.visibilityState !== "visible") return
       const spent = Number(sessionStorage.getItem("bd3schools:time-on-site") || 0) + 5000
@@ -299,9 +299,9 @@ export function ReviewPopup() {
 
   if (!open) return null
 
-  // "Later" or closing: not again during this visit, asked on a later one. Only a sent review ends the round.
+  // Sending a review, "Later" or closing: this browser is never asked again.
   const finish = () => {
-    sessionStorage.setItem("bd3schools:review-later", "1")
+    store.set("review-done", 1)
     setOpen(false)
   }
 
@@ -320,6 +320,7 @@ export function ReviewPopup() {
             e.preventDefault()
             if (!rating) return
             store.set("review-round", round)
+            store.set("review-done", 1)
             send({ kind: "site", rating, message: text || undefined, website: trap })
           }}
           className="relative space-y-4 text-center"

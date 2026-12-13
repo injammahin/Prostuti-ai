@@ -94,7 +94,7 @@ class CurrentAffairPages
         }
 
         $label = CurrentAffair::weekLabel($week);
-        $body = '<p>'.e("{$label} সপ্তাহের গুরুত্বপূর্ণ জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর আকারে। বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার প্রস্তুতির জন্য। প্রতিটি প্রশ্নে ক্লিক করলে ব্যাখ্যা ও সূত্র পাবেন।").'</p>';
+        $body = '<p>'.e("{$label} সপ্তাহের গুরুত্বপূর্ণ জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর আকারে। বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার প্রস্তুতির জন্য। প্রতিটি প্রশ্নে ক্লিক করলে সংক্ষিপ্ত তথ্য ও সূত্র পাবেন।").'</p>';
 
         foreach (CurrentAffair::SCOPES as $scope => $scopeLabel) {
             if ($items[$scope]->isEmpty()) {
@@ -108,7 +108,7 @@ class CurrentAffairPages
             $body .= '</ol>';
         }
 
-        $body .= '<p><a href="'.e(CurrentAffair::weekPath($week)).'">এই সপ্তাহের সব প্রশ্ন ব্যাখ্যাসহ দেখুন →</a> · <a href="'.self::HUB.'">সব সপ্তাহের সাম্প্রতিক বিষয়াবলি →</a></p>';
+        $body .= '<p><a href="'.e(CurrentAffair::weekPath($week)).'">এই সপ্তাহের সব প্রশ্ন দেখুন →</a> · <a href="'.self::HUB.'">সব সপ্তাহের সাম্প্রতিক বিষয়াবলি →</a></p>';
 
         $title = "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: {$label}";
         $first = $all->first();
@@ -139,7 +139,7 @@ class CurrentAffairPages
         return new PublicPage(
             path: self::HUB,
             title: 'সাপ্তাহিক সাম্প্রতিক বিষয়াবলি ২০২৬: জাতীয় ও আন্তর্জাতিক | bd3schools',
-            description: 'প্রতি রবিবার হালনাগাদ: সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর আকারে, ব্যাখ্যাসহ। বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার প্রস্তুতি। Weekly current affairs Bangladesh.',
+            description: 'প্রতি রবিবার হালনাগাদ: সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর আকারে, তথ্যসূত্রসহ। বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার প্রস্তুতি। Weekly current affairs Bangladesh.',
             view: 'seo.current-affairs-hub',
             viewData: ['weeks' => $weeks, 'latest' => $latest, 'items' => $latest ? self::itemsOf($latest['week']) : collect(), 'updated' => $latest['updated'] ?? null],
             lang: 'bn',
@@ -164,7 +164,7 @@ class CurrentAffairPages
         return new PublicPage(
             path: $path,
             title: PublicPage::searchTitle("সাম্প্রতিক বিষয়াবলি: {$label}"),
-            description: "{$label} সপ্তাহের জাতীয় ({$items['national']->count()}টি) ও আন্তর্জাতিক ({$items['international']->count()}টি) সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর, ব্যাখ্যাসহ। যেমন: {$first->question} উত্তর: {$first->answer}।",
+            description: "{$label} সপ্তাহের জাতীয় ({$items['national']->count()}টি) ও আন্তর্জাতিক ({$items['international']->count()}টি) সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর। যেমন: {$first->question} উত্তর: {$first->answer}।",
             view: 'seo.current-affairs-week',
             viewData: ['label' => $label, 'items' => $items, 'updated' => $updated, 'weeks' => self::weeks(), 'week' => $week],
             lang: 'bn',

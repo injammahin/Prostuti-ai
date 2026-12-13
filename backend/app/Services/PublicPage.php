@@ -64,6 +64,16 @@ class PublicPage
     /**
      * Shortened at a word, so nothing is cut off in search results.
      */
+    /**
+     * A mailto link with the address written as HTML character codes: shown normally, but not plain text for address scrapers.
+     */
+    public static function emailLink(string $email, string $class = ''): string
+    {
+        $encoded = implode('', array_map(fn (string $char): string => '&#'.mb_ord($char).';', mb_str_split($email)));
+
+        return '<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;'.$encoded.'"'.($class ? ' class="'.e($class).'"' : '').'>'.$encoded.'</a>';
+    }
+
     public static function fit(string $text, int $length): string
     {
         $text = str($text)->squish()->toString();

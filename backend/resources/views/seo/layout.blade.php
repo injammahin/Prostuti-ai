@@ -16,7 +16,8 @@
             @foreach (['/bcs' => 'BCS questions & solutions', '/ntrca' => 'NTRCA', '/primary-teacher' => 'Primary Teacher', '/bank-jobs' => 'Bank jobs', '/admission' => 'University admission (ভর্তি প্রস্তুতি)', '/current-affairs' => 'Weekly current affairs (সাম্প্রতিক বিষয়াবলি)', '/model-tests' => 'Model tests', '/daily' => 'Daily quiz', '/live-exams' => 'Live exams', '/exams' => 'Exam syllabus & marks', '/notices' => 'Notice board', '/calendar' => 'Exam calendar', '/ajker-tarikh' => 'আজকের তারিখ', '/holidays-2027' => 'সরকারি ছুটির তালিকা ২০২৭', '/calendar-2027' => 'ক্যালেন্ডার ২০২৭', '/districts' => '৬৪ জেলার তথ্য', '/pdf-library' => 'ফ্রি PDF লাইব্রেরি', '/blog' => 'Blog', '/about' => 'About bd3schools', '/contact' => 'Contact', '/privacy' => 'Privacy policy', '/terms' => 'Terms', '/editorial-policy' => 'Editorial policy'] as $href => $label)
                 <a href="{{ $href }}">{{ $label }}</a>
             @endforeach
-            <a href="mailto:bd3schools@gmail.com">bd3schools@gmail.com</a>
+            {!! \App\Services\PublicPage::emailLink('bd3schools@gmail.com') !!}
+            <a href="https://www.facebook.com/profile.php?id=61596996627604" target="_blank" rel="noopener">Facebook</a>
         </nav>
     </footer>
 </div>

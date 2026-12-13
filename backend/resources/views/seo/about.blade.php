@@ -95,7 +95,7 @@
         <h2 class="text-2xl font-extrabold">Talk to us</h2>
         <p class="mt-2 text-muted-foreground">Questions, a wrong answer, or an idea for the site? We read every message.</p>
         <p class="mt-4 space-x-4">
-            @if ($email)<a href="mailto:{{ $email }}" class="font-semibold text-primary">{{ $email }}</a>@endif
+            @if ($email){!! \App\Services\PublicPage::emailLink($email, 'font-semibold text-primary') !!}@endif
             @if ($facebook)<a href="{{ $facebook }}" rel="noreferrer" class="font-semibold text-primary">Facebook: bd3schools</a>@endif
             <a href="/advertise" class="font-semibold text-primary">Advertise with us</a>
         </p>

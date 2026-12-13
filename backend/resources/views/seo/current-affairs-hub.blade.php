@@ -2,7 +2,7 @@
     @include('seo.partials.crumbs')
     <h1 class="text-[1.45rem] leading-snug font-bold md:text-[1.9rem]">সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: জাতীয় ও আন্তর্জাতিক</h1>
     @include('seo.partials.updated')
-    <p class="mt-3 leading-relaxed">প্রতি রবিবার আগের সপ্তাহের (রবিবার–শনিবার) গুরুত্বপূর্ণ জাতীয় ও আন্তর্জাতিক ঘটনা প্রশ্নোত্তর আকারে, সংক্ষিপ্ত ব্যাখ্যাসহ যোগ করা হয়। বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার সাম্প্রতিক অংশের প্রস্তুতির জন্য। Weekly current affairs of Bangladesh and the world, in Bangla.</p>
+    <p class="mt-3 leading-relaxed">প্রতি রবিবার আগের সপ্তাহের (রবিবার–শনিবার) গুরুত্বপূর্ণ জাতীয় ও আন্তর্জাতিক ঘটনা প্রশ্নোত্তর আকারে, তথ্যসূত্রসহ যোগ করা হয়। বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার সাম্প্রতিক অংশের প্রস্তুতির জন্য। Weekly current affairs of Bangladesh and the world, in Bangla.</p>
 
     @if ($latest)
         <h2 class="mt-7 text-xl font-bold">এই সপ্তাহ: <a href="{{ $latest['path'] }}" class="text-primary">{{ $latest['label'] }}</a></h2>

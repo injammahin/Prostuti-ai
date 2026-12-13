@@ -61,7 +61,7 @@
                 Call: <a href="tel:{{ str_replace([' ', '-'], '', $phone) }}" class="text-primary">{{ $phone }}</a>
             @endif
             @if ($email)
-                <br>Email: <a href="mailto:{{ $email }}" class="text-primary">{{ $email }}</a>
+                <br>Email: {!! \App\Services\PublicPage::emailLink($email, 'text-primary') !!}
             @endif
         </p>
     </section>

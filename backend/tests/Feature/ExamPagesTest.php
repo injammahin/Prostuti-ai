@@ -171,11 +171,11 @@ class ExamPagesTest extends TestCase
         $this->get('/bcs/41st-bcs-question-solution')->assertSee($found[1], false);
 
         $this->get("/questions/{$long->id}-another-text")->assertStatus(301)->assertRedirect($found[1]);
-        $this->get("/questions/{$short->id}-x")->assertNotFound();
+        $this->get("/questions/{$short->id}-x")->assertStatus(301)->assertRedirect('/bcs/41st-bcs-question-solution');
 
         config(['seo.questions_on_hold' => [41]]);
         $this->artisan('cache:clear');
-        $this->get($found[1])->assertNotFound();
+        $this->get($found[1])->assertRedirect('/bcs');
     }
 
     public function test_questions_from_other_real_exams_and_admission_papers_have_pages_but_practice_questions_do_not(): void

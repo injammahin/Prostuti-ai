@@ -198,6 +198,7 @@ class NoticeTemplateTest extends TestCase
     {
         $this->assertSame('open', $this->circular()->currentStatus());
         $this->assertSame('closing', $this->circular(['apply_until' => '2026-11-28'])->currentStatus());
+        $this->assertSame('upcoming', $this->circular(['apply_from' => now()->addDays(5)->toDateString(), 'apply_until' => now()->addDays(30)->toDateString(), 'status' => 'open'])->currentStatus());
         $this->assertSame('closed', $this->circular(['apply_until' => '2026-11-25', 'status' => 'open'])->currentStatus());
         $this->assertSame('result', $this->circular(['apply_until' => '2026-11-25', 'status' => 'result'])->currentStatus());
     }

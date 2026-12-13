@@ -59,6 +59,7 @@ class Notice extends Model
 
     /** @var array<string, array{string, string}> */
     public const STATUSES = [
+        'upcoming' => ['Application opens soon', 'শীঘ্রই আবেদন শুরু'],
         'open' => ['Application open', 'আবেদন চলছে'],
         'closing' => ['Closing soon', 'আবেদনের শেষ সময় ঘনিয়ে এসেছে'],
         'closed' => ['Application closed', 'আবেদন শেষ'],
@@ -129,12 +130,13 @@ class Notice extends Model
         $byDeadline = match (true) {
             $this->apply_until === null => null,
             $this->apply_until->endOfDay()->isPast() => 'closed',
+            $this->apply_from?->isFuture() => 'upcoming',
             $this->apply_until->lte(today()->addDays(self::CLOSING_DAYS)) => 'closing',
             default => 'open',
         };
 
         // "Open" set by hand still follows the deadline: it becomes "closing soon" and then "closed" by itself.
-        if (in_array($this->status, ['open', 'closing'], true)) {
+        if (in_array($this->status, ['upcoming', 'open', 'closing'], true)) {
             return $byDeadline ?? $this->status;
         }
 

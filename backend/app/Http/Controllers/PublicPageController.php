@@ -25,7 +25,7 @@ use Illuminate\Support\Collection;
 class PublicPageController extends Controller
 {
     /** Pages of the app itself: served as they are, never shown in search results. */
-    private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*'];
+    private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*', 'go/*', 'search', 'questions', 'admission/subject/*'];
 
     /** Never answered with a web page. */
     public const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];
@@ -41,8 +41,8 @@ class PublicPageController extends Controller
 
             return new PublicPage(
                 path: '/',
-                title: 'বিসিএস, সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি ফ্রি | bd3schools',
-                description: 'বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট, সাপ্তাহিক সাম্প্রতিক বিষয়াবলি ও চাকরির নোটিশ। Free BCS, govt job & university admission prep in Bangladesh.',
+                title: 'বিসিএস ও চাকরির ফ্রি প্রস্তুতি | bd3schools',
+                description: 'বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।',
                 view: 'seo.home',
                 viewData: [
                     'content' => $content,
@@ -444,6 +444,10 @@ class PublicPageController extends Controller
         abort_if(PageShell::path() === null, 404);
 
         $html = PageShell::html($address ?? $path, $build);
+
+        if ($html === null && $request->is(...self::PRIVATE_PATHS)) {
+            return $this->respond((string) file_get_contents((string) PageShell::path()))->header('X-Robots-Tag', 'noindex');
+        }
 
         return $html === null ? $this->notFound() : $this->respond($html);
     }

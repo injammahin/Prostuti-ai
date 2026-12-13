@@ -114,7 +114,17 @@ class QuestionPages
 
         $page = self::index()[(int) $matches[1]] ?? null;
 
-        return $page && $page['path'] !== $path ? $page['path'] : null;
+        if ($page) {
+            return $page['path'] !== $path ? $page['path'] : null;
+        }
+
+        $question = Question::query()->with(['exam', 'admissionUnit.institution'])->find((int) $matches[1]);
+
+        if (! $question || in_array((int) $question->source, config('seo.questions_on_hold'), true)) {
+            return '/bcs';
+        }
+
+        return self::paper($question, self::bcsNumber($question))['path'] ?? '/bcs';
     }
 
     public static function resolve(string $path): ?PublicPage
@@ -362,6 +372,13 @@ class QuestionPages
 
     private static function path(Question $question): string
     {
+        if (preg_match('/\p{Bengali}/u', $question->body)) {
+            $paper = $question->admission_unit_id ? "admission {$question->admission_session}" : (string) $question->source;
+            $number = self::number($question);
+
+            return "/questions/{$question->id}-".(Str::slug("{$paper} question".($number ? " {$number}" : '')) ?: 'question');
+        }
+
         return "/questions/{$question->id}-".(Str::slug(Str::words(self::plain($question->body), 9, '')) ?: 'question');
     }
 

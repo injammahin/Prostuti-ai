@@ -61,8 +61,8 @@ export default function Landing() {
   }
 
   useSeo({
-    title: "বিসিএস, সরকারি চাকরি ও বিশ্ববিদ্যালয় ভর্তি প্রস্তুতি ফ্রি | bd3schools",
-    description: "বিসিএস, ব্যাংক, প্রাইমারি, এনটিআরসিএ ও বিশ্ববিদ্যালয় ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট, সাপ্তাহিক সাম্প্রতিক বিষয়াবলি ও চাকরির নোটিশ। Free BCS, govt job & university admission prep in Bangladesh.",
+    title: "বিসিএস ও চাকরির ফ্রি প্রস্তুতি | bd3schools",
+    description: "বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।",
     keywords: "bcs question solution, 10th to 50th bcs question solution, বিসিএস প্রশ্ন সমাধান, bcs question bank, bcs preliminary question with answer, bcs model test online, govt job exam bangladesh, bd3schools",
     image: "/og/home.png",
   })
@@ -132,7 +132,7 @@ export default function Landing() {
                   <img
                     key={a}
                     src={`/avatars/${a}.jpg`}
-                    alt=""
+                    alt={`bd3schools শিক্ষার্থী ${i + 1}`}
                     width="40"
                     height="40"
                     className="size-10 rounded-full object-cover ring-[3px] ring-white transition-transform duration-300 hover:z-10 hover:-translate-y-1 dark:ring-card"

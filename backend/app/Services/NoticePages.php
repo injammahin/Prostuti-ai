@@ -171,7 +171,8 @@ class NoticePages
         $notice->loadMissing('exam:id,slug');
         $path = "/notices/{$notice->slug}";
         $details = $notice->toWebsite();
-        $related = self::all()->where('category', $details['category'])->where('slug', '!=', $notice->slug)->take(5)->values();
+        $others = self::all()->where('slug', '!=', $notice->slug);
+        $related = $others->where('org', $notice->org)->concat($others->where('org', '!=', $notice->org)->where('category', $details['category']))->take(5)->values();
         [$section] = Notice::CATEGORIES[$details['category']] ?? ['Others'];
 
         return new PublicPage(

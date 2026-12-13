@@ -17,7 +17,7 @@ const art = {
   write: { shirt: "#2f4fa2", sleeve: "#27438b" },
 }
 
-export default function Illustration({ name = "desk", className, circle = true, alt = "", priority = false }) {
+export default function Illustration({ name = "desk", className, circle = true, alt = "পড়াশোনা করছে এমন শিক্ষার্থীর ছবি", priority = false }) {
   const [failed, setFailed] = useState(false)
   return (
     <div className={cn("relative grid place-items-center", className)} aria-hidden={!alt}>

@@ -2,7 +2,7 @@
     @include('seo.partials.crumbs')
     <h1 class="text-[1.4rem] leading-snug font-bold md:text-[1.85rem]">সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: {{ $label }}</h1>
     @include('seo.partials.updated')
-    <p class="mt-3 leading-relaxed">{{ $label }} সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি, প্রশ্নোত্তর ও সংক্ষিপ্ত ব্যাখ্যাসহ। প্রতিটি প্রশ্নে ক্লিক করলে বিস্তারিত ও সূত্র পাবেন।</p>
+    <p class="mt-3 leading-relaxed">{{ $label }} সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি, প্রশ্নোত্তর আকারে। প্রতিটি প্রশ্নে ক্লিক করলে সংক্ষিপ্ত তথ্য ও সূত্র পাবেন।</p>
     <nav class="mt-4 flex flex-wrap gap-2 text-sm">
         @foreach (\App\Models\CurrentAffair::SCOPES as $scope => $scopeLabel)
             @if ($items[$scope]->isNotEmpty())<a href="#{{ $scope }}" class="rounded-full border px-3 py-1 font-semibold">{{ $scopeLabel }} ({{ \App\Services\Bangla::digits($items[$scope]->count()) }})</a>@endif

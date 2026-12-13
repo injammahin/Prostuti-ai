@@ -1,0 +1,18 @@
+# bd3schools
+
+> Free Bangla preparation for BCS, bank, primary teacher, NTRCA and other Bangladesh government job exams, and university admission tests: past questions with answers and explanations, model tests, job circulars and weekly current affairs. Run by the bd3schools team.
+
+## Main sections
+
+- [BCS question bank](https://bd3schools.com/bcs): every BCS preliminary paper with answers and explanations
+- [Exams and syllabus](https://bd3schools.com/exams): marks, time and subjects of each exam
+- [Job circulars](https://bd3schools.com/notices): government job notices checked against the official circular
+- [Current affairs](https://bd3schools.com/current-affairs): weekly national and international current affairs
+- [University admission](https://bd3schools.com/admission): admission test questions with solutions
+- [Blog](https://bd3schools.com/blog): preparation guides
+
+## About
+
+- [About us](https://bd3schools.com/about)
+- [Editorial policy](https://bd3schools.com/editorial-policy)
+- [Contact](https://bd3schools.com/contact)

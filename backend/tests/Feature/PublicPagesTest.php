@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Models\Exam;
 use App\Models\Notice;
 use App\Models\Post;
+use App\Services\PublicPage;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\File;
 use Tests\TestCase;
@@ -48,7 +49,8 @@ class PublicPagesTest extends TestCase
         $this->assertStringContainsString('"@type":"FAQPage"', $html);
         $this->assertStringContainsString('Is bd3schools safe and legitimate?', $html);
         $this->assertStringContainsString('free university admission preparation', $html);
-        $this->assertStringContainsString('mailto:hello@bd3schools.test', $html);
+        $this->assertStringContainsString(PublicPage::emailLink('hello@bd3schools.test', 'font-semibold text-primary'), $html);
+        $this->assertStringNotContainsString('hello@bd3schools.test', $html);
         $this->assertStringContainsString('"founder":{"@id":"https://bd3schools.com/about#founder"}', $html);
         $this->assertStringContainsString('"@type":"Person"', $html);
         $this->assertStringContainsString('linkedin.com/in/in-jam-ifta-khar-nur-89063820a', $html);
@@ -67,7 +69,7 @@ class PublicPagesTest extends TestCase
         $this->assertStringContainsString('<link rel="canonical" data-server href="https://bd3schools.com/advertise"', $html);
         $this->assertStringContainsString('2K+', $html);
         $this->assertStringContainsString('tel:+8801978675507', $html);
-        $this->assertStringContainsString('mailto:ads@bd3schools.test', $html);
+        $this->assertStringContainsString(PublicPage::emailLink('ads@bd3schools.test', 'text-primary'), $html);
         $this->assertStringContainsString('"contactType":"advertising"', $html);
         $this->assertStringContainsString('https://bd3schools.com/advertise', $this->get('/sitemap-pages.xml')->getContent());
     }
@@ -184,10 +186,25 @@ class PublicPagesTest extends TestCase
         $this->get('/admin/nope')->assertNotFound()->assertDontSee('id="root"', false);
         $this->get('/up')->assertOk();
         $this->get('/app/progress')->assertOk()->assertHeader('X-Robots-Tag', 'noindex')->assertSee('<div id="root"></div>', false);
+
+        foreach (['/go/some-share-link', '/search', '/questions', '/admission/subject/physics'] as $path) {
+            $this->get($path)->assertOk()->assertHeader('X-Robots-Tag', 'noindex');
+        }
+
+        $this->get('/questions/999999-gone')->assertRedirect('/bcs');
         $this->get('/login')->assertOk()->assertSee('<div id="root"></div>', false);
 
         // The university admission portal opens like the job portal, also on a direct visit, and stays out of search.
         $this->get('/uni')->assertOk()->assertHeader('X-Robots-Tag', 'noindex')->assertSee('<div id="root"></div>', false);
         $this->get('/uni/notices/some-notice')->assertOk()->assertHeader('X-Robots-Tag', 'noindex');
+    }
+
+    public function test_the_thin_pages_audit_counts_words_on_sitemap_pages(): void
+    {
+        $this->artisan('seo:thin-pages', ['--section' => ['pages'], '--min' => 100000])
+            ->expectsOutputToContain('pages under 100000 words')
+            ->assertSuccessful();
+
+        $this->assertStringContainsString('/about', (string) file_get_contents(storage_path('app/thin-pages.csv')));
     }
 }

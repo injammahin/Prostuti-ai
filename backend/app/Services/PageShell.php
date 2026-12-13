@@ -160,6 +160,7 @@ class PageShell
 
     private static function json(mixed $value): string
     {
-        return (string) json_encode($value, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG);
+        // "@" in e-mail addresses written as \u0040: the same data for search engines, but not plain text for address scrapers.
+        return (string) preg_replace('/(?<=[\w.])@(?=[\w-]+\.[a-z])/i', '\\u0040', (string) json_encode($value, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG));
     }
 }

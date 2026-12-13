@@ -7,22 +7,20 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration
 {
     /**
-     * Run the migrations.
+     * Reviews the admin picks to show on the home and about pages.
      */
     public function up(): void
     {
         Schema::table('feedback', function (Blueprint $table) {
-            //
+            $table->boolean('featured')->default(false)->index()->after('status');
         });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::table('feedback', function (Blueprint $table) {
-            //
+            $table->dropIndex(['featured']);
+            $table->dropColumn('featured');
         });
     }
 };

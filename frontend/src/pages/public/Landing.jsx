@@ -26,6 +26,7 @@ import { NoticeCard, Pill, IconBox, SectionTitle } from "@/components/shared"
 import { Icon } from "@/components/icon"
 import Illustration from "@/components/Illustration"
 import CountUp from "@/components/CountUp"
+import ReviewsSlider from "@/components/ReviewsSlider"
 import { cn } from "@/lib/utils"
 import { exams, notices, QUESTION_COUNT } from "@/lib/data"
 import { daysUntil, keyDate, noticeTitle, relDays } from "@/lib/format"
@@ -379,6 +380,9 @@ export default function Landing() {
           </div>
         </section>
       )}
+
+      {/* Reviews picked in the admin panel */}
+      <ReviewsSlider className="mx-auto max-w-6xl px-4 pt-16 md:pt-24" />
 
       {/* FAQ */}
       <section className="mx-auto grid max-w-6xl gap-8 px-4 pt-16 md:grid-cols-[1fr_1.6fr] md:pt-24">

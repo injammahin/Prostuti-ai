@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
-#[Fillable(['kind', 'rating', 'helpful', 'category', 'message', 'email', 'context', 'path', 'device', 'visitor_id', 'user_id', 'status'])]
+#[Fillable(['kind', 'rating', 'helpful', 'category', 'message', 'email', 'context', 'path', 'device', 'visitor_id', 'user_id', 'status', 'featured'])]
 class Feedback extends Model
 {
     protected $table = 'feedback';
@@ -30,7 +30,7 @@ class Feedback extends Model
 
     protected function casts(): array
     {
-        return ['rating' => 'integer', 'helpful' => 'boolean'];
+        return ['rating' => 'integer', 'helpful' => 'boolean', 'featured' => 'boolean'];
     }
 
     /**

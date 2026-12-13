@@ -218,6 +218,11 @@ export const modelTestsApi = {
 }
 
 /** Blog articles: list (no body) and one article with related posts. */
+/** Reviews the admin chose to show on the website, with the average star rating. */
+export const reviewsApi = {
+  list: () => api("/reviews", { silent: true }),
+}
+
 export const blogApi = {
   list: () => api("/posts"),
   show: (slug) => api(`/posts/${encodeURIComponent(slug)}`),

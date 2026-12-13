@@ -16,6 +16,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons"
 import { faFacebook, faLinkedin } from "@fortawesome/free-brands-svg-icons"
 import { Crumbs } from "@/components/shared"
+import ReviewsSlider from "@/components/ReviewsSlider"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { CONTACT_EMAIL, FACEBOOK_URL } from "@/lib/site"
@@ -179,6 +180,8 @@ export default function About() {
           ))}
         </div>
       </section>
+
+      <ReviewsSlider className="mt-12" />
 
       {/* Contact */}
       <section className="mt-12 rounded-3xl border bg-card p-6 text-center md:p-10">

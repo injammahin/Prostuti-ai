@@ -14,8 +14,10 @@ use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Components\Grid;
 use Filament\Schemas\Components\Section;
 use Filament\Support\Icons\Heroicon;
+use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
@@ -83,6 +85,15 @@ class FeedbackTable
                         'done' => 'success',
                         default => 'gray',
                     }),
+                IconColumn::make('featured')
+                    ->label('On website')
+                    ->boolean()
+                    ->trueIcon(Heroicon::Star)
+                    ->falseIcon(Heroicon::OutlinedStar)
+                    ->trueColor('warning')
+                    ->falseColor('gray')
+                    ->tooltip(fn (Feedback $record): string => $record->featured ? 'Shown on the home & about pages' : ($record->rating ? 'Not shown' : 'Only star ratings can be shown'))
+                    ->action(fn (Feedback $record) => $record->rating !== null ? $record->update(['featured' => ! $record->featured]) : null),
                 TextColumn::make('created_at')
                     ->label('When')
                     ->dateTime('j M, g:i a', config('app.student_timezone'))
@@ -93,6 +104,7 @@ class FeedbackTable
                 SelectFilter::make('rating')->label('Stars')->options([5 => '★★★★★', 4 => '★★★★', 3 => '★★★', 2 => '★★', 1 => '★']),
                 SelectFilter::make('category')->label('Feedback type')->options(Feedback::CATEGORIES),
                 SelectFilter::make('status')->options(Feedback::STATUSES),
+                TernaryFilter::make('featured')->label('On website'),
                 SelectFilter::make('helpful')->label('Page vote')->options([1 => '👍 Helpful', 0 => '👎 Not helpful']),
             ])
             ->recordActions([
@@ -123,6 +135,14 @@ class FeedbackTable
                             TextEntry::make('created_at')->label('When')->dateTime('j M Y, g:i a', config('app.student_timezone')),
                         ]),
                     ]),
+                Action::make('feature')
+                    ->label(fn (Feedback $record): string => $record->featured ? 'Hide from website' : 'Show on website')
+                    ->icon(fn (Feedback $record): Heroicon => $record->featured ? Heroicon::OutlinedEyeSlash : Heroicon::OutlinedStar)
+                    ->color(fn (Feedback $record): string => $record->featured ? 'gray' : 'warning')
+                    ->iconButton()
+                    ->tooltip(fn (Feedback $record): string => $record->featured ? 'Hide from website' : 'Show on home & about pages')
+                    ->visible(fn (Feedback $record): bool => $record->rating !== null)
+                    ->action(fn (Feedback $record) => $record->update(['featured' => ! $record->featured])),
                 Action::make('markDone')
                     ->label('Fixed')
                     ->icon(Heroicon::OutlinedCheckCircle)
@@ -135,6 +155,14 @@ class FeedbackTable
             ])
             ->toolbarActions([
                 BulkActionGroup::make([
+                    BulkAction::make('feature')
+                        ->label('Show on website')
+                        ->icon(Heroicon::OutlinedStar)
+                        ->action(fn (Collection $records) => $records->whereNotNull('rating')->each->update(['featured' => true])),
+                    BulkAction::make('unfeature')
+                        ->label('Hide from website')
+                        ->icon(Heroicon::OutlinedEyeSlash)
+                        ->action(fn (Collection $records) => $records->each->update(['featured' => false])),
                     BulkAction::make('markDone')
                         ->label('Mark as fixed / answered')
                         ->icon(Heroicon::OutlinedCheckCircle)

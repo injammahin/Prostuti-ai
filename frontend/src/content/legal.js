@@ -182,6 +182,7 @@ export const ABOUT = {
     {
       slug: "nowrin",
       name: "Nowrin",
+      photo: "/team/nowrin.jpg",
       role: ["Content Writer", "কনটেন্ট রাইটার"],
       bio: [
         "Writes study guides, job circular summaries and the weekly current affairs. Nowrin works from official circulars and trusted news sources and keeps older articles up to date.",
@@ -191,6 +192,7 @@ export const ABOUT = {
     {
       slug: "injam",
       name: "Injam",
+      photo: "/team/injam.jpg",
       role: ["Content Writer", "কনটেন্ট রাইটার"],
       bio: [
         "Writes preparation articles and question explanations for BCS, bank, primary and university admission exams, and corrects the answers students report as wrong.",
@@ -200,6 +202,7 @@ export const ABOUT = {
     {
       slug: "parvez",
       name: "Parvez",
+      photo: "/team/parvez.jpg",
       role: ["Graphics Designer", "গ্রাফিক্স ডিজাইনার"],
       bio: [
         "Designs the article covers, infographics and visuals across bd3schools, so notices and lessons are easy to understand at a glance.",

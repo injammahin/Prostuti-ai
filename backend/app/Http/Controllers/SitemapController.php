@@ -76,6 +76,7 @@ class SitemapController extends Controller
             '/blog' => Post::query()->published()->get(['updated_at'])->max('updated_at'),
             '/notices' => $notices,
             '/age-calculator' => $notices,
+            '/photo-signature-resizer' => null,
             '/bcs-topic-map' => null,
             '/live-exams' => $latestLive ? Carbon::parse($latestLive) : null,
             '/calendar' => $notices,
@@ -97,7 +98,8 @@ class SitemapController extends Controller
      */
     private function notices(): Collection
     {
-        return Notice::query()->published()->orderByDesc('published_on')->get(['slug', 'updated_at'])->toBase()
+        return Notice::query()->published()->orderByDesc('published_on')->get(['slug', 'type', 'status', 'apply_from', 'apply_until', 'updated_at'])->toBase()
+            ->reject(fn (Notice $notice): bool => $notice->currentStatus() === 'closed')
             ->mapWithKeys(fn (Notice $notice): array => ["/notices/{$notice->slug}" => $notice->updated_at]);
     }
 

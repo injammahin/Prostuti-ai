@@ -25,6 +25,7 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('exams/{slug}', 'exam')->name('exam');
     Route::get('daily', 'daily')->name('daily');
     Route::get('age-calculator', 'ageCalculator')->name('age-calculator');
+    Route::get('photo-signature-resizer', 'photoResizer')->name('photo-resizer');
     Route::get('live-exams', 'liveExams')->name('live-exams');
     Route::get('live-exam/{slug}', 'liveExam')->name('live-exam');
     Route::get('bcs-topic-map', 'topicMap')->name('bcs-topic-map');

@@ -196,6 +196,43 @@ class PublicPageController extends Controller
         ));
     }
 
+    public function photoResizer(Request $request): Response|RedirectResponse
+    {
+        return $this->page($request, function (): ?PublicPage {
+            $tool = PageShell::content()['tools']['photoResizer'] ?? null;
+
+            if (! $tool) {
+                return null;
+            }
+
+            return new PublicPage(
+                path: $tool['path'],
+                title: $tool['title'],
+                description: $tool['description'],
+                view: 'seo.tool',
+                viewData: ['tool' => $tool],
+                lang: 'bn',
+                crumbs: ['Home' => '/', 'Photo & signature resizer' => $tool['path']],
+                jsonLd: [
+                    [
+                        '@context' => 'https://schema.org',
+                        '@type' => 'WebApplication',
+                        'name' => $tool['h1En'],
+                        'url' => PublicPage::absolute($tool['path']),
+                        'applicationCategory' => 'MultimediaApplication',
+                        'operatingSystem' => 'Any',
+                        'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'BDT'],
+                    ],
+                    [
+                        '@context' => 'https://schema.org',
+                        '@type' => 'FAQPage',
+                        'mainEntity' => array_map(fn (array $item): array => ['@type' => 'Question', 'name' => $item[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item[1]]], $tool['faq']),
+                    ],
+                ],
+            );
+        });
+    }
+
     public function liveExams(Request $request): Response|RedirectResponse
     {
         return $this->page($request, function (): PublicPage {

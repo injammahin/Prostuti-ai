@@ -140,6 +140,7 @@
                     @elseif ($sourceUrl)
                         <a href="{{ $sourceUrl }}" target="_blank" rel="noopener" class="{{ $button }} border bg-card hover:border-primary/40 hover:text-primary">{!! $icon('shield') !!} Official source / অফিসিয়াল সূত্র</a>
                     @endif
+                    @if ($isOpen)<a href="/photo-signature-resizer" class="{{ $button }} border bg-card hover:border-primary/40 hover:text-primary">Photo &amp; signature resizer / ছবি ও স্বাক্ষর রিসাইজ</a>@endif
                 </div>
             @endif
         </header>

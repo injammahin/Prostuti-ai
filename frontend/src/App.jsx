@@ -49,6 +49,7 @@ const Calendar = p(() => import("@/pages/public/Calendar"))
 const Exams = p(() => import("@/pages/public/Exams"))
 const ExamDetail = p(() => import("@/pages/public/ExamDetail"))
 const AgeCalculator = p(() => import("@/pages/public/AgeCalculator"))
+const PhotoResizer = p(() => import("@/pages/public/PhotoResizer"))
 const LiveExams = p(() => import("@/pages/public/LiveExams"))
 const LiveExamDetail = p(() => import("@/pages/public/LiveExamDetail"))
 const ShareGate = p(() => import("@/pages/public/ShareGate"))
@@ -276,6 +277,7 @@ function AppRoutes() {
           <Route path="notices/category/:category" element={<NoticeBoard />} />
           <Route path="notices/:slug" element={<NoticePage />} />
           <Route path="age-calculator" element={<AgeCalculator />} />
+          <Route path="photo-signature-resizer" element={<PhotoResizer />} />
           <Route path="bcs-topic-map" element={<TopicMap publicView />} />
           <Route path="search" element={<QuestionSearch publicView />} />
           <Route path="live-exams" element={<LiveExams />} />

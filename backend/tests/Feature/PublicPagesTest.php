@@ -26,6 +26,7 @@ class PublicPagesTest extends TestCase
         File::put("{$this->folder}/seo-content.json", json_encode([
             'faqs' => [['What is bd3schools?', 'A free website.']], 'features' => [], 'steps' => [],
             'exams' => [['slug' => 'ntrca', 'name' => 'NTRCA', 'nameBn' => 'এনটিআরসিএ', 'orgShort' => 'NTRCA', 'org' => 'NTRCA', 'summary' => 'Teacher exam.', 'syllabusVersion' => '2025', 'stages' => [['type' => 'MCQ', 'marks' => 100, 'duration' => '1 hour', 'negative' => '0.25', 'pass' => '40%', 'subjects' => [['Bangla', 'বাংলা', 25]]]]]],
+            'tools' => ['photoResizer' => ['path' => '/photo-signature-resizer', 'title' => 'ছবি রিসাইজার | bd3schools', 'description' => 'ছবি ৩০০×৩০০।', 'h1' => 'ছবি ও স্বাক্ষর রিসাইজার', 'h1En' => 'Photo & Signature Resizer', 'intro' => 'ভূমিকা।', 'sections' => [['heading' => 'মাপ', 'list' => ['ছবি ৩০০ × ৩০০ পিক্সেল']]], 'faq' => [['ছবির সাইজ কত?', '৩০০ × ৩০০।']]]],
             'legal' => ['updated' => '2026-11-25', 'pages' => ['about' => ['title' => ['About bd3schools', 'সম্পর্কে'], 'seo' => 'About Us | সম্পর্কে | bd3schools', 'description' => 'About us.', 'sections' => [['Who', 'কে', [['We are independent.', 'স্বাধীন']]]]]]],
         ]));
         config(['seo.shell' => "{$this->folder}/index.html", 'seo.site' => 'https://bd3schools.com']);
@@ -206,5 +207,15 @@ class PublicPagesTest extends TestCase
             ->assertSuccessful();
 
         $this->assertStringContainsString('/about', (string) file_get_contents(storage_path('app/thin-pages.csv')));
+    }
+
+    public function test_the_photo_resizer_page_is_sent_with_its_guide_and_faq(): void
+    {
+        $this->get('/photo-signature-resizer')->assertOk()
+            ->assertSee('ছবি ও স্বাক্ষর রিসাইজার')
+            ->assertSee('ছবি ৩০০ × ৩০০ পিক্সেল')
+            ->assertSee('FAQPage', false);
+
+        $this->get('/sitemap-pages.xml')->assertSee('/photo-signature-resizer', false);
     }
 }

@@ -43,6 +43,9 @@ export default function NoticeBoard() {
             <FontAwesomeIcon icon={faCalculator} />
             {L("Check age & eligibility", "বয়স ও যোগ্যতা যাচাই করুন")}
           </Link>
+          <Link to="/photo-signature-resizer" className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
+            {L("Resize photo & signature", "ছবি ও স্বাক্ষর রিসাইজ করুন")}
+          </Link>
         </div>
       </div>
       {found ? (

@@ -1,13 +1,10 @@
-import { useEffect, useState, Suspense } from "react"
+import { lazy, useEffect, useState, Suspense } from "react"
 import AnnouncementBar from "@/components/AnnouncementBar"
-import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
 import { PushPrompt, openPushSettings } from "@/components/PushPrompt"
-import GuestNewsletter from "@/components/GuestNewsletter"
-import GoogleOneTap from "@/components/GoogleOneTap"
 import { InstallBanner, InstallButton } from "@/components/InstallApp"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBars, faArrowRight, faEnvelope, faChevronDown } from "@fortawesome/free-solid-svg-icons"
@@ -20,6 +17,11 @@ import { useLazy } from "@/components/use-lazy"
 import { firstPageDone, firstPageWaiting, pageAddress, serverPage } from "@/lib/server-page"
 import { CONTACT_EMAIL, FACEBOOK_URL } from "@/lib/site"
 import { cn } from "@/lib/utils"
+
+// Loaded after the page: not needed to show it.
+const StickyAiChat = lazy(() => import("@/components/StickyAiChat"))
+const GuestNewsletter = lazy(() => import("@/components/GuestNewsletter"))
+const GoogleOneTap = lazy(() => import("@/components/GoogleOneTap"))
 
 const socials = [
   ["Facebook", faFacebook, FACEBOOK_URL],
@@ -181,10 +183,10 @@ export default function PublicLayout() {
           </Suspense>
         </div>
         {pathname !== "/" && <PageHelpful key={`${pathname}-helpful`} className="mt-10" />}
-        <GuestNewsletter className="mt-12" />
+        <Suspense fallback={null}><GuestNewsletter className="mt-12" /></Suspense>
         <AdSlot key={`${pathname}-end`} />
       </main>
-      <GoogleOneTap />
+      <Suspense fallback={null}><GoogleOneTap /></Suspense>
       <FeedbackButton />
       <ReviewPopup />
       <PushPrompt />
@@ -245,6 +247,7 @@ export default function PublicLayout() {
                 <li><Link to="/model-tests" className="transition-colors hover:text-primary">{L("Model tests", "মডেল টেস্ট")}</Link></li>
                 <li><Link to="/live-exams" className="transition-colors hover:text-primary">{L("Weekly live exams", "সাপ্তাহিক লাইভ পরীক্ষা")}</Link></li>
                 <li><Link to="/daily" className="transition-colors hover:text-primary">{L("Daily quiz", "আজকের কুইজ")}</Link></li>
+                <li><Link to="/photo-signature-resizer" className="transition-colors hover:text-primary">{L("Photo & signature resizer", "ছবি ও স্বাক্ষর রিসাইজার")}</Link></li>
                 <li><Link to="/age-calculator" className="transition-colors hover:text-primary">{L("Age & eligibility calculator", "বয়স ও যোগ্যতা ক্যালকুলেটর")}</Link></li>
                 <li><Link to="/bcs-topic-map" className="transition-colors hover:text-primary">{L("BCS topic frequency map", "বিসিএস টপিক ম্যাপ")}</Link></li>
                 <li><Link to="/exams" className="transition-colors hover:text-primary">{L("Exam syllabus & marks", "সিলেবাস ও নম্বর বণ্টন")}</Link></li>
@@ -294,7 +297,7 @@ export default function PublicLayout() {
           </div>
         </div>
       </footer>
-      <StickyAiChat />
+      <Suspense fallback={null}><StickyAiChat /></Suspense>
     </div>
   )
 }

@@ -246,6 +246,10 @@ class NoticeTemplateTest extends TestCase
         $this->assertSame('bangladesh-bank-job-circular-2026-2', $copy->slug);
 
         Livewire::test(EditNotice::class, ['record' => $copy->getRouteKey()])->callAction(TestAction::make('publish'));
+        $this->assertFalse($copy->fresh()->is_published, 'A circular needs its application dates before it is published.');
+
+        $copy->update(['apply_from' => now()->toDateString(), 'apply_until' => now()->addDays(20)->toDateString()]);
+        Livewire::test(EditNotice::class, ['record' => $copy->getRouteKey()])->callAction(TestAction::make('publish'));
         $this->assertTrue($copy->fresh()->is_published);
     }
 

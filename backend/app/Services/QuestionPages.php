@@ -17,7 +17,7 @@ class QuestionPages
 {
     public const ENOUGH_WORDS = 15;
 
-    private const RELATED = 5;
+    private const RELATED = 6;
 
     /** Questions from the same exam linked from a page. */
     private const SAME_EXAM = 6;
@@ -156,9 +156,8 @@ class QuestionPages
                 'updated' => $question->updated_at,
                 'previous' => $at > 0 ? $index[$ids[$at - 1]] : null,
                 'next' => $at !== false && $at < count($ids) - 1 ? $index[$ids[$at + 1]] : null,
-                'sameExam' => $group->except($id)->sortBy(fn (array $page): string => md5($id.$page['path']))->take(self::SAME_EXAM)->sortBy('number')->values(),
-                'related' => collect($index)->where('subject', $question->subject_id)->where('group', '!=', $index[$id]['group'])
-                    ->sortBy(fn (array $page): string => md5($id.$page['path']))->take(self::RELATED)->values(),
+                'sameExam' => self::withAnswers($group->except($id)->sortBy(fn (array $page): string => md5($id.$page['path']))->take(self::SAME_EXAM)->sortBy('number')),
+                'related' => self::withAnswers(self::closest($body, collect($index)->where('subject', $question->subject_id)->where('group', '!=', $index[$id]['group']), $id)),
             ],
             lang: $lang,
             type: 'article',
@@ -239,6 +238,54 @@ class QuestionPages
     /**
      * The explanation's first sentence, when the explanation says more than that.
      */
+    /**
+     * The questions of the same subject that share the most words with this one (ties broken the same way on every visit).
+     *
+     * @param  Collection<int, array<string, mixed>>  $candidates
+     * @return Collection<int, array<string, mixed>>
+     */
+    private static function closest(string $body, Collection $candidates, int $id): Collection
+    {
+        $words = self::keywords($body);
+
+        return $candidates
+            ->map(fn (array $page, int $key): array => [...$page, 'id' => $key, 'score' => count(array_intersect($words, self::keywords($page['title'])))])
+            ->sortBy([['score', 'desc'], fn (array $a, array $b): int => strcmp(md5($id.$a['path']), md5($id.$b['path']))])
+            ->take(self::RELATED);
+    }
+
+    /**
+     * @return list<string>
+     */
+    private static function keywords(string $text): array
+    {
+        return array_values(array_unique(array_filter(
+            preg_split('/[^\p{L}\p{M}\p{N}]+/u', mb_strtolower($text)) ?: [],
+            fn (string $word): bool => mb_strlen($word) >= 3,
+        )));
+    }
+
+    /**
+     * Linked questions with their right answer and the first sentence of their explanation, so a reader learns
+     * them on this page too.
+     *
+     * @param  Collection<int, array<string, mixed>>  $pages  keyed by question id
+     * @return Collection<int, array<string, mixed>>
+     */
+    private static function withAnswers(Collection $pages): Collection
+    {
+        $ids = $pages->map(fn (array $page, int $key): int => $page['id'] ?? $key)->values();
+        $questions = Question::query()->whereIn('id', $ids)->get(['id', 'options', 'answer_index', 'explanation'])->keyBy('id');
+
+        return $pages->values()->map(function (array $page, int $index) use ($ids, $questions): array {
+            $question = $questions[$ids[$index]] ?? null;
+            $answer = $question ? self::plain((string) ($question->options[$question->answer_index] ?? '')) : '';
+            $note = $question ? ExamPages::note(self::plain((string) $question->ownExplanation())) : null;
+
+            return [...$page, 'answer' => $answer ?: null, 'note' => $note ? PublicPage::fit($note, 180) : null];
+        });
+    }
+
     private static function summary(string $explanation): ?string
     {
         $note = ExamPages::note($explanation);

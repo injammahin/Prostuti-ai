@@ -28,13 +28,13 @@
     @endif
     @include('seo.partials.share', ['path' => $question['page'], 'title' => $question['body']])
     <p class="mt-4 text-sm"><a href="/contact?question={{ $question['id'] }}" rel="nofollow" class="text-muted-foreground underline">ভুল উত্তর জানান (Report a wrong answer)</a></p>
-    @if ($sameExam->isNotEmpty())
-        <h2 class="mt-8 text-lg font-bold">{{ $paper['name_bn'] }}-এর আরও প্রশ্ন</h2>
-        <ul class="mt-3 space-y-2">@foreach ($sameExam as $other)<li><a href="{{ $other['path'] }}" class="text-primary">{{ $other['title'] }}</a></li>@endforeach</ul>
-    @endif
     @if ($related->isNotEmpty())
-        <h2 class="mt-8 text-lg font-bold">একই বিষয়ের আরও প্রশ্ন</h2>
-        <ul class="mt-3 space-y-2">@foreach ($related as $other)<li><a href="{{ $other['path'] }}" class="text-primary">{{ $other['title'] }}</a></li>@endforeach</ul>
+        <h2 class="mt-8 text-lg font-bold">একই ধরনের আরও প্রশ্ন ও উত্তর</h2>
+        <ol class="mt-3 space-y-3">@foreach ($related as $other)@include('seo.partials.question-link', ['other' => $other])@endforeach</ol>
+    @endif
+    @if ($sameExam->isNotEmpty())
+        <h2 class="mt-8 text-lg font-bold">{{ $paper['name_bn'] }}-এর আরও প্রশ্ন ও উত্তর</h2>
+        <ol class="mt-3 space-y-3">@foreach ($sameExam as $other)@include('seo.partials.question-link', ['other' => $other])@endforeach</ol>
     @endif
     <section class="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
         <h2 class="text-lg font-bold">এই ধরনের প্রশ্ন অনুশীলন করুন (Practise more)</h2>

@@ -10,6 +10,7 @@ Disallow: /
 User-agent: *
 Disallow: /admin
 Disallow: /api/
+Disallow: /contact?
 Disallow: /app/practice/session
 Disallow: /app/model-test/run
 Disallow: /app/model-test/result

@@ -31,11 +31,24 @@ function setLink(rel, href) {
   el.href = href
 }
 
+/** The same page in other languages: {language: address}. */
+function setAlternates(alternates) {
+  document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove())
+  Object.entries(alternates ?? {}).forEach(([language, href]) => {
+    const el = document.createElement("link")
+    el.rel = "alternate"
+    el.hreflang = language
+    el.href = href
+    document.head.appendChild(el)
+  })
+}
+
 /**
  * Sets the page title, description, share preview (Open Graph) and optional
  * structured data for search engines; puts the site defaults back on leave.
  */
-export function useSeo({ title, description, image, type = "website", author, jsonLd } = {}) {
+export function useSeo({ title, description, image, type = "website", author, jsonLd, locale = "bn_BD", alternates } = {}) {
+  const languages = JSON.stringify(alternates ?? {})
   const ld = jsonLd ? JSON.stringify(jsonLd) : ""
   useEffect(() => {
     if (!title) return
@@ -57,6 +70,8 @@ export function useSeo({ title, description, image, type = "website", author, js
     setMeta("property", "og:type", type)
     setMeta("property", "og:url", url)
     setMeta("property", "og:site_name", SITE)
+    setMeta("property", "og:locale", locale)
+    setAlternates(JSON.parse(languages))
     setMeta("property", "og:image", fullImage)
     setMeta("name", "twitter:card", "summary_large_image")
     setMeta("name", "twitter:title", fullTitle)
@@ -83,7 +98,7 @@ export function useSeo({ title, description, image, type = "website", author, js
       document.head.querySelector('link[rel="canonical"]')?.remove()
       script?.remove()
     }
-  }, [title, description, image, type, author, ld])
+  }, [title, description, image, type, author, ld, locale, languages])
 }
 
 const PRIVATE = /^\/(app|uni|login|signup|onboarding|prepare|bcs-papers)(\/|$)/

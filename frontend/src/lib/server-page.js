@@ -13,6 +13,8 @@ function read() {
       content: main?.firstElementChild ? main : null,
       title: document.title,
       description: document.head.querySelector('meta[name="description"]')?.content,
+      locale: document.head.querySelector('meta[property="og:locale"]')?.content,
+      alternates: Object.fromEntries([...document.head.querySelectorAll('link[rel="alternate"][hreflang]')].map((link) => [link.hreflang, link.href])),
     }
   } catch {
     return { data: {}, content: null }

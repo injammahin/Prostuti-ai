@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useLayoutEffect, useMemo, useState, useCallback } from "react"
 import { dict } from "@/lib/i18n"
+import { pageLanguage } from "@/lib/page-language"
 import { setFormatLanguage } from "@/lib/format"
 import { authApi, tokenStore } from "@/lib/api"
 import { clearApiCache } from "@/lib/use-api"
@@ -50,7 +51,7 @@ export function AppProvider({ children }) {
     const root = document.documentElement
     root.classList.remove("dark")
     root.dataset.accent = state.palette
-    root.lang = state.lang
+    root.lang = pageLanguage() ?? state.lang
     root.style.setProperty("--app-font-size", `${state.fontSize}px`)
   }, [state])
 

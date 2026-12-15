@@ -119,6 +119,12 @@ class PublicPage
         return view($this->view, [...$this->viewData, 'crumbs' => $this->crumbs])->render();
     }
 
+    /** The language and country for share previews (og:locale). The website is for Bangladesh, its English study abroad pages for everyone. */
+    public function locale(): string
+    {
+        return str_starts_with("{$this->path}/", StudyAbroadEnglish::HOME.'/') ? 'en_US' : 'bn_BD';
+    }
+
     public function url(): string
     {
         return self::absolute($this->path);

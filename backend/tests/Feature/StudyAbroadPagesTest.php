@@ -70,6 +70,7 @@ class StudyAbroadPagesTest extends TestCase
         foreach ($paths as $path) {
             $this->get($path)->assertOk()
                 ->assertSee('<html lang="en"', false)
+                ->assertSee('<meta property="og:locale" content="en_US" />', false)
                 ->assertSee('rel="canonical" data-server href="https://bd3schools.com'.$path.'"', false)
                 ->assertSee('data-helpful', false);
         }
@@ -86,6 +87,17 @@ class StudyAbroadPagesTest extends TestCase
                 ->assertSee('hreflang="bn" href="https://bd3schools.com/study-abroad/uk"', false);
         }
 
+        foreach (['/study-abroad/en', '/study-abroad/bn'] as $path) {
+            $this->get($path)
+                ->assertSee('hreflang="en" href="https://bd3schools.com/study-abroad/en"', false)
+                ->assertSee('hreflang="bn" href="https://bd3schools.com/study-abroad/bn"', false)
+                ->assertSee('hreflang="x-default" href="https://bd3schools.com/study-abroad/en"', false);
+        }
+
+        $this->get('/study-abroad/bn')->assertSee('<meta property="og:locale" content="bn_BD" />', false);
+        $this->getJson('/api/v1/pages?path=/study-abroad/en/uk')->assertOk()
+            ->assertJsonPath('locale', 'en_US')
+            ->assertJsonPath('alternates.bn', 'https://bd3schools.com/study-abroad/uk');
         $this->get('/study-abroad/canada/cost')->assertOk()->assertDontSee('hreflang', false);
     }
 

@@ -23,7 +23,7 @@ export default function ServerPage({ lang = "bn", keep = false, children }) {
   const element = firstPageContent()
   const { data, error, loading, reload } = useApi(() => pagesApi.show(address), [address], { key: `page:${address}`, enabled: !element })
 
-  useSeo(element ? { title: serverPage.title, description: serverPage.description, type: "article" } : data ? { title: data.title, description: data.description, image: data.image, type: data.type, jsonLd: data.json_ld } : {})
+  useSeo(element ? { title: serverPage.title, description: serverPage.description, type: "article", locale: serverPage.locale, alternates: serverPage.alternates } : data ? { title: data.title, description: data.description, image: data.image, type: data.type, jsonLd: data.json_ld, locale: data.locale, alternates: data.alternates } : {})
 
   // These pages are in one language whatever the menus are in. Only the page's own content says so:
   // changing <html lang> would also switch the header and footer to the Bangla font.

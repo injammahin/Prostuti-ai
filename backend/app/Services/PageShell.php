@@ -116,6 +116,7 @@ class PageShell
             ['property', 'og:title', $page->title],
             ['property', 'og:description', $page->description],
             ['property', 'og:image', $image],
+            ['property', 'og:locale', $page->locale()],
             ['name', 'twitter:title', $page->title],
             ['name', 'twitter:description', $page->description],
             ['name', 'twitter:image', $image],

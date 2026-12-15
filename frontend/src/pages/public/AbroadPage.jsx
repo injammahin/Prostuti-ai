@@ -5,6 +5,7 @@ import AdSlot from "@/components/AdSlot"
 import { PageHelpful } from "@/components/Feedback"
 import StudyToolMount from "@/components/StudyToolMount"
 import { subscribeApi } from "@/lib/api"
+import { pageLanguage } from "@/lib/page-language"
 import ServerPage from "@/pages/public/ServerPage"
 
 const AbroadTool = lazy(() => import("@/components/abroad-tools"))
@@ -29,7 +30,7 @@ const saved = {
 /** Every /study-abroad page: the server's page with its search, checklist, comparison and calculators switched on. */
 export default function AbroadPage() {
   const { pathname } = useLocation()
-  const english = /^\/study-abroad\/en(\/|$)/.test(pathname)
+  const english = pageLanguage(pathname) === "en"
   return (
     <ServerPage lang={english ? "en" : "bn"} keep>
       <Extras english={english} />

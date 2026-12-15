@@ -208,7 +208,7 @@ export function FeedbackButton({ className = "bottom-4" }) {
             onClick={hide}
             aria-label="মতামত বাটন লুকান"
             title="এই ভিজিটের জন্য বন্ধ করুন"
-            className="absolute -top-1.5 -right-1.5 grid size-5 place-items-center rounded-full border border-slate-200 bg-white text-[10px] leading-none text-slate-500 shadow-sm transition-colors hover:bg-rose-500 hover:text-white"
+            className="absolute -top-2 -right-2 grid size-6 place-items-center rounded-full border border-slate-200 bg-white text-[10px] leading-none text-slate-500 shadow-sm transition-colors hover:bg-rose-500 hover:text-white"
           >
             ✕
           </button>

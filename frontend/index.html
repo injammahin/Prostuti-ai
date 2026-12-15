@@ -53,10 +53,17 @@
         window.gtag = function () { dataLayer.push(arguments) }
         gtag("js", new Date())
         gtag("config", GA_ID, { send_page_view: false })
-        var ga = document.createElement("script")
-        ga.async = true
-        ga.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID
-        document.head.appendChild(ga)
+        // The file itself comes after the page; what happens before that waits in dataLayer.
+        var loadGa = function () {
+          if (document.getElementById("ga-js")) return
+          var ga = document.createElement("script")
+          ga.id = "ga-js"
+          ga.async = true
+          ga.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID
+          document.head.appendChild(ga)
+        }
+        addEventListener("load", function () { setTimeout(loadGa, 1500) })
+        setTimeout(loadGa, 6000)
       }
     </script>
 

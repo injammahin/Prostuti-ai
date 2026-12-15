@@ -12,7 +12,7 @@ const AUTO_MS = 5000
 
 function Stars({ rating, className }) {
   return (
-    <span className={cn("inline-flex gap-0.5 text-amber-400", className)} aria-label={`${rating} / 5`}>
+    <span className={cn("inline-flex gap-0.5 text-amber-400", className)} role="img" aria-label={`${rating} / 5`}>
       {[1, 2, 3, 4, 5].map((n) => (
         <FontAwesomeIcon key={n} icon={n <= rating ? faStar : faStarEmpty} />
       ))}

@@ -136,8 +136,8 @@ export default function PublicLayout() {
       <AnnouncementBar />
       <header
         className={cn(
-          "pt-safe sticky top-0 z-40 transition-all duration-300",
-          scrolled ? "border-b border-border/70 bg-white/85 shadow-sm backdrop-blur-xl dark:bg-background/85" : "bg-transparent"
+          "pt-safe sticky top-0 z-40 transition-[background-color,box-shadow] duration-300",
+          scrolled ? "bg-white/85 shadow-sm backdrop-blur-xl dark:bg-background/85" : "bg-transparent"
         )}
       >
         <div className="relative mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:h-[4.5rem]">
@@ -175,7 +175,8 @@ export default function PublicLayout() {
 
       {MobileMenu && <MobileMenu open={open} onOpenChange={setOpen} links={links} />}
 
-      <main className="flex-1">
+      {/* A full screen high from the start, so parts that load later never push a visible footer down. */}
+      <main className="min-h-dvh flex-1">
         <AdSlot key={`${pathname}-top`} className="mt-4" />
         <div key={pathname} className={pageAddress({ pathname, search }) === serverPage.path ? undefined : "rise"}>
           <Suspense fallback={<FirstPage />}>

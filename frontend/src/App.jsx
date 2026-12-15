@@ -14,16 +14,26 @@ import LazySignupPrompt from "@/components/LazySignupPrompt"
 // Note where this visit came from (shared link tag or referring site) before any in-app navigation changes the URL.
 landingSource()
 
-// Pages load on demand; the ones a visitor can open next are fetched in the background after the first paint,
-// so moving between menu items never waits for a download. The app's own pages only for people heading there.
+// Pages load on demand. The ones most visitors open next are fetched in the background after the first paint, the
+// others when someone points at or touches a link to them. The app's own pages only for people heading there.
 const sitePages = []
 const appPages = []
-const pageIn = (list) => (f) => {
-  list.push(f)
+const linkedPages = []
+const p = (f, path) => {
+  if (path) linkedPages.push([path, f])
+  else sitePages.push(f)
   return lazy(f)
 }
-const p = pageIn(sitePages)
-const a = pageIn(appPages)
+const a = (f) => {
+  appPages.push(f)
+  return lazy(f)
+}
+/** Fetches the page a link leads to while the visitor is still on their way to clicking it. */
+function warmLink(event) {
+  const link = event.target.closest?.("a[href]")
+  if (!link || link.origin !== window.location.origin) return
+  linkedPages.forEach(([path, load]) => path.test(link.pathname) && load().catch(() => {}))
+}
 /** Runs once the page itself is done, so it never competes with what the visitor is waiting for. */
 function whenIdle(run) {
   // Not on data-saver or very slow connections.
@@ -42,34 +52,34 @@ function prefetchData() {
 }
 const AppLayout = a(() => import("@/layouts/AppLayout"))
 const Landing = p(() => import("@/pages/public/Landing"))
-const Notices = p(() => import("@/pages/public/Notices"))
-const DailyQuiz = p(() => import("@/pages/public/DailyQuiz"))
-const NoticeDetail = p(() => import("@/pages/public/NoticeDetail"))
-const Calendar = p(() => import("@/pages/public/Calendar"))
-const Exams = p(() => import("@/pages/public/Exams"))
-const ExamDetail = p(() => import("@/pages/public/ExamDetail"))
-const AgeCalculator = p(() => import("@/pages/public/AgeCalculator"))
-const PhotoResizer = p(() => import("@/pages/public/PhotoResizer"))
-const LiveExams = p(() => import("@/pages/public/LiveExams"))
-const LiveExamDetail = p(() => import("@/pages/public/LiveExamDetail"))
-const ShareGate = p(() => import("@/pages/public/ShareGate"))
+const Notices = a(() => import("@/pages/public/Notices"))
+const DailyQuiz = p(() => import("@/pages/public/DailyQuiz"), /^\/daily/)
+const NoticeDetail = a(() => import("@/pages/public/NoticeDetail"))
+const Calendar = p(() => import("@/pages/public/Calendar"), /^\/calendar$/)
+const Exams = p(() => import("@/pages/public/Exams"), /^\/exams$/)
+const ExamDetail = p(() => import("@/pages/public/ExamDetail"), /^\/exams\//)
+const AgeCalculator = p(() => import("@/pages/public/AgeCalculator"), /^\/age-calculator/)
+const PhotoResizer = p(() => import("@/pages/public/PhotoResizer"), /^\/photo-signature/)
+const LiveExams = p(() => import("@/pages/public/LiveExams"), /^\/live-exams/)
+const LiveExamDetail = p(() => import("@/pages/public/LiveExamDetail"), /^\/live-exam\//)
+const ShareGate = p(() => import("@/pages/public/ShareGate"), /^\/go\//)
 const Blog = p(() => import("@/pages/public/Blog"))
 const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
 const NoticePage = p(() => import("@/pages/public/NoticePage"))
 const ServerPage = p(() => import("@/pages/public/ServerPage"))
-const AbroadPage = p(() => import("@/pages/public/AbroadPage"))
-const AdmissionHub = p(() => import("@/pages/public/AdmissionHub"))
-const DuLanding = p(() => import("@/pages/public/DuLanding"))
-const DuUnit = p(() => import("@/pages/public/DuUnit"))
-const DuPaper = p(() => import("@/pages/public/DuPaper"))
-const AdmissionSubjectChapter = p(() => import("@/pages/public/AdmissionSubjectChapter"))
-const Legal = p(() => import("@/pages/public/Legal"))
-const About = p(() => import("@/pages/public/About"))
-const Advertise = p(() => import("@/pages/public/Advertise"))
-const Login = p(() => import("@/pages/auth/Login"))
+const AbroadPage = p(() => import("@/pages/public/AbroadPage"), /^\/study-abroad/)
+const AdmissionHub = p(() => import("@/pages/public/AdmissionHub"), /^\/admission$/)
+const DuLanding = p(() => import("@/pages/public/DuLanding"), /^\/admission\/[^/]+$/)
+const DuUnit = p(() => import("@/pages/public/DuUnit"), /^\/admission\/[^/]+\/[^/]+$/)
+const DuPaper = p(() => import("@/pages/public/DuPaper"), /^\/admission\/[^/]+\/[^/]+\/[^/]+$/)
+const AdmissionSubjectChapter = p(() => import("@/pages/public/AdmissionSubjectChapter"), /^\/admission\/subject\//)
+const Legal = p(() => import("@/pages/public/Legal"), /^\/(privacy|terms|editorial-policy)$/)
+const About = p(() => import("@/pages/public/About"), /^\/about/)
+const Advertise = p(() => import("@/pages/public/Advertise"), /^\/advertise/)
+const Login = p(() => import("@/pages/auth/Login"), /^\/(login|signup)/)
 const Onboarding = a(() => import("@/pages/auth/Onboarding"))
-const Prepare = p(() => import("@/pages/auth/Prepare"))
+const Prepare = p(() => import("@/pages/auth/Prepare"), /^\/prepare\//)
 const NotFound = p(() => import("@/pages/NotFound"))
 
 const Today = a(() => import("@/pages/app/Today"))
@@ -105,7 +115,7 @@ const Alerts = a(() => import("@/pages/app/Alerts"))
 const Settings = a(() => import("@/pages/app/Settings"))
 const LiveExamRank = a(() => import("@/pages/app/LiveExamRank"))
 const TopicMap = a(() => import("@/pages/app/TopicMap"))
-const QuestionSearch = p(() => import("@/pages/public/QuestionSearch"))
+const QuestionSearch = p(() => import("@/pages/public/QuestionSearch"), /^\/search/)
 
 /** Small parts the visitor may open next (not needed for the first paint). */
 const siteParts = [() => import("@/components/MobileMenu"), () => import("@/components/SignupPrompt")]
@@ -113,7 +123,7 @@ const siteParts = [() => import("@/components/MobileMenu"), () => import("@/comp
 function Loader() {
   return (
     <div className="grid min-h-[50dvh] place-items-center">
-      <span className="size-8 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" aria-label="Loading" />
+      <span className="size-8 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" role="status" aria-label="Loading" />
     </div>
   )
 }
@@ -260,6 +270,11 @@ function Preloader() {
       preload([...siteParts, ...sitePages])
       prefetchData()
     })
+  }, [])
+  useEffect(() => {
+    const events = ["pointerover", "touchstart", "focusin"]
+    events.forEach((event) => document.addEventListener(event, warmLink, { passive: true }))
+    return () => events.forEach((event) => document.removeEventListener(event, warmLink))
   }, [])
   useEffect(() => {
     if (forApp) whenIdle(() => preload(appPages))

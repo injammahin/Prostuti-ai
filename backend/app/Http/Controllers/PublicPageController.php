@@ -561,7 +561,9 @@ class PublicPageController extends Controller
     {
         $response = response($html, $status)
             ->header('Content-Type', 'text/html; charset=utf-8')
-            ->header('Cache-Control', 'no-cache')
+            // Browsers always ask again; "public" lets the servers in between (LiteSpeed, Cloudflare) keep a copy.
+            ->header('Cache-Control', 'public, max-age=0, must-revalidate')
+            ->header('CDN-Cache-Control', 'public, max-age='.self::CDN_CACHE_SECONDS)
             ->header('X-LiteSpeed-Cache-Control', 'public,max-age='.self::SERVER_CACHE_SECONDS)
             ->header('X-LiteSpeed-Tag', PageCache::TAG);
         $response->setEtag(md5($html));
@@ -571,6 +573,9 @@ class PublicPageController extends Controller
     }
 
     private const SERVER_CACHE_SECONDS = 600;
+
+    /** Short, because Cloudflare is not told when content changes. */
+    private const CDN_CACHE_SECONDS = 300;
 
     /**
      * @return Collection<int, array<string, mixed>>

@@ -57,7 +57,7 @@ export default function AdSlot({ className = "my-8" }) {
   if (!enabled || !SLOT) return null
 
   return (
-    <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} aria-label="Advertisement">
+    <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Advertisement">
       {state === "filled" && <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Advertisement · বিজ্ঞাপন</p>}
       <ins
         key={pathname}

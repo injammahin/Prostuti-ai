@@ -71,7 +71,7 @@ export default function Alerts() {
             {list.length ? (
               list.map((n) => (
                 <div key={n.slug} className="relative" onClickCapture={() => !read.includes(n.slug) && saveRead([...read, n.slug])}>
-                  {!read.includes(n.slug) && <span className="absolute -top-1 -left-1 z-10 size-3 rounded-full bg-primary ring-2 ring-background" aria-label={L("Unread", "অপঠিত")} />}
+                  {!read.includes(n.slug) && <span className="absolute -top-1 -left-1 z-10 size-3 rounded-full bg-primary ring-2 ring-background" role="img" aria-label={L("Unread", "অপঠিত")} />}
                   <NoticeCard n={n} base="/app/notices" />
                 </div>
               ))

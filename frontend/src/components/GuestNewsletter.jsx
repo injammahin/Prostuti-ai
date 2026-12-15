@@ -137,7 +137,7 @@ export default function GuestNewsletter({ className }) {
                   {L("Unsubscribe any time with one click. We never sell or share your email.", "যেকোনো সময় এক ক্লিকে আনসাবস্ক্রাইব করতে পারবেন। আপনার ইমেইল আমরা কখনো বিক্রি বা শেয়ার করি না।")}
                 </p>
 
-                <div className="flex items-center gap-3 text-xs font-semibold text-slate-400">
+                <div className="flex items-center gap-3 text-xs font-semibold text-slate-500">
                   <span className="h-px flex-1 bg-slate-200" />
                   {L("or make a free account: save progress, see your rank", "অথবা ফ্রি অ্যাকাউন্ট: অগ্রগতি সেভ, র‍্যাঙ্ক দেখুন")}
                   <span className="h-px flex-1 bg-slate-200" />

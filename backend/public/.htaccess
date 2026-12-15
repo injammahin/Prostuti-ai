@@ -11,6 +11,13 @@
     </IfModule>
 </Files>
 
+# Pictures and fonts: kept by browsers for 30 days.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(webp|avif|png|jpe?g|gif|svg|ico|woff2)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>
+
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes

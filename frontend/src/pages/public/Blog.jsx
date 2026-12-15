@@ -51,7 +51,7 @@ export default function Blog() {
     <div className="mx-auto max-w-6xl px-4 py-6 md:py-10">
       <Crumbs items={[[L("Blog", "ব্লগ")]]} />
       <PageHeader
-        title={L("Blog", "ব্লগ")}
+        title={L("BCS & Government Job Preparation Blog", "বিসিএস ও সরকারি চাকরির প্রস্তুতি ব্লগ")}
         subtitle={L("Guides, syllabus breakdowns and exam strategy for BCS and govt job exams.", "বিসিএস ও সরকারি চাকরির পরীক্ষার প্রস্তুতি গাইড, সিলেবাস ও কৌশল।")}
       />
 

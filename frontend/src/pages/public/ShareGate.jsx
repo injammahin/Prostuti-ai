@@ -63,7 +63,7 @@ export default function ShareGate() {
   if (loadingLink) {
     return (
       <div className="grid min-h-dvh place-items-center bg-background">
-        <span className="size-8 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" aria-label="Loading" />
+        <span className="size-8 animate-spin rounded-full border-[3px] border-primary/20 border-t-primary" role="status" aria-label="Loading" />
       </div>
     )
   }

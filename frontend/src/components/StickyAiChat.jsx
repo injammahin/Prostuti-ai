@@ -275,7 +275,7 @@ export default function StickyAiChat() {
               onClick={dismiss}
               aria-label={L("Hide AI chat", "এআই চ্যাট লুকান")}
               title={L("Hide for this visit", "এই ভিজিটের জন্য বন্ধ করুন")}
-              className="absolute -top-1.5 -right-1.5 grid size-5 place-items-center rounded-full border border-border bg-card text-[10px] text-muted-foreground shadow-sm transition-colors hover:bg-destructive hover:text-destructive-foreground"
+              className="absolute -top-2 -right-2 grid size-6 place-items-center rounded-full border border-border bg-card text-[10px] text-muted-foreground shadow-sm transition-colors hover:bg-destructive hover:text-destructive-foreground"
             >
               <FontAwesomeIcon icon={faXmark} />
             </button>

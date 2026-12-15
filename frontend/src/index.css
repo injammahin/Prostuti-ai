@@ -8,6 +8,10 @@
 @theme inline {
   --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
   --font-bangla: "Noto Sans Bengali", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-abroad-ink: #0b2a43;
+  --color-abroad-blue: #1b6ca8;
+  --color-abroad-teal: #14b8a6;
+  --color-abroad-gold: #f5b83d;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -510,4 +514,13 @@ h1, h2, h3 {
     margin-top: 2px;
     row-gap: 0;
   }
+}
+
+/* bd3schools Abroad: square corners everywhere, also on the older Bangla pages inside it. */
+.abroad [class*="rounded-2xl"],
+.abroad [class*="rounded-3xl"],
+.abroad [class*="rounded-xl"],
+.abroad [class*="rounded-lg"],
+.abroad [class*="rounded-full"][class*="px-"] {
+  border-radius: 5px;
 }

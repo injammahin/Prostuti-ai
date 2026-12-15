@@ -1,5 +1,4 @@
 import { lazy, Suspense, useEffect, useRef } from "react"
-import StudyToolMount from "@/components/StudyToolMount"
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from "react-router"
 import { authApi, BACKEND_URL, blogApi, landingSource, modelTestsApi, pastPapersApi, siteApi, tokenStore } from "@/lib/api"
 import { prefetchApi } from "@/lib/use-api"
@@ -9,6 +8,7 @@ import { loadNotices } from "@/lib/notices-store"
 import LazyToaster from "@/components/LazyToaster"
 import { AppProvider, useApp } from "@/lib/app-context"
 import PublicLayout from "@/layouts/PublicLayout"
+import AbroadLayout from "@/layouts/AbroadLayout"
 import LazySignupPrompt from "@/components/LazySignupPrompt"
 
 // Note where this visit came from (shared link tag or referring site) before any in-app navigation changes the URL.
@@ -58,6 +58,7 @@ const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
 const NoticePage = p(() => import("@/pages/public/NoticePage"))
 const ServerPage = p(() => import("@/pages/public/ServerPage"))
+const AbroadPage = p(() => import("@/pages/public/AbroadPage"))
 const AdmissionHub = p(() => import("@/pages/public/AdmissionHub"))
 const DuLanding = p(() => import("@/pages/public/DuLanding"))
 const DuUnit = p(() => import("@/pages/public/DuUnit"))
@@ -270,6 +271,9 @@ function AppRoutes() {
   return (
     <Suspense fallback={<Loader />}>
       <Routes>
+        <Route element={<AbroadLayout />}>
+          <Route path="study-abroad/*" element={<AbroadPage />} />
+        </Route>
         <Route element={<PublicLayout />}>
           <Route index element={<Landing />} />
           <Route path="daily" element={<DailyQuiz />} />
@@ -303,9 +307,6 @@ function AppRoutes() {
           <Route path="pdf-library" element={<ServerPage />} />
           <Route path="districts" element={<ServerPage />} />
           <Route path="districts/:district" element={<ServerPage />} />
-          <Route path="study-abroad" element={<ServerPage />} />
-          <Route path="study-abroad/tools/:tool" element={<ServerPage><StudyToolMount /></ServerPage>} />
-          <Route path="study-abroad/*" element={<ServerPage />} />
           <Route path="quiz" element={<Navigate to="/daily" replace />} />
           <Route path="about" element={<About />} />
           <Route path="advertise" element={<Advertise />} />

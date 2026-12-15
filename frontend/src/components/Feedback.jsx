@@ -75,8 +75,9 @@ const STAR_WORDS = ["", "খুব খারাপ", "ভালো না", "ম
 /* ------------------------------------------------------------------ */
 /* 1. "Was this page helpful?" under public pages                      */
 /* ------------------------------------------------------------------ */
-export function PageHelpful({ className }) {
+export function PageHelpful({ className, english = false }) {
   const { pathname } = useLocation()
+  const t = (en, bn) => (english ? en : bn)
   const [vote, setVote] = useState(null)
   const [text, setText] = useState("")
   const [trap, setTrap] = useState("")
@@ -97,18 +98,18 @@ export function PageHelpful({ className }) {
   if (voted !== null && vote === null) return null
 
   return (
-    <section className={cn("bn no-print mx-auto max-w-3xl px-4", className)} aria-label="এই পাতাটি কি কাজে লেগেছে?">
+    <section className={cn(english ? "lang-en" : "bn", "no-print mx-auto max-w-3xl px-4", className)} aria-label={t("Was this page helpful?", "এই পাতাটি কি কাজে লেগেছে?")}>
       <div className="rounded-2xl border border-slate-200 bg-white p-5 text-center shadow-sm">
         {vote === null ? (
           <>
-            <p className="font-bold text-slate-900">এই পাতাটি কি কাজে লেগেছে?</p>
+            <p className="font-bold text-slate-900">{t("Was this page helpful?", "এই পাতাটি কি কাজে লেগেছে?")}</p>
             <div className="mt-3 flex justify-center gap-3">
-              <button type="button" onClick={() => choose(true)} className="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold hover:border-emerald-400 hover:bg-emerald-50">👍 হ্যাঁ</button>
-              <button type="button" onClick={() => choose(false)} className="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold hover:border-rose-300 hover:bg-rose-50">👎 না</button>
+              <button type="button" onClick={() => choose(true)} className="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold hover:border-emerald-400 hover:bg-emerald-50">{t("👍 Yes", "👍 হ্যাঁ")}</button>
+              <button type="button" onClick={() => choose(false)} className="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold hover:border-rose-300 hover:bg-rose-50">{t("👎 No", "👎 না")}</button>
             </div>
           </>
         ) : vote || state === "done" ? (
-          <p className="font-semibold text-emerald-700">ধন্যবাদ! আপনার মতামত আমাদের উন্নত করতে সাহায্য করবে। 💚</p>
+          <p className="font-semibold text-emerald-700">{t("Thank you. Your answer helps us improve this page.", "ধন্যবাদ! আপনার মতামত আমাদের উন্নত করতে সাহায্য করবে। 💚")}</p>
         ) : (
           <form
             onSubmit={(e) => {
@@ -117,12 +118,12 @@ export function PageHelpful({ className }) {
             }}
             className="relative space-y-3 text-left"
           >
-            <label className="block text-sm font-bold text-slate-900" htmlFor="helpful-text">কী ভুল বা কী নেই? (ঐচ্ছিক)</label>
-            <textarea id="helpful-text" rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="যেমন: তারিখটি ভুল, অমুক তথ্য নেই…" />
+            <label className="block text-sm font-bold text-slate-900" htmlFor="helpful-text">{t("What is wrong or missing? (optional)", "কী ভুল বা কী নেই? (ঐচ্ছিক)")}</label>
+            <textarea id="helpful-text" rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder={t("For example, a fee that has changed", "যেমন: তারিখটি ভুল, অমুক তথ্য নেই…")} />
             <Honeypot value={trap} onChange={setTrap} />
             <div className="flex items-center justify-end gap-3">
-              {state === "error" && <span className="text-xs text-rose-600">পাঠানো যায়নি, আবার চেষ্টা করুন।</span>}
-              <button type="submit" disabled={state === "sending"} className="rounded-full bg-slate-900 px-5 py-2 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-60">পাঠান</button>
+              {state === "error" && <span className="text-xs text-rose-600">{t("That did not go through. Please try again.", "পাঠানো যায়নি, আবার চেষ্টা করুন।")}</span>}
+              <button type="submit" disabled={state === "sending"} className="rounded-full bg-slate-900 px-5 py-2 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-60">{t("Send", "পাঠান")}</button>
             </div>
           </form>
         )}
@@ -302,11 +303,12 @@ export function ExamRating({ context, className }) {
 }
 
 /* ------------------------------------------------------------------ */
-/* 4. The site review popup after 5 minutes (turned on by the admin)    */
+/* 4. The site review popup after 10 minutes (turned on by the admin)   */
 /* ------------------------------------------------------------------ */
-const POPUP_AFTER_MS = 5 * 60 * 1000
+const POPUP_AFTER_MS = 10 * 60 * 1000
 
-export function ReviewPopup() {
+export function ReviewPopup({ english = false }) {
+  const t = (en, bn) => (english ? en : bn)
   const { pathname } = useLocation()
   const [round, setRound] = useState(null)
   const [open, setOpen] = useState(false)
@@ -345,13 +347,13 @@ export function ReviewPopup() {
   }
 
   return (
-    <Modal onClose={finish} label="bd3schools রেটিং দিন">
+    <Modal onClose={finish} label={t("Rate bd3schools", "bd3schools রেটিং দিন")}>
       {state === "done" ? (
         <div className="py-6 text-center">
           <p className="text-4xl">💚</p>
-          <p className="mt-3 text-lg font-extrabold text-slate-900">অনেক ধন্যবাদ!</p>
-          <p className="mt-1 text-sm text-slate-600">আপনার রিভিউ আমাদের আরও ভালো করতে সাহায্য করবে।</p>
-          <button type="button" onClick={finish} className="mt-5 rounded-full bg-slate-900 px-6 py-2.5 text-sm font-bold text-white">ঠিক আছে</button>
+          <p className="mt-3 text-lg font-extrabold text-slate-900">{t("Thank you!", "অনেক ধন্যবাদ!")}</p>
+          <p className="mt-1 text-sm text-slate-600">{t("Your review helps us make the website better.", "আপনার রিভিউ আমাদের আরও ভালো করতে সাহায্য করবে।")}</p>
+          <button type="button" onClick={finish} className="mt-5 rounded-full bg-slate-900 px-6 py-2.5 text-sm font-bold text-white">{t("Close", "ঠিক আছে")}</button>
         </div>
       ) : (
         <form
@@ -366,17 +368,17 @@ export function ReviewPopup() {
         >
           <div className="mx-auto grid size-14 place-items-center rounded-2xl bg-amber-50 text-3xl">⭐</div>
           <div>
-            <p className="text-xl font-extrabold text-slate-900">bd3schools কেমন লাগছে?</p>
-            <p className="mt-1 text-sm text-slate-500">আপনার রেটিং ও মতামত আমাদের আরও ভালো করতে সাহায্য করবে। মাত্র ১০ সেকেন্ড লাগবে।</p>
+            <p className="text-xl font-extrabold text-slate-900">{t("How do you like bd3schools?", "bd3schools কেমন লাগছে?")}</p>
+            <p className="mt-1 text-sm text-slate-500">{t("Your rating and a short reason tell us what to improve.", "আপনার রেটিং ও মতামত আমাদের আরও ভালো করতে সাহায্য করবে। মাত্র ১০ সেকেন্ড লাগবে।")}</p>
           </div>
           <Stars value={rating} onChange={setRating} size="text-4xl" />
-          <p className="h-5 text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
-          <textarea rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="কী ভালো লাগে, কী উন্নত করা দরকার? কারণ লিখুন (আবশ্যক)" aria-label="রিভিউ" required minLength={5} />
+          <p className="h-5 text-sm font-semibold text-amber-700">{english ? ["", "Very bad", "Not good", "Okay", "Good", "Excellent"][rating] : STAR_WORDS[rating]}</p>
+          <textarea rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder={t("What do you like, and what should we improve? (required)", "কী ভালো লাগে, কী উন্নত করা দরকার? কারণ লিখুন (আবশ্যক)")} aria-label="রিভিউ" required minLength={5} />
           <Honeypot value={trap} onChange={setTrap} />
-          {state === "error" && <p className="text-xs text-rose-600">পাঠানো যায়নি। আবার চেষ্টা করুন।</p>}
+          {state === "error" && <p className="text-xs text-rose-600">{t("That did not go through. Please try again.", "পাঠানো যায়নি। আবার চেষ্টা করুন।")}</p>}
           <div className="flex gap-3">
-            <button type="button" onClick={finish} className="flex-1 rounded-full border border-slate-300 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400">পরে</button>
-            <button type="submit" disabled={!rating || text.trim().length < 5 || state === "sending"} className="flex-[2] rounded-full bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-40">রিভিউ পাঠান</button>
+            <button type="button" onClick={finish} className="flex-1 rounded-full border border-slate-300 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400">{t("Not now", "পরে")}</button>
+            <button type="submit" disabled={!rating || text.trim().length < 5 || state === "sending"} className="flex-[2] rounded-full bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-40">{t("Send review", "রিভিউ পাঠান")}</button>
           </div>
         </form>
       )}

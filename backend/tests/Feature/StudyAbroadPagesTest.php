@@ -2,11 +2,15 @@
 
 namespace Tests\Feature;
 
+use App\Services\StudyAbroadEnglish;
 use App\Services\StudyAbroadPages;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class StudyAbroadPagesTest extends TestCase
 {
+    use RefreshDatabase;
+
     public function test_hub_lists_every_country_guide(): void
     {
         $this->get('/study-abroad')->assertOk()
@@ -51,5 +55,44 @@ class StudyAbroadPagesTest extends TestCase
                 $this->assertStringStartsWith('https://', $fact['source'], "{$country['slug']}: {$fact['label']}");
             }
         }
+    }
+
+    public function test_every_english_page_renders_in_the_abroad_website(): void
+    {
+        $paths = StudyAbroadEnglish::paths()->keys();
+        $this->assertCount(17, $paths);
+
+        foreach ($paths as $path) {
+            $this->get($path)->assertOk()
+                ->assertSee('<html lang="en"', false)
+                ->assertSee('rel="canonical" data-server href="https://bd3schools.com'.$path.'"', false)
+                ->assertSee('data-helpful', false);
+        }
+
+        $this->get('/study-abroad/en/mars')->assertNotFound();
+        $this->get('/study-abroad/en/tools/mars')->assertNotFound();
+    }
+
+    public function test_english_and_bangla_pages_name_each_other(): void
+    {
+        foreach (['/study-abroad/en/uk', '/study-abroad/uk'] as $path) {
+            $this->get($path)
+                ->assertSee('hreflang="en" href="https://bd3schools.com/study-abroad/en/uk"', false)
+                ->assertSee('hreflang="bn" href="https://bd3schools.com/study-abroad/uk"', false);
+        }
+
+        $this->get('/study-abroad/canada/cost')->assertOk()->assertDontSee('hreflang', false);
+    }
+
+    public function test_english_facts_keep_the_official_source_of_the_same_bangla_fact(): void
+    {
+        $this->get('/study-abroad/en/uk')->assertSee('£776 a year for students')->assertSee('how-much-pay');
+        $this->get('/study-abroad/en/usa')->assertSee('USD 350 for an F visa')->assertSee('https://www.ice.gov/sevis/i901');
+    }
+
+    public function test_the_section_has_its_own_sitemap(): void
+    {
+        $this->get('/sitemap-study-abroad.xml')->assertOk()->assertSee('/study-abroad/en/canada')->assertSee('/study-abroad/canada/cost');
+        $this->get('/sitemap-pages.xml')->assertOk()->assertDontSee('/study-abroad', false);
     }
 }

@@ -41,6 +41,7 @@ class StudyAbroadPages
         $tests = self::data()['tests'];
 
         return match (true) {
+            $parts[0] === 'en' => StudyAbroadEnglish::resolve($path),
             $parts === [''] => self::hub(),
             $parts === ['scholarships'] => self::scholarships(null),
             $parts === ['scholarships', '2027'] => self::scholarships(2027),
@@ -233,16 +234,27 @@ class StudyAbroadPages
      */
     private static function page(string $path, string $title, string $description, string $view, array $viewData, array $jsonLd, array $crumbs, string $type = 'website'): PublicPage
     {
+        $countries = StudyAbroadEnglish::countries();
+        $english = StudyAbroadEnglish::HOME.match (true) {
+            $path === '/study-abroad' => '',
+            in_array($path, ['/study-abroad/scholarships', '/study-abroad/tools', '/study-abroad/tools/cost-calculator', '/study-abroad/tools/ielts-band-calculator'], true),
+            $countries->contains(fn (array $country): bool => "/study-abroad/{$country['slug']}" === $path) => substr($path, strlen('/study-abroad')),
+            $path === '/study-abroad/ielts' => '/tests',
+            default => null,
+        };
+        $hasEnglish = $english !== StudyAbroadEnglish::HOME || $path === '/study-abroad';
+
         return new PublicPage(
             path: $path,
             title: PublicPage::searchTitle($title),
             description: $description,
-            view: $view,
-            viewData: [...$viewData, 'checked' => self::checkedBn()],
+            view: 'seo.abroad.bangla',
+            viewData: [...$viewData, 'inner' => $view, 'here' => $path, 'bangla' => $path, 'checked' => self::checkedBn(), 'nav' => $countries],
             lang: 'bn',
             type: $type,
             jsonLd: $jsonLd,
             crumbs: $crumbs,
+            alternates: $hasEnglish ? ['bn' => $path, 'en' => $english, 'x-default' => $english] : [],
         );
     }
 

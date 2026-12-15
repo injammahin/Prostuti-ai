@@ -7,7 +7,7 @@
     @include('seo.partials.crumbs')
 
     <header id="overview" class="rounded-3xl border border-slate-200 bg-white px-6 py-10 md:px-12 md:py-12">
-        <p class="flex items-center gap-2 text-xs font-semibold tracking-[.2em] text-slate-500 uppercase"><span class="text-2xl tracking-normal" aria-hidden="true">{{ $country['flag'] }}</span> Study in {{ $country['name_en'] }} from Bangladesh</p>
+        <p class="flex items-center gap-2 text-xs font-semibold tracking-[.2em] text-slate-500 uppercase"><span class="text-2xl tracking-normal" aria-hidden="true"><img src="/images/abroad/flags/{{ $country['slug'] }}.svg" alt="" width="36" height="24" loading="lazy" class="h-6 w-9 rounded-[3px] object-cover ring-1 ring-slate-200"></span> Study in {{ $country['name_en'] }} from Bangladesh</p>
         <h1 class="mt-4 text-[2rem] leading-tight font-extrabold text-slate-900 md:text-[2.8rem]">{{ $country['in_bn'] }} উচ্চশিক্ষা: খরচ, ভিসা ও কাজের সুযোগ</h1>
         <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 md:text-lg">{{ $country['tagline'] }}</p>
         <div class="mt-6 flex flex-wrap gap-3 text-sm">
@@ -113,7 +113,7 @@
         <h2 class="text-lg font-extrabold text-slate-900">অন্য দেশের গাইড</h2>
         <div class="mt-4 grid gap-3 sm:grid-cols-3">
             @foreach ($others as $other)
-                <a href="/study-abroad/{{ $other['slug'] }}" class="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-bold text-slate-800 hover:border-slate-400"><span class="text-xl" aria-hidden="true">{{ $other['flag'] }}</span>{{ $other['in_bn'] }} উচ্চশিক্ষা</a>
+                <a href="/study-abroad/{{ $other['slug'] }}" class="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-bold text-slate-800 hover:border-slate-400"><span class="text-xl" aria-hidden="true"><img src="/images/abroad/flags/{{ $other['slug'] }}.svg" alt="" width="36" height="24" loading="lazy" class="h-6 w-9 rounded-[3px] object-cover ring-1 ring-slate-200"></span>{{ $other['in_bn'] }} উচ্চশিক্ষা</a>
             @endforeach
         </div>
     </section>

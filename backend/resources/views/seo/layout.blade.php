@@ -1,4 +1,7 @@
 {{-- Shown until React starts, and what search engines read. React then renders the same content. --}}
+@if (str_starts_with($page->path, '/study-abroad'))
+<main>{!! $page->content() !!}</main>
+@else
 <div class="flex min-h-dvh flex-col bg-white">
     <header class="font-sans" lang="en">
         <div class="relative mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:h-[4.5rem]">
@@ -21,3 +24,4 @@
         </nav>
     </footer>
 </div>
+@endif

@@ -1,0 +1,212 @@
+{
+  "countries": {
+    "canada": {
+      "in": "Canada",
+      "tagline": "Work while you study, and a path to a work permit after you graduate.",
+      "intro": "Canada asks for three things before anything else: an offer from a designated learning institution, proof that you can pay for your first year, and in most cases an attestation letter from the province. Get those right and the rest of the study permit application is mostly paperwork.",
+      "quick": { "funds": "CAD 23,448 a year", "fee": "CAD 150", "work": "24 hours a week", "after": "Post-Graduation Work Permit" },
+      "intakes": ["September (Fall, main intake)", "January (Winter)", "May (Summer, fewer courses)"],
+      "facts": [
+        ["Proof of funds", "CAD 23,448 a year for one person, on top of tuition and travel (outside Quebec, for applications from 1 September 2026)"],
+        ["Study permit fee", "CAD 150"],
+        ["Provincial attestation letter (PAL/TAL)", "Needed in most cases"],
+        ["Work off campus", "Up to 24 hours a week during term, with no limit in scheduled breaks"]
+      ],
+      "requirements": ["Letter of acceptance from a designated learning institution (DLI)", "Provincial or territorial attestation letter (in most cases)", "Proof of funds at the official amount", "English test score at the level your course asks for", "Academic certificates and transcripts", "Valid passport"],
+      "steps": ["Choose a college or university from the official DLI list and apply", "Get your letter of acceptance, then the PAL/TAL if you need one. The school usually arranges it", "Prepare your proof of funds and other documents", "Apply online for the study permit on the IRCC website and pay the fee", "Give your biometrics at a visa application centre", "Wait for the decision, then send your passport if you are approved"],
+      "work": "You can work off campus for up to 24 hours a week during term. In scheduled breaks such as summer and winter there is no limit. If your programme has no scheduled breaks, the limit stays at 24 hours all year.",
+      "after": "If you qualify, you can apply for a Post-Graduation Work Permit (PGWP). The rules on programmes and language level change from time to time, so check the IRCC page before you pick a course.",
+      "pr": [
+        ["Post-Graduation Work Permit (PGWP)", "Lets eligible graduates work in Canada after their studies."],
+        ["Canadian Experience Class (Express Entry)", "Needs at least 1 year, or 1,560 hours, of skilled paid work in Canada in the last 3 years, plus minimum language scores."]
+      ],
+      "mistakes": ["Enrolling at a school that is not on the DLI list", "Funds that appear in the account just before you apply, with no explanation", "A study plan that does not fit your earlier education or work", "Choosing a course without checking whether it qualifies for the PGWP"],
+      "links": ["IRCC: Study permit", "Designated learning institutions list", "Work after graduation"],
+      "search": "IRCC list of designated learning institutions",
+      "photo": ["Moraine Lake, Alberta", "Chensiyuan", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg"]
+    },
+    "australia": {
+      "in": "Australia",
+      "tagline": "Strong universities, clear work rights and a graduate visa.",
+      "intro": "Everything in Australia runs through one visa, the subclass 500. You need a place on a registered course and you must show that you are a genuine student. Officers read that statement closely, so write it yourself.",
+      "quick": { "funds": "Check the official page", "fee": "Check the official page", "work": "48 hours a fortnight", "after": "Temporary Graduate visa (485)" },
+      "intakes": ["February (Semester 1, main intake)", "July (Semester 2)", "November or trimester starts at some institutions"],
+      "facts": [
+        ["Visa type", "Student visa (subclass 500)"],
+        ["Work during studies", "Up to 48 hours a fortnight while your course is in session"],
+        ["After graduation (subclass 485)", "You usually need to be 35 or under when you apply, with some exceptions"],
+        ["Visa fee, English score and funds", "These change often. Check the Home Affairs page on the day you apply"]
+      ],
+      "requirements": ["Place on a CRICOS-registered course and a Confirmation of Enrolment (CoE)", "A clear explanation that meets the Genuine Student requirement", "Proof of English, such as IELTS Academic or PTE", "Proof of funds", "Overseas Student Health Cover (OSHC)", "Health checks and police certificates if asked"],
+      "steps": ["Choose a CRICOS-registered course and get your offer", "Pay part of the tuition and your OSHC to receive the CoE", "Apply for the subclass 500 visa online through ImmiAccount", "Give biometrics and complete health checks if asked", "Wait for the decision"],
+      "work": "You can work up to 48 hours a fortnight while your course is in session. Students on a master's by research or a doctoral degree have no limit once the course has started.",
+      "after": "Eligible graduates can apply for the Temporary Graduate visa (subclass 485). How long you can stay depends on your qualification.",
+      "pr": [
+        ["Temporary Graduate visa (subclass 485)", "Work with no hour limit. Up to 18 months in the Post-Vocational stream; the Post-Higher Education stream depends on your degree."],
+        ["Skilled migration (SkillSelect)", "Permanent skilled visas start with an expression of interest. Points and occupation lists are on the official page."]
+      ],
+      "mistakes": ["A weak or copied Genuine Student statement", "Not explaining where the money comes from", "A course that does not follow from your study or work history", "Fake papers from an unregistered agent"],
+      "links": ["Home Affairs: Student visa (500)", "Study Australia (government site)", "CRICOS course list"],
+      "search": "CRICOS register of courses and institutions",
+      "photo": ["Sydney Harbour", "Benh LIEU SONG", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(3)_2019-06-21.jpg"]
+    },
+    "usa": {
+      "in": "the USA",
+      "tagline": "The widest choice of universities, with extra work time for STEM graduates.",
+      "intro": "In the United States the school comes first. Once an approved university admits you, it issues a Form I-20, and that form drives the rest: the SEVIS fee, the DS-160 and the embassy interview. The interview is short, so know your own plan well.",
+      "quick": { "funds": "Amount on your I-20", "fee": "USD 350 (SEVIS)", "work": "20 hours a week on campus", "after": "OPT: 12 months, +24 for STEM" },
+      "intakes": ["August or September (Fall, main intake)", "January (Spring)", "May or June for some programmes (Summer)"],
+      "facts": [
+        ["Visa type", "F-1 student visa, which needs a Form I-20"],
+        ["SEVIS I-901 fee", "USD 350 for an F visa"],
+        ["Work during studies", "Up to 20 hours a week on campus while classes are in session"],
+        ["Work after study (OPT)", "Up to 12 months, plus 24 more months for eligible STEM degrees"],
+        ["Visa application fee", "Set by the Department of State. Check your local US embassy page"]
+      ],
+      "requirements": ["Admission to a SEVP-approved school and a Form I-20", "SEVIS I-901 fee receipt", "Completed DS-160 form", "Proof that you can cover the amount shown on your I-20", "Visa interview at a US embassy or consulate"],
+      "steps": ["Apply to SEVP-approved universities and get admitted", "Receive your Form I-20", "Pay the I-901 SEVIS fee", "Fill in the DS-160 and pay the visa fee", "Book and attend your embassy interview", "Receive your passport with the visa if approved"],
+      "work": "F-1 students can work on campus for up to 20 hours a week while classes are in session. Off-campus work such as CPT or OPT needs separate approval first.",
+      "after": "Optional Practical Training (OPT) lets you work for up to 12 months after your degree. Graduates with an eligible STEM degree can extend it by 24 months.",
+      "pr": [
+        ["Optional Practical Training (OPT)", "Up to 12 months, with a 24-month extension for eligible STEM degrees."],
+        ["H-1B specialty occupation", "65,000 visas a year, plus 20,000 for holders of a US master's or higher. Up to 3 years at first and 6 years in total. A USD 100,000 payment applies to some petitions for people outside the US, so read the USCIS page."]
+      ],
+      "mistakes": ["Not being able to explain your study plan at the interview", "Financial papers that do not match the amount on the I-20", "A wrong or unfinished DS-160", "Enrolling at a school without accreditation"],
+      "links": ["Study in the States (DHS)", "I-901 SEVIS fee", "US embassy visa page", "EducationUSA"],
+      "search": "DHS school search for SEVP-approved schools",
+      "photo": ["Lower Manhattan, New York", "King of Hearts", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_2.jpg"]
+    },
+    "uk": {
+      "in": "the UK",
+      "tagline": "One-year master's degrees and fixed, published visa costs.",
+      "intro": "The UK is the easiest country to budget for, because the government publishes every number: the visa fee, the health surcharge and the exact monthly amount you must show. One date matters this year. The Graduate visa gets shorter for applications made from 1 January 2027.",
+      "quick": { "funds": "£1,203 to £1,570 a month", "fee": "£558", "work": "Depends on your course", "after": "Graduate visa: 18 months from 2027" },
+      "intakes": ["September or October (main intake)", "January or February", "May for some courses"],
+      "facts": [
+        ["Student visa fee", "£558 when you apply from outside the UK"],
+        ["Living costs to show", "£1,570 a month in London or £1,203 a month outside London, for up to 9 months"],
+        ["Immigration Health Surcharge", "£776 a year for students"],
+        ["Graduate visa", "2 years if you apply by 31 December 2026, 18 months if you apply from 1 January 2027, 3 years with a PhD"],
+        ["Tuberculosis (TB) test", "Needed for stays over 6 months if you live in a listed country, such as Bangladesh"]
+      ],
+      "requirements": ["Confirmation of Acceptance for Studies (CAS) from a licensed student sponsor", "Proof of English at the level your sponsor asks for", "Proof of funds, held for the period the rules require", "TB test certificate if you live in a listed country", "Passport and academic documents"],
+      "steps": ["Apply to a licensed university and get an unconditional offer", "Receive your CAS", "Take the TB test at an approved clinic if you need one", "Apply on GOV.UK and pay the visa fee and health surcharge", "Give biometrics at a visa application centre", "Wait for the decision"],
+      "work": "Whether you can work, and for how many hours, depends on your course and whether it is term time. Your visa or eVisa states your own limit.",
+      "after": "The Graduate visa lasts 2 years if you apply by 31 December 2026 and 18 months if you apply from 1 January 2027. PhD graduates get 3 years.",
+      "pr": [
+        ["Graduate visa", "Work in almost any job for the length of the visa."],
+        ["Skilled Worker visa", "Needs a job offer from an approved employer. The salary is usually at least £41,700 a year or the going rate for the job, whichever is higher. Up to 5 years at a time."]
+      ],
+      "mistakes": ["Not keeping the money in your account for the full required period", "Papers that do not match the details on your CAS", "Applying without a TB certificate when you need one", "Not checking that your school is a licensed sponsor"],
+      "links": ["GOV.UK: Student visa", "Register of student sponsors", "GOV.UK: Graduate visa"],
+      "search": "GOV.UK register of licensed student sponsors",
+      "photo": ["Tower Bridge, London", "Diliff", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Dusk_Feb_2006.jpg"]
+    },
+    "germany": {
+      "in": "Germany",
+      "tagline": "Respected technical universities and a low visa fee.",
+      "intro": "Germany rewards people who start early. The visa fee is small, but embassy appointments and proof of funds take time, and many students open a blocked account. Plan for the October intake at least ten months ahead.",
+      "quick": { "funds": "Blocked account or similar", "fee": "€75", "work": "Limited days a year", "after": "Job-seeker residence permit" },
+      "intakes": ["October (Winter semester, main intake)", "April (Summer semester, fewer programmes)"],
+      "facts": [
+        ["National visa fee", "€75, or €37.50 for minors. Holders of publicly funded scholarships do not pay"],
+        null,
+        ["How to apply", "Through the Consular Services Portal (digital.diplo.de). The German Embassy in Dhaka uses it for student visas from 1 January 2027. Check the embassy for your own country"],
+        null,
+        ["Proof of funds", "Blocked account, bank guarantee, parents' income or a declaration of commitment. The amount is on the official page"]
+      ],
+      "requirements": ["Admission letter from a German university", "Proof of funds by an accepted method", "Health insurance", "English or German certificate, depending on the programme", "Academic certificates, transcripts and passport"],
+      "steps": ["Find a programme in the DAAD database", "Apply to the university directly or through uni-assist", "Prepare your proof of funds once you have the admission letter", "Submit the visa application to the German mission in your country", "Attend your appointment and give biometrics", "Register your address after arrival and apply for the residence permit"],
+      "work": "Students can work a set number of full or half days a year. The current number is in the Federal Foreign Office FAQ. Check it when you apply, because the law can change.",
+      "after": "You can stay on with a residence permit to look for work, then move to a work permit or an EU Blue Card once you have a job.",
+      "pr": [["Residence permit for job search", "Stay in Germany after your degree to find a job, then switch to a work permit or EU Blue Card."]],
+      "mistakes": ["Applying late without allowing for appointment waiting times", "The wrong amount or type of proof of funds", "Learning no German at all, which limits your job options", "Joining a private school without checking its accreditation"],
+      "links": ["German Embassy Dhaka: national visa", "Federal Foreign Office: student visa FAQ", "DAAD", "Make it in Germany"],
+      "search": "DAAD international programmes database",
+      "photo": ["Brandenburg Gate, Berlin", "Thomas Wolf, www.foto-tw.de", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"]
+    },
+    "malaysia": {
+      "in": "Malaysia",
+      "tagline": "English-taught degrees and a single application system.",
+      "intro": "All student pass applications in Malaysia go through one body, EMGS, and it publishes a fee calculator and a processing target. That makes the process easy to follow. The part people get wrong is work: you cannot hold a regular job during term.",
+      "quick": { "funds": "Ask your university", "fee": "MYR 1,728 (EMGS, public university)", "work": "Breaks only, 20 hours a week", "after": "12 months on a Graduate Pass" },
+      "intakes": ["Several intakes a year, depending on the institution. Use the date on your offer letter"],
+      "facts": [
+        ["EMGS new application fee", "MYR 1,728 at a public university, or MYR 864 for a short course. An 8% service tax applies to the processing fee"],
+        ["Other fees", "Medical screening MYR 250, student pass MYR 60 and eVAL MYR 159. The entry visa fee depends on your nationality"],
+        ["Processing time", "14 working days for a complete application (EMGS client charter)"],
+        ["Work during studies", "Only in semester breaks or holidays longer than 7 days, up to 20 hours a week, with permission from Immigration"],
+        ["After graduation", "12 extra months on a Graduate Pass"]
+      ],
+      "requirements": ["Offer letter from a recognised Malaysian institution", "Passport and academic documents", "Online EMGS application and fee", "Medical screening at a panel clinic within 7 working days of arrival"],
+      "steps": ["Choose an institution and accept the offer", "Apply through the EMGS website or app, or through your institution", "Receive the eVAL approval letter", "Get an entry visa if your nationality needs one, then travel", "Complete medical screening within 7 working days", "Receive your student pass. It usually lasts 1 year and can be renewed"],
+      "work": "Work is allowed only in semester breaks or holidays longer than 7 days, for up to 20 hours a week, and only with permission from the Immigration Department. Regular work during term is not allowed.",
+      "after": "A Graduate Pass gives you 12 extra months to work or look for a job, according to Education Malaysia.",
+      "pr": [["Graduate Pass", "12 months after your degree. There is no direct route from a student pass to permanent residence; you need a separate pass based on a job."]],
+      "mistakes": ["Enrolling at an institution that is not registered with EMGS", "Working during term on a student pass, which is illegal", "Missing the medical screening deadline after arrival", "Taking a student pass from a broker who calls it a work visa"],
+      "links": ["EMGS fee calculator", "EMGS questions and answers", "Education Malaysia"],
+      "search": "Education Malaysia (EMGS)",
+      "photo": ["Petronas Towers, Kuala Lumpur", "James Kerwin", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716).jpg"]
+    },
+    "japan": {
+      "in": "Japan",
+      "tagline": "Government scholarships and 28 hours of work a week.",
+      "intro": "Japan works on a fixed calendar. Your school applies for a Certificate of Eligibility first, and only then do you go to the embassy. Miss one date and you may wait half a year for the next intake.",
+      "quick": { "funds": "Ask your university", "fee": "Check the embassy", "work": "28 hours a week", "after": "Up to 1 year to find a job" },
+      "intakes": ["April (main intake)", "September or October", "Language schools: April, July, October or January"],
+      "facts": [
+        ["Work during studies", "Up to 28 hours a week with permission, and up to 8 hours a day in long holidays"],
+        ["Job search after graduation", "Up to 1 year on Designated Activities status: 6 months, renewable once"],
+        ["Visa order", "Certificate of Eligibility (CoE) first, then the visa at a Japanese embassy"],
+        ["University intakes", "April, and September or October"]
+      ],
+      "requirements": ["Admission from a Japanese institution", "Certificate of Eligibility, usually requested by your school", "Proof of funds", "Japanese (JLPT) or English score, depending on the programme", "Passport and academic documents"],
+      "steps": ["Choose a school and apply", "Receive your admission", "Your school applies for the Certificate of Eligibility", "Apply for the visa at the Japanese embassy in your country", "Receive your residence card when you arrive", "Apply for work permission if you want a part-time job"],
+      "work": "With permission from Immigration you can work up to 28 hours a week, and up to 8 hours a day in long holidays. Working without permission is not allowed.",
+      "after": "You can look for work for up to 1 year on Designated Activities status. Once hired, you change to a work status.",
+      "pr": [
+        ["Job search (Designated Activities)", "6 months, renewable once, for up to 1 year in total."],
+        ["Work residence status", "When you get a job, apply to change from Student to the right work status."]
+      ],
+      "mistakes": ["Working without permission or for more than 28 hours", "Treating a language school as a work visa", "Not explaining the source of your funds", "Applying late because you did not plan for the CoE"],
+      "links": ["Study in Japan (JASSO)", "Part-time work rules", "Immigration after graduation"],
+      "search": "Study in Japan (JASSO)",
+      "photo": ["Yasaka-dori, Kyoto", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"]
+    },
+    "south-korea": {
+      "in": "South Korea",
+      "tagline": "Leading science universities and the Global Korea Scholarship.",
+      "intro": "South Korea uses the D-2 visa for degree students. Many of its conditions, including the money you must show and the hours you may work, depend on your level of study and your Korean. Learning some Korean early pays off twice.",
+      "quick": { "funds": "Check the visa portal", "fee": "Check the embassy", "work": "Depends on your TOPIK level", "after": "D-10 job-seeker visa" },
+      "intakes": ["March (Spring, main intake)", "September (Fall)"],
+      "facts": [
+        ["Visa type", "D-2 for degree study (a bachelor's is D-2-2), then D-10 to look for work after graduation"],
+        ["Proof of funds and work hours", "These depend on your language level and degree, and change often. Check the official visa portal"]
+      ],
+      "requirements": ["Certificate of admission from a Korean university", "Proof of funds", "Academic certificates, legalised if asked", "TOPIK or English score, depending on the programme", "Passport"],
+      "steps": ["Choose a university and apply", "Receive your certificate of admission", "Legalise your documents and prepare proof of funds", "Apply for the D-2 visa at a Korean embassy or on the visa portal", "Register as a foreign resident after you arrive"],
+      "work": "D-2 students can work part-time with permission. The number of hours depends on your TOPIK level and year of study, and changes from time to time. Working without permission is not allowed.",
+      "after": "The D-10 visa lets graduates stay to look for work. Check its length and conditions on the official visa portal.",
+      "pr": [["D-10 job-seeker visa", "Stay in Korea after your degree to find a job, then change to a work visa."]],
+      "mistakes": ["Working part-time without permission", "Believing a language course is a route to a work visa", "Applying with documents that are not legalised", "Not checking the university's official recognition"],
+      "links": ["Korea Visa Portal", "Study in Korea", "Korea Immigration Service"],
+      "search": "Study in Korea (government site)",
+      "photo": ["Gyeonghoeru Pavilion, Seoul", "kallerna", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_Seoul.jpg"]
+    }
+  },
+  "scholarships": {
+    "chevening": { "level": "Master's (1 year)", "covers": "Fully funded", "who": "Citizens of Chevening countries, including Bangladesh", "status": "Closed for 2027-28", "open": false, "funded": true },
+    "commonwealth": { "level": "One-year taught master's (not MBA)", "covers": "Full tuition, flights and £1,712 a month (£2,000 in London)", "who": "Citizens of eligible Commonwealth countries with at least a 2:1 equivalent, applying through a nominator", "status": "Closed for 2027/28 on 20 October 2026. Results by July 2027", "open": false, "funded": true },
+    "mext": { "level": "Research students (under 35), undergraduate (under 25) and others", "covers": "Tuition and ¥143,000 to ¥145,000 a month for research students", "who": "Through a Japanese embassy or a university recommendation. Categories differ by country", "status": "Dates are announced by your embassy or university", "open": null, "funded": true },
+    "mis": { "level": "Postgraduate", "covers": "See the official guideline", "who": "Eligible countries are listed in the guideline", "status": "Closed for 2026/2027", "open": false, "funded": false },
+    "fulbright": { "level": "Master's and PhD", "covers": "See the official page", "who": "Run in each country by the US embassy or a Fulbright commission", "status": "Dates are announced in your country", "open": null, "funded": false },
+    "daad": { "level": "Master's, PhD and research", "covers": "Depends on the programme", "who": "Filter the DAAD database by your country", "status": "Each programme has its own deadline", "open": null, "funded": false },
+    "gks": { "level": "Undergraduate and graduate", "covers": "See the official page", "who": "Embassy track or university track, set out in the yearly guideline", "status": "Follows the yearly guideline", "open": null, "funded": false }
+  },
+  "tests": {
+    "ielts": { "use": "Accepted for study and visas in almost every country", "facts": [["Score", "Bands 0 to 9. The overall band is the average of four parts, rounded to the nearest half band"], ["Length (Academic)", "2 hours 45 minutes: Listening about 30, Reading 60, Writing 60, Speaking 11 to 14"], ["Validity", "Results are usually accepted for 2 years"], ["Fee", "Set by country. Check the British Council or IDP page for yours"]], "tip": "On average, 30 out of 40 in Listening is band 7 and 23 out of 40 is band 6. The same totals apply to Academic Reading." },
+    "pte": { "use": "Computer-based with fast results. Widely used for Australia and the UK", "facts": [["Score", "10 to 90 (Global Scale of English)"], ["Length", "About 2 hours: Speaking and Writing 76 to 84 minutes, Reading 23 to 30, Listening 31 to 39"], ["Results", "Usually within 2 working days, sometimes up to 5"], ["Validity", "2 years from the test date"], ["Fee", "Set by country. Choose yours on the Pearson fee page"]], "tip": "The whole test is on a computer, so practise typing and speaking into a microphone." },
+    "duolingo": { "use": "Taken online at home. Accepted for admission by many universities, but not for every visa", "facts": [["Where", "Online, on your own computer"], ["Fee, length and score", "Check the official page for current details"]], "tip": "Ask your university whether your programme accepts it, and check the visa rules of the country as well." },
+    "gre": { "use": "Asked for by some graduate programmes, mainly in the United States", "facts": [["Fee", "USD 249, including score reports to 4 programmes. It is slightly different in some countries"], ["Length", "1 hour 58 minutes"], ["Validity and retakes", "Valid for 5 years. You can take it once every 21 days, up to 5 times in 12 months"]], "tip": "Many programmes have made the GRE optional. Check before you pay." }
+  }
+}

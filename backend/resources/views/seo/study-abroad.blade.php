@@ -6,7 +6,7 @@
     <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         @foreach ($countries as $country)
             <a href="/study-abroad/{{ $country['slug'] }}" class="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_20px_40px_-24px_rgba(15,23,42,.35)]">
-                <span class="text-3xl" aria-hidden="true">{{ $country['flag'] }}</span>
+                <span class="text-3xl" aria-hidden="true"><img src="/images/abroad/flags/{{ $country['slug'] }}.svg" alt="" width="36" height="24" loading="lazy" class="h-6 w-9 rounded-[3px] object-cover ring-1 ring-slate-200"></span>
                 <h3 class="mt-3 text-lg font-extrabold text-slate-900">{{ $country['in_bn'] }} উচ্চশিক্ষা</h3>
                 <p class="text-xs font-semibold tracking-wide text-slate-500 uppercase">Study in {{ $country['name_en'] }}</p>
                 <p class="mt-3 text-sm leading-relaxed text-slate-600">{{ $country['tagline'] }}</p>

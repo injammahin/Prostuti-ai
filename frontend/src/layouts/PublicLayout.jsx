@@ -107,7 +107,7 @@ export function LangToggle({ className }) {
 }
 
 /** While a page's code loads: the content the server sent, or the usual placeholder. */
-function FirstPage() {
+export function FirstPage() {
   const element = firstPageWaiting()
   useEffect(() => () => firstPageDone(), [])
   if (element) return <ServerContent element={element} />

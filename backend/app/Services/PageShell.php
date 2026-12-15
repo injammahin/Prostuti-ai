@@ -137,6 +137,10 @@ class PageShell
             $head .= '    <link rel="'.e($rel).'" href="'.e(PublicPage::absolute($path))."\" />\n";
         }
 
+        foreach ($page->alternates as $language => $path) {
+            $head .= '    <link rel="alternate" hreflang="'.e($language).'" href="'.e(PublicPage::absolute($path))."\" />\n";
+        }
+
         $html = str_replace('</head>', $head.'  </head>', $html);
 
         $content = view('seo.layout', ['page' => $page])->render();

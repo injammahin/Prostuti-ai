@@ -14,6 +14,7 @@ class PublicPage
      * @param  array<string, mixed>  $data
      * @param  array<string, string>  $crumbs  name => path, from the home page to this one: shown and marked up the same
      * @param  array<string, string>  $links  "prev" / "next" => path
+     * @param  array<string, string>  $alternates  language (hreflang) => path of the same page in it
      */
     public function __construct(
         public string $path,
@@ -29,6 +30,7 @@ class PublicPage
         public bool $index = true,
         public array $crumbs = [],
         public array $links = [],
+        public array $alternates = [],
     ) {
         $this->description = self::sentences($description, 160);
     }

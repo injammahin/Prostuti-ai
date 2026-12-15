@@ -14,7 +14,7 @@
 @endphp
 <div class="bn mx-auto max-w-5xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.crumbs')
-    @include('seo.partials.study-hero', ['kicker' => '<span class="text-xl tracking-normal">'.e($country['flag']).'</span> '.e($country['name_en']).' · '.e($topics[$topic][1]), 'heading' => $heading, 'lead' => $lead])
+    @include('seo.partials.study-hero', ['kicker' => '<img src="/images/abroad/flags/'.e($country['slug']).'.svg" alt="" width="27" height="18" class="mr-1 inline h-[18px] w-[27px] rounded-[2px] object-cover"> '.e($country['name_en']).' · '.e($topics[$topic][1]), 'heading' => $heading, 'lead' => $lead])
 
     <nav class="mt-6" aria-label="{{ $name }} গাইডের অন্য অংশ">@include('seo.partials.study-topics')</nav>
 

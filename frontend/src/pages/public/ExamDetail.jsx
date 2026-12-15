@@ -49,7 +49,8 @@ export default function ExamDetail({ inApp = false }) {
   const { followed, toggleFollow, user, L, num } = useApp()
   const [tab, setTab] = useState("format")
   const e = exams.find((x) => x.slug === slug)
-  useSeo(e && !inApp ? { title: `${e.name} Syllabus & Marks | সিলেবাস ও নম্বর | bd3schools`, description: `${e.name}: ${e.summary} ${e.nameBn} সিলেবাস ও নম্বর বণ্টন।`.slice(0, 160) } : {})
+  // The same title and description as Laravel's page (PublicPageController::exam).
+  useSeo(e && !inApp ? { title: e.seo?.title ?? `${e.name} Syllabus & Marks | সিলেবাস ও নম্বর | bd3schools`, description: e.seo?.description ?? `${e.name}: ${e.summary} ${e.nameBn} সিলেবাস ও নম্বর বণ্টন।`.slice(0, 160) } : {})
   if (!e) return <NotFound />
   if (!inApp && MERGED_EXAMS[slug]) return <Navigate to={MERGED_EXAMS[slug]} replace />
   const on = followed.includes(e.slug)
@@ -59,7 +60,7 @@ export default function ExamDetail({ inApp = false }) {
   const body = (
     <>
       {!inApp && <Crumbs items={[[L("Exams", "পরীক্ষা"), "/exams"], [L(e.name, e.nameBn)]]} />}
-      <PageHeader back={inApp ? "/app/exams" : "/exams"} title={<>{L(e.name, e.nameBn)} <span className="font-medium text-muted-foreground">({L(e.nameBn, e.name)})</span></>} subtitle={`${td(e.org)} · ${L("Syllabus", "সিলেবাস")}: ${td(e.syllabusVersion)}`} />
+      <PageHeader back={inApp ? "/app/exams" : "/exams"} title={e.seo ? L(...e.seo.heading) : <>{L(e.name, e.nameBn)} <span className="font-medium text-muted-foreground">({L(e.nameBn, e.name)})</span></>} subtitle={`${td(e.org)} · ${L("Syllabus", "সিলেবাস")}: ${td(e.syllabusVersion)}`} />
       <Panel className="mb-4 flex flex-col gap-4 sm:flex-row sm:items-center">
         <IconBox tone={e.color} className="size-12 text-lg">
           <Icon name={e.icon} />
@@ -92,6 +93,27 @@ export default function ExamDetail({ inApp = false }) {
           )}
         </div>
       </Panel>
+
+      {e.circular && (
+        <Panel className="mb-4">
+          <h2 className="text-lg">{L("Circular at a glance", "এক নজরে বিজ্ঞপ্তি")}</h2>
+          <dl className="mt-2 divide-y text-sm">
+            {e.circular.facts.map(([name, nameBn, value, valueBn]) => (
+              <div key={name} className="grid gap-x-4 py-2 sm:grid-cols-[10rem_1fr]">
+                <dt className="text-muted-foreground">{L(name, nameBn)}</dt>
+                <dd className="font-medium">{L(value, valueBn)}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-primary">
+            {e.circular.links.map(([to, label, labelBn]) => (
+              <Link key={to} to={to} className="hover:underline">
+                {L(label, labelBn)}
+              </Link>
+            ))}
+          </p>
+        </Panel>
+      )}
 
       <Segmented
         options={[

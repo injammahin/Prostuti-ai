@@ -1,11 +1,26 @@
 <div class="mx-auto max-w-4xl px-4 py-6 md:py-10">
     @include('seo.partials.crumbs')
-    <h1 class="text-[1.35rem] leading-tight font-bold md:text-[1.7rem]">{{ $exam['name'] }} <span class="bn" lang="bn">({{ $exam['nameBn'] }})</span></h1>
+    @isset($exam['seo'])
+        <h1 class="bn text-[1.35rem] leading-tight font-bold md:text-[1.7rem]" lang="bn">{{ $exam['seo']['heading'][1] }}</h1>
+    @else
+        <h1 class="text-[1.35rem] leading-tight font-bold md:text-[1.7rem]">{{ $exam['name'] }} <span class="bn" lang="bn">({{ $exam['nameBn'] }})</span></h1>
+    @endisset
     <p class="mt-1 text-sm text-muted-foreground">{{ $exam['org'] }} · Syllabus: {{ $exam['syllabusVersion'] }}</p>
     <p class="mt-4 leading-relaxed">{{ $exam['summary'] }}</p>
     @if ($questionsPath)
         <p class="mt-3"><a href="{{ $questionsPath }}" class="font-semibold text-primary">{{ $exam['name'] }}: questions with answers and explanations</a></p>
     @endif
+    @isset($exam['circular'])
+        <section class="card bn mt-6 p-4 sm:p-6" lang="bn">
+            <h2 class="text-xl font-semibold">এক নজরে বিজ্ঞপ্তি</h2>
+            <dl class="mt-2 divide-y text-sm">
+                @foreach ($exam['circular']['facts'] as [, $name, , $value])
+                    <div class="grid gap-x-4 py-2 sm:grid-cols-[10rem_1fr]"><dt class="text-muted-foreground">{{ $name }}</dt><dd class="font-medium">{{ $value }}</dd></div>
+                @endforeach
+            </dl>
+            <p class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-primary">@foreach ($exam['circular']['links'] as [$href, , $label])<a href="{{ $href }}">{{ $label }}</a>@endforeach</p>
+        </section>
+    @endisset
     @foreach ($exam['stages'] as $stage)
         <section class="card mt-6 p-4 sm:p-6">
             <h2 class="text-xl font-semibold">{{ $exam['name'] }} — {{ $stage['type'] }}</h2>

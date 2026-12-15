@@ -125,6 +125,23 @@ export const exams = [
     icon: "industry",
     color: "info",
     syllabusVersion: "Petrobangla 2026",
+    seo: {
+      title: "পেট্রোবাংলা সিলেবাস ও নিয়োগ ২০২৬: ৭৫৩ পদ, আবেদন শেষ ৩০ নভেম্বর",
+      description: "পেট্রোবাংলা নিয়োগ ২০২৬: ৯ম ও ১০ম গ্রেডে ৭৫৩ পদ, আবেদন শেষ হয়েছে ৩০ নভেম্বর। MCQ, লিখিত ও ভাইভার সিলেবাস, নম্বর বণ্টন ও প্রস্তুতি।",
+      heading: ["Petrobangla Recruitment 2026: Circular, Syllabus & Marks", "পেট্রোবাংলা নিয়োগ ২০২৬: বিজ্ঞপ্তি, সিলেবাস ও নম্বর বণ্টন"],
+    },
+    circular: {
+      facts: [
+        ["Vacancies", "মোট পদ", "753 posts (grades 9 and 10) at Petrobangla and its 12 companies", "পেট্রোবাংলা ও এর ১২টি কোম্পানিতে ৭৫৩টি পদ (৯ম ও ১০ম গ্রেড)"],
+        ["Application", "আবেদনের সময়", "18 October to 30 November 2026, 5:00 pm (extended from 17 November)", "১৮ অক্টোবর থেকে ৩০ নভেম্বর ২০২৬, বিকেল ৫টা (আগে ছিল ১৭ নভেম্বর)"],
+        ["Official website", "অফিসিয়াল ওয়েবসাইট", "petrobangla.org.bd", "petrobangla.org.bd"],
+      ],
+      links: [
+        ["/blog/petrobangla-job-circular-2026", "Full circular and post list", "পূর্ণ বিজ্ঞপ্তি ও পদের তালিকা"],
+        ["/blog/petrobangla-exam-preparation", "Petrobangla preparation", "পেট্রোবাংলা প্রস্তুতি"],
+        ["/blog/petrobangla-syllabus-2026", "Topics and previous questions", "টপিক তালিকা ও বিগত প্রশ্ন"],
+      ],
+    },
     summary: "Recruitment for Assistant Manager (Grade 9), Assistant Officer and Sub-Assistant Engineer (Grade 10) at Petrobangla and its 12 companies.",
     stages: [
       {
@@ -156,6 +173,25 @@ export const exams = [
     icon: "shield-halved",
     color: "primary",
     syllabusVersion: "NSI 2026",
+    // For search results and the top of the exam page. The preparation guide is a page of its own (blog).
+    seo: {
+      title: "NSI সিলেবাস ও নিয়োগ ২০২৬: ৭৪৬ পদ, আবেদনের শেষ তারিখ ২৩ ডিসেম্বর",
+      description: "এনএসআই নিয়োগ ২০২৬: ১৭ ধরনের ৭৪৬ পদ, আবেদন ৩–২৩ ডিসেম্বর। MCQ, লিখিত ও ভাইভার সিলেবাস, বিষয়ভিত্তিক নম্বর বণ্টন ও আবেদনের লিংক।",
+      heading: ["NSI Recruitment 2026: Circular, Syllabus & Marks", "এনএসআই নিয়োগ ২০২৬: বিজ্ঞপ্তি, সিলেবাস ও নম্বর বণ্টন"],
+    },
+    circular: {
+      facts: [
+        ["Vacancies", "মোট পদ", "746 posts in 17 categories (grades 9–20)", "১৭ ধরনের ৭৪৬টি পদ (৯ম–২০তম গ্রেড)"],
+        ["Largest posts", "বেশি পদ যেখানে", "Field Staff 288, Assistant Director 158, Field Officer 93, Office Helper 76", "ফিল্ড স্টাফ ২৮৮, সহকারী পরিচালক ১৫৮, ফিল্ড অফিসার ৯৩, অফিস সহায়ক ৭৬"],
+        ["Application", "আবেদনের সময়", "3 to 23 December 2026, 8:00 pm", "৩ থেকে ২৩ ডিসেম্বর ২০২৬, রাত ৮টা"],
+        ["Apply at", "আবেদনের ঠিকানা", "ndr.teletalk.com.bd", "ndr.teletalk.com.bd"],
+      ],
+      links: [
+        ["/notices/nsi-job-circular-2026", "Full circular", "পূর্ণ বিজ্ঞপ্তি"],
+        ["/blog/nsi-exam-preparation-guide-2026", "NSI preparation: 45-day plan", "এনএসআই প্রস্তুতি: ৪৫ দিনের পরিকল্পনা"],
+        ["/blog/nsi-previous-question-solution", "Previous NSI questions with answers", "এনএসআই বিগত প্রশ্ন সমাধান"],
+      ],
+    },
     summary: "Recruitment for Assistant Director (Grade 9), Field Officer (Grade 10) and other posts at National Security Intelligence.",
     stages: [
       {

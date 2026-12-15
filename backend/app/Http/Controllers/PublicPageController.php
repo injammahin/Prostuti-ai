@@ -156,8 +156,8 @@ class PublicPageController extends Controller
 
             return $exam ? new PublicPage(
                 path: "/exams/{$slug}",
-                title: "{$exam['name']} Syllabus & Marks | সিলেবাস ও নম্বর | bd3schools",
-                description: "{$exam['nameBn']} সিলেবাস ও নম্বর বণ্টন। {$exam['name']}: {$exam['summary']}",
+                title: $exam['seo']['title'] ?? "{$exam['name']} Syllabus & Marks | সিলেবাস ও নম্বর | bd3schools",
+                description: $exam['seo']['description'] ?? "{$exam['nameBn']} সিলেবাস ও নম্বর বণ্টন। {$exam['name']}: {$exam['summary']}",
                 view: 'seo.exam',
                 viewData: ['exam' => $exam, 'questionsPath' => ExamPages::examPath($slug), 'notices' => $this->notices()->where('exam', $slug)->take(5)],
                 crumbs: ['Home' => '/', 'Exams' => '/exams', $exam['name'] => "/exams/{$slug}"],

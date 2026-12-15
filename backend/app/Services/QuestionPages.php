@@ -17,6 +17,9 @@ class QuestionPages
 {
     public const ENOUGH_WORDS = 15;
 
+    /** A shorter explanation than this is a thin page: it stays only while new, or when search engines send visitors. */
+    private const FULL_WORDS = 25;
+
     private const RELATED = 6;
 
     /** Questions from the same exam linked from a page. */
@@ -64,10 +67,11 @@ class QuestionPages
             return Question::query()->live()
                 ->where(fn ($query) => $query->whereNotNull('admission_unit_id')->orWhere(fn ($query) => $query->whereNotNull('source')->where('source', '!=', '')))
                 ->orderByDesc('id')
-                ->get(['id', 'ref', 'source', 'exam_id', 'admission_unit_id', 'admission_session', 'number_in_paper', 'subject_id', 'body', 'options', 'answer_index', 'explanation', 'updated_at'])
+                ->get(['id', 'ref', 'source', 'exam_id', 'admission_unit_id', 'admission_session', 'number_in_paper', 'subject_id', 'body', 'options', 'answer_index', 'explanation', 'created_at', 'updated_at'])
                 ->filter(fn (Question $question): bool => self::isFromAnExam($question, $bcs, $published)
                     && ! $question->hasBrokenOptions()
-                    && self::words($question->ownExplanation()) >= self::ENOUGH_WORDS)
+                    && ($words = self::words($question->ownExplanation())) >= self::ENOUGH_WORDS
+                    && ($words >= self::FULL_WORDS || SearchVisits::worthIndexing("/questions/{$question->id}", $question->created_at)))
                 ->unique(fn (Question $question): string => PastPapers::textKey($question->body))
                 ->mapWithKeys(function (Question $question) use (&$titles): array {
                     $title = PublicPage::fit(self::plain($question->body), 56);

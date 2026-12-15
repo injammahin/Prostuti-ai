@@ -28,21 +28,14 @@ class PostController extends Controller
     }
 
     /**
-     * One article with its full text, plus up to three related ones from the same category.
+     * One article with its full text, plus the ones closest to its topic.
      */
     public function show(string $slug): JsonResponse
     {
         $post = Post::query()->published()->where('slug', $slug)->firstOrFail();
         Post::withoutEvents(fn () => Post::withoutTimestamps(fn () => $post->increment('views')));
 
-        $related = Post::query()
-            ->published()
-            ->whereKeyNot($post->id)
-            ->orderByRaw('category = ? desc', [$post->category])
-            ->orderByDesc('published_at')
-            ->limit(3)
-            ->get()
-            ->map(fn (Post $other): array => $other->toWebsite());
+        $related = $post->related()->map(fn (Post $other): array => $other->toWebsite());
 
         return response()->json([
             'data' => $post->toWebsite(withBody: true),

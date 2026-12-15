@@ -7,6 +7,8 @@ use App\Http\Controllers\Api\V1\TopicFrequencyController;
 use App\Http\Middleware\PageCache;
 use App\Models\LiveExam;
 use App\Models\Post;
+use App\Services\AdmissionPages;
+use App\Services\Bangla;
 use App\Services\ExamPages;
 use App\Services\NoticePages;
 use App\Services\PageShell;
@@ -25,7 +27,7 @@ use Illuminate\Support\Collection;
 class PublicPageController extends Controller
 {
     /** Pages of the app itself: served as they are, never shown in search results. */
-    private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'bcs-papers', 'bcs-papers/*', 'go/*', 'search', 'questions', 'admission/subject/*'];
+    private const PRIVATE_PATHS = ['app', 'app/*', 'uni', 'uni/*', 'login', 'signup', 'onboarding', 'prepare', 'prepare/*', 'go/*', 'search', 'questions', 'admission/subject/*'];
 
     /** Never answered with a web page. */
     public const OTHER_PATHS = ['api', 'api/*', 'admin', 'admin/*', 'livewire*', 'filament/*', 'storage/*', 'build/*', 'assets/*', 'css/*', 'js/*', 'fonts/*', 'vendor/*'];
@@ -44,11 +46,12 @@ class PublicPageController extends Controller
                 title: 'বিসিএস ও চাকরির ফ্রি প্রস্তুতি | bd3schools',
                 description: 'বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।',
                 view: 'seo.home',
+                lang: 'bn',
                 viewData: [
                     'content' => $content,
                     'notices' => $this->notices()->take(10),
                     'posts' => $this->posts()->take(3),
-                    'papers' => collect(PastPapers::numbers())->take(8)->map(fn (int $number): array => ['name' => PastPapers::source($number), 'path' => ExamPages::paperPath($number)]),
+                    'papers' => collect(PastPapers::numbers())->take(8)->map(fn (int $number): array => ['name' => PastPapers::source($number), 'name_bn' => Bangla::ordinal($number).' বিসিএস', 'path' => ExamPages::paperPath($number)]),
                 ],
                 data: ['notices' => $this->notices()->take(30)->values()],
             );
@@ -78,7 +81,7 @@ class PublicPageController extends Controller
             }
 
             $article = $post->toWebsite(withBody: true);
-            $related = $this->relatedPosts($post)->map(fn (Post $other): array => $other->toWebsite())->all();
+            $related = $post->related()->map(fn (Post $other): array => $other->toWebsite())->all();
             $path = "/blog/{$slug}";
             $team = collect(PageShell::content()['legal']['about']['team'] ?? []);
             $writer = $team->firstWhere('name', $post->author);
@@ -453,7 +456,11 @@ class PublicPageController extends Controller
         abort_if($request->is(...self::OTHER_PATHS) || PageShell::path() === null, 404);
 
         if ($request->is(...self::PRIVATE_PATHS)) {
-            return $this->respond((string) file_get_contents((string) PageShell::path()))->header('X-Robots-Tag', 'noindex');
+            return $this->privateShell($request);
+        }
+
+        if ($moved = ExamPages::moved($request->getPathInfo())) {
+            return redirect($moved, 301);
         }
 
         if ($request->is('index.html')) {
@@ -474,6 +481,11 @@ class PublicPageController extends Controller
             return redirect(rtrim($path, '/'), 301);
         }
 
+        // Reports used to have one address per question; the number is now after the "#", which is not an address of its own.
+        if ($path === '/contact' && ctype_digit((string) $request->query('question'))) {
+            return redirect('/contact#question='.$request->query('question'), 301);
+        }
+
         if ($moved = ExamPages::moved($path) ?? QuestionPages::moved($path) ?? NoticePages::moved($path)) {
             return redirect($moved, 301);
         }
@@ -483,10 +495,43 @@ class PublicPageController extends Controller
         $html = PageShell::html($address ?? $path, $build);
 
         if ($html === null && $request->is(...self::PRIVATE_PATHS)) {
-            return $this->respond((string) file_get_contents((string) PageShell::path()))->header('X-Robots-Tag', 'noindex');
+            return $this->privateShell($request);
+        }
+
+        if ($html === null && $replacement = self::replacement($path)) {
+            return redirect($replacement, 301);
         }
 
         return $html === null ? $this->notFound() : $this->respond($html);
+    }
+
+    /** Removed pages that search engines still ask for => the page about the same thing. */
+    private const REPLACED = ['/blog/petrobangla-job-circular-2026' => '/exams/petrobangla'];
+
+    /**
+     * Only asked when nothing is at the address, so a real page is never hidden by it.
+     */
+    private static function replacement(string $path): ?string
+    {
+        return self::REPLACED[$path] ?? AdmissionPages::moved($path);
+    }
+
+    /** Titles of the pages that are not for search engines; any other one is simply "bd3schools". */
+    private const PRIVATE_TITLES = [
+        'login' => ['লগ ইন | Sign in | bd3schools', 'bd3schools অ্যাকাউন্টে লগ ইন করুন। Sign in to your bd3schools account.'],
+        'signup' => ['ফ্রি অ্যাকাউন্ট খুলুন | Sign up | bd3schools', 'bd3schools-এ ফ্রি অ্যাকাউন্ট খুলুন। Create a free bd3schools account.'],
+        'search' => ['প্রশ্ন খুঁজুন | Search questions | bd3schools', 'bd3schools-এর প্রশ্ন ব্যাংকে খুঁজুন। Search the question bank.'],
+    ];
+
+    /**
+     * The app's own pages: React's empty page, marked "noindex" in the HTML as well as in the header, with a title
+     * that does not copy the home page's.
+     */
+    private function privateShell(Request $request): Response
+    {
+        [$title, $description] = self::PRIVATE_TITLES[trim($request->getPathInfo(), '/')] ?? ['bd3schools', 'bd3schools'];
+
+        return $this->respond(PageShell::privateShell($title, $description))->header('X-Robots-Tag', 'noindex');
     }
 
     private function notFound(): Response
@@ -534,13 +579,5 @@ class PublicPageController extends Controller
     {
         return Post::query()->published()->orderByDesc('is_featured')->orderByDesc('published_at')->orderByDesc('id')->get()
             ->map(fn (Post $post): array => $post->toWebsite());
-    }
-
-    /**
-     * @return Collection<int, Post>
-     */
-    private function relatedPosts(Post $post): Collection
-    {
-        return Post::query()->published()->whereKeyNot($post->id)->orderByRaw('category = ? desc', [$post->category])->orderByDesc('published_at')->limit(3)->get();
     }
 }

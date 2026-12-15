@@ -7,6 +7,11 @@
         <h1 class="text-[1.35rem] leading-tight font-bold md:text-[1.7rem]">Govt job notice board <span class="bn text-lg font-semibold text-muted-foreground" lang="bn">সরকারি চাকরির নোটিশ বোর্ড</span></h1>
     @endif
     <p class="mt-1 text-sm text-muted-foreground">Circulars, deadlines, admit cards and results, newest first, each with its official source. <a href="/calendar" class="font-semibold text-primary">Exam calendar</a></p>
+    @if ($intro && $page === 1)
+        <p class="bn mt-4 leading-relaxed" lang="bn">{{ $intro[0] }}</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted-foreground">{{ $intro[1] }}</p>
+        <p class="bn mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-primary" lang="bn">@foreach ($intro[2] as $href => $label)<a href="{{ $href }}">{{ $label }}</a>@endforeach</p>
+    @endif
     <nav class="mt-4 flex flex-wrap gap-2" aria-label="Notice sections">
         <a href="/notices" @class([$tab, 'border-primary text-primary' => ! $category])>All / সব ({{ $total }})</a>
         @foreach (\App\Models\Notice::CATEGORIES as $key => [$name, $nameBn])

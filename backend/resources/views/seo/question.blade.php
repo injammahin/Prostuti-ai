@@ -27,7 +27,7 @@
         </nav>
     @endif
     @include('seo.partials.share', ['path' => $question['page'], 'title' => $question['body']])
-    <p class="mt-4 text-sm"><a href="/contact?question={{ $question['id'] }}" rel="nofollow" class="text-muted-foreground underline">ভুল উত্তর জানান (Report a wrong answer)</a></p>
+    <p class="mt-4 text-sm"><a href="/contact#question={{ $question['id'] }}" rel="nofollow" class="text-muted-foreground underline">ভুল উত্তর জানান (Report a wrong answer)</a></p>
     @if ($related->isNotEmpty())
         <h2 class="mt-8 text-lg font-bold">একই ধরনের আরও প্রশ্ন ও উত্তর</h2>
         <ol class="mt-3 space-y-3">@foreach ($related as $other)@include('seo.partials.question-link', ['other' => $other])@endforeach</ol>

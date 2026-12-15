@@ -3,6 +3,7 @@ import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBullhorn, faXmark, faArrowRight } from "@fortawesome/free-solid-svg-icons"
 import { loadSettings } from "@/lib/site-settings"
+import { serverPage } from "@/lib/server-page"
 import { cn } from "@/lib/utils"
 
 const tones = {
@@ -13,21 +14,24 @@ const tones = {
 
 const dismissKey = (text) => `bd3schools:announcement-dismissed:${text}`
 
+/** Not one the visitor closed in this visit. */
+function unlessDismissed(announcement) {
+  try {
+    return announcement && !sessionStorage.getItem(dismissKey(announcement.text)) ? announcement : null
+  } catch {
+    return announcement ?? null // storage unavailable
+  }
+}
+
 /** The message the admin sets in Site settings, shown above the page until the visitor closes it. */
 export default function AnnouncementBar({ className }) {
-  const [announcement, setAnnouncement] = useState(null)
+  const [announcement, setAnnouncement] = useState(() => unlessDismissed(serverPage.announcement)) // already in the server's HTML, so nothing moves
 
   useEffect(() => {
     let cancelled = false
     loadSettings().then((settings) => {
-      const a = settings?.announcement
-      if (cancelled || !a) return
-      try {
-        if (sessionStorage.getItem(dismissKey(a.text))) return
-      } catch {
-        /* storage unavailable */
-      }
-      setAnnouncement(a)
+      if (cancelled || !settings) return
+      setAnnouncement(unlessDismissed(settings.announcement))
     })
     return () => {
       cancelled = true

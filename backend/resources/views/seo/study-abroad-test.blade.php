@@ -22,6 +22,7 @@
         </ul>
         @if ($slug === 'ielts')
             <a href="/study-abroad/tools/ielts-band-calculator" class="mt-6 inline-flex rounded-full bg-abroad-ink px-5 py-2.5 text-sm font-bold text-white hover:bg-abroad-blue">IELTS ব্যান্ড ক্যালকুলেটর →</a>
+            <p class="mt-5 max-w-3xl leading-relaxed text-slate-700 [&_a]:font-bold [&_a]:text-abroad-blue [&_a]:underline">আপনার কত ব্যান্ড লাগবে তা বিশ্ববিদ্যালয় ও প্রোগ্রামের ওপর নির্ভর করে, তাই আগে লক্ষ্যের তালিকা করুন। শুরু করতে পারেন <a href="/study-abroad/usa/universities">যুক্তরাষ্ট্রের</a>, <a href="/study-abroad/uk/universities">যুক্তরাজ্যের</a> বা <a href="/study-abroad/canada/universities">কানাডার বিশ্ববিদ্যালয়</a> দিয়ে। শুধু মোট ব্যান্ড নয়, প্রতিটি অংশের ন্যূনতম ব্যান্ডও দেখে নিন। প্রস্তুতির জন্য আছে ইংরেজিতে লেখা <a href="/study-abroad/en/guides/ielts-60-day-study-plan">৬০ দিনের IELTS রুটিন</a> এবং <a href="/study-abroad/en/guides/ielts-or-pte-which-is-easier">IELTS ও PTE-র তুলনা</a>।</p>
         @endif
     </section>
 

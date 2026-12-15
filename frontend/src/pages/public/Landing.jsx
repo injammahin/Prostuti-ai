@@ -34,6 +34,7 @@ import { useApp } from "@/lib/app-context"
 import { useNoticesVersion } from "@/lib/notices-store"
 import { useSeo } from "@/lib/seo"
 import { bcsPath } from "@/lib/bcs"
+import { syllabusPath } from "@/lib/exam-pages"
 import { faqs, features, steps } from "@/content/landing"
 
 // In the same order as the texts in content/landing.js
@@ -73,7 +74,7 @@ export default function Landing() {
       <section className="relative isolate -mt-16 overflow-hidden bg-white pt-16 md:-mt-[4.5rem] md:pt-[4.5rem] dark:bg-card">
 
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-8 pb-14 md:pt-14 lg:grid-cols-[1.02fr_1fr] lg:pb-20">
-          <div className="stagger">
+          <div>
             {latestNotice && (
               <Link
                 to={`/notices/${latestNotice.slug}`}
@@ -332,7 +333,7 @@ export default function Landing() {
         <SectionTitle title={L("Exams we cover", "যেসব পরীক্ষার প্রস্তুতি")} to="/exams" linkLabel={L("All exams", "সব পরীক্ষা")} />
         <div className="stagger grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {exams.map((e) => (
-            <Link key={e.slug} to={`/exams/${e.slug}`} className="card lift group flex items-center gap-3.5 p-4">
+            <Link key={e.slug} to={syllabusPath(e.slug)} className="card lift group flex items-center gap-3.5 p-4">
               <IconBox tone={e.color} className="size-12 rounded-2xl text-lg transition-transform group-hover:scale-105">
                 <Icon name={e.icon} />
               </IconBox>

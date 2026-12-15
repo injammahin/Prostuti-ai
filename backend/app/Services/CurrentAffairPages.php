@@ -15,6 +15,8 @@ class CurrentAffairPages
 {
     public const HUB = '/current-affairs';
 
+    private const FULL_WORDS = 25;
+
     private const HUB_NAME = 'সাম্প্রতিক বিষয়াবলি';
 
     public static function resolve(string $path): ?PublicPage
@@ -62,7 +64,8 @@ class CurrentAffairPages
 
         return collect([self::HUB => $weeks->max('updated')])
             ->merge($weeks->mapWithKeys(fn (array $week): array => [$week['path'] => $week['updated']]))
-            ->merge(CurrentAffair::query()->published()->orderByDesc('week_start')->get(['slug', 'updated_at'])
+            ->merge(CurrentAffair::query()->published()->orderByDesc('week_start')->get(['slug', 'detail', 'created_at', 'updated_at'])
+                ->filter(self::isWorthIndexing(...))
                 ->mapWithKeys(fn (CurrentAffair $item): array => [$item->path() => $item->updated_at]));
     }
 
@@ -174,6 +177,13 @@ class CurrentAffairPages
         );
     }
 
+    /** A question with only a line of detail is a thin page: it stays in search results while new, or when people find it there. */
+    private static function isWorthIndexing(CurrentAffair $item): bool
+    {
+        return count(preg_split('/\s+/u', trim(strip_tags((string) $item->detail)), -1, PREG_SPLIT_NO_EMPTY) ?: []) >= self::FULL_WORDS
+            || SearchVisits::worthIndexing($item->path(), $item->created_at);
+    }
+
     private static function item(string $slug): ?PublicPage
     {
         $item = CurrentAffair::query()->published()->firstWhere('slug', $slug);
@@ -192,6 +202,7 @@ class CurrentAffairPages
             title: PublicPage::searchTitle($item->question),
             description: "{$answerText} {$item->detail}",
             view: 'seo.current-affairs-item',
+            index: self::isWorthIndexing($item),
             viewData: [
                 'item' => $item,
                 'scopeLabel' => CurrentAffair::SCOPES[$item->scope] ?? '',

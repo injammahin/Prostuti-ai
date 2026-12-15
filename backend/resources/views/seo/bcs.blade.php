@@ -36,7 +36,7 @@
         <li>প্রথমে সাম্প্রতিক একটি বিসিএসের পুরো প্রশ্নপত্র দেখুন, যাতে কোন বিষয় থেকে কয়টি প্রশ্ন আসে তা বোঝা যায়।</li>
         <li>যে বিষয়ে দুর্বল, সেই বিষয়ের পাতায় গিয়ে বিভিন্ন বিসিএসের প্রশ্ন একসঙ্গে পড়ুন।</li>
         <li>একই প্রশ্ন একাধিক বিসিএসে এলে প্রশ্নের নিচে সেই বিসিএসের নাম ও সাল লেখা থাকে; এগুলো আগে শেষ করুন।</li>
-        <li>শেষে অ্যাপে <a href="/bcs-papers" class="font-semibold text-primary">পুরো প্রশ্নপত্র সময় ধরে অনুশীলন করুন</a> বা <a href="/model-tests" class="font-semibold text-primary">মডেল টেস্ট</a> দিন।</li>
+        <li>শেষে অ্যাপে <a href="/app/bcs-papers" rel="nofollow" class="font-semibold text-primary">পুরো প্রশ্নপত্র সময় ধরে অনুশীলন করুন</a> বা <a href="/model-tests" class="font-semibold text-primary">মডেল টেস্ট</a> দিন।</li>
     </ol>
 
     @if ($exam)

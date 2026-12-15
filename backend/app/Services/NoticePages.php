@@ -17,9 +17,6 @@ class NoticePages
     /** Dates in structured data are given in Bangladesh time. */
     private const TIMEZONE = 'Asia/Dhaka';
 
-    /** A section of the board with fewer notices than this is kept out of search results. */
-    private const ENOUGH_NOTICES = 3;
-
     /** How many of the newest notices React keeps for search, the calendar and the app. */
     public const PRELOADED = 150;
 
@@ -127,6 +124,50 @@ class NoticePages
             ->values();
     }
 
+    /** What each section of the board holds and where to check it: section => [Bangla, English, guides]. */
+    private const INTROS = [
+        'bcs' => [
+            'বাংলাদেশ সরকারি কর্ম কমিশনের (বিপিএসসি) বিসিএস বিজ্ঞপ্তি, প্রিলিমিনারি ও লিখিত পরীক্ষার তারিখ, প্রবেশপত্র, ফলাফল ও গেজেট এখানে এক জায়গায় পাবেন। প্রতিটি নোটিশে অফিসিয়াল উৎসের লিংক দেওয়া আছে। আবেদনের আগে তারিখ ও যোগ্যতা বিপিএসসির ওয়েবসাইটে মিলিয়ে নিন।',
+            'BCS circulars, exam dates, admit cards, results and gazettes from the Bangladesh Public Service Commission, each with its official source.',
+            ['/bcs' => 'বিসিএস প্রশ্ন ব্যাংক', '/exams/bcs-general' => 'বিসিএস সিলেবাস ও নম্বর বণ্টন', '/age-calculator' => 'বয়স ক্যালকুলেটর'],
+        ],
+        'bank' => [
+            'বাংলাদেশ ব্যাংক, সমন্বিত ব্যাংক ও অন্যান্য ব্যাংকের নিয়োগ বিজ্ঞপ্তি, পরীক্ষার তারিখ, প্রবেশপত্র ও ফলাফল এই পাতায় থাকে। আবেদনের শেষ তারিখ পার হলে বিজ্ঞপ্তিটি তালিকা থেকে সরে যায়, তাই এখানে চলমান ও আসন্ন নোটিশই আগে দেখবেন।',
+            'Bank job circulars, exam dates, admit cards and results in Bangladesh. Circulars leave this list when their application deadline passes.',
+            ['/bank-jobs' => 'ব্যাংক নিয়োগের প্রশ্ন ও সিলেবাস', '/exams/bangladesh-bank' => 'বাংলাদেশ ব্যাংক পরীক্ষার কাঠামো', '/model-tests' => 'মডেল টেস্ট'],
+        ],
+        'primary' => [
+            'প্রাথমিক শিক্ষা অধিদপ্তরের (ডিপিই) সহকারী শিক্ষক ও অন্যান্য পদের নিয়োগ বিজ্ঞপ্তি, জেলাভিত্তিক পরীক্ষার তারিখ, প্রবেশপত্র, লিখিত ফল ও ভাইভার নোটিশ এখানে পাবেন। প্রতিটি নোটিশে অফিসিয়াল উৎসের লিংক আছে।',
+            'Primary teacher circulars, exam dates, admit cards, written results and viva notices from the Directorate of Primary Education.',
+            ['/primary-teacher' => 'প্রাথমিক শিক্ষক নিয়োগের প্রশ্ন ও সিলেবাস', '/model-tests' => 'মডেল টেস্ট', '/current-affairs' => 'সাপ্তাহিক সাম্প্রতিক বিষয়াবলি'],
+        ],
+        'ntrca' => [
+            'বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষের (এনটিআরসিএ) নিবন্ধন পরীক্ষা, গণবিজ্ঞপ্তি, শূন্য পদ, পরীক্ষার তারিখ, ফলাফল ও সুপারিশের নোটিশ এখানে এক জায়গায় পাবেন। আবেদনের আগে নিয়মগুলো এনটিআরসিএর ওয়েবসাইটে মিলিয়ে নিন।',
+            'NTRCA teacher registration exams, public circulars, vacancies, results and recommendations, each with its official source.',
+            ['/ntrca' => 'শিক্ষক নিবন্ধনের প্রশ্ন ও সিলেবাস', '/model-tests' => 'মডেল টেস্ট', '/age-calculator' => 'বয়স ক্যালকুলেটর'],
+        ],
+        'govt' => [
+            'মন্ত্রণালয়, অধিদপ্তর ও দপ্তরের নিয়োগ বিজ্ঞপ্তি, পরীক্ষার তারিখ, প্রবেশপত্র ও ফলাফল এখানে পাবেন। প্রতিটি বিজ্ঞপ্তিতে পদ, গ্রেড, আবেদনের শেষ সময় ও অফিসিয়াল লিংক আলাদা করে দেওয়া আছে। বেশির ভাগ আবেদন টেলিটকের মাধ্যমে অনলাইনে হয়।',
+            'Circulars of ministries, departments and directorates with posts, grades, deadlines and the official link. Most applications are made online through Teletalk.',
+            ['/bcs' => 'চাকরির পরীক্ষার প্রশ্ন ব্যাংক', '/age-calculator' => 'আবেদনের বয়স হিসাব', '/photo-signature-resizer' => 'ছবি ও স্বাক্ষর রিসাইজ'],
+        ],
+        'autonomous' => [
+            'স্বায়ত্তশাসিত ও রাষ্ট্রায়ত্ত প্রতিষ্ঠান, কর্তৃপক্ষ, বোর্ড ও কর্পোরেশনের নিয়োগ বিজ্ঞপ্তি, পরীক্ষার তারিখ ও ফলাফল এখানে পাবেন। এসব প্রতিষ্ঠানের বেতন কাঠামো, বয়সসীমা ও আবেদনের নিয়ম আলাদা হতে পারে, তাই আবেদনের আগে মূল বিজ্ঞপ্তিটি পড়ে নিন।',
+            'Circulars of autonomous bodies, state-owned companies, boards and corporations. Pay, age limits and application rules can differ, so read the original circular first.',
+            ['/exams/petrobangla' => 'পেট্রোবাংলা পরীক্ষার কাঠামো', '/exams/nsi' => 'এনএসআই পরীক্ষার কাঠামো', '/photo-signature-resizer' => 'ছবি ও স্বাক্ষর রিসাইজ'],
+        ],
+        'admission' => [
+            'পাবলিক বিশ্ববিদ্যালয়, গুচ্ছ ও মেডিকেল ভর্তি পরীক্ষার বিজ্ঞপ্তি, আবেদনের সময়, পরীক্ষার তারিখ, প্রবেশপত্র ও ফলাফল এখানে পাবেন। আসন ও যোগ্যতার শর্ত বিশ্ববিদ্যালয়ভেদে আলাদা, তাই প্রতিটি নোটিশের অফিসিয়াল লিংক দেখে নিন।',
+            'University, cluster and medical admission circulars, application dates, admit cards and results, each with its official source.',
+            ['/admission' => 'বিশ্ববিদ্যালয় ভর্তি প্রশ্নব্যাংক', '/current-affairs' => 'সাপ্তাহিক সাম্প্রতিক বিষয়াবলি'],
+        ],
+        'others' => [
+            'অন্য বিভাগে পড়ে না এমন সরকারি নোটিশ, যেমন ছুটির তালিকা, নীতিমালা, প্রশিক্ষণ ও বিভিন্ন পরীক্ষার ঘোষণা এখানে পাবেন। প্রতিটি নোটিশে প্রকাশের তারিখ ও অফিসিয়াল উৎস দেওয়া আছে।',
+            'Official notices that do not belong to another section, such as holiday lists, rules, training and other announcements.',
+            ['/holidays-2027' => 'সরকারি ছুটির তালিকা ২০২৭', '/calendar' => 'পরীক্ষার ক্যালেন্ডার'],
+        ],
+    ];
+
     public static function list(?string $category = null, int $page = 1): ?PublicPage
     {
         $all = self::all();
@@ -153,6 +194,7 @@ class NoticePages
                 'category' => $category,
                 'heading' => "{$name} job circulars",
                 'headingBn' => "{$nameBn} নিয়োগ বিজ্ঞপ্তি",
+                'intro' => self::INTROS[$category] ?? null,
                 'counts' => $all->countBy('category'),
                 'total' => $all->count(),
                 'page' => $page,
@@ -161,7 +203,7 @@ class NoticePages
             ],
             crumbs: ['Home' => '/', 'Notices' => '/notices', ...($category ? [$name => $address(1)] : [])],
             links: array_filter(['prev' => $page > 1 ? $address($page - 1) : null, 'next' => $page < $pages ? $address($page + 1) : null]),
-            index: $category === null || $notices->count() >= self::ENOUGH_NOTICES,
+            index: $category === null || $notices->isNotEmpty(),
         );
     }
 
@@ -216,7 +258,7 @@ class NoticePages
                     'NewsArticle',
                     $notice->url,
                 ),
-                $notice->jobPosting(),
+                ...$notice->jobPostings(),
             ])),
             index: ! $preview,
             crumbs: ['Home' => '/', 'Notices' => '/notices', $section => PublicPages::address('/notices', ['category' => $details['category']]), $notice->title => $path],
@@ -302,7 +344,7 @@ class NoticePages
         $name = $exam ? collect(PageShell::content()['exams'] ?? [])->firstWhere('slug', $exam)['name'] ?? null : null;
 
         return array_values(array_filter([
-            $exam ? ['label' => ($name ?: 'Exam').' syllabus & marks', 'label_bn' => 'সিলেবাস ও নম্বর বণ্টন', 'path' => "/exams/{$exam}"] : ['label' => 'Govt job exam guides', 'label_bn' => 'সরকারি চাকরির পরীক্ষা', 'path' => '/exams'],
+            $exam ? ['label' => ($name ?: 'Exam').' syllabus & marks', 'label_bn' => 'সিলেবাস ও নম্বর বণ্টন', 'path' => ExamPages::syllabusPath($exam)] : ['label' => 'Govt job exam guides', 'label_bn' => 'সরকারি চাকরির পরীক্ষা', 'path' => '/exams'],
             ['label' => 'Previous questions with answers', 'label_bn' => 'বিগত প্রশ্ন ও সমাধান', 'path' => ($exam ? ExamPages::examPath($exam) : null) ?? '/bcs'],
             ['label' => 'Free model tests', 'label_bn' => 'ফ্রি মডেল টেস্ট', 'path' => '/model-tests'],
         ]));

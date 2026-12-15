@@ -147,7 +147,7 @@
 
         {{-- Free preparation for this exam: one tap with Google, then straight into it. --}}
         @if ($prep)
-        <a href="/prepare/{{ $prep['slug'] }}?{{ http_build_query(array_filter(['from' => $notice['slug'], 'post' => $prep['post']])) }}" class="group mt-4 flex items-center gap-3 rounded-2xl bg-linear-to-r from-primary to-primary/85 p-4 text-primary-foreground shadow-md transition-transform active:scale-[0.99]">
+        <a href="/prepare/{{ $prep['slug'] }}?{{ http_build_query(array_filter(['from' => $notice['slug'], 'post' => $prep['post']])) }}" rel="nofollow" class="group mt-4 flex items-center gap-3 rounded-2xl bg-linear-to-r from-primary to-primary/85 p-4 text-primary-foreground shadow-md transition-transform active:scale-[0.99]">
             <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-white/15">{!! $icon('academic', 'size-6') !!}</span>
             <span class="min-w-0 flex-1">
                 <span class="block text-[0.7rem] font-bold tracking-wide uppercase opacity-80">100% free · <span class="bn" lang="bn">সম্পূর্ণ ফ্রি</span></span>

@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { Link, useParams } from "react-router"
+import { Link, Navigate, useParams } from "react-router"
 import { toast } from "sonner"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBell, faCheck, faArrowRight, faFileLines, faHourglassHalf } from "@fortawesome/free-solid-svg-icons"
@@ -12,6 +12,7 @@ import { exams, notices } from "@/lib/data"
 import { td } from "@/lib/format"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
+import { MERGED_EXAMS } from "@/lib/exam-pages"
 import NotFound from "@/pages/NotFound"
 import { useNoticesVersion } from "@/lib/notices-store"
 
@@ -50,6 +51,7 @@ export default function ExamDetail({ inApp = false }) {
   const e = exams.find((x) => x.slug === slug)
   useSeo(e && !inApp ? { title: `${e.name} Syllabus & Marks | সিলেবাস ও নম্বর | bd3schools`, description: `${e.name}: ${e.summary} ${e.nameBn} সিলেবাস ও নম্বর বণ্টন।`.slice(0, 160) } : {})
   if (!e) return <NotFound />
+  if (!inApp && MERGED_EXAMS[slug]) return <Navigate to={MERGED_EXAMS[slug]} replace />
   const on = followed.includes(e.slug)
   const related = notices.filter((n) => n.exam === e.slug)
   const allSubjects = e.stages.flatMap((s) => s.subjects.map((x) => ({ stage: s.type, name: x[0], bn: x[1], marks: x[2] })))

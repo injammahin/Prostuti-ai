@@ -26,6 +26,6 @@
             @foreach ($question['also'] as $other)<a href="{{ $other['path'] }}">{{ $other['name'] }}@if ($other['year']) ({{ $other['year'] }})@endif</a>@if (! $loop->last), @endif @endforeach ·
         @endif
         @if ($question['page'] && ($linkPage ?? false))<a href="{{ $question['page'] }}">এই প্রশ্নের পাতা</a> ·@endif
-        <a href="/contact?question={{ $question['id'] }}" rel="nofollow" class="no-print">ভুল উত্তর জানান</a>
+        <a href="/contact#question={{ $question['id'] }}" rel="nofollow" class="no-print">ভুল উত্তর জানান</a>
     </p>
 </li>

@@ -22,5 +22,9 @@
             @endforeach
         </ul>
     @endif
+    @if ($guides->isNotEmpty())
+        <h2 class="mt-10 text-xl font-bold">{{ $inst['name_bn'] }} ভর্তি নিয়ে লেখা</h2>
+        <ul class="mt-3 space-y-2">@foreach ($guides as $guide)<li><a href="{{ $guide->path() }}" class="text-primary" lang="{{ $guide->lang }}">{{ $guide->title }}</a></li>@endforeach</ul>
+    @endif
     <p class="mt-8"><a href="/admission/{{ $inst['code'] }}" class="font-semibold text-primary">{{ $inst['name_bn'] }}-এর সব ইউনিট →</a></p>
 </div>

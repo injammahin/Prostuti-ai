@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\Setting;
 use Illuminate\Support\Facades\Cache;
 
 /**
@@ -78,6 +79,7 @@ class PageShell
         return self::$codeVersion ??= (string) collect([
             ...glob(resource_path('views/seo/*.blade.php')) ?: [],
             ...glob(resource_path('views/seo/partials/*.blade.php')) ?: [],
+            ...glob(resource_path('views/seo/abroad/*.blade.php')) ?: [],
             ...glob(app_path('Services/*.php')) ?: [],
             app_path('Models/Notice.php'),
             app_path('Models/Post.php'),
@@ -144,10 +146,25 @@ class PageShell
 
         $html = str_replace('</head>', $head.'  </head>', $html);
 
-        $content = view('seo.layout', ['page' => $page])->render();
-        $data = '<script type="application/json" id="server-data">'.self::json(['path' => $page->path, 'data' => (object) $page->data]).'</script>';
+        $content = view('seo.layout', ['page' => $page, 'announcement' => $announcement = Setting::announcement()])->render();
+        $data = '<script type="application/json" id="server-data">'.self::json(['path' => $page->path, 'announcement' => $announcement, 'data' => (object) $page->data]).'</script>';
 
         return str_replace('<div id="root"></div>', '<div id="root">'.$content."</div>\n    ".$data, $html);
+    }
+
+    /**
+     * React's page for the parts of the website that are not for search engines (sign in, the app …).
+     */
+    public static function privateShell(string $title, string $description): string
+    {
+        $html = (string) file_get_contents((string) self::path());
+        $html = self::replace('#<title>.*?</title>#s', '<title>'.e($title).'</title>', $html);
+
+        foreach ([['name', 'description', $description], ['name', 'robots', 'noindex, follow'], ['property', 'og:title', $title], ['property', 'og:description', $description], ['name', 'twitter:title', $title], ['name', 'twitter:description', $description]] as [$attribute, $name, $value]) {
+            $html = self::meta($html, $attribute, $name, $value);
+        }
+
+        return $html;
     }
 
     private static function meta(string $html, string $attribute, string $name, string $value): string

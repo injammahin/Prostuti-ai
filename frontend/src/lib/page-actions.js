@@ -18,15 +18,21 @@ export async function copyText(text) {
 
 /** A link to a question opens its explanation too. */
 export function openTarget(hash) {
-  const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)))
+  const target = hash && document.getElementById(hash.startsWith("#question=") ? "report" : decodeURIComponent(hash.slice(1)))
   if (!target) return
   target.querySelector("details")?.setAttribute("open", "")
   target.scrollIntoView()
 }
 
+/** The question a visitor came to report: "/contact#question=12" (older links had "?question=12"). */
+function reportedQuestion() {
+  const { hash, search } = window.location
+  return new URLSearchParams(hash.slice(1)).get("question") ?? new URLSearchParams(search).get("question")
+}
+
 /** "Report a wrong answer" brings the question's number along. */
 export function preparePage() {
-  const id = new URLSearchParams(window.location.search).get("question")
+  const id = reportedQuestion()
   const note = document.querySelector("[data-report-question]")
   if (!note) return
   note.hidden = !/^\d+$/.test(id ?? "")
@@ -37,7 +43,7 @@ async function sendReport(form) {
   const result = form.querySelector("[data-report-result]")
   const button = form.querySelector("button[type=submit]")
   const fields = new FormData(form)
-  const id = new URLSearchParams(window.location.search).get("question")
+  const id = reportedQuestion()
   const isQuestion = /^\d+$/.test(id ?? "")
   const email = fields.get("email")
   button.disabled = true

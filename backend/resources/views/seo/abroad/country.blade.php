@@ -11,7 +11,7 @@
         <div class="absolute inset-0 -z-10 bg-gradient-to-t from-abroad-ink via-abroad-ink/45 to-transparent"></div>
         <div class="mx-auto w-full max-w-6xl px-4 pt-32 pb-10 text-white [&_a]:text-white [&_nav]:text-slate-200">
             @include('seo.partials.crumbs')
-            <h1 class="flex flex-wrap items-center gap-4 text-4xl font-extrabold tracking-tight md:text-6xl"><img src="/images/abroad/flags/{{ $country['slug'] }}.svg" alt="{{ $t('Flag of :name', [':name' => $country['name']]) }}" width="66" height="44" class="h-9 w-[54px] rounded-[4px] object-cover md:h-11 md:w-[66px]">{{ $t('Study in :in', [':in' => $country['in']]) }}</h1>
+            <div class="flex flex-wrap items-center gap-4"><img src="/images/abroad/flags/{{ $country['slug'] }}.svg" alt="{{ $t('Flag of :name', [':name' => $country['name']]) }}" width="66" height="44" class="h-9 w-[54px] rounded-[4px] object-cover md:h-11 md:w-[66px]"><h1 class="text-4xl font-extrabold tracking-tight md:text-6xl">{{ $t('Study in :in', [':in' => $country['in']]) }}</h1></div>
             <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-100">{{ $country['tagline'] }}</p>
             <p class="mt-5 inline-flex items-center gap-2 rounded-[5px] bg-abroad-teal px-3 py-1.5 text-sm font-bold text-abroad-ink">@include('seo.abroad.icon', ['name' => 'shield', 'class' => 'size-4']){{ $t('Last checked :date', [':date' => $checked]) }}</p>
         </div>

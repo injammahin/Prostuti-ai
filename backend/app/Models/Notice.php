@@ -246,15 +246,19 @@ class Notice extends Model
         return $this->title_bn ?: $this->title;
     }
 
+    /** At most this many posts of one circular are described for job search. */
+    private const JOB_POSTINGS = 10;
+
     /**
-     * Structured data for job search (schema.org JobPosting): only while applications are open, as search engines ask.
+     * Structured data for job search (schema.org JobPosting), one for each post: only while applications are open, as
+     * search engines ask. Nothing is guessed: pay is left out because circulars here are stored without it.
      *
-     * @return array<string, mixed>|null
+     * @return list<array<string, mixed>>
      */
-    public function jobPosting(): ?array
+    public function jobPostings(): array
     {
         if (! $this->isCircular() || ! $this->apply_until || $this->currentStatus() === 'closed') {
-            return null;
+            return [];
         }
 
         $posts = collect($this->posts ?? [])->filter(fn (array $post): bool => filled($post['name'] ?? null));
@@ -268,19 +272,23 @@ class Notice extends Model
             filled($this->apply_url) ? '<p><strong>Apply:</strong> '.e($this->apply_url).'</p>' : null,
         ])->filter()->join('');
         $site = $this->officialSite();
-        $total = (int) preg_replace('/\D/', '', (string) $this->totalVacancies());
+        $number = fn (mixed $value): ?int => ((int) preg_replace('/\D/', '', (string) $value)) ?: null;
+        $roles = $posts->isEmpty() ? collect([['name' => $this->post_name ?: $this->title, 'vacancies' => $this->totalVacancies()]]) : $posts->unique('name')->take(self::JOB_POSTINGS);
 
-        return array_filter([
+        return $roles->map(fn (array $post): array => array_filter([
             '@type' => 'JobPosting',
-            'title' => Str::limit($posts->pluck('name')->take(3)->join(', ') ?: $this->title, 100, '…'),
+            'title' => Str::limit((string) $post['name'], 100, '…'),
+            'identifier' => ['@type' => 'PropertyValue', 'name' => $this->org, 'value' => $this->slug.'-'.Str::slug(Str::limit((string) $post['name'], 60, ''))],
             'description' => $description,
             'datePosted' => ($this->published_on ?? $this->created_at)?->toDateString(),
             'validThrough' => $this->apply_until->copy()->setTimezone('Asia/Dhaka')->setTime(23, 59, 59)->toIso8601String(),
             'hiringOrganization' => array_filter(['@type' => 'Organization', 'name' => $this->org, 'sameAs' => $site['url'] ?? null]),
             'jobLocation' => ['@type' => 'Place', 'address' => ['@type' => 'PostalAddress', 'addressCountry' => 'BD']],
-            'totalJobOpenings' => $total > 0 ? $total : null,
+            // Posts with a grade are permanent jobs on the national pay scale.
+            'employmentType' => filled($post['grade'] ?? null) ? 'FULL_TIME' : null,
+            'totalJobOpenings' => $number($post['vacancies'] ?? null),
             'directApply' => false,
-        ], fn (mixed $value): bool => $value !== null);
+        ], fn (mixed $value): bool => $value !== null))->values()->all();
     }
 
     /**

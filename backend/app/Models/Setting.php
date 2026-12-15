@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Services\PageShell;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Cache;
@@ -56,6 +57,22 @@ class Setting extends Model
     }
 
     /**
+     * The message above every public page, while the admin has it on.
+     *
+     * @return array{text: string, link: ?string, tone: string}|null
+     */
+    public static function announcement(): ?array
+    {
+        $settings = self::values();
+
+        return $settings['announcement_enabled'] && filled($settings['announcement_text']) ? [
+            'text' => $settings['announcement_text'],
+            'link' => $settings['announcement_link'] ?: null,
+            'tone' => $settings['announcement_tone'],
+        ] : null;
+    }
+
+    /**
      * @param  array<string, mixed>  $values
      */
     public static function put(array $values): void
@@ -67,6 +84,7 @@ class Setting extends Model
         }
 
         Cache::forget(self::CACHE_KEY);
+        PageShell::refresh(); // the announcement is part of every public page
     }
 
     /**

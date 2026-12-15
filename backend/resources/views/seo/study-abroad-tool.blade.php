@@ -1,9 +1,13 @@
 <div class="bn mx-auto max-w-6xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.study-hero', ['kicker' => e($en).' · Free tool', 'heading' => $bn, 'lead' => $about])
 
-    <div data-tool="{{ $slug }}" data-props="{{ json_encode($props, JSON_UNESCAPED_UNICODE) }}" class="mt-8 min-h-64 rounded-3xl border border-slate-200 bg-white p-5 md:p-8">
+    <div data-tool="{{ $slug }}" data-props="{{ json_encode($props, JSON_UNESCAPED_UNICODE) }}" class="mt-8 min-h-[30rem] rounded-3xl border border-slate-200 bg-white p-5 md:p-8">
         <p class="text-sm text-slate-500">টুলটি লোড হচ্ছে…</p>
     </div>
+
+    @if ($slug === 'bank-statement-calculator')
+        @include('seo.partials.bank-statement-guide')
+    @endif
 
     @include('seo.partials.study-disclaimer')
 

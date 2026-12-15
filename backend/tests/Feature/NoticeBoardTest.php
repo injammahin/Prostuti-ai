@@ -65,7 +65,8 @@ class NoticeBoardTest extends TestCase
         Notice::factory()->create(['title' => 'Bank circular', 'exam_id' => $exam->id]);
         Notice::factory()->create(['title' => 'Health job', 'org' => 'Ministry of Health']);
 
-        $this->get('/notices/category/bank')->assertOk()->assertSee('Bank circular')->assertDontSee('Health job')->assertSee('noindex, follow', false);
+        $this->get('/notices/category/bank')->assertOk()->assertSee('Bank circular')->assertDontSee('Health job')->assertDontSee('noindex')->assertSee('href="/bank-jobs"', false);
+        $this->get('/notices/category/ntrca')->assertOk()->assertSee('noindex, follow', false);
         $this->get('/notices/category/govt')->assertOk()->assertSee('Health job');
         $this->get('/notices?category=bank')->assertRedirect('/notices/category/bank')->assertStatus(301);
         $this->get('/notices?category=bank&page=1')->assertRedirect('/notices/category/bank')->assertStatus(301);

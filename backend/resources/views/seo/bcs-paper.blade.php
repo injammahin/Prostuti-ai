@@ -9,7 +9,7 @@
     <p class="mt-5 leading-relaxed">{{ $paper['name_bn'] }}{{ $paper['special'] ? ' (বিশেষ)' : '' }} প্রিলিমিনারি পরীক্ষা{{ $paper['date'] ? ' '.\App\Services\Bangla::date($paper['date']).' তারিখে' : '' }} অনুষ্ঠিত হয়। প্রশ্ন ছিল {{ $bn($paper['total']) }}টি, পূর্ণমান {{ $bn($paper['marks']) }}। এই পাতায় {{ $bn(count($questions)) }}টি প্রশ্ন সঠিক উত্তরসহ দেওয়া আছে@if ($explained), এর মধ্যে {{ $bn($explained) }}টির ব্যাখ্যা আছে@endif। একই প্রশ্ন অন্য বিসিএসেও এলে সেটির নাম ও সাল প্রশ্নের নিচে লেখা আছে।</p>
     <p class="mt-2 text-sm leading-relaxed text-muted-foreground" lang="en">{{ $paper['name'] }} preliminary{{ $paper['special'] ? ' (special)' : '' }} question solution{{ $paper['year'] ? ', held in '.$paper['year'] : '' }}: {{ count($questions) }} of {{ $paper['total'] }} questions with the correct answer. Answers are prepared by bd3schools; BPSC does not publish an answer key with explanations. Free to read online.</p>
     <p class="no-print mt-5 flex flex-wrap gap-3">
-        <a href="/bcs-papers/{{ $paper['number'] }}" class="inline-flex h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">অ্যাপে অনুশীলন করুন</a>
+        <a href="/app/bcs-papers/{{ $paper['number'] }}" rel="nofollow" class="inline-flex h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">অ্যাপে অনুশীলন করুন</a>
         @if ($pdf)<a href="{{ $pdf }}" download class="inline-flex h-11 items-center rounded-full border px-6 font-semibold">PDF ডাউনলোড করুন</a>@endif
         <button type="button" data-open-details="সব ব্যাখ্যা বন্ধ করুন" class="inline-flex h-11 items-center rounded-full border px-6 font-semibold">সব ব্যাখ্যা খুলুন</button>
     </p>

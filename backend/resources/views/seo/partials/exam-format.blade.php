@@ -12,4 +12,9 @@
         </section>
     @endif
 @endforeach
-<p class="mt-3 text-sm"><a href="/exams/{{ $exam['slug'] }}" class="font-semibold text-primary">{{ $exam['name'] }}: full syllabus and mark distribution</a></p>
+@if (($syllabus = \App\Services\ExamPages::syllabusPath($exam['slug'])) === "/exams/{$exam['slug']}")
+    <p class="mt-3 text-sm"><a href="{{ $syllabus }}" class="font-semibold text-primary">{{ $exam['name'] }}: full syllabus and mark distribution</a></p>
+@else
+    <p class="mt-3 text-sm text-muted-foreground" lang="en">{{ $exam['org'] }} · Syllabus: {{ $exam['syllabusVersion'] }}</p>
+    @include('seo.partials.exam-questions')
+@endif

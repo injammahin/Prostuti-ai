@@ -205,7 +205,7 @@ class ReferencePages
             ->map(fn (int $number): array => [...PastPapers::label($number), 'path' => ExamPages::paperPath($number), 'pdf' => "/downloads/bcs-pdfs/{$number}th-bcs-question-solution-pdf.pdf"])
             ->filter(fn (array $paper): bool => $shell && is_file(dirname($shell).$paper['pdf']))
             ->values();
-        $exams = collect(PageShell::content()['exams'] ?? [])->map(fn (array $exam): array => ['name' => $exam['nameBn'] ?? $exam['name'], 'en' => $exam['name'], 'path' => "/exams/{$exam['slug']}"]);
+        $exams = collect(PageShell::content()['exams'] ?? [])->map(fn (array $exam): array => ['name' => $exam['nameBn'] ?? $exam['name'], 'en' => $exam['name'], 'path' => ExamPages::syllabusPath($exam['slug'])]);
         $circulars = Notice::query()->published()->where('type', 'circular')->orderByDesc('published_on')->limit(8)->get(['slug', 'title', 'title_bn', 'published_on']);
 
         return new PublicPage(

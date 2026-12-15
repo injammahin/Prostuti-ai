@@ -24,7 +24,7 @@
     <ul class="grid gap-3 md:grid-cols-2">
         @foreach ($exams as $exam)
             <li class="card p-4">
-                <h3 class="font-semibold"><a href="/exams/{{ $exam['slug'] }}">{{ $exam['name'] }}</a></h3>
+                <h3 class="font-semibold"><a href="{{ \App\Services\ExamPages::syllabusPath($exam['slug']) }}">{{ $exam['name'] }}</a></h3>
                 <p class="bn text-sm text-muted-foreground" lang="bn">{{ $exam['nameBn'] }} · {{ $exam['orgShort'] }}</p>
                 <p class="mt-2 text-sm text-muted-foreground">{{ $exam['summary'] }}</p>
             </li>

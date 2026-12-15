@@ -24,7 +24,7 @@ class PublicPagesTest extends TestCase
         File::ensureDirectoryExists($this->folder);
         File::put("{$this->folder}/index.html", '<!doctype html><html lang="en"><head><title>Shell</title><meta name="description" content="Shell" /><meta name="robots" content="index, follow" /><meta property="og:title" content="Shell" /></head><body><div id="root"></div><script type="module" src="/assets/app.js"></script></body></html>');
         File::put("{$this->folder}/seo-content.json", json_encode([
-            'faqs' => [['What is bd3schools?', 'A free website.']], 'features' => [], 'steps' => [],
+            'faqs' => [['What is bd3schools?', 'A free website.', 'bd3schools কী?', 'একটি ফ্রি ওয়েবসাইট।']], 'features' => [], 'steps' => [],
             'exams' => [['slug' => 'ntrca', 'name' => 'NTRCA', 'nameBn' => 'এনটিআরসিএ', 'orgShort' => 'NTRCA', 'org' => 'NTRCA', 'summary' => 'Teacher exam.', 'syllabusVersion' => '2025', 'stages' => [['type' => 'MCQ', 'marks' => 100, 'duration' => '1 hour', 'negative' => '0.25', 'pass' => '40%', 'subjects' => [['Bangla', 'বাংলা', 25]]]]]],
             'tools' => ['photoResizer' => ['path' => '/photo-signature-resizer', 'title' => 'ছবি রিসাইজার | bd3schools', 'description' => 'ছবি ৩০০×৩০০।', 'h1' => 'ছবি ও স্বাক্ষর রিসাইজার', 'h1En' => 'Photo & Signature Resizer', 'intro' => 'ভূমিকা।', 'sections' => [['heading' => 'মাপ', 'list' => ['ছবি ৩০০ × ৩০০ পিক্সেল']]], 'faq' => [['ছবির সাইজ কত?', '৩০০ × ৩০০।']]]],
             'legal' => ['updated' => '2026-11-25', 'pages' => ['about' => ['title' => ['About bd3schools', 'সম্পর্কে'], 'seo' => 'About Us | সম্পর্কে | bd3schools', 'description' => 'About us.', 'sections' => [['Who', 'কে', [['We are independent.', 'স্বাধীন']]]]]]],
@@ -161,12 +161,12 @@ class PublicPagesTest extends TestCase
     {
         $titles = [];
 
-        foreach (['/', '/blog', '/notices', '/calendar', '/exams', '/exams/ntrca', '/daily', '/about', '/contact'] as $path) {
+        foreach (['/', '/blog', '/notices', '/calendar', '/exams', '/ntrca', '/daily', '/about', '/contact'] as $path) {
             $html = $this->get($path)->assertOk()->getContent();
             preg_match('#<title>(.*?)</title>#', $html, $title);
             $titles[] = $title[1];
             $this->assertSame(1, substr_count($html, '<h1'), $path);
-            $this->assertStringContainsString('<link rel="canonical" data-server href="https://bd3schools.com'.$path.'" />', $html);
+            $this->assertSame($path !== '/ntrca', str_contains($html, '<link rel="canonical" data-server href="https://bd3schools.com'.$path.'" />'), $path);
         }
 
         $this->assertSame($titles, array_unique($titles));

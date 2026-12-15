@@ -39,8 +39,22 @@ class SitemapController extends Controller
     public function section(string $section): Response
     {
         return $this->xml($section, fn (): string => view('seo.sitemap', [
+            'alternates' => $section === 'study-abroad' ? $this->languages($this->urls($section)->keys()) : [],
             'urls' => $this->urls($section)->mapWithKeys(fn (?Carbon $changed, string $path): array => [PublicPage::absolute($path) => $changed]),
         ])->render());
+    }
+
+    /**
+     * The same study-abroad page in the other language.
+     *
+     * @param  Collection<int, string>  $paths
+     * @return array<string, array<string, string>> address => language => address
+     */
+    private function languages(Collection $paths): array
+    {
+        return $paths->mapWithKeys(fn (string $path): array => [
+            PublicPage::absolute($path) => array_map(PublicPage::absolute(...), StudyAbroadPages::resolve($path)?->alternates ?? []),
+        ])->filter()->all();
     }
 
     /**
@@ -88,7 +102,7 @@ class SitemapController extends Controller
             ...ReferencePages::paths(),
             ...(isset($content['advertise']) ? ['/advertise' => Carbon::parse($content['advertise']['updated'])] : []),
             ...LiveExam::query()->published()->orderByDesc('starts_at')->get(['slug', 'updated_at'])->mapWithKeys(fn (LiveExam $e): array => ["/live-exam/{$e->slug}" => $e->updated_at]),
-            ...collect($content['exams'] ?? [])->mapWithKeys(fn (array $exam): array => ["/exams/{$exam['slug']}" => null]),
+            ...collect($content['exams'] ?? [])->mapWithKeys(fn (array $exam): array => ["/exams/{$exam['slug']}" => null])->reject(fn (?Carbon $changed, string $path): bool => ExamPages::moved($path) !== null),
             ...ExamPages::paths()->reject(fn (Carbon $changed, string $path): bool => $path === '/bcs' || str_starts_with($path, '/bcs/')),
             ...collect($content['legal']['pages'] ?? [])->map(fn (): ?Carbon => $legal)->mapWithKeys(fn (?Carbon $changed, string $key): array => ["/{$key}" => $changed]),
         ]);
@@ -111,10 +125,12 @@ class SitemapController extends Controller
     {
         $urls = collect(['/admission' => now()]);
         $institutions = AdmissionInstitution::query()->active()->with('units')->get();
+        // Units without any question yet wait until they have some; their pages stay open.
+        $ready = AdmissionQuestionSet::query()->where('status', AdmissionQuestionSet::STATUS_PUBLISHED)->distinct()->pluck('admission_unit_id')->all();
 
         foreach ($institutions as $inst) {
             $urls->put("/admission/{$inst->code}", $inst->updated_at);
-            foreach ($inst->units as $unit) {
+            foreach ($inst->units->whereIn('id', $ready) as $unit) {
                 $unitSlug = $unit->slug ?: $unit->code;
                 $urls->put("/admission/{$inst->code}/{$unitSlug}", $unit->updated_at);
             }

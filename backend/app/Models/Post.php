@@ -11,6 +11,7 @@ use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
@@ -47,6 +48,30 @@ class Post extends Model
     public function scopePublished(Builder $query): void
     {
         $query->where('is_published', true)->whereNotNull('published_at')->where('published_at', '<=', now());
+    }
+
+    /** Words of an address that say nothing about its topic. */
+    private const COMMON_WORDS = ['bcs', 'job', 'exam', 'exams', 'preparation', 'guide', 'question', 'questions', 'solution', 'for', 'the', 'and', 'to', 'how', 'of', 'in', 'pdf', '2026', '2027', 'bangla', 'bangladesh'];
+
+    /**
+     * The published articles closest to this one: by the words of their address and their tags, then the same category.
+     *
+     * @return Collection<int, Post>
+     */
+    public function related(int $limit = 6): Collection
+    {
+        $words = fn (string $slug): array => array_diff(explode('-', $slug), self::COMMON_WORDS);
+        $tags = fn (Post $post): array => array_map(mb_strtolower(...), $post->tags ?? []);
+        [$ownWords, $ownTags] = [$words($this->slug), $tags($this)];
+
+        $ids = self::query()->published()->whereKeyNot($this->id)->orderByDesc('published_at')->get(['id', 'slug', 'tags', 'category', 'lang'])
+            ->sortByDesc(fn (Post $other): int => 3 * count(array_intersect($ownWords, $words($other->slug)))
+                + 2 * count(array_intersect($ownTags, $tags($other)))
+                + ($other->category === $this->category ? 2 : 0)
+                + ($other->lang === $this->lang ? 1 : 0))
+            ->take($limit)->pluck('id');
+
+        return self::query()->whereKey($ids)->get()->sortBy(fn (Post $post): int => (int) $ids->search($post->id))->values()->toBase();
     }
 
     /** Its address: solutions of BCS papers have their own pages under /bcs. */

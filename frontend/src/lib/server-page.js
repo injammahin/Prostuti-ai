@@ -6,9 +6,10 @@ function read() {
   const main = document.getElementById("root")?.querySelector("main")
   const element = document.getElementById("server-data")
   try {
-    const { path, data } = JSON.parse(element?.textContent ?? "null") ?? {}
+    const { path, data, announcement } = JSON.parse(element?.textContent ?? "null") ?? {}
     return {
       path,
+      announcement,
       data: data ?? {},
       content: main?.firstElementChild ? main : null,
       title: document.title,

@@ -38,13 +38,12 @@
     <meta name="twitter:description" content="বিসিএস, ব্যাংক, প্রাইমারি ও ভর্তি পরীক্ষার ফ্রি প্রস্তুতি: বিগত প্রশ্ন সমাধান, মডেল টেস্ট ও চাকরির নোটিশ।" />
     <meta name="twitter:image" content="https://bd3schools.com/og/home.png" />
 
-    <!-- Preconnect Fonts -->
+    <!-- The API -->
     <link rel="preconnect" href="%VITE_API_ORIGIN%" crossorigin />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" /></noscript>
+
+    <!-- The site's own copies of its fonts, asked for at once so text does not move when they arrive -->
+    <link rel="preload" href="/src/assets/fonts/noto-sans-bengali.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     <!-- Google Analytics 4 (only on the live site). Page views are sent by the app on every route change (App.jsx PageTracker). -->
     <script>

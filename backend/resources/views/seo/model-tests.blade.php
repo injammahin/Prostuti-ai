@@ -11,14 +11,14 @@
         @if ($tests->isNotEmpty())
             <a href="/app/model-test" class="inline-flex h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">মডেল টেস্ট শুরু করুন</a>
         @endif
-        <a href="/bcs-papers" @class(['inline-flex h-11 items-center rounded-full px-6 font-semibold', 'border' => $tests->isNotEmpty(), 'bg-primary text-primary-foreground' => $tests->isEmpty()])>বিসিএসের পুরো প্রশ্নপত্রে পরীক্ষা দিন</a>
+        <a href="/app/bcs-papers" rel="nofollow" @class(['inline-flex h-11 items-center rounded-full px-6 font-semibold', 'border' => $tests->isNotEmpty(), 'bg-primary text-primary-foreground' => $tests->isEmpty()])>বিসিএসের পুরো প্রশ্নপত্রে পরীক্ষা দিন</a>
         <a href="/app/practice" class="inline-flex h-11 items-center rounded-full border px-6 font-semibold">বিষয়ভিত্তিক অনুশীলন</a>
     </p>
     @foreach ($tests as $slug => $own)
         <h2 class="mt-9 text-xl font-bold">{{ $exams[$slug]['nameBn'] ?? $slug }} <span class="text-muted-foreground" lang="en">({{ $exams[$slug]['name'] ?? $slug }} model test)</span></h2>
         @include('seo.partials.tests', ['tests' => $own, 'details' => true])
         @if ($path = \App\Services\ExamPages::examPath($slug))
-            <p class="mt-3"><a href="{{ $path }}" class="font-semibold text-primary">প্রশ্ন ও সমাধান দেখুন</a> · <a href="/exams/{{ $slug }}" class="font-semibold text-primary">সিলেবাস ও নম্বর বণ্টন</a></p>
+            <p class="mt-3"><a href="{{ $path }}" class="font-semibold text-primary">প্রশ্ন ও সমাধান দেখুন</a> · <a href="{{ \App\Services\ExamPages::syllabusPath($slug) }}" class="font-semibold text-primary">সিলেবাস ও নম্বর বণ্টন</a></p>
         @endif
     @endforeach
     <h2 class="mt-9 text-xl font-bold">পুরো বিসিএস প্রশ্নপত্রে মডেল টেস্ট <span class="text-muted-foreground" lang="en">(full BCS papers)</span></h2>

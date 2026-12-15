@@ -92,6 +92,15 @@ class ExamPages
         return $address === false ? null : "/{$address}";
     }
 
+    /** Syllabus pages that became part of the page with the exam's questions. */
+    private const MERGED_EXAMS = ['ntrca' => '/ntrca', 'primary-teacher' => '/primary-teacher', 'combined-bank' => '/bank-jobs'];
+
+    /** The page with an exam's syllabus and marks. */
+    public static function syllabusPath(string $exam): string
+    {
+        return self::MERGED_EXAMS[$exam] ?? "/exams/{$exam}";
+    }
+
     /**
      * Where an old or misspelled address now lives ("/blog/41th-bcs-question-solution-pdf", "/bcs/48").
      */
@@ -101,7 +110,21 @@ class ExamPages
             return '/daily';
         }
 
+        if (str_starts_with($path, '/exams/')) {
+            return self::MERGED_EXAMS[substr($path, strlen('/exams/'))] ?? null;
+        }
+
+        // A week's current affairs have one page; its copy in the blog leads there.
+        if (preg_match('#^/blog/current-affairs-(\d{4}-\d{2}-\d{2})$#', $path, $matches)) {
+            return "/current-affairs/week/{$matches[1]}";
+        }
+
+        if ($path === '/bcs-papers') {
+            return '/bcs';
+        }
+
         if (! preg_match('#^/blog/(\d+)(?:st|nd|rd|th)-bcs-(?:question-solution-pdf|preliminary-question-solution)$#', $path, $matches)
+            && ! preg_match('#^/bcs-papers/(\d+)$#', $path, $matches)
             && ! preg_match('#^/bcs/(\d+)(?:(?:st|nd|rd|th)(?:-bcs(?:-question-solution(?:-pdf)?)?)?)?$#', $path, $matches)) {
             return null;
         }

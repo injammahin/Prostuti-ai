@@ -33,7 +33,10 @@ class StudyAbroadPages
         'ielts-band-calculator' => ['IELTS ব্যান্ড ক্যালকুলেটর', 'IELTS Band Calculator', 'চার অংশের ব্যান্ড দিয়ে অফিসিয়াল রাউন্ডিং নিয়মে ওভারঅল ব্যান্ড বের করুন।'],
     ];
 
-    private const HUB = ['Home' => '/', 'বিদেশে উচ্চশিক্ষা' => '/study-abroad'];
+    /** The Bangla home page: /study-abroad itself opens the English one. */
+    public const HOME = '/study-abroad/bn';
+
+    private const HUB = ['Home' => '/', 'বিদেশে উচ্চশিক্ষা' => self::HOME];
 
     public static function resolve(string $path): ?PublicPage
     {
@@ -42,10 +45,13 @@ class StudyAbroadPages
 
         return match (true) {
             $parts[0] === 'en' => StudyAbroadEnglish::resolve($path),
-            $parts === [''] => self::hub(),
+            $parts === ['bn'] => self::hub(),
             $parts === ['scholarships'] => self::scholarships(null),
             $parts === ['scholarships', '2027'] => self::scholarships(2027),
             $parts === ['tools'] => self::tools(),
+            $parts === ['tests'] => self::tests(),
+            $parts === ['compare'] => self::compare(),
+            $parts === ['resources'] => self::resources(),
             count($parts) === 2 && $parts[0] === 'tools' => self::tool($parts[1]),
             count($parts) === 1 && isset($tests[$parts[0]]) => self::test($parts[0]),
             count($parts) === 1 => self::country($parts[0]),
@@ -60,7 +66,7 @@ class StudyAbroadPages
     public static function paths(): Collection
     {
         $checked = Carbon::parse(self::data()['checked']);
-        $paths = ['/study-abroad', '/study-abroad/scholarships', '/study-abroad/scholarships/2027', '/study-abroad/tools'];
+        $paths = [self::HOME, '/study-abroad/scholarships', '/study-abroad/scholarships/2027', '/study-abroad/tools', '/study-abroad/tests', '/study-abroad/compare', '/study-abroad/resources'];
 
         foreach (self::countries() as $country) {
             $paths[] = "/study-abroad/{$country['slug']}";
@@ -86,8 +92,8 @@ class StudyAbroadPages
             ['এজেন্ট ছাড়া কি নিজে আবেদন করা যায়?', 'হ্যাঁ। বিশ্ববিদ্যালয় ও ভিসা — দুটোর আবেদনই অফিসিয়াল ওয়েবসাইটে নিজে করা যায়। এজেন্ট নিলে তাদের রেকর্ড যাচাই করুন, কখনো ভুয়া কাগজ দেবেন না।'],
         ];
 
-        return self::page('/study-abroad', 'বিদেশে উচ্চশিক্ষা গাইড: খরচ, ভিসা, স্কলারশিপ | Study Abroad', 'বাংলাদেশ থেকে বিদেশে উচ্চশিক্ষার সম্পূর্ণ গাইড: কানাডা, অস্ট্রেলিয়া, যুক্তরাষ্ট্র, যুক্তরাজ্য, জার্মানি, মালয়েশিয়া, জাপান ও কোরিয়ার ভিসা খরচ, ব্যাংক ব্যালান্স, স্কলারশিপ ও ক্যালকুলেটর — অফিসিয়াল সূত্রসহ।', 'seo.study-abroad', [
-            'countries' => self::countries(), 'faq' => $faq, 'tests' => self::data()['tests'], 'tools' => self::TOOLS,
+        return self::page(self::HOME, 'বিদেশে উচ্চশিক্ষা গাইড: খরচ, ভিসা, স্কলারশিপ | Study Abroad', 'বাংলাদেশ থেকে বিদেশে উচ্চশিক্ষার সম্পূর্ণ গাইড: কানাডা, অস্ট্রেলিয়া, যুক্তরাষ্ট্র, যুক্তরাজ্য, জার্মানি, মালয়েশিয়া, জাপান ও কোরিয়ার ভিসা খরচ, ব্যাংক ব্যালান্স, স্কলারশিপ ও ক্যালকুলেটর — অফিসিয়াল সূত্রসহ।', 'seo.abroad.home', [
+            'faq' => $faq, 'stats' => StudyAbroadEnglish::stats(count(self::TOOLS)), 'search' => self::searchIndex(),
         ], [self::itemList('Study abroad guides for Bangladeshi students', self::countries()->mapWithKeys(fn (array $c): array => ["{$c['name_bn']} ({$c['name_en']})" => "/study-abroad/{$c['slug']}"])->all()), ReferencePages::faqLd($faq)], self::HUB);
     }
 
@@ -102,8 +108,9 @@ class StudyAbroadPages
         $title = "{$country['in_bn']} উচ্চশিক্ষা ".self::year().": খরচ, ভিসা ও কাজ | Study in {$country['name_en']}";
         $description = PublicPage::fit("বাংলাদেশ থেকে {$country['in_bn']} পড়তে যাওয়ার সম্পূর্ণ গাইড: ভিসা ফি, ব্যাংক ব্যালান্স, প্রয়োজনীয় কাগজ, আবেদনের ধাপ, ইনটেক, পড়ার সময় কাজ ও পড়া শেষে ভিসা — অফিসিয়াল সূত্রসহ।", 160);
 
-        return self::page($path, $title, $description, 'seo.study-abroad-country', [
-            'country' => $country, 'others' => self::countries()->where('slug', '!=', $slug)->values(), 'topics' => self::TOPICS,
+        return self::page($path, $title, $description, 'seo.abroad.country', [
+            'country' => self::guideCountries()->firstWhere('slug', $slug), 'faq' => $country['faq'], 'scholarships' => collect(self::data()['scholarships'])->where('country', $slug),
+            'others' => self::guideCountries()->where('slug', '!=', $slug)->take(4)->values(), 'topics' => self::TOPICS,
         ], [
             self::article($path, $title, $description),
             ReferencePages::faqLd($country['faq']),
@@ -178,9 +185,14 @@ class StudyAbroadPages
             ['MEXT স্কলারশিপে মাসে কত টাকা দেয়?', 'রিসার্চ শিক্ষার্থীদের মাসিক ¥143,000–145,000 ও টিউশন মওকুফ (JASSO অনুযায়ী)।'],
         ];
 
-        return self::page($path, $title, PublicPage::fit($description, 160), 'seo.study-abroad-scholarships', [
-            'scholarships' => collect(self::data()['scholarships'])->map(fn (array $s): array => [...$s, 'country_bn' => self::countries()->firstWhere('slug', $s['country'])['name_bn']]),
-            'year' => $year, 'yearBn' => $yearBn, 'faq' => $faq,
+        return self::page($path, $title, PublicPage::fit($description, 160), 'seo.abroad.scholarships', [
+            'scholarships' => collect(self::data()['scholarships'])->map(fn (array $s): array => [...$s, 'who' => $s['bd'], 'open' => StudyAbroadEnglish::data()['scholarships'][$s['slug']]['open'], 'funded' => StudyAbroadEnglish::data()['scholarships'][$s['slug']]['funded'], 'country_name' => self::countries()->firstWhere('slug', $s['country'])['name_bn']]),
+            'faq' => $faq,
+            ...($year ? [
+                'heading' => "স্কলারশিপ {$yearBn}: বিদেশে পড়ার সরকারি বৃত্তি",
+                'lead' => "{$yearBn} সালে ভর্তির জন্য কোন স্কলারশিপের আবেদন বন্ধ হয়ে গেছে আর কোনটির জন্য এখনই প্রস্তুতি নেবেন, অফিসিয়াল লিংকসহ।",
+                'note' => "বড় সরকারি স্কলারশিপের আবেদন সাধারণত ভর্তির ৯ থেকে ১২ মাস আগে বন্ধ হয়। তাই {$yearBn} সালে ভর্তির অনেক আবেদন ইতিমধ্যে বন্ধ। পরের চক্রের জন্য এখনই IELTS, রেফারেন্স ও স্টেটমেন্ট প্রস্তুত করুন।",
+            ] : []),
         ], [self::article($path, $title, $description), ReferencePages::faqLd($faq)], [...self::HUB, 'স্কলারশিপ' => '/study-abroad/scholarships', ...($year ? [$yearBn => $path] : [])], 'article');
     }
 
@@ -197,11 +209,90 @@ class StudyAbroadPages
         ], [self::article($path, $title, $description), ReferencePages::faqLd($faq)], [...self::HUB, $test['name'] => $path], 'article');
     }
 
+    private static function tests(): PublicPage
+    {
+        $path = '/study-abroad/tests';
+        $title = 'IELTS, PTE, Duolingo না GRE: কোন পরীক্ষা দেবেন?';
+        $description = 'IELTS, PTE Academic, Duolingo English Test ও GRE-র স্কোর, সময়, মেয়াদ ও ফির তুলনা, প্রতিটির অফিসিয়াল লিংকসহ।';
+
+        return self::page($path, $title, $description, 'seo.abroad.tests', [
+            'tests' => collect(self::data()['tests'])->map(fn (array $test): array => [...$test, 'use' => $test['summary'], 'tip' => $test['tips'][0]]),
+        ], [self::article($path, $title, $description)], [...self::HUB, 'ইংরেজি পরীক্ষা' => $path], 'article');
+    }
+
+    private static function compare(): PublicPage
+    {
+        $path = '/study-abroad/compare';
+
+        return self::page($path, 'বিদেশে পড়ার দেশ তুলনা: খরচ, ভিসা ও কাজের নিয়ম', 'কানাডা, অস্ট্রেলিয়া, যুক্তরাষ্ট্র, যুক্তরাজ্য, জার্মানি, মালয়েশিয়া, জাপান ও দক্ষিণ কোরিয়ার ভিসা ফি, ব্যাংক ব্যালান্স ও কাজের নিয়ম পাশাপাশি।', 'seo.abroad.compare', [
+            'rows' => ['Money to show' => 'funds', 'Visa or processing fee' => 'fee', 'Work during term' => 'work', 'After graduation' => 'after'],
+        ], [], [...self::HUB, 'দেশ তুলনা' => $path]);
+    }
+
+    private static function resources(): PublicPage
+    {
+        $path = '/study-abroad/resources';
+
+        return self::page($path, 'বিদেশে পড়ার অফিসিয়াল ওয়েবসাইটের তালিকা', 'দেশভিত্তিক অফিসিয়াল ওয়েবসাইট: স্টুডেন্ট ভিসা, স্বীকৃত বিশ্ববিদ্যালয়ের তালিকা, স্কলারশিপ ও ইংরেজি পরীক্ষার লিংক এক জায়গায়।', 'seo.abroad.resources', [
+            'groups' => StudyAbroadEnglish::officialLinks()->mapWithKeys(fn (array $links, string $group): array => [self::countries()->firstWhere('name_en', $group)['name_bn'] ?? $group => $links]),
+        ], [], [...self::HUB, 'অফিসিয়াল লিংক' => $path]);
+    }
+
+    /**
+     * The countries in Bangla, in the same shape as StudyAbroadEnglish::countries(), for the pages both languages share.
+     *
+     * @return Collection<int, array<string, mixed>>
+     */
+    private static function guideCountries(): Collection
+    {
+        static $countries;
+
+        return $countries ??= self::countries()->map(function (array $country): array {
+            $english = StudyAbroadEnglish::countries()->firstWhere('slug', $country['slug']);
+
+            return [
+                ...$country,
+                ...self::texts()['countries'][$country['slug']],
+                'name' => $country['name_bn'],
+                'in' => $country['in_bn'],
+                'url' => "/study-abroad/{$country['slug']}",
+                'facts' => array_map(fn (array $fact): array => [$fact['label'], $fact['value'], $fact['source']], $country['facts']),
+                'work' => $country['work']['text'],
+                'after' => $country['work_after'],
+                'search' => $country['uni_search'],
+                'photo' => $english['photo'],
+                'bars' => $english['bars'],
+            ];
+        });
+    }
+
+    /**
+     * @return list<array{string, string, string}> [name, kind, address]
+     */
+    private static function searchIndex(): array
+    {
+        return [
+            ...self::guideCountries()->map(fn (array $c): array => ["{$c['in']} উচ্চশিক্ষা", $c['name_en'], $c['url']]),
+            ...self::guideCountries()->flatMap(fn (array $c): array => array_map(fn (string $university): array => [$university, $c['name'], "{$c['url']}#universities"], $c['universities'])),
+            ...collect(self::data()['scholarships'])->map(fn (array $s): array => [$s['name'], 'স্কলারশিপ', '/study-abroad/scholarships']),
+            ...collect(self::data()['tests'])->map(fn (array $test, string $slug): array => [$test['name'], 'পরীক্ষা', "/study-abroad/{$slug}"])->values(),
+            ...collect(self::TOOLS)->map(fn (array $tool, string $slug): array => [$tool[0], $tool[1], "/study-abroad/tools/{$slug}"])->values(),
+        ];
+    }
+
+    /**
+     * @return array{countries: array<string, array<string, mixed>>, roadmap: list<array{int, string, string}>, icons: array<string, string>, ui: array<string, string>}
+     */
+    public static function texts(): array
+    {
+        static $texts;
+
+        return $texts ??= json_decode((string) file_get_contents(resource_path('data/study-abroad-bn.json')), true);
+    }
+
     private static function tools(): PublicPage
     {
-        return self::page('/study-abroad/tools', 'বিদেশে পড়ার ক্যালকুলেটর ও টুলস: খরচ, ব্যাংক, IELTS, CGPA', 'বিদেশে পড়ার ৭টি ফ্রি টুল: খরচ ক্যালকুলেটর, ব্যাংক স্টেটমেন্ট ক্যালকুলেটর, যোগ্যতা যাচাই, স্কলারশিপ ফাইন্ডার, ডেডলাইন ট্র্যাকার, CGPA কনভার্টার ও IELTS ব্যান্ড ক্যালকুলেটর।', 'seo.study-abroad-tools', [
-            'tools' => self::TOOLS,
-        ], [self::itemList('Study abroad tools', collect(self::TOOLS)->mapWithKeys(fn (array $tool, string $slug): array => [$tool[0] => "/study-abroad/tools/{$slug}"])->all())], [...self::HUB, 'টুলস' => '/study-abroad/tools']);
+        return self::page('/study-abroad/tools', 'বিদেশে পড়ার ক্যালকুলেটর ও টুলস: খরচ, ব্যাংক, IELTS, CGPA', 'বিদেশে পড়ার ৭টি ফ্রি টুল: খরচ ক্যালকুলেটর, ব্যাংক স্টেটমেন্ট ক্যালকুলেটর, যোগ্যতা যাচাই, স্কলারশিপ ফাইন্ডার, ডেডলাইন ট্র্যাকার, CGPA কনভার্টার ও IELTS ব্যান্ড ক্যালকুলেটর।', 'seo.abroad.tools', [], [self::itemList('Study abroad tools', collect(self::TOOLS)->mapWithKeys(fn (array $tool, string $slug): array => [$tool[0] => "/study-abroad/tools/{$slug}"])->all())], [...self::HUB, 'টুলস' => '/study-abroad/tools']);
     }
 
     private static function tool(string $slug): ?PublicPage
@@ -236,20 +327,38 @@ class StudyAbroadPages
     {
         $countries = StudyAbroadEnglish::countries();
         $english = StudyAbroadEnglish::HOME.match (true) {
-            $path === '/study-abroad' => '',
-            in_array($path, ['/study-abroad/scholarships', '/study-abroad/tools', '/study-abroad/tools/cost-calculator', '/study-abroad/tools/ielts-band-calculator'], true),
+            $path === self::HOME => '',
+            in_array($path, ['/study-abroad/scholarships', '/study-abroad/tests', '/study-abroad/compare', '/study-abroad/resources', '/study-abroad/tools', '/study-abroad/tools/cost-calculator', '/study-abroad/tools/ielts-band-calculator'], true),
             $countries->contains(fn (array $country): bool => "/study-abroad/{$country['slug']}" === $path) => substr($path, strlen('/study-abroad')),
-            $path === '/study-abroad/ielts' => '/tests',
             default => null,
         };
-        $hasEnglish = $english !== StudyAbroadEnglish::HOME || $path === '/study-abroad';
+        $hasEnglish = $english !== StudyAbroadEnglish::HOME || $path === self::HOME;
+
+        $parent = $countries->first(fn (array $country): bool => str_starts_with($path, "/study-abroad/{$country['slug']}/"));
 
         return new PublicPage(
             path: $path,
             title: PublicPage::searchTitle($title),
             description: $description,
-            view: 'seo.abroad.bangla',
-            viewData: [...$viewData, 'inner' => $view, 'here' => $path, 'bangla' => $path, 'checked' => self::checkedBn(), 'nav' => $countries],
+            view: str_starts_with($view, 'seo.abroad.') ? $view : 'seo.abroad.bangla',
+            viewData: [
+                'countries' => self::guideCountries(),
+                'roadmap' => self::texts()['roadmap'],
+                'tools' => str_starts_with($view, 'seo.abroad.') ? collect(self::TOOLS)->map(fn (array $tool, string $slug): array => [$tool[0], $tool[2], self::texts()['icons'][$slug]])->all() : self::TOOLS,
+                ...$viewData,
+                'inner' => $view,
+                't' => fn (string $text, array $values = []): string => strtr(self::texts()['ui'][$text] ?? $text, $values),
+                'n' => fn (int|string $number): string => Bangla::digits((string) $number),
+                'link' => fn (string $page): string => match ($page) {
+                    '' => self::HOME,
+                    'guides' => StudyAbroadEnglish::HOME.'/guides',
+                    'tools/timeline-planner' => '/study-abroad/tools/deadline-tracker',
+                    default => "/study-abroad/{$page}",
+                },
+                'english' => false, 'nav' => self::guideCountries(), 'here' => $path,
+                'switchTo' => $hasEnglish ? $english : $parent['url'] ?? StudyAbroadEnglish::HOME,
+                'checked' => self::checkedBn(),
+            ],
             lang: 'bn',
             type: $type,
             jsonLd: $jsonLd,

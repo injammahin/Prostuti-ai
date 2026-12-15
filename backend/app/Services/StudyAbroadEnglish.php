@@ -46,6 +46,8 @@ class StudyAbroadEnglish
             $parts === ['tests'] => self::testPage(),
             $parts === ['tools'] => self::toolList(),
             $parts === ['resources'] => self::resources(),
+            $parts === ['guides'] => self::guides(),
+            count($parts) === 2 && $parts[0] === 'guides' => self::guide($parts[1]),
             count($parts) === 2 && $parts[0] === 'tools' => self::tool($parts[1]),
             count($parts) === 1 => self::country($parts[0]),
             default => null,
@@ -59,10 +61,11 @@ class StudyAbroadEnglish
     {
         $checked = Carbon::parse(StudyAbroadPages::data()['checked']);
 
-        return collect(['', '/compare', '/scholarships', '/tests', '/tools', '/resources'])
+        return collect(['', '/compare', '/scholarships', '/tests', '/tools', '/resources', '/guides'])
             ->concat(self::countries()->map(fn (array $country): string => "/{$country['slug']}"))
             ->concat(array_map(fn (string $tool): string => "/tools/{$tool}", array_keys(self::TOOLS)))
-            ->mapWithKeys(fn (string $path): array => [self::HOME.$path => $checked]);
+            ->mapWithKeys(fn (string $path): array => [self::HOME.$path => $checked])
+            ->merge(StudyAbroadGuides::all()->mapWithKeys(fn (array $guide): array => [$guide['url'] => Carbon::parse($guide['updated'])]));
     }
 
     /**
@@ -105,9 +108,10 @@ class StudyAbroadEnglish
 
         return self::page('', 'Study Abroad Guide 2027: Costs, Visas, Scholarships', 'Free study abroad guides for international students: visa costs, proof of funds, work rights and scholarships in 8 countries, each with its official source.', 'home', [
             'faq' => $faq,
-            'stats' => [[self::countries()->count(), 'country guides'], [count(StudyAbroadPages::data()['scholarships']), 'scholarships'], [self::officialLinks()->flatten(1)->unique(1)->count(), 'official links'], [count(self::TOOLS), 'free tools']],
+            'stats' => self::stats(count(self::TOOLS)),
             'search' => self::searchIndex(),
-        ], [ReferencePages::faqLd($faq)], [], 'website', '/study-abroad', '/images/abroad/hero.webp');
+            'guides' => StudyAbroadGuides::all()->take(6),
+        ], [ReferencePages::faqLd($faq)], [], 'website', StudyAbroadPages::HOME, '/images/abroad/hero.webp');
     }
 
     private static function country(string $slug): ?PublicPage
@@ -141,7 +145,7 @@ class StudyAbroadEnglish
     {
         return self::page('/compare', 'Compare Study Abroad Countries: Cost, Visa, Work', 'Compare Canada, Australia, the USA, the UK, Germany, Malaysia, Japan and South Korea side by side: visa fee, funds, work hours and stay after graduation.', 'compare', [
             'rows' => ['Money to show' => 'funds', 'Visa or processing fee' => 'fee', 'Work during term' => 'work', 'After graduation' => 'after'],
-        ], [], ['Compare countries' => '/compare']);
+        ], [], ['Compare countries' => '/compare'], 'website', '/study-abroad/compare');
     }
 
     private static function scholarshipPage(): PublicPage
@@ -162,7 +166,7 @@ class StudyAbroadEnglish
 
         return self::page('/tests', 'IELTS vs PTE vs Duolingo vs GRE: Which Test to Take', 'IELTS, PTE Academic, Duolingo English Test and GRE compared: score scale, length, validity and fee, with links to each official test page.', 'tests', [
             'tests' => $tests,
-        ], [self::article('/tests', 'IELTS, PTE, Duolingo and GRE compared', 'Score, length, validity and fee of each test.')], ['English tests' => '/tests'], 'article', '/study-abroad/ielts');
+        ], [self::article('/tests', 'IELTS, PTE, Duolingo and GRE compared', 'Score, length, validity and fee of each test.')], ['English tests' => '/tests'], 'article', '/study-abroad/tests');
     }
 
     private static function toolList(): PublicPage
@@ -195,13 +199,51 @@ class StudyAbroadEnglish
     {
         return self::page('/resources', 'Official Study Abroad Websites by Country', 'A directory of official study abroad websites: student visa pages, recognised university lists, scholarship portals and English test sites for 8 countries.', 'resources', [
             'groups' => self::officialLinks(),
-        ], [], ['Official links' => '/resources']);
+        ], [], ['Official links' => '/resources'], 'website', '/study-abroad/resources');
+    }
+
+    /**
+     * @return list<array{int, string}> the figures under the home page's picture
+     */
+    public static function stats(int $tools): array
+    {
+        return [[self::countries()->count(), 'country guides'], [count(StudyAbroadPages::data()['scholarships']), 'scholarships'], [self::officialLinks()->flatten(1)->unique(1)->count(), 'official links'], [$tools, 'free tools']];
+    }
+
+    private static function guides(): PublicPage
+    {
+        $guides = StudyAbroadGuides::all();
+
+        return self::page('/guides', 'Study Abroad Guides for International Students', 'Step-by-step study abroad guides: choosing a country, statement of purpose, proof of funds, IELTS plans, visa interviews and avoiding scams.', 'guides', [
+            'guides' => $guides,
+            'topics' => $guides->groupBy('topic'),
+        ], [['@type' => 'ItemList', 'name' => 'Study abroad guides', 'itemListElement' => $guides->values()->map(fn (array $guide, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'name' => $guide['title'], 'url' => PublicPage::absolute($guide['url'])])->all()]], ['Guides' => '/guides']);
+    }
+
+    private static function guide(string $slug): ?PublicPage
+    {
+        $guide = StudyAbroadGuides::find($slug);
+
+        if (! $guide) {
+            return null;
+        }
+
+        $article = PublicPage::article($guide['url'], $guide['title'], $guide['description'], "{$guide['date']}T09:00:00+06:00", "{$guide['updated']}T09:00:00+06:00", $guide['image'], 'en');
+
+        return self::page("/guides/{$slug}", $guide['meta_title'], $guide['description'], 'guide', [
+            'guide' => $guide,
+            'faq' => $guide['faq'],
+            'related' => StudyAbroadGuides::related($guide),
+        ], array_values(array_filter([
+            [...$article, 'keywords' => $guide['keywords'], 'wordCount' => $guide['words']],
+            $guide['faq'] ? ReferencePages::faqLd($guide['faq']) : null,
+        ])), ['Guides' => '/guides', $guide['title'] => "/guides/{$slug}"], 'article', null, $guide['image']);
     }
 
     /**
      * @return Collection<string, list<array{string, string}>> group => [label, address]
      */
-    private static function officialLinks(): Collection
+    public static function officialLinks(): Collection
     {
         return self::countries()->mapWithKeys(fn (array $country): array => [$country['name'] => collect([...$country['links'], $country['search']])->unique(1)->values()->all()])
             ->put('Scholarships', self::scholarships()->map(fn (array $s): array => [$s['name'], $s['url']])->all())
@@ -234,6 +276,7 @@ class StudyAbroadEnglish
             ...self::countries()->flatMap(fn (array $c): array => array_map(fn (string $university): array => [$university, $c['name'], "{$c['url']}#universities"], $c['universities'])),
             ...self::scholarships()->map(fn (array $s): array => [$s['name'], "Scholarship, {$s['country_name']}", self::HOME.'/scholarships']),
             ...collect(StudyAbroadPages::data()['tests'])->map(fn (array $test): array => [$test['name'], 'Test', self::HOME.'/tests'])->values(),
+            ...StudyAbroadGuides::all()->map(fn (array $guide): array => [$guide['title'], 'Guide', $guide['url']])->values(),
             ...collect(self::TOOLS)->map(fn (array $tool, string $slug): array => [$tool[0], 'Tool', self::HOME."/tools/{$slug}"])->values(),
         ];
     }
@@ -244,7 +287,7 @@ class StudyAbroadEnglish
      * @param  array<string, mixed>  $calc
      * @return list<array{string, float}>
      */
-    private static function bars(array $calc): array
+    public static function bars(array $calc): array
     {
         return match ($calc['currency']) {
             'CAD' => [['Living costs, 1 year', $calc['living_year']], ['Study permit fee', $calc['fees'][0][1]]],
@@ -281,7 +324,14 @@ class StudyAbroadEnglish
             title: PublicPage::searchTitle($title),
             description: $description,
             view: "seo.abroad.{$view}",
-            viewData: [...$viewData, 'countries' => self::countries(), 'nav' => self::countries(), 'tools' => self::TOOLS, 'roadmap' => self::ROADMAP, 'checked' => Carbon::parse(StudyAbroadPages::data()['checked'])->format('j F Y'), 'bangla' => $bangla ?? '/study-abroad', 'here' => $address],
+            viewData: [
+                'countries' => self::countries(), 'tools' => self::TOOLS, 'roadmap' => self::ROADMAP, ...$viewData,
+                't' => fn (string $text, array $values = []): string => strtr($text, $values),
+                'n' => fn (int|string $number): string => (string) $number,
+                'link' => fn (string $page): string => self::HOME.($page === '' ? '' : "/{$page}"),
+                'english' => true, 'nav' => self::countries(), 'here' => $address, 'switchTo' => $bangla ?? StudyAbroadPages::HOME,
+                'checked' => Carbon::parse(StudyAbroadPages::data()['checked'])->format('j F Y'),
+            ],
             lang: 'en',
             type: $type,
             image: $image,
@@ -294,7 +344,7 @@ class StudyAbroadEnglish
     /**
      * @return array{countries: array<string, array<string, mixed>>, scholarships: array<string, array<string, mixed>>, tests: array<string, array<string, mixed>>}
      */
-    private static function data(): array
+    public static function data(): array
     {
         static $data;
 

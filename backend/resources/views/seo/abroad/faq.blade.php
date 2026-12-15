@@ -1,5 +1,5 @@
 <section id="faq" class="mx-auto max-w-6xl scroll-mt-20 px-4 pt-16">
-    <h2 class="text-2xl font-extrabold tracking-tight md:text-3xl">Common questions</h2>
+    <h2 class="text-2xl font-extrabold tracking-tight md:text-3xl">{{ $t('Common questions') }}</h2>
     <div class="mt-6 divide-y divide-slate-200 border-y border-slate-200">
         @foreach ($faq as [$question, $answer])
             <details class="group" @if ($loop->first) open @endif>

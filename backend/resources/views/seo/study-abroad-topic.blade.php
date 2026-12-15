@@ -12,8 +12,7 @@
     };
     $costFacts = collect($country['cost_facts'])->map(fn (int $index): array => $country['facts'][$index]);
 @endphp
-<div class="bn mx-auto max-w-5xl px-4 py-6 md:py-10" lang="bn">
-    @include('seo.partials.crumbs')
+<div class="bn mx-auto max-w-6xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.study-hero', ['kicker' => '<img src="/images/abroad/flags/'.e($country['slug']).'.svg" alt="" width="27" height="18" class="mr-1 inline h-[18px] w-[27px] rounded-[2px] object-cover"> '.e($country['name_en']).' · '.e($topics[$topic][1]), 'heading' => $heading, 'lead' => $lead])
 
     <nav class="mt-6" aria-label="{{ $name }} গাইডের অন্য অংশ">@include('seo.partials.study-topics')</nav>
@@ -40,7 +39,7 @@
                         <li class="flex gap-2 rounded-lg bg-white p-3 ring-1 ring-slate-200"><span class="text-slate-400">—</span>{{ $item }}</li>
                     @endforeach
                 </ul>
-                <a href="/study-abroad/tools/cost-calculator" class="mt-6 inline-flex rounded-full bg-slate-900 px-5 py-2.5 text-sm font-bold text-white hover:bg-slate-700">খরচ ক্যালকুলেটরে টাকায় হিসাব করুন →</a>
+                <a href="/study-abroad/tools/cost-calculator" class="mt-6 inline-flex rounded-full bg-abroad-ink px-5 py-2.5 text-sm font-bold text-white hover:bg-abroad-blue">খরচ ক্যালকুলেটরে টাকায় হিসাব করুন →</a>
                 @break
 
             @case('visa-checklist')
@@ -68,7 +67,7 @@
                         <li class="flex gap-3 rounded-xl border border-rose-100 bg-rose-50/50 p-4 text-sm text-slate-800"><span class="text-rose-500" aria-hidden="true">✕</span>{{ $mistake }}</li>
                     @endforeach
                 </ul>
-                <a href="/study-abroad/tools/eligibility-checker" class="mt-6 inline-flex rounded-full bg-slate-900 px-5 py-2.5 text-sm font-bold text-white hover:bg-slate-700">প্রস্তুতি যাচাই টুল →</a>
+                <a href="/study-abroad/tools/eligibility-checker" class="mt-6 inline-flex rounded-full bg-abroad-ink px-5 py-2.5 text-sm font-bold text-white hover:bg-abroad-blue">প্রস্তুতি যাচাই টুল →</a>
                 @break
 
             @case('universities')
@@ -79,7 +78,7 @@
                     @endforeach
                 </ul>
                 <p class="mt-3 text-xs text-slate-500">তালিকাটি র‍্যাংকিং নয়; ভর্তির শর্ত ও ফি প্রতিটি বিশ্ববিদ্যালয়ের ওয়েবসাইটে দেখুন।</p>
-                <a href="{{ $country['uni_search'][1] }}" target="_blank" rel="noopener" class="mt-6 flex items-center justify-between rounded-2xl bg-slate-900 p-5 text-white hover:bg-slate-800"><span><span class="block text-xs text-slate-300">স্বীকৃত প্রতিষ্ঠান যাচাই করুন</span><span class="font-bold">{{ $country['uni_search'][0] }}</span></span><span>↗</span></a>
+                <a href="{{ $country['uni_search'][1] }}" target="_blank" rel="noopener" class="mt-6 flex items-center justify-between rounded-2xl bg-abroad-ink p-5 text-white hover:bg-slate-800"><span><span class="block text-xs text-slate-300">স্বীকৃত প্রতিষ্ঠান যাচাই করুন</span><span class="font-bold">{{ $country['uni_search'][0] }}</span></span><span>↗</span></a>
                 <h2 class="mt-10 text-xl font-extrabold text-slate-900">ইনটেক</h2>
                 <ul class="mt-3 space-y-1 text-sm text-slate-700">
                     @foreach ($country['intakes'] as $intake)<li>— {{ $intake }}</li>@endforeach
@@ -94,7 +93,7 @@
                     <p class="mt-3 text-sm text-slate-600">বাংলাদেশিদের জন্য {{ $country['of_bn'] }} নির্দিষ্ট সরকারি স্কলারশিপ আমরা যাচাই করে পাইনি। বেশির ভাগ ফান্ডিং আসে বিশ্ববিদ্যালয়ের নিজস্ব স্কলারশিপ বা অ্যাসিস্ট্যান্টশিপ (TA/RA) থেকে — প্রতিটি বিশ্ববিদ্যালয়ের ওয়েবসাইটের "International students" ও "Funding" অংশ দেখুন।</p>
                 @endforelse
                 <div class="mt-6 flex flex-wrap gap-3 text-sm font-bold">
-                    <a href="/study-abroad/scholarships" class="rounded-full bg-slate-900 px-5 py-2.5 text-white hover:bg-slate-700">সব দেশের স্কলারশিপ →</a>
+                    <a href="/study-abroad/scholarships" class="rounded-full bg-abroad-ink px-5 py-2.5 text-white hover:bg-abroad-blue">সব দেশের স্কলারশিপ →</a>
                     <a href="/study-abroad/tools/scholarship-finder" class="rounded-full border border-slate-300 px-5 py-2.5 text-slate-800 hover:border-slate-500">স্কলারশিপ ফাইন্ডার</a>
                 </div>
                 @break

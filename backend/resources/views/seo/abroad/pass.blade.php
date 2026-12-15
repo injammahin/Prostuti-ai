@@ -7,7 +7,7 @@
     <span class="block flex-1 px-4 pt-4 pb-3 text-sm leading-relaxed text-slate-600">{{ $country['tagline'] }}</span>
     <span class="relative mx-4 block border-t-2 border-dashed border-slate-200 before:absolute before:-top-2 before:-left-6 before:size-4 before:rounded-full before:border before:border-slate-200 before:bg-white after:absolute after:-top-2 after:-right-6 after:size-4 after:rounded-full after:border after:border-slate-200 after:bg-white"></span>
     <span class="block space-y-2 px-4 pt-3.5 pb-4 text-[13px]">
-        <span class="flex justify-between gap-3"><span class="text-slate-500">Visa fee</span><span class="text-right font-bold">{{ $country['quick']['fee'] }}</span></span>
-        <span class="flex justify-between gap-3"><span class="text-slate-500">Work</span><span class="text-right font-bold">{{ $country['quick']['work'] }}</span></span>
+        <span class="flex justify-between gap-3"><span class="text-slate-500">{{ $t('Visa fee') }}</span><span class="text-right font-bold">{{ $country['quick']['fee'] }}</span></span>
+        <span class="flex justify-between gap-3"><span class="text-slate-500">{{ $t('Work') }}</span><span class="text-right font-bold">{{ $country['quick']['work'] }}</span></span>
     </span>
 </a>

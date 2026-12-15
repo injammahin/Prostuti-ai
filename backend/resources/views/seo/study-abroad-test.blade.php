@@ -1,6 +1,5 @@
 @php($source = fn (string $url): string => parse_url($url, PHP_URL_HOST))
-<div class="bn mx-auto max-w-5xl px-4 py-6 md:py-10" lang="bn">
-    @include('seo.partials.crumbs')
+<div class="bn mx-auto max-w-6xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.study-hero', ['kicker' => e($test['full']).' · Bangladesh', 'heading' => "{$test['name']} গাইড: ফি, সময়, স্কোর ও প্রস্তুতি", 'lead' => $test['summary']])
 
     <section class="mt-10">
@@ -22,7 +21,7 @@
             @foreach ($test['tips'] as $tip)<li class="rounded-xl bg-white p-4 ring-1 ring-slate-200">{{ $tip }}</li>@endforeach
         </ul>
         @if ($slug === 'ielts')
-            <a href="/study-abroad/tools/ielts-band-calculator" class="mt-6 inline-flex rounded-full bg-slate-900 px-5 py-2.5 text-sm font-bold text-white hover:bg-slate-700">IELTS ব্যান্ড ক্যালকুলেটর →</a>
+            <a href="/study-abroad/tools/ielts-band-calculator" class="mt-6 inline-flex rounded-full bg-abroad-ink px-5 py-2.5 text-sm font-bold text-white hover:bg-abroad-blue">IELTS ব্যান্ড ক্যালকুলেটর →</a>
         @endif
     </section>
 

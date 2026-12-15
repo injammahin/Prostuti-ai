@@ -61,19 +61,15 @@ function Extras({ english }) {
   )
 }
 
-/** The country menu closes on a click elsewhere or Escape. */
+/** The country menu opens on hover and focus (CSS); Escape closes it. */
 function menu(root) {
-  const details = root.querySelector("details[data-menu]")
-  if (!details) return
+  const box = root.querySelector("[data-menu]")
+  if (!box) return
   const close = (event) => {
-    if (event.type === "keydown" ? event.key === "Escape" : !details.contains(event.target) || event.target.closest("a")) details.open = false
+    if (event.key === "Escape" && box.contains(document.activeElement)) document.activeElement.blur()
   }
-  document.addEventListener("click", close)
   document.addEventListener("keydown", close)
-  return () => {
-    document.removeEventListener("click", close)
-    document.removeEventListener("keydown", close)
-  }
+  return () => document.removeEventListener("keydown", close)
 }
 
 function search(root) {
@@ -120,7 +116,10 @@ function checklist(root) {
   inputs.forEach((input) => (input.checked = done.includes(input.value)))
   const update = () => {
     const ticked = inputs.filter((input) => input.checked).map((input) => input.value)
-    progress.textContent = ticked.length === inputs.length ? "All ready" : `${ticked.length} of ${inputs.length} ready`
+    const bangla = root.classList.contains("bn")
+    const digits = (value) => (bangla ? String(value).replace(/\d/g, (digit) => "০১২৩৪৫৬৭৮৯"[digit]) : value)
+    if (ticked.length === inputs.length) progress.textContent = bangla ? "সব প্রস্তুত" : "All ready"
+    else progress.textContent = bangla ? `${digits(inputs.length)}টির মধ্যে ${digits(ticked.length)}টি প্রস্তুত` : `${ticked.length} of ${inputs.length} ready`
     return ticked
   }
   update()

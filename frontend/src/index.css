@@ -524,3 +524,152 @@ h1, h2, h3 {
 .abroad [class*="rounded-full"][class*="px-"] {
   border-radius: 5px;
 }
+
+.abroad {
+  overflow-x: clip;
+}
+/* Bangla letters touch when they are squeezed together. */
+.abroad.bn [class*="tracking-tight"] {
+  letter-spacing: 0;
+}
+.abroad.bn h1,
+.abroad.bn h2 {
+  line-height: 1.35;
+}
+
+/* The text of a guide (written in Markdown). */
+.abroad-prose {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #334155;
+  max-width: 46rem;
+}
+.abroad-prose > * + * {
+  margin-top: 1.25rem;
+}
+.abroad-prose > p:first-child {
+  font-size: 1.25rem;
+  line-height: 1.65;
+  color: var(--color-abroad-ink);
+}
+.abroad-prose h2 {
+  margin-top: 3rem;
+  scroll-margin-top: 6rem;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-abroad-ink);
+}
+.abroad-prose h3 {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-abroad-ink);
+}
+.abroad-prose strong {
+  color: var(--color-abroad-ink);
+}
+.abroad-prose a {
+  font-weight: 600;
+  color: var(--color-abroad-blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.abroad-prose ul {
+  list-style: none;
+}
+.abroad-prose ul > li {
+  position: relative;
+  padding-left: 1.75rem;
+}
+.abroad-prose ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: 0.7em;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 2px;
+  background: var(--color-abroad-teal);
+}
+.abroad-prose ol {
+  list-style: none;
+  counter-reset: step;
+}
+.abroad-prose ol > li {
+  position: relative;
+  padding-left: 3rem;
+  counter-increment: step;
+}
+.abroad-prose ol > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.1rem;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 5px;
+  background: var(--color-abroad-ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+}
+.abroad-prose li + li {
+  margin-top: 0.75rem;
+}
+.abroad-prose .table {
+  display: block;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 5px;
+}
+.abroad-prose table {
+  width: 100%;
+  min-width: 34rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-align: left;
+}
+.abroad-prose th {
+  background: var(--color-abroad-ink);
+  padding: 0.85rem 1rem;
+  color: #fff;
+}
+.abroad-prose td {
+  border-top: 1px solid #e2e8f0;
+  padding: 0.85rem 1rem;
+  vertical-align: top;
+}
+.abroad-prose blockquote {
+  border-left: 4px solid var(--color-abroad-blue);
+  border-radius: 5px;
+  background: #f0f9ff;
+  padding: 1.1rem 1.35rem;
+}
+.abroad-prose blockquote > * + * {
+  margin-top: 0.75rem;
+}
+.abroad-prose blockquote.is-tip {
+  border-color: #10b981;
+  background: #ecfdf5;
+}
+.abroad-prose blockquote.is-warning {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+.abroad-prose figure {
+  margin-block: 2.25rem;
+}
+.abroad-prose figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.abroad-prose figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}

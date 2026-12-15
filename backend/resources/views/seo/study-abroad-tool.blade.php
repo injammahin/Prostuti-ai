@@ -1,5 +1,4 @@
-<div class="bn mx-auto max-w-5xl px-4 py-6 md:py-10" lang="bn">
-    @include('seo.partials.crumbs')
+<div class="bn mx-auto max-w-6xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.study-hero', ['kicker' => e($en).' · Free tool', 'heading' => $bn, 'lead' => $about])
 
     <div data-tool="{{ $slug }}" data-props="{{ json_encode($props, JSON_UNESCAPED_UNICODE) }}" class="mt-8 min-h-64 rounded-3xl border border-slate-200 bg-white p-5 md:p-8">

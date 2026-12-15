@@ -42,7 +42,7 @@ Route::controller(PublicPageController::class)->name('public.')->group(function 
     Route::get('pdf-library', 'serverPage')->name('pdf-library');
     Route::get('districts', 'serverPage')->name('districts');
     Route::get('districts/{district}', 'serverPage')->where('district', '[a-z-]+')->name('district');
-    Route::get('study-abroad', 'serverPage')->name('study-abroad');
+    Route::permanentRedirect('study-abroad', '/study-abroad/en')->name('study-abroad');
     Route::get('study-abroad/{page}', 'serverPage')->where('page', '[a-z0-9-]+(/[a-z0-9-]+){0,2}')->name('study-abroad.page');
     Route::get('about', 'legal')->name('about');
     Route::get('advertise', 'advertise')->name('advertise');

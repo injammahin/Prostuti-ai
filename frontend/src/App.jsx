@@ -272,6 +272,7 @@ function AppRoutes() {
     <Suspense fallback={<Loader />}>
       <Routes>
         <Route element={<AbroadLayout />}>
+          <Route path="study-abroad" element={<Navigate to="/study-abroad/en" replace />} />
           <Route path="study-abroad/*" element={<AbroadPage />} />
         </Route>
         <Route element={<PublicLayout />}>

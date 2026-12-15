@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Services\StudyAbroadEnglish;
+use App\Services\StudyAbroadGuides;
 use App\Services\StudyAbroadPages;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -13,8 +14,12 @@ class StudyAbroadPagesTest extends TestCase
 
     public function test_hub_lists_every_country_guide(): void
     {
-        $this->get('/study-abroad')->assertOk()
-            ->assertSee('বিদেশে উচ্চশিক্ষা — সম্পূর্ণ গাইড')
+        $this->get('/study-abroad')->assertStatus(301)->assertRedirect('/study-abroad/en');
+        $this->get('/study-abroad/en')->assertSee('href="/study-abroad/bn"', false);
+        $this->get('/study-abroad/canada/cost')->assertSee('href="/study-abroad/en/canada"', false);
+
+        $this->get('/study-abroad/bn')->assertOk()
+            ->assertSee('কোথায় পড়তে চান?')->assertDontSee('Where do you want to study?')
             ->assertSee('/study-abroad/canada')
             ->assertSee('"@type":"FAQPage"', false);
     }
@@ -37,7 +42,7 @@ class StudyAbroadPagesTest extends TestCase
     public function test_every_listed_page_renders(): void
     {
         foreach (StudyAbroadPages::paths()->keys() as $path) {
-            $this->get($path)->assertOk()->assertSee('সর্বশেষ যাচাই');
+            $this->get($path)->assertOk()->assertSee('<html lang="bn"', false)->assertDontSee('In this guide');
         }
     }
 
@@ -60,7 +65,7 @@ class StudyAbroadPagesTest extends TestCase
     public function test_every_english_page_renders_in_the_abroad_website(): void
     {
         $paths = StudyAbroadEnglish::paths()->keys();
-        $this->assertCount(17, $paths);
+        $this->assertGreaterThanOrEqual(18, $paths->count());
 
         foreach ($paths as $path) {
             $this->get($path)->assertOk()
@@ -94,5 +99,38 @@ class StudyAbroadPagesTest extends TestCase
     {
         $this->get('/sitemap-study-abroad.xml')->assertOk()->assertSee('/study-abroad/en/canada')->assertSee('/study-abroad/canada/cost');
         $this->get('/sitemap-pages.xml')->assertOk()->assertDontSee('/study-abroad', false);
+    }
+
+    public function test_every_text_of_the_shared_templates_has_a_bangla_version(): void
+    {
+        $bangla = StudyAbroadPages::texts()['ui'];
+
+        foreach (glob(resource_path('views/seo/abroad/*.blade.php')) as $file) {
+            preg_match_all("/\\\$t\\('((?:[^'\\\\]|\\\\.)+)'/", (string) file_get_contents($file), $texts);
+            foreach ($texts[1] as $text) {
+                $this->assertArrayHasKey(stripslashes($text), $bangla, basename($file));
+            }
+        }
+    }
+
+    public function test_every_guide_is_long_illustrated_and_links_to_pages_that_exist(): void
+    {
+        foreach (StudyAbroadGuides::all() as $guide) {
+            $this->assertGreaterThan(1000, $guide['words'], $guide['slug']);
+            $this->assertLessThanOrEqual(160, mb_strlen($guide['description']), $guide['slug']);
+            $this->assertFileExists(base_path('../frontend/public'.$guide['image']));
+            $this->assertNotEmpty($guide['credit'], $guide['slug']);
+            $this->get($guide['url'])->assertOk()->assertSee('"@type":"FAQPage"', false)->assertSee('"@type":"Article"', false);
+
+            foreach ($guide['related'] as $slug) {
+                $this->assertNotNull(StudyAbroadGuides::find($slug), "{$guide['slug']}: {$slug}");
+            }
+
+            preg_match_all('/href="(\/study-abroad[^"#]*)/', $guide['html'], $links);
+            $this->assertGreaterThanOrEqual(4, count($links[1]), $guide['slug']);
+            foreach (array_unique($links[1]) as $link) {
+                $this->get($link)->assertOk();
+            }
+        }
     }
 }

@@ -168,10 +168,10 @@ function Alerts({ english }) {
           <p className="rounded-[5px] bg-white/15 p-4 font-semibold" role="status">{t("You are on the list. Thank you!", "আপনার ইমেইল যোগ হয়েছে। ধন্যবাদ!")}</p>
         ) : (
           <form onSubmit={submit}>
-            <div className="flex gap-2 max-sm:flex-col">
+            <div className="flex flex-col gap-3 sm:flex-row sm:gap-2">
               <label className="sr-only" htmlFor="abroad-email">{t("Your email address", "আপনার ইমেইল")}</label>
-              <input id="abroad-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="h-12 min-w-0 flex-1 rounded-[5px] bg-white px-4 text-abroad-ink outline-none placeholder:text-slate-500 focus:ring-4 focus:ring-abroad-teal" />
-              <button disabled={state === "sending"} className="h-12 rounded-[5px] bg-abroad-gold px-6 font-bold text-abroad-ink hover:brightness-105 disabled:opacity-60">{state === "sending" ? t("Sending", "পাঠানো হচ্ছে") : t("Email me", "জানাবেন")}</button>
+              <input id="abroad-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@example.com" className="h-12 w-full min-w-0 shrink-0 rounded-[5px] bg-white text-base sm:w-auto sm:flex-1 px-4 text-abroad-ink outline-none placeholder:text-slate-500 focus:ring-4 focus:ring-abroad-teal" />
+              <button disabled={state === "sending"} className="h-12 shrink-0 rounded-[5px] bg-abroad-gold px-6 font-bold text-abroad-ink hover:brightness-105 disabled:opacity-60">{state === "sending" ? t("Sending", "পাঠানো হচ্ছে") : t("Email me", "জানাবেন")}</button>
             </div>
             {state === "error" && <p className="mt-2 text-sm" role="alert">{t("That did not go through. Check the address and try again.", "পাঠানো যায়নি। ঠিকানাটি দেখে আবার চেষ্টা করুন।")}</p>}
           </form>

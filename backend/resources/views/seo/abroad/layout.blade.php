@@ -6,9 +6,8 @@
 <div @class(['abroad bg-white pb-16 text-abroad-ink lg:pb-0', 'bn' => ! $english]) lang="{{ $english ? 'en' : 'bn' }}">
     <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div class="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4">
-            <a href="{{ $link('') }}" class="mr-3 flex items-center gap-2.5 text-lg font-extrabold tracking-tight whitespace-nowrap">
-                <img src="/images/abroad/logo.webp" alt="" width="205" height="166" fetchpriority="high" class="h-11 w-auto">
-                <span class="text-[17px] leading-[1.05] font-sans">bd3schools<span class="block text-abroad-blue">Abroad</span></span>
+            <a href="{{ $link('') }}" class="mr-2 shrink-0">
+                <img src="/images/abroad/logo-full.webp" alt="bd3schools Abroad" width="540" height="166" fetchpriority="high" class="h-11 w-auto max-w-none">
             </a>
             <nav class="hidden flex-1 items-center text-[15px] font-semibold lg:flex" aria-label="Study abroad">
                 <div class="group flex h-16 items-center" data-menu>
@@ -24,10 +23,10 @@
                     </div>
                 </div>
                 @foreach ($menu as $href => $label)
-                    <a href="{{ $link($href) }}" @class(['rounded-[5px] px-3 py-2 whitespace-nowrap hover:bg-slate-100', 'text-abroad-blue' => str_starts_with($here, $link($href))]) @if (str_starts_with($here, $link($href))) aria-current="page" @endif>{{ $t($label) }}</a>
+                    <a href="{{ $link($href) }}" @class(['rounded-[5px] px-2 py-2 whitespace-nowrap hover:bg-slate-100 xl:px-3', 'text-abroad-blue' => str_starts_with($here, $link($href))]) @if (str_starts_with($here, $link($href))) aria-current="page" @endif>{{ $t($label) }}</a>
                 @endforeach
             </nav>
-            <div class="ml-auto flex items-center gap-2 text-sm font-semibold">
+            <div class="ml-auto flex shrink-0 items-center gap-2 text-sm font-semibold whitespace-nowrap">
                 <a href="{{ $switchTo }}" class="rounded-[5px] border border-slate-300 px-3 py-2 hover:border-abroad-blue" lang="{{ $english ? 'bn' : 'en' }}">{{ $english ? 'বাংলা' : 'English' }}</a>
                 <a href="/login" class="hidden rounded-[5px] bg-abroad-ink px-4 py-2 text-white hover:bg-abroad-blue sm:block">{{ $t('Log in') }}</a>
             </div>
@@ -42,7 +41,7 @@
     <footer class="bg-abroad-ink text-slate-300">
         <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-                <p class="flex items-center gap-3 font-sans text-lg leading-[1.1] font-extrabold text-white"><span class="rounded-[5px] bg-white p-1.5"><img src="/images/abroad/logo.webp" alt="" width="205" height="166" loading="lazy" class="h-11 w-auto"></span><span>bd3schools<span class="block text-abroad-teal">Abroad</span></span></p>
+                <a href="{{ $link('') }}" class="inline-block rounded-[5px] bg-white px-3 py-2"><img src="/images/abroad/logo-full.webp" alt="bd3schools Abroad" width="540" height="166" loading="lazy" class="h-12 w-auto"></a>
                 <p class="mt-3 text-sm leading-relaxed">{{ $t('Free guides for students who want to study in another country. We do not sell admission or visa services.') }}</p>
                 <p class="mt-4 text-sm">{!! \App\Services\PublicPage::emailLink('bd3schools@gmail.com', 'text-white underline underline-offset-4') !!}</p>
             </div>

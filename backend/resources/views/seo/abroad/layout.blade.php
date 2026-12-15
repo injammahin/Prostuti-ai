@@ -7,8 +7,8 @@
     <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
         <div class="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4">
             <a href="{{ $link('') }}" class="mr-3 flex items-center gap-2.5 text-lg font-extrabold tracking-tight whitespace-nowrap">
-                <span class="grid size-9 place-items-center rounded-[5px] bg-abroad-blue text-white">@include('seo.abroad.icon', ['name' => 'plane', 'class' => 'size-[18px]'])</span>
-                <span>bd3schools <span class="text-abroad-blue">Abroad</span></span>
+                <img src="/images/abroad/logo.webp" alt="" width="205" height="166" fetchpriority="high" class="h-11 w-auto">
+                <span class="text-[17px] leading-[1.05] font-sans">bd3schools<span class="block text-abroad-blue">Abroad</span></span>
             </a>
             <nav class="hidden flex-1 items-center text-[15px] font-semibold lg:flex" aria-label="Study abroad">
                 <div class="group flex h-16 items-center" data-menu>
@@ -42,7 +42,7 @@
     <footer class="bg-abroad-ink text-slate-300">
         <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-                <p class="text-lg font-extrabold text-white">bd3schools <span class="text-abroad-teal">Abroad</span></p>
+                <p class="flex items-center gap-3 font-sans text-lg leading-[1.1] font-extrabold text-white"><span class="rounded-[5px] bg-white p-1.5"><img src="/images/abroad/logo.webp" alt="" width="205" height="166" loading="lazy" class="h-11 w-auto"></span><span>bd3schools<span class="block text-abroad-teal">Abroad</span></span></p>
                 <p class="mt-3 text-sm leading-relaxed">{{ $t('Free guides for students who want to study in another country. We do not sell admission or visa services.') }}</p>
                 <p class="mt-4 text-sm">{!! \App\Services\PublicPage::emailLink('bd3schools@gmail.com', 'text-white underline underline-offset-4') !!}</p>
             </div>

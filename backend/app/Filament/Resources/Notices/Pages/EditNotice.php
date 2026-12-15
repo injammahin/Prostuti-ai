@@ -25,7 +25,15 @@ class EditNotice extends EditRecord
                 ->requiresConfirmation()
                 ->action(function (Notice $record): void {
                     $this->save(shouldRedirect: false, shouldSendSavedNotification: false);
-                    $record->refresh()->forceFill(['is_published' => ! $record->is_published])->save();
+                    $record->refresh();
+
+                    if (! $record->is_published && $record->isCircular() && ! $record->apply_until) {
+                        Notification::make()->title('Add the application deadline first')->danger()->send();
+
+                        return;
+                    }
+
+                    $record->forceFill(['is_published' => ! $record->is_published])->save();
                     $this->fillForm();
                     Notification::make()->title($record->is_published ? 'Published' : 'Moved back to drafts')->success()->send();
                 }),

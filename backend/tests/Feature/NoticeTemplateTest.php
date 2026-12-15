@@ -284,6 +284,32 @@ class NoticeTemplateTest extends TestCase
         $this->artisan('notices:import', ['file' => $file])->assertFailed();
     }
 
+    public function test_the_15_december_file_imports_every_notice_once_and_links_the_pairs(): void
+    {
+        $this->travelTo(now()->setDate(2026, 12, 15)->setTime(18, 0));
+        $file = database_path('seeders/data/notices-2026-12-15.json');
+        $data = json_decode((string) file_get_contents($file), true);
+
+        foreach (array_column($data['update'], 'slug') as $slug) {
+            $this->circular(['slug' => $slug, 'url' => "https://example.gov.bd/{$slug}", 'apply_url' => "https://{$slug}.teletalk.com.bd"]);
+        }
+
+        $exam = $this->circular(['slug' => 'bari-preparer-written-exam-2026', 'org' => 'BARI', 'type' => 'schedule', 'url' => 'https://example.gov.bd/bari', 'apply_url' => null]);
+        $before = Notice::query()->count();
+
+        // Several of them name the same home page (bpsc.gov.bd, bari.gov.bd) as their source.
+        $this->artisan('notices:import', ['file' => $file])->assertSuccessful();
+        $this->artisan('notices:import', ['file' => $file])->assertSuccessful();
+
+        $added = Notice::query()->whereIn('slug', array_column($data['create'], 'slug'));
+        $this->assertSame($before + 18, Notice::query()->count());
+        $this->assertSame(10, (clone $added)->where('is_published', true)->count());
+        $this->assertSame('2026-12-31', Notice::query()->firstWhere('slug', 'acc-job-circular-2026')->apply_until->toDateString());
+        $this->get("/notices/{$exam->slug}")->assertOk()->assertSee('/notices/bari-preparer-written-result-2026', false);
+        $this->get('/notices/bari-preparer-written-result-2026')->assertOk()->assertSee("/notices/{$exam->slug}", false);
+        $this->get('/notices/blri-job-circular-2026')->assertNotFound();
+    }
+
     public function test_import_skips_a_circular_known_only_by_its_portal(): void
     {
         $file = "{$this->folder}/notices.json";

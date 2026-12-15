@@ -8,6 +8,7 @@ use App\Models\Exam;
 use App\Models\Notice;
 use App\Models\Report;
 use App\Models\User;
+use App\Services\PublicPage;
 use App\Services\ShareImage;
 use Filament\Actions\Testing\TestAction;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -148,7 +149,7 @@ class NoticeBoardTest extends TestCase
 
     public function test_a_message_from_the_contact_page_reaches_the_admin(): void
     {
-        $this->get('/contact')->assertOk()->assertSee('help@example.com');
+        $this->get('/contact')->assertOk()->assertSee(PublicPage::emailLink('help@example.com', 'font-semibold text-primary'), false);
 
         $this->postJson('/api/v1/reports', ['target' => 'page', 'target_ref' => 'contact', 'reason' => 'Other', 'note' => 'Hello'])->assertCreated();
 

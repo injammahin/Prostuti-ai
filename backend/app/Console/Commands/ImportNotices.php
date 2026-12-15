@@ -91,7 +91,9 @@ class ImportNotices extends Command
 
         // The same circular: same slug, the same circular file (a portal address can hold several circulars), or the
         // same portal with the same opening date.
-        $circularUrl = filled($item['url'] ?? null) && ($item['url'] ?? null) !== ($item['apply_url'] ?? null) ? $item['url'] : null;
+        // An office's home page is no sign of that: many of its notices name it as their source.
+        $isHomePage = trim((string) parse_url((string) ($item['url'] ?? ''), PHP_URL_PATH), '/') === '';
+        $circularUrl = ! $isHomePage && $item['url'] !== ($item['apply_url'] ?? null) ? $item['url'] : null;
         $existing = Notice::query()
             ->where(fn ($query) => $query
                 ->when(filled($item['slug'] ?? null), fn ($query) => $query->orWhere('slug', $item['slug']))

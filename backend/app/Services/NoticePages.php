@@ -39,6 +39,15 @@ class NoticePages
         return isset(self::MOVED[$slug]) ? '/notices/'.self::MOVED[$slug] : null;
     }
 
+    /** Notices about the same exam or job: each is the first related notice of the other. */
+    private const PAIRS = [
+        ['46th-bcs-final-gazette-2026', '46th-bcs-assistant-commissioner-posting-joining-2026'],
+        ['51st-special-bcs-exam-instructions', '51st-bcs-special-exam-held-result-2026'],
+        ['51st-special-bcs-exam-date', '51st-bcs-special-exam-held-result-2026'],
+        ['bari-preparer-written-exam-2026', 'bari-preparer-written-result-2026'],
+        ['lged-job-circular-2026', 'ministry-of-land-surveyor-job-circular-2026'],
+    ];
+
     /** Exams prepared for in the app: slug => [English, Bangla]. */
     private const PREP_EXAMS = [
         'bcs-general' => ['BCS', 'বিসিএস'],
@@ -172,7 +181,11 @@ class NoticePages
         $path = "/notices/{$notice->slug}";
         $details = $notice->toWebsite();
         $others = self::all()->where('slug', '!=', $notice->slug);
-        $related = $others->where('org', $notice->org)->concat($others->where('org', '!=', $notice->org)->where('category', $details['category']))->take(5)->values();
+        $paired = collect(self::PAIRS)->filter(fn (array $pair): bool => in_array($notice->slug, $pair, true))->flatten();
+        $related = $others->whereIn('slug', $paired)
+            ->concat($others->where('org', $notice->org))
+            ->concat($others->where('category', $details['category']))
+            ->unique('slug')->take(5)->values();
         [$section] = Notice::CATEGORIES[$details['category']] ?? ['Others'];
 
         return new PublicPage(

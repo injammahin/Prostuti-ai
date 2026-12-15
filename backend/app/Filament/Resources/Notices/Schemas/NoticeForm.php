@@ -113,8 +113,8 @@ class NoticeForm
                         ->description('These dates also appear on the Exam dates calendar and the Home page.')
                         ->columns(2)
                         ->schema([
-                            DatePicker::make('apply_from')->label('Application opens')->native(false)->required(fn (Get $get): bool => $get('type') === 'circular')->helperText('Needed for circulars: the status (opens soon, open, closing, closed) is worked out from these dates.'),
-                            DatePicker::make('apply_until')->label('Application deadline')->native(false)->afterOrEqual('apply_from')->required(fn (Get $get): bool => $get('type') === 'circular'),
+                            DatePicker::make('apply_from')->label('Application opens')->native(false)->helperText('The status (opens soon, open, closing, closed) is worked out from these dates.'),
+                            DatePicker::make('apply_until')->label('Application deadline')->native(false)->afterOrEqual('apply_from')->required(fn (Get $get): bool => $get('type') === 'circular' && (bool) $get('is_published'))->helperText('A circular needs it before it is published.'),
                             DatePicker::make('exam_date')->label('Exam date')->native(false),
                             DatePicker::make('verified_on')->label('Verified with official source on')->native(false)->maxDate(now())->default(now()),
                         ]),

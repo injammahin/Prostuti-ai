@@ -202,5 +202,38 @@
     "hearing": ["bcs12_q88", "bcs14_q20", "bcs13_q46", "bcs23_q93"],
     "echo": ["bcs47_q140", "bcs15_q81", "bcs14_q24", "bcs20_q99", "bcs27_q97"],
     "waves": ["bcs47_q131", "bcs31_q72", "bcs38_q184", "bcs45_q97", "bcs20_q96"]
+  },
+  "ethics/definitions": {
+    "ethics": ["bcs35_q93", "bcs35_q94", "bcs46_q62", "bcs36_q191", "bcs45_q191", "bcs43_q191", "bcs45_q198", "bcs50_q200", "bcs46_q67"],
+    "theories": ["bcs41_q198", "bcs43_q194", "bcs44_q199", "bcs45_q199", "bcs43_q198", "bcs45_q193", "bcs47_q192", "bcs36_q193", "bcs38_q191", "bcs41_q195", "bcs38_q193", "bcs38_q161"],
+    "thinkers": ["bcs36_q192", "bcs41_q192", "bcs43_q195", "bcs43_q192", "bcs46_q61", "bcs46_q63", "bcs40_q77", "bcs46_q70", "bcs46_q65", "bcs45_q196", "bcs43_q196", "bcs38_q199"],
+    "values": ["bcs35_q95", "bcs40_q83", "bcs44_q200", "bcs41_q194", "bcs38_q200", "bcs35_q96", "bcs37_q92", "bcs50_q189", "bcs41_q197", "bcs36_q195", "bcs50_q190", "bcs38_q198"],
+    "governance": ["bcs43_q193", "bcs35_q101", "bcs45_q194", "bcs47_q198", "bcs47_q197", "bcs38_q196", "bcs38_q192", "bcs37_q99", "bcs41_q191", "bcs37_q100"],
+    "components": ["bcs37_q95", "bcs43_q200", "bcs41_q200", "bcs46_q68", "bcs38_q197", "bcs46_q64"],
+    "relation": ["bcs50_q187", "bcs50_q195"]
+  },
+  "ethics/importance": {
+    "socialisation": ["bcs44_q198", "bcs47_q195", "bcs41_q196", "bcs40_q81", "bcs41_q199"],
+    "benefits": ["bcs36_q196", "bcs38_q194", "bcs44_q195", "bcs43_q197", "bcs45_q200"],
+    "citizen": ["bcs38_q137", "bcs40_q85", "bcs36_q197", "bcs38_q195", "bcs50_q197"],
+    "servant": ["bcs37_q91", "bcs37_q97", "bcs37_q98", "bcs36_q199", "bcs37_q94", "bcs36_q194", "bcs47_q191", "bcs44_q196"]
+  },
+  "ethics/development": {
+    "economy": ["bcs40_q82", "bcs44_q193", "bcs36_q198", "bcs50_q194", "bcs50_q198", "bcs50_q193"],
+    "goals": ["bcs35_q98", "bcs45_q195", "bcs35_q100", "bcs40_q84"],
+    "index": ["bcs50_q192"]
+  },
+  "ethics/establishing": {
+    "preconditions": ["bcs35_q97", "bcs45_q192", "bcs40_q78", "bcs40_q79", "bcs37_q96", "bcs50_q186", "bcs50_q199"],
+    "constitution": ["bcs35_q99", "bcs24_q56", "bcs21_q52", "bcs27_q32", "bcs41_q193", "bcs47_q193", "bcs47_q194", "bcs40_q76", "bcs47_q196", "bcs39_q99", "bcs44_q140", "bcs44_q154", "bcs43_q160"],
+    "integrity": ["bcs44_q191", "bcs45_q197", "bcs43_q199", "bcs46_q66"],
+    "laws": ["bcs43_q149", "bcs44_q194", "bcs44_q192"],
+    "watchers": ["bcs37_q93", "bcs38_q133", "bcs45_q151"],
+    "education": ["bcs50_q188", "bcs40_q80"]
+  },
+  "ethics/absence": {
+    "barriers": ["bcs36_q200", "bcs35_q102"],
+    "corruption": ["bcs44_q197"],
+    "harm": ["bcs50_q191", "bcs50_q196"]
   }
 }

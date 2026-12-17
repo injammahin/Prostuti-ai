@@ -9,7 +9,7 @@ use Illuminate\Http\JsonResponse;
 class SiteSettingsController extends Controller
 {
     /**
-     * Public website settings (announcement bar, daily goal).
+     * Public website settings (announcement bar, feature popup, daily goal).
      */
     public function show(): JsonResponse
     {
@@ -17,6 +17,7 @@ class SiteSettingsController extends Controller
 
         return response()->json([
             'announcement' => Setting::announcement(),
+            'feature_popup' => Setting::featurePopup(),
             'daily_goal' => (int) $settings['daily_goal'],
             'review_prompt' => $settings['review_prompt_enabled'] ? (int) $settings['review_prompt_round'] : null,
             'push_key' => config('services.webpush.private_key') ? config('services.webpush.public_key') : null,

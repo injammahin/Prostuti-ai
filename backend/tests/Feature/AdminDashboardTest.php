@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Pages\SiteSettings;
 use App\Models\ActivityLog;
 use App\Models\DailyQuizAttempt;
 use App\Models\PageView;
@@ -10,6 +11,8 @@ use App\Models\Question;
 use App\Models\Setting;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Cache;
+use Livewire\Livewire;
 use Tests\TestCase;
 
 class AdminDashboardTest extends TestCase
@@ -126,5 +129,33 @@ class AdminDashboardTest extends TestCase
             ->assertJsonPath('daily_goal', 30);
 
         $this->actingAs(User::factory()->create())->getJson(route('api.v1.me.stats'))->assertJsonPath('today.goal', 30);
+    }
+
+    public function test_the_admin_can_change_and_stop_the_feature_popup(): void
+    {
+        $this->actingAs(User::factory()->admin()->create());
+        $first = $this->getJson(route('api.v1.settings'))->assertJsonPath('feature_popup.link', '/app/bcs-target')->json('feature_popup');
+
+        // A small correction keeps the id (nobody sees it again); a new title is a new popup.
+        Livewire::test(SiteSettings::class)->fillForm(['feature_popup_text' => 'Corrected'])->call('save')->assertHasNoFormErrors();
+        $this->getJson(route('api.v1.settings'))
+            ->assertJsonPath('feature_popup.id', $first['id'])
+            ->assertJsonPath('feature_popup.text', 'Corrected')
+            ->assertJsonPath('feature_popup.points', $first['points']);
+
+        Livewire::test(SiteSettings::class)->fillForm(['feature_popup_title' => 'Another feature'])->call('save')->assertHasNoFormErrors();
+        $this->assertNotSame($first['id'], $this->getJson(route('api.v1.settings'))->json('feature_popup.id'));
+
+        Livewire::test(SiteSettings::class)->fillForm(['feature_popup_link' => 'javascript:alert(1)'])->call('save')->assertHasFormErrors(['feature_popup_link']);
+
+        Livewire::test(SiteSettings::class)->fillForm(['feature_popup_enabled' => false])->call('save')->assertHasNoFormErrors();
+        $this->getJson(route('api.v1.settings'))->assertJsonPath('feature_popup', null);
+    }
+
+    public function test_settings_cached_by_an_older_release_still_get_new_defaults(): void
+    {
+        Cache::forever('site-settings', ['daily_goal' => 25]);
+
+        $this->getJson(route('api.v1.settings'))->assertOk()->assertJsonPath('daily_goal', 25)->assertJsonPath('feature_popup.link', '/app/bcs-target');
     }
 }

@@ -4,6 +4,7 @@ namespace App\Filament\Pages;
 
 use App\Models\Setting;
 use BackedEnum;
+use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
@@ -72,6 +73,47 @@ class SiteSettings extends Page
                             ->options(['info' => 'Blue', 'success' => 'Green', 'warning' => 'Orange'])
                             ->colors(['info' => 'info', 'success' => 'success', 'warning' => 'warning'])
                             ->inline(),
+                    ]),
+                Section::make('New feature popup')
+                    ->description('Opens in the student portal (/app) for guests and users. Each visitor sees it once; after that it never comes back on that browser.')
+                    ->icon(Heroicon::OutlinedSparkles)
+                    ->columns(2)
+                    ->schema([
+                        Toggle::make('feature_popup_enabled')
+                            ->label('Show the popup')
+                            ->live()
+                            ->columnSpanFull(),
+                        TextInput::make('feature_popup_title')
+                            ->label('Title')
+                            ->helperText('A new title is a new popup: everyone sees it once again. Changing only the other fields does not show it again.')
+                            ->maxLength(90)
+                            ->required(fn (Get $get): bool => (bool) $get('feature_popup_enabled')),
+                        TextInput::make('feature_popup_badge')
+                            ->label('Small label above the title (optional)')
+                            ->maxLength(30),
+                        Textarea::make('feature_popup_text')
+                            ->label('Short description (optional)')
+                            ->rows(2)
+                            ->maxLength(300)
+                            ->columnSpanFull(),
+                        Repeater::make('feature_popup_points')
+                            ->label('What is inside')
+                            ->simple(TextInput::make('point')->maxLength(120)->required())
+                            ->addActionLabel('Add a point')
+                            ->maxItems(6)
+                            ->defaultItems(0)
+                            ->columnSpanFull(),
+                        TextInput::make('feature_popup_button')
+                            ->label('Button text')
+                            ->maxLength(30)
+                            ->required(fn (Get $get): bool => filled($get('feature_popup_link'))),
+                        TextInput::make('feature_popup_link')
+                            ->label('Button link (optional)')
+                            ->helperText('A page of this website (/app/…) or a full https:// address. Empty: the popup only has a close button.')
+                            ->regex('~^(/(?!/)|https://)~')
+                            ->validationMessages(['regex' => 'Start with / or https://'])
+                            ->maxLength(255)
+                            ->live(onBlur: true),
                     ]),
                 Section::make('Practice')
                     ->icon(Heroicon::OutlinedAcademicCap)

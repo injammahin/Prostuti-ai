@@ -132,5 +132,75 @@
     "numbers": ["bcs20_q9", "bcs42_q40", "bcs43_q27", "bcs48_q9", "bcs10_q9"],
     "pen-names": ["bcs14_q5", "bcs19_q21", "bcs26_q33", "bcs30_q2", "bcs31_q10", "bcs32_q92", "bcs34_q93", "bcs38_q14", "bcs43_q5", "bcs43_q7", "bcs50_q23"],
     "early-prose": ["bcs47_q17", "bcs48_q7", "bcs26_q11", "bcs26_q16", "bcs29_q84", "bcs34_q84", "bcs36_q25", "bcs38_q11", "bcs39_q4", "bcs45_q6", "bcs46_q187", "bcs27_q82", "bcs47_q4"]
+  },
+  "science/chemistry": {
+    "acid": ["bcs17_q14", "bcs46_q72", "bcs35_q81", "bcs35_q87", "bcs32_q6", "bcs32_q16", "bcs46_q85", "bcs29_q65", "bcs40_q112", "bcs34_q39", "bcs12_q94"],
+    "metals": ["bcs47_q134", "bcs47_q135", "bcs10_q94", "bcs11_q89", "bcs29_q77", "bcs30_q84", "bcs33_q9", "bcs33_q10", "bcs33_q13", "bcs33_q14", "bcs23_q100", "bcs32_q12", "bcs38_q190", "bcs18_q72", "bcs23_q79", "bcs41_q86"],
+    "elements": ["bcs13_q42", "bcs29_q64", "bcs31_q65", "bcs40_q117", "bcs43_q87", "bcs37_q25", "bcs45_q95", "bcs31_q69", "bcs33_q8", "bcs40_q116", "bcs45_q87"],
+    "gases": ["bcs29_q74", "bcs36_q180", "bcs12_q98", "bcs33_q11", "bcs45_q100", "bcs41_q96", "bcs38_q174", "bcs19_q11", "bcs21_q91", "bcs21_q92", "bcs38_q173", "bcs14_q55", "bcs39_q62", "bcs21_q97"],
+    "water": ["bcs47_q144", "bcs29_q75", "bcs30_q89", "bcs23_q89", "bcs34_q32", "bcs28_q89", "bcs41_q91", "bcs31_q64", "bcs33_q12", "bcs41_q88", "bcs45_q183", "bcs38_q180"],
+    "daily": ["bcs11_q95", "bcs17_q26", "bcs23_q83", "bcs23_q99", "bcs33_q15", "bcs44_q95", "bcs50_q124", "bcs29_q76", "bcs24_q99", "bcs44_q87", "bcs24_q92", "bcs30_q82", "bcs23_q94"],
+    "fuel": ["bcs11_q90", "bcs25_q63", "bcs36_q186", "bcs38_q186", "bcs43_q90", "bcs19_q48", "bcs16_q76", "bcs50_q114", "bcs47_q133", "bcs37_q78", "bcs45_q184", "bcs46_q71", "bcs12_q91", "bcs22_q99", "bcs19_q10", "bcs30_q83", "bcs37_q24", "bcs29_q70", "bcs30_q96"]
+  },
+  "science/diseases": {
+    "virus": ["bcs36_q184", "bcs37_q20", "bcs43_q93", "bcs43_q95", "bcs46_q76", "bcs50_q111", "bcs50_q122", "bcs38_q182", "bcs22_q97", "bcs30_q90", "bcs38_q183"],
+    "bacteria": ["bcs36_q175", "bcs38_q176", "bcs44_q92", "bcs45_q98", "bcs44_q96", "bcs29_q68"],
+    "lifestyle": ["bcs19_q8", "bcs20_q100", "bcs21_q94", "bcs30_q87", "bcs34_q31", "bcs50_q115", "bcs28_q94", "bcs38_q177", "bcs37_q23", "bcs34_q36", "bcs32_q10", "bcs33_q2", "bcs44_q90", "bcs15_q58"],
+    "immunity": ["bcs37_q19", "bcs46_q77", "bcs50_q119", "bcs38_q182"],
+    "treatment": ["bcs32_q7", "bcs33_q1", "bcs22_q98", "bcs44_q94", "bcs36_q190", "bcs38_q175", "bcs40_q113", "bcs23_q90", "bcs50_q120", "bcs21_q96", "bcs30_q88", "bcs47_q140", "bcs15_q81", "bcs19_q37", "bcs29_q78"]
+  },
+  "science/cells": {
+    "cell": ["bcs24_q95", "bcs46_q73", "bcs50_q122", "bcs40_q120", "bcs35_q88"],
+    "dna": ["bcs11_q98", "bcs19_q14", "bcs31_q80", "bcs45_q92", "bcs23_q88", "bcs27_q99", "bcs35_q78", "bcs34_q27", "bcs36_q185"],
+    "plants": ["bcs10_q100", "bcs11_q86", "bcs24_q96", "bcs28_q92", "bcs27_q98", "bcs34_q20", "bcs30_q100", "bcs32_q15", "bcs47_q145", "bcs38_q178", "bcs43_q86", "bcs40_q114", "bcs30_q94", "bcs44_q88", "bcs15_q70", "bcs32_q8", "bcs22_q100"],
+    "animals": ["bcs10_q90", "bcs16_q75", "bcs34_q25", "bcs17_q28", "bcs17_q55", "bcs18_q77", "bcs23_q92", "bcs35_q80", "bcs46_q84"],
+    "biotech": ["bcs18_q62", "bcs18_q63", "bcs19_q47", "bcs46_q75", "bcs14_q52", "bcs23_q95", "bcs31_q70", "bcs32_q4", "bcs38_q181", "bcs11_q88", "bcs31_q77", "bcs30_q93", "bcs34_q34"]
+  },
+  "science/atom-space": {
+    "structure": ["bcs11_q91", "bcs21_q99", "bcs22_q91", "bcs22_q92", "bcs23_q55", "bcs23_q85", "bcs24_q94", "bcs27_q100", "bcs29_q60", "bcs31_q63", "bcs31_q69", "bcs34_q21", "bcs35_q83", "bcs35_q85", "bcs40_q115", "bcs43_q91"],
+    "nuclear": ["bcs47_q142", "bcs12_q96", "bcs22_q96", "bcs37_q26", "bcs20_q92", "bcs28_q90", "bcs29_q67", "bcs29_q79", "bcs46_q74", "bcs50_q117", "bcs50_q123", "bcs23_q90", "bcs31_q64", "bcs33_q12", "bcs36_q190", "bcs40_q113"],
+    "space": ["bcs47_q143", "bcs47_q189", "bcs13_q48", "bcs23_q91", "bcs29_q61", "bcs35_q90", "bcs41_q98", "bcs44_q93", "bcs46_q80", "bcs50_q121", "bcs29_q71", "bcs12_q92", "bcs50_q116", "bcs41_q97", "bcs33_q16", "bcs31_q71", "bcs30_q99", "bcs38_q185"],
+    "modern": ["bcs47_q132", "bcs47_q139", "bcs41_q87", "bcs46_q79", "bcs20_q97", "bcs46_q83"],
+    "electronics": ["bcs32_q1", "bcs40_q106", "bcs31_q62", "bcs44_q86", "bcs50_q125", "bcs16_q77"]
+  },
+  "science/heat-force": {
+    "heat": ["bcs10_q87", "bcs27_q94", "bcs25_q61", "bcs24_q100", "bcs21_q98", "bcs25_q62", "bcs23_q81", "bcs23_q84", "bcs23_q86", "bcs23_q87", "bcs12_q68", "bcs12_q90", "bcs14_q54", "bcs35_q84", "bcs37_q21", "bcs44_q99", "bcs45_q86", "bcs27_q91"],
+    "force": ["bcs47_q187", "bcs10_q96", "bcs12_q93", "bcs12_q95", "bcs13_q45", "bcs21_q100", "bcs23_q78", "bcs37_q18", "bcs15_q83", "bcs40_q192", "bcs20_q93", "bcs46_q79"],
+    "pressure": ["bcs11_q87", "bcs12_q86", "bcs14_q51", "bcs40_q118", "bcs34_q38", "bcs13_q44", "bcs17_q27"],
+    "units": ["bcs20_q99", "bcs22_q93", "bcs22_q94", "bcs23_q96", "bcs45_q96", "bcs31_q67", "bcs31_q74", "bcs33_q5", "bcs33_q7", "bcs40_q108", "bcs23_q97", "bcs35_q86"],
+    "energy": ["bcs10_q86", "bcs10_q97", "bcs11_q93", "bcs33_q4", "bcs38_q187", "bcs40_q110", "bcs30_q95", "bcs34_q33"],
+    "nature": ["bcs10_q99", "bcs11_q92", "bcs12_q97", "bcs12_q100", "bcs30_q91", "bcs31_q75", "bcs32_q11", "bcs34_q30", "bcs36_q174", "bcs43_q98", "bcs16_q79", "bcs38_q179", "bcs12_q87", "bcs31_q68"]
+  },
+  "science/food": {
+    "vitamins": ["bcs28_q91", "bcs37_q30", "bcs40_q119", "bcs44_q89", "bcs44_q91", "bcs46_q82"],
+    "nutrients": ["bcs47_q141", "bcs28_q96", "bcs29_q69", "bcs34_q23", "bcs45_q93", "bcs31_q76", "bcs34_q26", "bcs43_q92", "bcs41_q90", "bcs46_q78", "bcs40_q111", "bcs44_q97"],
+    "sources": ["bcs10_q91", "bcs32_q5", "bcs34_q28", "bcs34_q29", "bcs34_q36"],
+    "digestion": ["bcs36_q179", "bcs19_q17", "bcs30_q98"]
+  },
+  "science/body": {
+    "blood": ["bcs10_q95", "bcs15_q59", "bcs25_q67", "bcs34_q22", "bcs36_q181", "bcs45_q94", "bcs35_q79", "bcs21_q97", "bcs27_q95", "bcs46_q77", "bcs46_q82"],
+    "heart": ["bcs16_q21", "bcs21_q96", "bcs30_q88", "bcs27_q93", "bcs35_q89", "bcs41_q89", "bcs43_q94", "bcs23_q97"],
+    "hormones": ["bcs19_q8", "bcs20_q100", "bcs23_q82", "bcs50_q115", "bcs37_q23", "bcs44_q97"],
+    "brain": ["bcs25_q64", "bcs28_q93", "bcs36_q183", "bcs38_q177", "bcs15_q58"],
+    "organs": ["bcs13_q41", "bcs34_q29", "bcs34_q37", "bcs50_q113", "bcs33_q2", "bcs27_q96"]
+  },
+  "science/light": {
+    "optics": ["bcs12_q89", "bcs31_q79", "bcs32_q9", "bcs29_q61", "bcs11_q94", "bcs37_q16", "bcs20_q95", "bcs31_q73", "bcs38_q189", "bcs43_q97", "bcs36_q187", "bcs15_q16"],
+    "colour": ["bcs10_q88", "bcs28_q86", "bcs46_q81", "bcs29_q62", "bcs36_q189", "bcs14_q54"],
+    "rays": ["bcs14_q21", "bcs31_q78", "bcs27_q92", "bcs36_q188", "bcs16_q24", "bcs22_q95", "bcs24_q97", "bcs30_q86", "bcs35_q82", "bcs50_q116", "bcs20_q96", "bcs50_q118"],
+    "photon": ["bcs29_q59", "bcs41_q87", "bcs46_q83", "bcs41_q97", "bcs20_q97"]
+  },
+  "science/electricity": {
+    "basics": ["bcs40_q109", "bcs43_q89", "bcs44_q100", "bcs33_q3", "bcs34_q35", "bcs24_q93", "bcs35_q86"],
+    "supply": ["bcs10_q93", "bcs11_q100", "bcs23_q98", "bcs30_q85", "bcs28_q88", "bcs32_q13", "bcs41_q99", "bcs15_q82", "bcs32_q2", "bcs18_q59", "bcs18_q80", "bcs31_q66"],
+    "devices": ["bcs10_q98", "bcs28_q87", "bcs32_q14", "bcs36_q182", "bcs20_q98", "bcs40_q107", "bcs29_q63", "bcs41_q100", "bcs29_q80", "bcs14_q55", "bcs40_q106"],
+    "battery": ["bcs10_q92", "bcs11_q99", "bcs12_q94", "bcs34_q39", "bcs50_q112", "bcs29_q59"],
+    "magnet": ["bcs13_q43", "bcs20_q94", "bcs33_q6", "bcs43_q88", "bcs45_q99", "bcs28_q85", "bcs23_q80"]
+  },
+  "science/sound": {
+    "speed": ["bcs13_q47", "bcs14_q22", "bcs25_q65", "bcs30_q97", "bcs37_q22", "bcs16_q22"],
+    "hearing": ["bcs12_q88", "bcs14_q20", "bcs13_q46", "bcs23_q93"],
+    "echo": ["bcs47_q140", "bcs15_q81", "bcs14_q24", "bcs20_q99", "bcs27_q97"],
+    "waves": ["bcs47_q131", "bcs31_q72", "bcs38_q184", "bcs45_q97", "bcs20_q96"]
   }
 }

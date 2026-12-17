@@ -1,0 +1,2768 @@
+{
+ "posts": {
+  "bcs-preliminary-syllabus-marks-distribution": [
+   [
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>৩০</td></tr>",
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২০</td></tr>",
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>গাণিতিক যুক্তি</td><td>১৫</td></tr>",
+    "<tr><td>গাণিতিক যুক্তি</td><td>২০</td></tr>"
+   ],
+   [
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১০</td></tr>",
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১৫</td></tr>"
+   ],
+   [
+    "মিলে ১০০ নম্বর—মোটের অর্ধেক।",
+    "মিলে ৮৫ নম্বর।"
+   ],
+   [
+    "(৩০ নম্বর) নিয়মিত অনুশীলনে",
+    "(৩৫ নম্বর) নিয়মিত অনুশীলনে"
+   ],
+   [
+    "<h2>বিষয়ভিত্তিক নম্বর বণ্টন</h2>",
+    "<h2>বিষয়ভিত্তিক নম্বর বণ্টন</h2><p>৫০তম বিসিএস থেকে এই মানবণ্টন চালু। বিস্তারিত: <a href=\"/blog/52nd-bcs-preliminary-syllabus-2026\">নতুন মানবণ্টন ও আগের নম্বরের তুলনা</a>।</p>"
+   ]
+  ],
+  "52nd-bcs-circular-preparation-plan": [
+   [
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>৩০</td></tr>",
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২০</td></tr>",
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>গাণিতিক যুক্তি</td><td>১৫</td></tr>",
+    "<tr><td>গাণিতিক যুক্তি</td><td>২০</td></tr>"
+   ],
+   [
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১০</td></tr>",
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১৫</td></tr>"
+   ],
+   [
+    "এই তিন বিষয়ে ৮৫ নম্বর",
+    "এই তিন বিষয়ে ৮০ নম্বর"
+   ]
+  ],
+  "49th-50th-bcs-question-trend-analysis": [
+   [
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>বাংলা ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩৫</td></tr>",
+    "<tr><td>ইংরেজি ভাষা ও সাহিত্য</td><td>৩০</td></tr>"
+   ],
+   [
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>৩০</td></tr>",
+    "<tr><td>বাংলাদেশ বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২০</td></tr>",
+    "<tr><td>আন্তর্জাতিক বিষয়াবলি</td><td>২৫</td></tr>"
+   ],
+   [
+    "<tr><td>গাণিতিক যুক্তি</td><td>১৫</td></tr>",
+    "<tr><td>গাণিতিক যুক্তি</td><td>২০</td></tr>"
+   ],
+   [
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১০</td></tr>",
+    "<tr><td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td><td>১৫</td></tr>"
+   ],
+   [
+    "<h2>সাধারণ বিসিএসের নম্বর বণ্টন (অপরিবর্তিত)</h2>",
+    "<h2>সাধারণ বিসিএসের নম্বর বণ্টন (৫০তম বিসিএস থেকে)</h2>\n<p>৫০তম বিসিএসে ছয়টি বিষয়ের নম্বর বদলেছে। দেখুন: <a href=\"/blog/52nd-bcs-preliminary-syllabus-2026\">নতুন মানবণ্টন ও আগের নম্বরের তুলনা</a>।</p>"
+   ],
+   [
+    "সিলেবাস ও নম্বর বণ্টন একই থাকলেও প্রশ্নের ধরন সময়ের সঙ্গে বদলায়।",
+    "নম্বর বণ্টনের পাশাপাশি প্রশ্নের ধরনও সময়ের সঙ্গে বদলায়।"
+   ],
+   [
+    "৩০ নম্বরের এই অংশে",
+    "৩৫ নম্বরের এই অংশে"
+   ]
+  ],
+  "52nd-bcs-syllabus": [
+   [
+    "<tr>\n<td>বাংলা ভাষা ও সাহিত্য</td>\n<td>৩৫</td>\n</tr>",
+    "<tr>\n<td>বাংলা ভাষা ও সাহিত্য</td>\n<td>৩০</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>ইংরেজি ভাষা ও সাহিত্য</td>\n<td>৩৫</td>\n</tr>",
+    "<tr>\n<td>ইংরেজি ভাষা ও সাহিত্য</td>\n<td>৩০</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>বাংলাদেশ বিষয়াবলি</td>\n<td>৩০</td>\n</tr>",
+    "<tr>\n<td>বাংলাদেশ বিষয়াবলি</td>\n<td>২৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>আন্তর্জাতিক বিষয়াবলি</td>\n<td>২০</td>\n</tr>",
+    "<tr>\n<td>আন্তর্জাতিক বিষয়াবলি</td>\n<td>২৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td>\n<td>১০</td>\n</tr>",
+    "<tr>\n<td>নৈতিকতা, মূল্যবোধ ও সুশাসন</td>\n<td>১৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>গাণিতিক যুক্তি</td>\n<td>১৫</td>\n</tr>",
+    "<tr>\n<td>গাণিতিক যুক্তি</td>\n<td>২০</td>\n</tr>"
+   ],
+   [
+    "বাংলা (৩৫):",
+    "বাংলা (৩০):"
+   ],
+   [
+    "ইংরেজি (৩৫):",
+    "ইংরেজি (৩০):"
+   ],
+   [
+    "বাংলাদেশ বিষয়াবলি (৩০):",
+    "বাংলাদেশ বিষয়াবলি (২৫):"
+   ],
+   [
+    "আন্তর্জাতিক বিষয়াবলি (২০):",
+    "আন্তর্জাতিক বিষয়াবলি (২৫):"
+   ],
+   [
+    "নৈতিকতা (১০):",
+    "নৈতিকতা (১৫):"
+   ],
+   [
+    "গাণিতিক যুক্তি (১৫):",
+    "গাণিতিক যুক্তি (২০):"
+   ],
+   [
+    "<h2>বিষয়ভিত্তিক বিস্তারিত সিলেবাস</h2>",
+    "<p>৫০তম বিসিএস থেকে ছয়টি বিষয়ের নম্বর বদলেছে। টপিক ধরে নম্বর দেখুন: <a href=\"/blog/52nd-bcs-preliminary-syllabus-2026\">নতুন মানবণ্টন ও আগের নম্বরের তুলনা</a>।</p>\n<h2>বিষয়ভিত্তিক বিস্তারিত সিলেবাস</h2>"
+   ]
+  ],
+  "bcs-english-preparation": [
+   [
+    "প্রিলিতে ইংরেজি ৩৫ নম্বর — গ্রামার ও vocabulary থেকে প্রায় ২০, literature থেকে প্রায় ১৫।",
+    "প্রিলিতে ইংরেজি ৩০ নম্বর: গ্রামার ও vocabulary থেকে ১৫, literature থেকে ১৫।"
+   ],
+   [
+    "<p>৩৫ নম্বর।</p>",
+    "<p>৩০ নম্বর (৫০তম বিসিএস থেকে; আগে ছিল ৩৫)।</p>"
+   ]
+  ],
+  "bangla-literature-writers-works-list": [
+   [
+    "প্রিলিমিনারিতে ৩৫ নম্বর।",
+    "প্রিলিমিনারিতে ৩০ নম্বর: ভাষা ১৫ ও সাহিত্য ১৫।"
+   ]
+  ],
+  "51st-special-bcs-exam-instructions-question-solution": [
+   [
+    "৫১তম বিসিএসের MCQ ফলের তারিখ: শিগগির আপডেট হবে",
+    "৫১তম বিসিএসের MCQ ফলের তারিখ পিএসসি এখনো জানায়নি।"
+   ]
+  ],
+  "psc-non-cadre-recruitment-2026": [
+   [
+    "\n<tr>\n<td>আসন্ন বড় বিজ্ঞপ্তি</td>\n<td>শিগগির আপডেট হবে</td>\n<td>শিগগির আপডেট হবে</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    ""
+   ]
+  ],
+  "ssc-exam-2027-date-routine": [
+   [
+    "তারিখ: শিগগির আপডেট হবে — বোর্ডের পূর্ণ রুটিন PDF থেকে যোগ করুন।",
+    "তারিখ বোর্ডের পূর্ণ রুটিনে দেওয়া আছে। রুটিন PDF শিক্ষা বোর্ডের ওয়েবসাইটে পাবেন।"
+   ]
+  ],
+  "hsc-routine-2027": [
+   [
+    "তারিখ: শিগগির আপডেট হবে — বোর্ডের রুটিন PDF থেকে যোগ করুন।",
+    "তারিখ বোর্ডের পূর্ণ রুটিনে দেওয়া আছে। রুটিন PDF শিক্ষা বোর্ডের ওয়েবসাইটে পাবেন।"
+   ]
+  ],
+  "du-admission-result-2026-27": [
+   [
+    "<tr>\n<td>আইবিএ</td>\n<td>৫ ডিসেম্বর</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>আইবিএ</td>\n<td>৫ ডিসেম্বর</td>\n<td>লিখিত পরীক্ষার ফল ১৩ ডিসেম্বর প্রকাশিত, উত্তীর্ণ ১৬৭ জন</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>বিজ্ঞান</td>\n<td>১২ ডিসেম্বর</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>বিজ্ঞান</td>\n<td>১২ ডিসেম্বর</td>\n<td>এখনো প্রকাশিত হয়নি</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>কলা, আইন ও সামাজিক বিজ্ঞান</td>\n<td>১৯ ডিসেম্বর</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>কলা, আইন ও সামাজিক বিজ্ঞান</td>\n<td>১৯ ডিসেম্বর</td>\n<td>পরীক্ষার পর প্রকাশ হবে</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>চারুকলা</td>\n<td>২২ ডিসেম্বর</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>চারুকলা</td>\n<td>২২ ডিসেম্বর</td>\n<td>পরীক্ষার পর প্রকাশ হবে</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>ব্যবসায় শিক্ষা</td>\n<td>২৬ ডিসেম্বর</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>ব্যবসায় শিক্ষা</td>\n<td>২৬ ডিসেম্বর</td>\n<td>পরীক্ষার পর প্রকাশ হবে</td>\n</tr>"
+   ],
+   [
+    "SMS পাঠিয়ে ফল জানা যায়: শিগগির আপডেট হবে",
+    "SMS পাঠিয়ে ফল জানা যায়।"
+   ],
+   [
+    " চলতি বছরের নিয়ম: শিগগির আপডেট হবে",
+    " চলতি বছরের নিয়ম ভর্তি নির্দেশিকায় দেখে নিন।"
+   ]
+  ],
+  "du-admission-2026-27-question-solution": [
+   [
+    "<h3>MCQ অংশ</h3>\n<table>\n<thead>\n<tr>\n<th>বিষয়</th>\n<th>প্রশ্ন নং</th>\n<th>সঠিক উত্তর</th>\n<th>সংক্ষিপ্ত ব্যাখ্যা</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>পদার্থবিজ্ঞান</td>\n<td>১</td>\n<td>শিগগির আপডেট হবে</td>\n<td>…</td>\n</tr>\n<tr>\n<td>রসায়ন</td>\n<td>…</td>\n<td>শিগগির আপডেট হবে</td>\n<td>…</td>\n</tr>\n<tr>\n<td>গণিত</td>\n<td>…</td>\n<td>শিগগির আপডেট হবে</td>\n<td>…</td>\n</tr>\n<tr>\n<td>জীববিজ্ঞান</td>\n<td>…</td>\n<td>শিগগির আপডেট হবে</td>\n<td>…</td>\n</tr>\n</tbody>\n</table>\n<h3>লিখিত অংশ</h3>\n<p>প্রতিটি লিখিত প্রশ্নের নমুনা উত্তর ধাপে ধাপে: শিগগির আপডেট হবে</p>\n",
+    "<p>বিজ্ঞান ইউনিটের পরীক্ষা ১২ ডিসেম্বর হয়ে গেছে। যাচাই করা উত্তর ছাড়া আমরা সমাধান প্রকাশ করি না, তাই সমাধান এখনো এখানে যোগ হয়নি। ততক্ষণ <a href=\"/admission\">বিগত সালের ভর্তি প্রশ্ন ও সমাধান</a> দেখুন।</p>\n"
+   ],
+   [
+    "<p>বাংলা, ইংরেজি ও সাধারণ জ্ঞানের MCQ এবং লিখিত অংশের সমাধান: শিগগির আপডেট হবে</p>",
+    "<p>এখানে থাকবে বাংলা, ইংরেজি ও সাধারণ জ্ঞানের MCQ এবং লিখিত অংশের সমাধান। পরীক্ষার পর যাচাই করে যোগ করা হবে।</p>"
+   ],
+   [
+    "<p>সাধারণ জ্ঞান ও অঙ্কন অংশের নির্দেশনা ও আলোচনা: শিগগির আপডেট হবে</p>",
+    "<p>এখানে থাকবে সাধারণ জ্ঞান ও অঙ্কন অংশের নির্দেশনা ও আলোচনা। পরীক্ষার পর যাচাই করে যোগ করা হবে।</p>"
+   ],
+   [
+    "<p>হিসাববিজ্ঞান, ব্যবসায় নীতি, ফিন্যান্স, বাংলা ও ইংরেজির সমাধান: শিগগির আপডেট হবে</p>",
+    "<p>এখানে থাকবে হিসাববিজ্ঞান, ব্যবসায় নীতি, ফিন্যান্স, বাংলা ও ইংরেজির সমাধান। পরীক্ষার পর যাচাই করে যোগ করা হবে।</p>"
+   ],
+   [
+    "<tr>\n<td>বিজ্ঞান ইউনিট</td>\n<td>১২ ডিসেম্বর ২০২৬ (শনিবার)</td>\n<td>পরীক্ষার দিন সন্ধ্যায়</td>\n</tr>",
+    "<tr>\n<td>বিজ্ঞান ইউনিট</td>\n<td>১২ ডিসেম্বর ২০২৬ (শনিবার)</td>\n<td>যাচাই চলছে</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>আইবিএ ইউনিট</td>\n<td>৫ ডিসেম্বর ২০২৬ (শনিবার)</td>\n<td>নিচে দেখুন</td>\n</tr>",
+    "<tr>\n<td>আইবিএ ইউনিট</td>\n<td>৫ ডিসেম্বর ২০২৬ (শনিবার)</td>\n<td>লিখিত ফল প্রকাশিত</td>\n</tr>"
+   ],
+   [
+    "প্রতিটি পরীক্ষার দিন সন্ধ্যায় এই পেজে প্রশ্ন সমাধান যোগ হবে।",
+    "পরীক্ষার পর যাচাই করা সমাধান এই পেজে যোগ হবে।"
+   ],
+   [
+    "প্রতিটি ইউনিটের পরীক্ষার দিন সন্ধ্যায় এই পেজে প্রশ্ন সমাধান যোগ করা হবে।",
+    "পরীক্ষার পর উত্তর যাচাই করে এই পেজে যোগ করা হবে।"
+   ]
+  ],
+  "medical-admission-test-2026-27-question-solution-result": [
+   [
+    "<tr>\n<td>মোট নম্বর, সময় ও নেগেটিভ মার্কিং</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>মোট নম্বর, সময় ও নেগেটিভ মার্কিং</td>\n<td>১০০ নম্বরের MCQ, সকাল ১০:০০ থেকে ১১:১৫, ভুল উত্তরে ০.২৫ কাটা; পাস নম্বর ৪০</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>জীববিজ্ঞান</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>জীববিজ্ঞান</td>\n<td>৩০</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>রসায়ন</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>রসায়ন</td>\n<td>২৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>পদার্থবিজ্ঞান</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>পদার্থবিজ্ঞান</td>\n<td>১৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>ইংরেজি</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>ইংরেজি</td>\n<td>১৫</td>\n</tr>"
+   ],
+   [
+    "<tr>\n<td>সাধারণ জ্ঞান</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    "<tr>\n<td>সাধারণ জ্ঞান</td>\n<td>১৫</td>\n</tr>"
+   ],
+   [
+    "\n<table>\n<thead>\n<tr>\n<th>বিষয়</th>\n<th>প্রশ্ন নং</th>\n<th>সঠিক উত্তর</th>\n<th>ব্যাখ্যা</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>জীববিজ্ঞান</td>\n<td>১</td>\n<td>শিগগির আপডেট হবে</td>\n<td>…</td>\n</tr>\n</tbody>\n</table>\n",
+    "\n<p>পরীক্ষার পর উত্তর যাচাই করে এখানে সমাধান দেওয়া হবে।</p>\n"
+   ],
+   [
+    "\nফল প্রকাশের তারিখ: শিগগির আপডেট হবে",
+    " ফলের তারিখ স্বাস্থ্য শিক্ষা অধিদপ্তর জানাবে।"
+   ],
+   [
+    "<table>\n<thead>\n<tr>\n<th>কলেজের ধরন</th>\n<th>সম্ভাব্য সর্বনিম্ন স্কোর</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ঢাকা মেডিকেল কলেজ</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>\n<tr>\n<td>অন্যান্য প্রথম সারির সরকারি মেডিকেল</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>\n<tr>\n<td>সর্বশেষ সরকারি মেডিকেল</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>\n<tr>\n<td>সরকারি ডেন্টাল (BDS)</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>\n</tbody>\n</table>",
+    "<p>ভর্তি পরীক্ষার ১০০ এবং SSC ও HSC-এর GPA থেকে ১০০, মোট ২০০ নম্বরে মেধাতালিকা হয়।</p>"
+   ],
+   [
+    "প্রকাশ হলে নিচের টেবিল আপডেট হবে।",
+    "ফল প্রকাশের পর জানা যাবে।"
+   ],
+   [
+    "\n<tr>\n<td>সরকারি মেডিকেলে আসন</td>\n<td>শিগগির আপডেট হবে</td>\n</tr>",
+    ""
+   ]
+  ]
+ },
+ "questions": {
+  "bcs10_q24": {
+   "explanation": "How long প্রশ্নে কতক্ষণ ধরে তা জানতে চাওয়া হয়। ‘Till he came’ অর্থ সে আসা পর্যন্ত, তাই এটিই প্রচলিত উত্তর।"
+  },
+  "bcs10_q35": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q36": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q38": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q39": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q42": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q43": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q44": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q48": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs10_q89": {
+   "subject": [
+    "General Science",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs11_q8": {
+   "explanation": "প্রচলিত উত্তর: একটা গোপনীয় কথা বলি। তবে ‘গোপন কথা’ ব্যবহারটিও শুদ্ধ ও প্রচলিত।"
+  },
+  "bcs11_q12": {
+   "explanation": "৮ সেপ্টেম্বর আন্তর্জাতিক সাক্ষরতা দিবস। প্রশ্নে ‘নিরক্ষরতা’ ছাপা হলেও সঠিক নাম ‘সাক্ষরতা দিবস’।"
+  },
+  "bcs11_q35": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q36": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q40": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q41": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q42": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q45": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q46": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q48": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q52": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs11_q89": {
+   "options": [
+    "বিশেষ ধরনের আকরিক ব্যবহার করা হয়েছে",
+    "সুনিয়ন্ত্রিত পরিমাণ কার্বন রয়েছে",
+    "লোহাকে টেম্পারিং করা হয়েছে",
+    "সব বিজাতীয় দ্রব্য বের করে দেয়া হয়েছে"
+   ]
+  },
+  "bcs12_q37": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q38": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q40": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q41": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q43": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q44": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q45": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q46": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q47": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q49": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs12_q99": {
+   "subject": [
+    "General Science",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs13_q3": {
+   "explanation": "প্রশ্নের সময়ের (১৯৯০-এর দশকের শুরু) তথ্য অনুযায়ী অঞ্চলভিত্তিক গড় আয়ু সবচেয়ে বেশি ছিল অস্ট্রেলিয়া ও নিউজিল্যান্ডে।"
+  },
+  "bcs13_q5": {
+   "explanation": "প্রচলিত উত্তরপত্রে উত্তর ভারত। তবে ১৯৯০ সালের মার্কিন আদমশুমারিতে এশীয়দের মধ্যে চীনা ও ফিলিপিনোদের সংখ্যাই বেশি ছিল।"
+  },
+  "bcs13_q51": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q54": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q58": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q59": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q60": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q62": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q64": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q66": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q68": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs13_q70": {
+   "explanation": "সুন্দরবনের বাংলাদেশ অংশের আয়তন প্রায় ৬,০১৭ বর্গ কিলোমিটার। বিকল্পগুলোর মধ্যে নিকটতম ৫৮০০ বর্গ কিলোমিটার, তাই এটিই প্রচলিত উত্তর।"
+  },
+  "bcs14_q13": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q14": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q17": {
+   "explanation": "প্রচলিত উত্তর কানাডা। তবে অস্ট্রেলিয়াও কমনওয়েলথ রেলম, সেখানেও ব্রিটেনের রাজা বা রানি রাষ্ট্রপ্রধান। সাইপ্রাস ও মরিশাস প্রজাতন্ত্র।"
+  },
+  "bcs14_q43": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q45": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q77": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q78": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q80": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q81": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q87": {
+   "explanation": "গারো ও খাসিয়া মাতৃতান্ত্রিক। সাঁওতাল সমাজ পিতৃতান্ত্রিক, এটিই প্রচলিত উত্তর। মারমা সমাজও পিতৃতান্ত্রিক।",
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q88": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q90": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs14_q91": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q5": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q13": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q14": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q30": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q38": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q39": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q40": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q51": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q52": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q71": {
+   "subject": [
+    "General Science",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs15_q87": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q89": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q90": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q98": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs15_q100": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q10": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q13": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q14": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q45": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q46": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q47": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q48": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q49": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q54": {
+   "explanation": "১৯৯৪ সালের ১ জানুয়ারি আবদুর রশীদ দোস্তামের বাহিনী গুলবুদ্দীন হেকমতিয়ারের বাহিনীর সঙ্গে মিলে কাবুল আক্রমণ করে।"
+  },
+  "bcs16_q64": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q70": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q74": {
+   "subject": [
+    "Bangla",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs16_q85": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q86": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q87": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs16_q88": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q5": {
+   "explanation": "প্রচলিত উত্তর জুম্মা খান। চাকমা রাজা জান বখশ খাঁও (১৭৮০-এর দশক) ইস্ট ইন্ডিয়া কোম্পানির বিরুদ্ধে প্রতিরোধের নেতৃত্ব দেন।"
+  },
+  "bcs17_q48": {
+   "subject": [
+    "General Science",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q51": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q52": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q83": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q85": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q86": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs17_q99": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q45": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q46": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q47": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q51": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q53": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q55": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs18_q56": {
+   "subject": [
+    "Bangla",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs19_q2": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q3": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q4": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q9": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q13": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q24": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q25": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q27": {
+   "explanation": "পরীক্ষার সময় (১৯৯৮) পাঠ্যবইয়ে বাংলাদেশের বনভূমি মোট ভূমির ১৬ শতাংশ ধরা হতো। পরিবেশের ভারসাম্যের জন্য ২৫ শতাংশ বনভূমি প্রয়োজন। বর্তমান হিসাব আলাদা।"
+  },
+  "bcs19_q28": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q29": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q30": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q33": {
+   "explanation": "প্রচলিত উত্তর পঞ্চায়েত। তবে পঞ্চায়েত ব্যবস্থা ১৯৯০ সালে বিলুপ্ত হয়; নেপালের বর্তমান আইনসভার নাম ফেডারেল পার্লামেন্ট।"
+  },
+  "bcs19_q41": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q43": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q44": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs19_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs20_q20": {
+   "body": "নিত্য মূর্ধন্য-ষ কোন শব্দে বর্তমান?",
+   "options": [
+    "কষ্ট",
+    "উপনিষৎ",
+    "কল্যাণীয়েষু",
+    "আষাঢ়"
+   ],
+   "answer": 3
+  },
+  "bcs20_q51": {
+   "subject": [
+    "Bangladesh Affairs",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs20_q59": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs20_q60": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs20_q61": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs20_q70": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs20_q73": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs21_q65": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs21_q66": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs21_q74": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs21_q90": {
+   "hide": true
+  },
+  "bcs22_q51": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs22_q60": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs22_q62": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs22_q73": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs22_q76": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs22_q83": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs22_q84": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs23_q9": {
+   "body": "নারীকে সম্বোধনের ক্ষেত্রে প্রযোজ্য হলো-",
+   "options": [
+    "কল্যাণীয়েষু",
+    "সুচরিতেষু",
+    "শ্রদ্ধাস্পদাসু",
+    "প্রীতিভাজনেষু"
+   ],
+   "answer": 2
+  },
+  "bcs23_q15": {
+   "body": "'রামগরুড়ের ছানা' কথাটির অর্থ-",
+   "options": [
+    "কাল্পনিক জন্তু",
+    "গোমড়ামুখো লোক",
+    "মুরগি",
+    "পুরাণোক্ত পাখি"
+   ],
+   "answer": 1
+  },
+  "bcs23_q51": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs23_q52": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs23_q53": {
+   "subject": [
+    "General Science",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs23_q68": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs24_q15": {
+   "body": "নিত্য মূর্ধন্য-ষ কোন শব্দে বর্তমান?",
+   "options": [
+    "কষ্ট",
+    "উপনিষৎ",
+    "কল্যাণীয়েষু",
+    "আষাঢ়"
+   ],
+   "answer": 3
+  },
+  "bcs24_q44": {
+   "body": "৯, ৩৬, ৮১, ১৪৪ - এর পরবর্তী সংখ্যা কত?",
+   "options": [
+    "১৬৯",
+    "২২৫",
+    "২৫৬",
+    "২৭২"
+   ],
+   "answer": 1,
+   "subject": [
+    "English",
+    "Mathematics & Reasoning"
+   ],
+   "topic": "গাণিতিক যুক্তি ও গণিত"
+  },
+  "bcs24_q46": {
+   "body": "x + y = 7 এবং xy = 10 হলে (x - y)² এর মান কত?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "subject": [
+    "English",
+    "Mathematics & Reasoning"
+   ],
+   "topic": "গাণিতিক যুক্তি ও গণিত"
+  },
+  "bcs24_q63": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs24_q64": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs24_q68": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs25_q22": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs25_q25": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs25_q26": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs25_q66": {
+   "subject": [
+    "General Science",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q51": {
+   "options": [
+    "ascertain",
+    "assertain",
+    "ascertane",
+    "asartain"
+   ]
+  },
+  "bcs26_q83": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q86": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q93": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q118": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q119": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs26_q121": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs27_q51": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs27_q68": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs27_q76": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs28_q30": {
+   "options": [
+    "aside",
+    "beside",
+    "outside",
+    "under"
+   ],
+   "answer": 0,
+   "subject": [
+    "Bangla",
+    "English"
+   ],
+   "topic": "English Language and Literature"
+  },
+  "bcs28_q33": {
+   "options": [
+    "lack of interest",
+    "indifferent",
+    "callous",
+    "neutral"
+   ],
+   "answer": 3,
+   "subject": [
+    "Bangla",
+    "English"
+   ],
+   "topic": "English Language and Literature"
+  },
+  "bcs28_q61": {
+   "subject": [
+    "Bangladesh Affairs",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs28_q66": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs28_q69": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs28_q72": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs28_q79": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs28_q81": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs29_q42": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs29_q43": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs29_q46": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs29_q50": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs29_q73": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs30_q63": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs30_q64": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs31_q34": {
+   "options": [
+    "see through",
+    "put up with",
+    "pass by",
+    "fall back"
+   ],
+   "answer": 1,
+   "subject": [
+    "General Science",
+    "English"
+   ],
+   "topic": "English Language and Literature"
+  },
+  "bcs31_q47": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs31_q48": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs31_q49": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs31_q51": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs31_q60": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs31_q86": {
+   "body": "যদি a + b = 2, ab = 1 হয়, তবে a এবং b এর মান যথাক্রমে-",
+   "options": [
+    "0, 2",
+    "1, 1",
+    "-1, 3",
+    "-3, -4"
+   ],
+   "answer": 1,
+   "subject": [
+    "Bangladesh Affairs",
+    "Mathematics & Reasoning"
+   ],
+   "topic": "গাণিতিক যুক্তি ও গণিত"
+  },
+  "bcs31_q89": {
+   "body": "1² + 2² + 3² + ..... + x² এর মান কত?",
+   "options": [
+    "x(x+1)/2",
+    "x",
+    "{x(x+1)/2}²",
+    "x(x+1)(2x+1)/6"
+   ],
+   "answer": 3,
+   "subject": [
+    "Bangladesh Affairs",
+    "Mathematics & Reasoning"
+   ],
+   "topic": "গাণিতিক যুক্তি ও গণিত"
+  },
+  "bcs32_q3": {
+   "subject": [
+    "General Science",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs32_q64": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs32_q77": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs32_q78": {
+   "subject": [
+    "General Science",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs32_q80": {
+   "subject": [
+    "General Science",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs32_q100": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs33_q36": {
+   "hide": true
+  },
+  "bcs33_q40": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs33_q42": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs33_q58": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs33_q59": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs33_q60": {
+   "subject": [
+    "International Affairs",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs35_q3": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs35_q23": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs35_q28": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs35_q29": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs35_q32": {
+   "subject": [
+    "Bangla",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs35_q33": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs35_q35": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs35_q36": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs35_q37": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs35_q43": {
+   "body": "১৯৮২ সালের সমুদ্র আইন সংক্রান্ত কনভেনশন অনুযায়ী একটি উপকূলীয় রাষ্ট্রের মহীসোপানের (Continental Shelf) সীমা হবে ভিত্তি রেখা হতে-",
+   "options": [
+    "২০০ নটিক্যাল মাইল",
+    "৩০০ নটিক্যাল মাইল",
+    "৩৫০ নটিক্যাল মাইল",
+    "৪৫০ নটিক্যাল মাইল"
+   ],
+   "answer": 2,
+   "subject": [
+    "English",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs35_q109": {
+   "body": "'পরশ্ব' শব্দটির অর্থ কী?",
+   "options": [
+    "পরশু",
+    "পরের ধন",
+    "কোকিল",
+    "পার্শ্ববর্তী"
+   ],
+   "answer": 0,
+   "subject": [
+    "General Science",
+    "Bangla"
+   ],
+   "topic": "বাংলা ভাষা ও সাহিত্য"
+  },
+  "bcs36_q85": {
+   "subject": [
+    "Bangladesh Affairs",
+    "Mathematics & Reasoning"
+   ],
+   "topic": "গাণিতিক যুক্তি ও গণিত"
+  },
+  "bcs36_q94": {
+   "hide": true
+  },
+  "bcs36_q121": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q122": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q123": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q126": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q127": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q164": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q165": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q166": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q167": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs36_q168": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Geography & Environment"
+   ],
+   "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs37_q17": {
+   "hide": true
+  },
+  "bcs37_q48": {
+   "subject": [
+    "General Science",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs37_q56": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs37_q59": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs37_q75": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs37_q77": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs37_q85": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs37_q116": {
+   "options": [
+    "Alliterative verse",
+    "Sonnet form",
+    "Iambic pentameter",
+    "Dactylic Hexameter"
+   ],
+   "answer": 2
+  },
+  "bcs37_q143": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs38_q109": {
+   "hide": true
+  },
+  "bcs38_q115": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs38_q126": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs38_q139": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs38_q140": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs38_q167": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs38_q171": {
+   "subject": [
+    "Geography & Environment",
+    "Bangla"
+   ],
+   "topic": "বাংলা ভাষা ও সাহিত্য"
+  },
+  "bcs38_q191": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Ethics & Good Governance"
+   ],
+   "topic": "নৈতিকতা, মূল্যবোধ ও সুশাসন"
+  },
+  "bcs39_q7": {
+   "body": "'খনার বচন'-এর মূলভাব কী?",
+   "options": [
+    "লৌকিক প্রণয়সঙ্গীত",
+    "শুদ্ধ জীবনযাপন রীতি",
+    "সামাজিক মঙ্গলবোধ",
+    "রাষ্ট্র পরিচালনা নীতি"
+   ],
+   "answer": 1
+  },
+  "bcs39_q35": {
+   "options": [
+    "cure-all",
+    "pancreatic",
+    "widespread disease",
+    "gland"
+   ],
+   "answer": 0,
+   "subject": [
+    "Bangladesh Affairs",
+    "English"
+   ],
+   "topic": "English Language and Literature"
+  },
+  "bcs39_q78": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs39_q80": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs39_q93": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs39_q95": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs39_q97": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q3": {
+   "explanation": "২০১৬ সালে সার্কের বর্তমান দুর্যোগ ব্যবস্থাপনা কেন্দ্র (SAARC Disaster Management Centre (SDMC) ৪টি আঞ্চলিক সংস্থার সমন্বয়ে পুণঃপ্রতিষ্ঠিত হয়। এর বর্তমান সদরদপ্তর - গুজরাট, ভারত। ৪টি আঞ্চলিক সংস্থা হচ্ছে -\n১) সার্ক দুর্যোগ ব্যবস্থাপনা কেন্দ্র (নয়া দিল্লী),\n২) সার্ক আবহাওয়া কেন্দ্র (ঢাকা),\n৩) সার্ক বন কেন্দ্র (থিম্পু) ও\n৪) সার্ক উপকূলীয় অঞ্চল ব্যবস্থাপনা কেন্দ্র (মালে)। উল্লেখ্য, বর্তমানে উপরের ৪টি সংস্থাই বিলুপ্ত (২০১৬ সাল থেকে)।\nউৎসঃ সার্ক ওয়েবসাইট।"
+  },
+  "bcs40_q11": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q19": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q20": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q21": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q22": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q36": {
+   "subject": [
+    "English",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি",
+   "hide": true
+  },
+  "bcs40_q37": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q38": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q39": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q40": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q87": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs40_q191": {
+   "hide": true
+  },
+  "bcs40_q192": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs41_q2": {
+   "body": "জেলে জীবন কেন্দ্রিক উপন্যাস কোনটি?",
+   "options": [
+    "গঙ্গা",
+    "পুতুলনাচের ইতিকথা",
+    "হাঁসুলী বাঁকের উপকথা",
+    "গৃহদাহ"
+   ],
+   "answer": 0
+  },
+  "bcs41_q3": {
+   "hide": true
+  },
+  "bcs41_q22": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs41_q106": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Computer & ICT"
+   ],
+   "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি"
+  },
+  "bcs41_q115": {
+   "hide": true
+  },
+  "bcs41_q152": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs41_q153": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs41_q184": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q30": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q33": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q49": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q50": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q53": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q67": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q70": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q71": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q82": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q92": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q93": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs42_q100": {
+   "hide": true
+  },
+  "bcs43_q72": {
+   "body": "(x - 2)/(x - 1) + 1/(x - 1) - 2 = 0 এর সমাধান কোনটি?"
+  },
+  "bcs43_q79": {
+   "body": "4ˣ + 4¹⁻ˣ = 4 হলে, x = কত?"
+  },
+  "bcs43_q131": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs43_q132": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs43_q175": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs43_q176": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs43_q200": {
+   "explanation": "বিশ্বব্যাংক সর্বপ্রথম সুশাসনের ধারণা দেয় ১৯৮৯ সালে। সংস্থাটি ১৯৯২ সালে সর্বপ্রথম সুশাসনের সংজ্ঞা প্রদান করে। বিশ্বব্যাংকের মতে সুশাসনের উপাদান ৬টি। যথা-\n- বাক স্বাধীনতা ও জবাবদিহিতা, - রাজনৈতিক স্থিতিশীলতা ও সহিংসতার অনুপস্থিতি, - সরকারের কার্যকারিতা, - নিয়ন্ত্রণ গুণ, - আইনের শাসন,\n- দুর্নীতি দমন অন্যদিকে,\n- ইউএনডিপির মতে সুশাসনের উপাদান ৯টি।\n- জাতিসংঘের মতে সুশাসনের উপাদান ৮টি।\n- বিশ্বব্যাংকের মতে সুশাসনের উপাদান ৬টি।\n- আইডিএ এর মতে সুশাসনের উপাদান ৪টি,\n- এডিবির মতে সুশাসনের উপাদান ৪টি।\n- ইউএনএইচসিআর এর মতে সুশাসনের উপাদান ৫টি।\nউৎসঃ সংশ্লিষ্ট সংস্থার ওয়েবসাইট।"
+  },
+  "bcs44_q28": {
+   "explanation": "শনিবারের চিঠি পত্রিকা:\n- শনিবারের চিঠি স্যাটায়ার ধর্মী সাহিত্যিক পত্রিকা। প্রথম দিকে এটি সাপ্তাহিক পরে মাসিক পত্রিকা হিসেবে প্রকাশিত হয়।\n- এর প্রধান উদ্দেশ্য ছিল হাস্য কৌতুকের মাধ্যমে সমসাময়িক সাহিত্য- চর্চাকে আক্রমণ করা।\n- প্রথম প্রকাশিত হয় - ১৯২৪ সালে।\n- পত্রিকাটি ১৯৩০ - ৪০ এর দশকে কলকাতা কেন্দ্রিক বাংলা সাহিত্যের জগতে বেশ আলোড়ন তুলেছিলো। এই পত্রিকার সঙ্গে কল্লোল গোষ্ঠীর দ্বন্দ ছিলো আক্রমণাত্মক; তবে তৎকালীন সাহিত্যকে বিশেষভাবে পত্রিকাটি অনুপ্রাণিত করেছিল।\n- পত্রিকার প্রাণপুরুষ ছিলেন - সজনীকান্ত দাস। তিনি মৃত্যুর আগ পর্যন্ত পত্রিকাটির প্রকাশনার সাথে জড়িত ছিলেন। এছাড়া তিনি দীর্ঘদিন পত্রিকাটি সম্পাদনা করেন।\n------------------ বঙ্গদর্শন পত্রিকা:\n- ১৮৭২ সালে বঙ্কিমচন্দ্র চট্টোপাধ্যায় (১৮৩৮-১৮৯৪) কর্তৃক 'বঙ্গদর্শন' পত্রিকাটি প্রথম প্রকাশিত হয়।\n- উনিশ শতকের বাংলা ভাষা ও সাহিত্য, বিশেষত বাংলা গদ্যের গঠনে এর অবদান অবিস্মরণীয়।\n- পত্রিকাটি ১৮৭৬ পর্যন্ত মাত্র চার বছর প্রকাশিত হয়।\n------------------ তত্ত্ববোধিনী পত্রিকা:\n- তত্ত্ববোধিনী পত্রিকা ব্রাহ্মসমাজের তত্ত্ববোধিনী সভার মুখপত্র।\n- ১৮৪৩ সালের ১৬ আগস্ট দেবেন্দ্রনাথ ঠাকুরের পৃষ্ঠপোষকতায় ও অক্ষয়কুমার দত্তের সম্পাদনায় প্রকাশিত হয় তত্ত্ববোধিনী পত্রিকা।\n- এর সার্বিক তত্ত্বাবধানে ছিলেন দেবেন্দ্রনাথ ঠাকুর।\n----------------- সংবাদ প্রভাকর পত্রিকা:\n- 'সংবাদ প্রভাকর' পত্রিকার প্রতিষ্ঠাতা সম্পাদক ঈশ্বরচন্দ্র গুপ্ত।\n- তিনি ১৮৩১ সালে সংবাদ প্রভাকর (সাপ্তাহিক) পত্রিকা প্রতিষ্ঠা করেন।\n- ১৮৩৯ সাল থেকে এটি দৈনিক পত্রিকায় হিসেবে আত্মপ্রকাশ করে। সুতরাং দেখা যাচ্ছে,\n- শনিবারের চিঠি পত্রিকাটি বিশ শতকে প্রকাশিত হয়।\n- অন্যদিকে, বঙ্গদর্শন, তত্ত্ববোধিনী ও সংবাদ প্রভাকর - উনিশ শতকের পত্রিকা।\nউৎস: বাংলা ভাষা ও সাহিত্য জিজ্ঞাসা, বাংলাপিডিয়া।"
+  },
+  "bcs44_q29": {
+   "explanation": "কবিতার কথা - জীবনানন্দ দাশ রচিত প্রবন্ধগ্রন্থ।\n- গ্রন্থটি ১৯৫৫ সালে প্রকাশিত হয়।\n- এ গ্রন্থের বিখ্যাত উক্তি- 'সকলেই কবি নন, কেউ কেউ কবি'।\n--------- অন্যদিকে, শেষের কবিতা - রবীন্দ্রনাথ ঠাকুর রচিত উপন্যাস।\n- এটি ১৯২৯ সালে প্রকাশিত। এটিকে কাব্যোপন্যাসও বলা হয়।\n- চরিত্র: অমিত, লাবণ্য, কেতকী প্রমুখ। দিবারাত্রির কাব্য - মানিক বন্দ্যোপাধ্যায় রচিত একটি উপন্যাস।\n- উপন্যাসটি ১৯৩৫ সালে প্রকাশিত।\n- এর প্রধান চরিত্র- হেরম্ব ও আনন্দ প্রমুখ। পল্লী-সমাজ - শরৎচন্দ্র চট্টোপাধ্যায় রচিত উপন্যাস।\n- এটি ১৯১৬ সালে প্রকাশিত। এর আগে “ভারতবর্ষ” পত্রিকায় উপন্যাসটি ১৯১৫ সালে ধারাবাহিকভাবে প্রকাশিত হয়।\n- প্রধান চরিত্রগুলো হলো- রমা, রমেশ, বেণী, বলরাম ইত্যাদি।\nউৎস: বাংলা ভাষা ও সাহিত্য জিজ্ঞাসা, বাংলাপিডিয়া।"
+  },
+  "bcs44_q143": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q147": {
+   "subject": [
+    "Bangla",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q155": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q156": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q159": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি",
+   "explanation": "- রাশিয়া সরকারের সহযোগিতায় ২০২৬ সালের ডিসেম্বরের মধ্যে দেশের দ্বিতীয় কৃত্রিম উপগ্রহ ‘বঙ্গবন্ধু স্যাটেলাইট-২’ নির্মাণ ও উৎক্ষেপণের উদ্যোগ নিয়েছে বাংলাদেশ সরকার।\n- আর্থ অবজারভেটরি ক্যাটাগরির স্যাটেলাইটটি আবহাওয়া পর্যবেক্ষণ করতে ব্যবহৃত হবে।\n- এতে অপটিক্যাল ভিএইচআর-সার (Synthetic Aperture Radar- SAR) ব্যবহার করে বিশ্বের বিভিন্ন অঞ্চলের ভূমি ও সমুদ্র এলাকার ছবি তোলা যাবে।\n- 'বঙ্গবন্ধু স্যাটেলাইট-২’ প্রস্তুত ও উৎক্ষেপণ করবে - Glavkosmos, রাশিয়া।\n- এটি রাশিয়ার রাষ্ট্রায়ত্ত মহাকাশ সংস্থা Roscosmos এর অঙ্গ প্রতিষ্ঠান।\n- এ সংক্রান্ত চুক্তি সই করেছে বাংলাদেশ স্যাটেলাইট কোম্পানি (BSCL)।\n- ২ ফেব্রুয়ারি ২০২২ এ চুক্তিটি স্বাক্ষরিত হয়।\nতথ্যসূত্র:- বিডি নিউজ।"
+  },
+  "bcs44_q160": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q171": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q176": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs44_q180": {
+   "explanation": "- ১ ফেব্রুয়ারি ২০২২ জাতিসংঘ শান্তিবিনির্মাণ কমিশনের (পিবিসি) প্রথম নারী সভাপতি হিসেবে নির্বাচিত হয়েছেন জাতিসংঘে নিযুক্ত বাংলাদেশের স্থায়ী প্রতিনিধি রাবাব ফাতিমা।\n- জাতিসংঘে বাংলাদেশের ২য় নারী স্থায়ী প্রতিনিধি- রাবাব ফাতিমা।\nতথ্যসূত্র:- ২০২২। ভূগোল (বাংলাদেশ ও বিশ্ব), পরিবেশ ও দুর্যোগ ব্যবস্থাপনা"
+  },
+  "bcs44_q200": {
+   "explanation": "- মূল্যবোধ নির্ধারিত হয় আচরনের মাধ্যমে। অর্থাৎ মূল্যবোধের মাধ্যমে মানুষ 'ভুল' ও 'শুদ্ধ' ভাল ও মন্দ-এর পার্থক্য নির্ধারণ করতে পারে।\n- মূল্যবোধ হলো মানুষের আচরণ পরিচালনাকারী মানদণ্ড ও নীতি।\n- শিক্ষার মাধ্যমে মূল্যবোধকে সুদৃঢ় করা যায়।\n- জন্মের পর থেকেই মানুষ মূল্যবোধের শিক্ষা লাভ করতে শুরু করে যা আমৃত্যু চলে। তবে বয়স বৃদ্ধির সাথে সাথে মূল্যবোধ শিক্ষারও পরিবর্তন ঘটে।\nতথ্যসূত্র:- পৌরনীতি ও সুশাসন প্রথমপত্র, একাদশ-দ্বাদশ শ্রেণি, মো: মোজাম্মেল হক।"
+  },
+  "bcs45_q37": {
+   "explanation": "Achilles heel: English Meaning: a weakness or vulnerable point/ a weak point Bangla Meaning: দুর্বল বা ঝুঁকিপূর্ণ স্থান। Ex. Sentence: Maths has always been my Achilles heel. বাক্যের অর্থ: গণিত সর্বদাই আমার বড় দুর্বলতা ছিল।\nSource: Oxford Dictionary."
+  },
+  "bcs45_q86": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q87": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q92": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q93": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q94": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q95": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "General Science"
+   ],
+   "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+  },
+  "bcs45_q106": {
+   "explanation": "প্রশ্নটা বিতর্কিত হবার মতো।\n১) Volatile or Non-Volatile কোন ধরণের মেমোরি এটা স্পেসিফিক চাওয়া হয়নি।\n২) RAM প্রায় সকল কম্পিউটিং সিস্টেমেরই সাধারণ অংশ।\n৩) ফ্লাশ মেমোরি Embedded System এর জন্য যথাযথ/উপযুক্ত Non-Volatile মেমোরি। প্রশ্নের ধরণে এটাও মনে হচ্ছে, অপশনে দেয়া ৩টি Non-Volatile মেমোরি (খ) হার্ডডিস্ক ড্রাইভ, গ) ফ্লাশ মেমোরি, ঘ) অপটিকাল ডিস্ক ড্রাইভ) থেকে এম্বেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়? এরকম করেই প্রশ্নটা করতে চাওয়া হয়েছে। সেক্ষেত্রে নিঃসন্দেহে সঠিক উত্তর গ) ফ্লাশ মেমোরি। অন্যদিকে, এটাও বলা যায় যে, Volatile or Non-Volatile নির্বিশেষে এম্বেডেড সিস্টেমে সাধারণত কোন ধরনের মেমোরি ব্যবহৃত হয়? এটাও চাইতে পারে। কিছু বিশেষায়িত বা উচ্চ-ক্ষমতাসম্পন্ন সিস্টেমে ফ্লাশ মেমোরি ব্যবহার করা হয় না, তার বদলে অন্যান্য Non-Volatile অপশন বা নেটওয়ার্ক-লোডেড সফ্টওয়্যার ব্যবহার করা হয়ে থাকে। অন্যান্য Non-Volatile অপশন: Flash Memory, EEPROM (Electrically Erasable Programmable Read-Only Memory), NOR Flash Memory, Ferroelectric RAM (FRAM or FeRAM), Magnetoresistive RAM (MRAM), Phase- Change Memory (PCM or PRAM) and Resistive RAM (ReRAM). যাইহোক, বলা চলে প্রায় সব এম্বেডেড সিস্টেমে RAM থাকে। RAM ছাড়া এম্বেডেড সিস্টেমের কার্যক্ষমতায় অনেক সীমাবদ্ধতা চলে আসে। তবুও, অল্প কিছু এম্বেডেড সিস্টেম আছে যেগুলোতে র্যাম ছাড়াও ফাংশন চালনা হয়। সঠিক উত্তর: ক) RAM ধরে নিচ্ছি। দ্রষ্টব্য: আমরা নিজেরাও সঠিক উত্তর হিসেবে RAM-কে শতভাগ গ্রহণযোগ্য মনে করতে পারছি না। প্রশ্নে নিঃসংশয় উপসংহারে পৌছানোর মতো যথেষ্ট তথ্য/বিস্তারিত দেয়া নেই বিধায় একমাত্র প্রশ্নকর্তার পক্ষেই বলা সম্ভব যে উনি কোনটিকে সঠিক ধরেছেন।\n- এম্বেডেড সিস্টেম হলো একটি বিশেষায়িত কম্পিউটার সিস্টেম যা একটি বৃহৎ সিস্টেম বা মেশিনের অংশবিশেষ হিসাবে ব্যবহৃত হয়।\n- আধুনিক এম্বেডেড সিস্টেমে মাইক্রোকন্ট্রলার এর ব্যবহার হয়।\n- সেল ফোন, এসি, প্রিন্টার, থার্মোস্ট্যাট, ভিডিও গেমস, ATM প্রভৃতিতে এমবেডেড সিস্টেম ব্যবহৃত হয়।\n- ফ্ল্যাশ মেমরি এক ধরনের নন-ভোলাটাইল মেমরি, যা সাধারণত এম্বেডেড সিস্টেমে ব্যবহৃত হয়।"
+  },
+  "bcs45_q121": {
+   "hide": true
+  },
+  "bcs45_q124": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs45_q126": {
+   "hide": true
+  },
+  "bcs45_q169": {
+   "explanation": "Agreement\n• TIFA এর পূর্ণরুপ হচ্ছে Trade and Investment Framework Agreement.\n- ১৫ সেপ্টেম্বর ২০২১ বাংলাদেশ ও অস্ট্রেলিয়ার মধ্যে বিনিয়োগের পথ সুগম করতে - Trade and Investment Framework Agreement (TIFA) চুক্তি স্বাক্ষরিত হয়।\n- অস্ট্রেলিয়ার পক্ষে সে দেশের বাণিজ্য, পর্যটন ও বিনিয়োগ বিষয়ক মন্ত্রী ডান টিহান এবং বাংলাদেশের পক্ষে বাণিজ্যমন্ত্রী টিপু মুনশি এই চুক্তিতে স্বাক্ষর করেন।\n- বাংলাদেশ ২০০৩ সাল থেকে অস্ট্রেলিয়ায় ডিউটি এবং কোটা ফ্রি বাণিজ্য সুবিধা পেয়ে আসছে।\nসূত্র:\n১. Office of the United States Trade Representative [Link]"
+  },
+  "bcs45_q178": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs45_q181": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs45_q200": {
+   "explanation": "- সুশাসন ধারণাটি গণতান্ত্রিক ব্যবস্থার সাথে সঙ্গতিপূর্ণ।\n- সুশাসনের মূল ভিত্তি হচ্ছে আইনের শাসন।\n- সুশাসনের অন্যতম মূল বিষয় হলো কার্যকর অংশগ্রহণ।\n- আর শাসন প্রক্রিয়ায় জনগণের অংশগ্রহণ একমাত্র গণতান্ত্রিক ব্যবস্থায় সম্ভব।\n- তাছাড়া স্বচ্চতা, জবাবদিহিতা প্রভৃতি মূল্যবোধসমূহ গণতান্ত্রিক ব্যবস্থার সাথে সংশ্লিষ্ট।\nসূত্র: উচ্চ মাধ্যমিক পৌরনীতি ও সুশাসন (প্রথমপত্র), প্রফেসর মো. মোজাম্মেল হক।"
+  },
+  "bcs46_q19": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs46_q37": {
+   "body": "(1/2) × 2ˣ⁻³ + 1 = 5 হলে x এর মান কত?"
+  },
+  "bcs46_q38": {
+   "body": "√8 ভিত্তিক log x = 3(1/3) হলে x এর মান কত?"
+  },
+  "bcs46_q59": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "English"
+   ],
+   "topic": "English Language and Literature"
+  },
+  "bcs46_q103": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs46_q108": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs46_q156": {
+   "explanation": "• The two cities mentioned in are London and Paris.\n• A Tale of Two Cities:\n- এটি Charles Dickens লিখিত একটি novel.\n- এই Novel টিতে London and Paris city দুইটিকে ঘিরে কাহিনি গড়ে উঠেছে।\n- ফরাসী বিপ্লবের সাথে সংশ্লিষ্ট এই উপন্যাসটি।\n- কাহিনির সূত্রপাতে দেখা যায় Lucie Manette একজন তরুণী যে বিস্ময়ে ফেটে পড়ে তার বাবা Doctor Alexandre Manette এর জীবিত থাকার কথা শুনে।\n- অত্যাচারি জমিদারের ষড়যন্ত্রে পড়ে নির্দোষ Doctor Manette জেল খাটতে বাধ্য হন।\n- জেলে থাকা অবস্থায়ই তিনি মুচির কাজ শিখেন।\n- তার মেয়ে Lucie বড় হবার পর বাবার কথা জানতে পেরে বাবাকে প্যারিস থেকে লন্ডনে নিয়ে আসেন।\n- পথিমধ্যে তাদের সাথে পরিচয় হয় Charles Darnay এর সাথে। যে ফরাসী রাজপরিবারের সদস্য হলেও তার পরিবারের পাপের জন্য অনুতপ্ত ছিল এবং প্রায়শ্চিত্ব করতে চেয়েছিল।\n- এছাড়া পরবর্তীতে Sydney Carton নামক একজন পারিবারিক বন্ধু প্রেমে পড়ে Lucie Manette এর।\n• এই novel এর উল্লেখযোগ্য চরিত্র সমূহ -\n- Sydne Carton, Lucie Manette, Charles Darnay, Dr. Alexandre Manette, Madame Defarge.\n• উপন্যাসের বিখ্যাত উক্তি সমূহ -\n- “It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of light, it was the season of darkness, it was the spring of hope, it was the winter of despair.” (First Line)\n- \"It is a far, far better thing that I do, than I have ever done; it is a far, far better rest I go to than I have ever known.\" (last Line)\n• Charles Dickens:\n- তিনি একজন British novelist.\n- He is generally considered the greatest of the Victorian era.\n• Best Works: (Novels)\n- A Christmas Carol, David Copperfield, Bleak House, A Tale of Two Cities, Great Expectations, Our Mutual Friend, Hard Times, The Pickwick Papers.\nSource: Britannica.com"
+  },
+  "bcs46_q162": {
+   "explanation": "• 'A Farewell to Arms' উপন্যাসের রচয়িতা- Ernest Hemingway.\n• A Farewell to Arms:\n- এটি ১৯২৯ সালে প্রকাশিত লেখকের তৃতীয় novel.\n- আত্মজৈবনিক উপাদান থাকার কারণে এই উপন্যাসটিকে লেখক রচিত অন্যতম শ্রেষ্ঠ সাহিত্যকর্ম হিসেবে গণ্য করা হয়।\n- এই novel এ arms বলতে একই সাথে অস্ত্র এবং প্রেমিকার হাত বোঝানো হয়েছে।\n- The plot is set during the Italian campaign of World War I. First published in 1929, it is a first-person account of an American, Frederic Henry, serving as a lieutenant in the ambulance corps of the Italian Army.\n- The title is taken from a poem by the 16th-century English dramatist George Peele.\n• A Farewell to Arms এর উল্লেখযোগ্য চরিত্র সমূহ -\n- Lieutenant Frederic Henry (Protagonist),\n- Henry Catherine Barkley,\n- Helen Ferguson,\n- Lieutenant Rinaldi, etc.\n• উপন্যাসের বিখ্যাত উক্তি:\n- “All thinking men are atheists\".\n• Ernest Hemingway (1899-1961):\n• Ernest Hemingway, in full Ernest Miller Hemingway একজন আমেরিকান novelist এবং short-story writer.\n- He was noted both for the intense masculinity of his writing and for his adventurous and widely publicized life.\n- তাঁর সংক্ষিপ্ত এবং সুস্পষ্ট গদ্যশৈলী ২0 শতকে American and British কথাসাহিত্যে একটি শক্তিশালী প্রভাব ফেলেছিল।\n- ১৯৫৪ সালে The Old Man and The Sea Novel এর জন্য Ernest Hemingway, Noble Prize লাভ করেন। করেন।\n• তাঁর বিখ্যাত novel সমূহ -\n- The old man and The Sea\n- A Farewell to Arms,\n- Green Hills of Africa ইত্যাদি\n- The Sun Also Rises তার প্রথম novel যা Novelist হিসেবে ইংরেজি সাহিত্যে তাকে প্রতিষ্ঠিত হতে গুরুত্বপূর্ণ পালন করেছে।\nSource: Britannica.com."
+  },
+  "bcs46_q165": {
+   "explanation": "• অপশনে প্রদত্ত চারটি উপন্যাসের মধ্যে কেবলমাত্র The Ministry of Utmost Happiness উপন্যাসটি আলোচিত ভারতীয় লেখিকা Arundhati Roy কর্তৃক রচিত।\n• The Ministry of Utmost Happiness:\n- এই উপন্যাসটি প্রকাশিত হয় ২০১৭ সালে।\n- এর কেন্দ্রীয় চরিত্র Anjum যে একজন transgender woman এবং আরেকটি গুরুত্বপূর্ণ চরিত্রের নাম হচ্ছে Tilo.\n- সমসামিয়ক ভারতীয় সমাজের বিভিন্ন অন্ধকারতম দিক, সামাজিক ন্যায়বিচার প্রতিষ্ঠার ক্ষেত্রে অগ্রগতি, এগুলো এই উপন্যাসটির অন্যতম উপজীব্য বিষয়।\n• Arundhati Roy:\n- Born: November 24, 1961, Shillong, Meghalaya, India.\n- Indian author, actress, and political activist.\n- She is best known for the award-winning novel The God of Small Things (1997) and for her involvement in environmental and human rights causes.\n- ১৯৯৮ সালে তিনি Man Booker Prize লাভ করেন ফিকশন রচনার জন্য।\n• অপশনে উল্লেখিত অন্যান্য অপশনগুলোর মধ্যে -\n- The Return of the Native a novel by Thomas Hardy (English novelist)\n- Things Fall Apart is a novel by Chinua Achebe (Nigerian novelist)\n- Heart of Darkness a novel written by Joseph Conrad (British writer)\nSource: Encyclopaedia Britannica."
+  },
+  "bcs46_q200": {
+   "explanation": "• “একুশ মানে মাথা নত না করা” - এই অমর পঙ্ ক্তির রচয়িতা হচ্ছেন বিখ্যাত কথাসাহিত্যিক আবুল ফজল।\n• আবুল ফজল:\n- শিক্ষাবিদ, প্রাবন্ধিক, কথা সাহিত্যিক ফজল আবুল ১৯০৩ সালের ১ জুলাই চট্টগ্রাম জেলার সাতকানিয়া উপজেলার অন্তর্গত কেঁওচিয়া গ্রামে জন্মগ্রহণ করেন।\n- আবুল ফজল ঢাকা বিশ্ববিদ্যালয়ে অধ্যয়নকালে ঢাকার মুসলিম সাহিত্য সমাজ (১৯২৬) প্রতিষ্ঠার সঙ্গে যুক্ত ছিলেন। ১৯৩০ সালে তিনি এর সম্পাদক হন।\n- কর্মজীবনে আবুল ফজল শিক্ষকতা করেছেন বিভিন্ন স্কুল, কলেজে। তিনি যখন চট্টগ্রাম কলেজে শিক্ষক হিসেবে কর্মরত তখন দেশজুড়ে বইছিল ভাষা আন্দোলনের হাওয়া। ১৯৫২ সালের রাষ্ট্রভাষা আন্দোলনে চট্টগ্রামে আবুল ফজলের ভূমিকাও ছিল অগ্রগণ্য।\n- ভাষা আন্দোলন নিয়ে তাঁর বিখ্যাত উক্তি 'একুশ মানে মাথা নত না করা' তো চিরকালই প্রেরণা জুগিয়েছে বাঙালিকে।\n- ষাটের দশকে পাকিস্তান সরকার যখন রবীন্দ্র সঙ্গীত নিষিদ্ধ করেছিল তখন তীব্র প্রতিবাদ করেছিলেন আবুল ফজল। বলেছিলেন, 'রবীন্দ্রনাথকে মুছে দেওয়ার মতো সামর্থ্য পাকিস্তান কেন, সমগ্র ভূমণ্ডলেরও নেই।''\n- আবুল ফজল উপন্যাস, ছোটগল্প, নাটক, আত্মকথা, ধর্ম, ভ্রমণকাহিনি ইত্যাদি বিষয়ে বহু গ্রন্থ রচনা করেন। তাঁর মধ্যে উল্লেখযোগ্য সাহিত্যকর্মসমূহ হলো:\n• রাজনীতি ও রাজনীতিবিদ বিষয়ক প্রবন্ধ: একুশ মানে মাথা নত না করা।\n• উপন্যাস:\n- চৌচির, প্রদীপ ও পতঙ্গ, রাঙ্গা প্রভাত।\n• গল্পগ্রন্থ:\n- মাটির পৃথিবী, মৃতের আত্মহত্যা।\n• দিনলিপি:\n- রেখাচিত্র,\n- দুর্দিনের দিনলিপি প্রভৃতি।\nউৎস: বাংলা সাহিত্যের ইতিহাস, মাহবুবুল আলম এবং বাংলাপিডিয়া ও The Daily Star Bangla।"
+  },
+  "bcs47_q21": {
+   "options": [
+    "ঙ-এর হসন্ত উচ্চারণ ং হয়",
+    "্যা-এর পর ং হয়",
+    "ং বাংলা ভাষার নিজস্ব বর্ণ",
+    "ব্যাং একটি একাক্ষর শব্দ"
+   ]
+  },
+  "bcs47_q46": {
+   "explanation": "সঠিক উত্তর: গ) suspect something wrong.\n• Smell a rat English Meaning: begin to suspect trickery or deception/ to recognize that something is not as it appears to be or that something dishonest is happening. Bangla Meaning: অন্যায়ের বা অপকর্মের আভাস পাওয়া। Ex. Sentence: He's been working late with her every night this week - I smell a rat! Bangla Meaning: সে এই সপ্তাহে প্রতিদিনই তার সাথে অনেক রাত পর্যন্ত কাজ করছে - আমার সন্দেহ হচ্ছে! অপশন গুলোর অর্থ - ক) Detect bad smell:→ দুর্গন্ধ খুঁজে পাওয়া। খ) Be in a bad mood:→ খারাপ মেজাজে থাকা। গ) suspect something wrong:→ কোনো কিছু ভুল বা সন্দেহজনক মনে হওয়া। ঘ) See hidden meaning:→ লুকানো অর্থ বোঝা। অপশন বিবেচনা করে দেখা যায়, সঠিক উত্তর - গ) suspect something wrong.\nSource: 1. Cambridge Dictionary.."
+  },
+  "bcs47_q84": {
+   "subject": [
+    "Geography & Environment",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs47_q101": {
+   "body": "সম্প্রতি পেরুতে খুঁজে পাওয়া ৩৫০০ বছরের পুরোনো শহরের নাম কী?",
+   "options": [
+    "মাচুপিচু",
+    "কারাল",
+    "পেনিকো",
+    "কুস্কো"
+   ],
+   "answer": 2
+  },
+  "bcs47_q108": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs47_q109": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs47_q110": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs47_q111": {
+   "subject": [
+    "Geography & Environment",
+    "International Affairs"
+   ],
+   "topic": "আন্তর্জাতিক বিষয়াবলি"
+  },
+  "bcs47_q161": {
+   "subject": [
+    "Mathematics & Reasoning",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs47_q180": {
+   "hide": true
+  },
+  "bcs47_q200": {
+   "explanation": "◉ ৭ আগস্ট ২০২৪ পর্যন্ত United Nations Convention Against Corruption স্বাক্ষরকারী দেশ ১৯১টি।\n• জাতিসংঘের আন্তর্জাতিক কনভেনশনে জাতিসংঘের ১৯৩ সদস্যরাষ্ট্রের মধ্যে প্রায় সকল দেশকে অন্তর্ভুক্ত করে, যেখানে মাত্র ২টি দেশ যোগ দেয়নি।\n• ১৯২টি: এটি জাতিসংঘের মোট সদস্যরাষ্ট্রের সংখ্যার কাছাকাছি, কিন্তু UNCAC-এর স্বাক্ষরকারী/পার্টি দেশের সংখ্যা নয়।\n• ১০৯টি: এটি কোনো প্রাসঙ্গিক পরিসংখ্যান নয়; সম্ভবত অন্য কোনো কনভেনশনের সঙ্গে মিশ্রণ।\n• ১৯০টি: এটি ২০২৪-এর আগের কোনো আনুমানিক সংখ্যা হতে পারে, কিন্তু ৭ আগস্ট ২০২৪-এর তথ্য অনুসারে ১৯১টি। মেরিডা কনভেনশন:\n- আনুষ্ঠানিক নাম: United Nations Convention Against Corruption (UNCAC).\n- জাতিসংঘের দুর্নীতি বিরোধী একমাত্র বাধ্যতামূলক আন্তর্জাতিক সংস্থা।\n- UNCAC-এর লক্ষ্য: দুর্নীতি প্রতিরোধ, অপরাধীকরণ, আন্তর্জাতিক সহযোগিতা, সম্পদ পুনরুদ্ধার এবং কারিগরি সহায়তা।\n- সাধারণ পরিষদে অনুমোদন: ৩১ অক্টোবর, ২০০৩ সালে।\n- স্বাক্ষরকাল: ৯-১১ ডিসেম্বর, ২০০৩ সালে।\n- স্বাক্ষরস্থল: মেরিডা, ইউকাটান, মেক্সিকো।\n- কার্যকর হওয়ার তারিখ: ১৪ ডিসেম্বর, ২০০৫ সালে।\n- বর্তমান স্বাক্ষরকারী দেশ: ১৯১টি দেশ।\n- বাংলাদেশের স্বাক্ষর: ২০০৭ সালে, এবং পরবর্তীতে অনুমোদনও দিয়েছে।\nউৎস: UNCAC ওয়েবসাইট।"
+  },
+  "bcs49_q62": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs49_q64": {
+   "subject": [
+    "International Affairs",
+    "Bangladesh Affairs"
+   ],
+   "topic": "বাংলাদেশ বিষয়াবলি"
+  },
+  "bcs50_q33": {
+   "explanation": "সঠিক উত্তর হলো -  খ) Dover Beach.\n• Matthew Arnold রচিত Dover Beach কবিতায় তাঁর নিরাশাবাদী (pessimistic) দৃষ্টিভঙ্গি সবচেয়ে স্পষ্টভাবে প্রকাশ পেয়েছে।\n- কবিতায় তিনি ভিক্টোরিয়ান যুগের আধ্যাত্মিক সংকট, ধর্মবিশ্বাসের অবক্ষয় এবং আধুনিক জীবনের অন্ধকার দিকগুলো খুব সুন্দরভাবে ফুটিয়ে তুলেছেন।\nএই কবিতায় -\n- প্রথমে কবি ডোভার সমুদ্রতীরের সুন্দর দৃশ্য বর্ণনা করেন, চাঁদের আলো, শান্ত সমুদ্র, সৌন্দর্য।\n- কিন্তু হঠাৎই সমুদ্রের গর্জন শুনে তিনি \"eternal note of sadness\" অনুভব করেন।\n- আধুনিক বিশ্বের বিশ্বাসহীনতা, নৈতিক অবক্ষয় ও আধ্যাত্মিক শূন্যতা তুলে ধরেছেন।\n- পৃথিবীকে তিনি দেখিয়েছেন “darkling plain” হিসেবে, যেখানে মানুষ অজ্ঞাতসারে সংঘর্ষে লিপ্ত।\n- বিশ্বাসের অবক্ষয় (loss of faith) তুলে ধরা হয়েছে।\n- সমাজকে তিনি দেখিয়েছেন সংঘাতপূর্ণ, অস্থির ও আনন্দহীন স্থান হিসেবে।\n- “Sea of Faith” উপমার মাধ্যমে দেখানো হয়েছে কীভাবে ধর্মীয় বিশ্বাস ধীরে ধীরে সরে যাচ্ছে।\n- এর ফলে মানবজীবন হয়ে উঠেছে অনিশ্চিত ও নিঃসঙ্গ।\nসবচেয়ে বিখ্যাত লাইনগুলোতে তিনি বলেন:\n\"Ah, love, let us be true\nTo one another! for the world, which seems\nTo lie before us like a land of dreams,\nSo various, so beautiful, so new,\nHath really neither joy, nor love, nor light,\nNor certitude, nor peace, nor help for pain;\nAnd we are here as on a darkling plain\nSwept with confused alarms of struggle and flight,\nWhere ignorant armies clash by night.\"\nএখানে তিনি স্পষ্টভাবে বলছেন যে পৃথিবীটা দেখতে সুন্দর মনে হলেও আসলে তা আনন্দহীন, ভালোবাসাহীন, আলোহীন, নিশ্চয়তাহীন এবং অন্ধকার যুদ্ধক্ষেত্রের মতো - যেখানে অজ্ঞাত সেনাবাহিনী রাতের অন্ধকারে পরস্পরের সাথে সংঘর্ষে লিপ্ত। এটাই \"world full of conflicts and lacking in joy\" এর সবচেয়ে সরাসরি প্রকাশ।\n• Dover Beach:\n- \"Dover Beach\" কবিতাটি Matthew Arnold রচিত।\n- এটি প্রথম প্রকাশিত হয় ১৮৬৭ সালে তাঁর New Poems সংকলনে।\n- এটি Arnold-এর সবচেয়ে বিখ্যাত এবং প্রশংসিত কবিতা।\n- মোট ৩৭ লাইনের এই কবিতায় আধুনিক পৃথিবীতে ধর্মীয় বিশ্বাসের পতনের কথা বলা হয়েছে।\n- কবি বিশ্বাস করেন, এই ধর্মীয় শূন্যতার পরিবর্তে ভালোবাসা ও আন্তরিকতা হতে পারে মানুষের একমাত্র আশ্রয়।\n• Matthew Arnold (1822-1888):\n- তিনি একজন ভিক্টোরিয়ান যুগের ইংরেজ কবি ছিলেন, এবং সাহিত্য ও সামাজিক critic হিসেবে পরিচিত।\n- তিনি সমসাময়িক সমাজের বিভিন্ন শ্রেণির রুচি ও আচরণের সমালোচনার জন্য পরিচিত।\n- তিনি সংস্কৃতির একজন প্রচারক হিসেবে খ্যাত, বিশেষ করে তাঁর বিখ্যাত রচনা Culture and Anarchy (1869)-এর জন্য।\n• Notable Works:\nFamous elegies:\n- Thyrsis,\n- Rugby Chapel.\nFamous poems:\n- Dover Beach,\n- The scholar gypsy,\n- Sohrab and Rustom,\n- Cromwell.\nFamous books:\n- Culture and Anarchy,\n- The Study of Poetry,\n- Literature and Dogma,\n- Essays in Criticism.\nঅন্য অপশনগুলো ভুল:\nক) Scholar Gipsy: এই কবিতায় Matthew Arnold একজন অক্সফোর্ড ছাত্রের গল্প বলেন যে পড়াশোনা ছেড়ে জিপসিদের সাথে চলে যায়। এটি মূলত আধুনিক জীবনের জটিলতা ও অস্থিরতা থেকে পালিয়ে সরল জীবনযাপনের প্রশংসা করে। এতে হতাশাবাদের চেয়ে escapist মনোভাব বেশি।\nগ) Rugby Chapel: এই কবিতাটি Matthew Arnold এর বাবা ডক্টর থমাস আর্নল্ডের স্মরণে লেখা একটি শ্রদ্ধাঞ্জলি। এতে তার বাবার মহৎ চরিত্র ও সমাজসেবার প্রশংসা করা হয়েছে। এটি মূলত আশাবাদী (optimistic) ও অনুপ্রেরণামূলক কবিতা, হতাশাবাদী নয়।\nঘ) Immortality: আত্মার অমরত্ব নিয়ে দার্শনিক চিন্তা। সংঘাত বা আনন্দহীনতার চিত্র নেই।\nSource: Britannica.."
+  },
+  "bcs50_q35": {
+   "explanation": "সঠিক উত্তর হলো -  খ) the essential irrationality of man.\n• Samuel Taylor Coleridge-এর \"The Rime of the Ancient Mariner\" কবিতায় অ্যালবাট্রস পাখি হত্যার ঘটনাটি মানুষের অকারণ, অযৌক্তিক আচরণের প্রতীক।\n- পাখিটি নাবিকদের জন্য শুভ লক্ষণ ছিল, তাদের সাথে বন্ধুত্বপূর্ণ আচরণ করত, কিন্তু Mariner বিনা কারণে, হঠাৎ করে ক্রসবো দিয়ে পাখিটিকে মেরে ফেলে।\n- কবিতায় এই হত্যার কোনো যুক্তিসঙ্গত কারণ দেওয়া হয়নি। এটিই মানুষের অযৌক্তিকতা (irrationality) এবং প্রকৃতির প্রতি অকারণ নিষ্ঠুরতার প্রতীক।\n• The Rime of the Ancient Mariner:\n- The poem 'The Rime of the Ancient Mariner' was written by Samuel Taylor Coleridge.\n- The Rime of the ancient Mariner কবিতায় Albatross নামক একটি পাখিকে কোনো কারণ ছাড়াই হত্যা করে।\n- এবং সেই পাপের কারণে তাকে প্রায়শ্চিত্ত করে যেতে হয়।\n- এভাবেই কবিতার কাহিনি সামনের দিকে এগিয়ে যেতে থাকে।\n- The title character detains one of three young men on their way to a wedding feast and mesmerizes him with the story of his youthful experience at sea - his slaughter of an albatross, the deaths of his fellow sailors, his suffering, and his eventual redemption.\n- এটি একটি ৭ পার্টের কবিতা।\n- এটি সর্বপ্রথম 'Lyrical Ballads' এর অন্তর্ভুক্ত হয়ে ১৭৯৮ সালে প্রকাশিত হয়।\n-  The important characters of this poem is - The Mariner, the Wedding Guest, the Albatross, The Nightmare, and Life in Death.\n• Samuel Taylor Coleridge:\n- তিনি একজন English lyrical poet, critic এবং philosopher.\n- তাঁকে Poet of Supernaturalism বলা হয়।\n• Notable Works of Samuel Taylor Coleridge:\n- Biographia Literaria (Critical Autobiography);\n- Christabel (Poem);\n- Dejection: An Ode (Poem);\n- Frost at Midnight (Poem);\n- Kubla Khan (poem);\n- Lyrical Ballads (Book);\n- The Rime of the Ancient Marine (Poem).\nঅন্যান্য অপশন ভুল:\nক) a trigger-happy Mariner (গুলি করতে উৎসুক নাবিক): \"Trigger-happy\" মানে যে অকারণে বা অতিরিক্ত উৎসাহে গুলি করে। কিন্তু কবিতায় Mariner-কে এমন চরিত্র হিসেবে দেখানো হয়নি। এটি একটি বিচ্ছিন্ন ঘটনা, তার স্বভাবগত বৈশিষ্ট্য নয়।\nগ) a superstitious Mariner (কুসংস্কারাচ্ছন্ন নাবিক): বরং অন্য নাবিকরাই কুসংস্কারাচ্ছন্ন ছিল। তারা প্রথমে Mariner-কে দোষ দিয়েছিল, পরে আবার সমর্থন করেছিল আবহাওয়া পরিবর্তনের সাথে সাথে। Mariner নিজে কুসংস্কারের কারণে পাখি মারেনি।\nঘ) the Mariner as a skillful fowler (দক্ষ পাখি শিকারি হিসেবে নাবিক): এটি সম্পূর্ণ ভুল ব্যাখ্যা। Mariner পেশাদার শিকারি ছিল না, এবং কবিতার উদ্দেশ্য তার শিকার দক্ষতা দেখানো নয়। বরং এই হত্যা একটি পাপ, যার জন্য সে ভয়ঙ্কর শাস্তি ভোগ করে।\nSource: Encyclopedia Britannica.."
+  },
+  "bcs50_q36": {
+   "explanation": "সঠিক উত্তর: গ) Wuthering Heights.\nEmily Bronte এর Wuthering Heights উপন্যাসটি intense ও destructive love-এর গল্প, যা Heathcliff এবং Catherine Earnshaw-এর মধ্যে অস্বাভাবিক আবেগ, obsession এবং প্রতিশোধের মাধ্যমে প্রজন্মের পর প্রজন্ম ধরে নিষ্ঠুরতা ও অত্যাচার ছড়িয়ে দেয়।\n• Wuthering Heights:\n- Emily Bronte wrote the novel 'Wuthering Heights'.\n- এই উপন্যাসটি ১৮৪৭ সালে প্রকাশিত হয়।\n- লেখক এতে Ellis Bell ছদ্মনাম ব্যবহার করেন।\n- এটি ইংরেজি সাহিত্যের অন্যতম শ্রেষ্ঠ ও জনপ্রিয় রোমান্টিক উপন্যাসগুলোর মধ্যে একটি।\n• সার-সংক্ষেপ:\n- Wuthering Heights মূলত Heathcliff এবং Catherine Earnshaw এর ভীতিকর, তীব্র প্রেম ও প্রতিশোধের কাহিনী।\n- এই উপন্যাসের কেন্দ্রীয় চরিত্র একটি এতিম বালক এর। যার নাম Heathcliff.\n- অন্যের আশ্রয়ে থাকে এবং পরবর্তীতে আশ্রয়দাতার কন্যা Catherine Earnshaw এর সাথে তার মনের মিলন ঘটে, দুইজন দুইজনকে ভালবেসে ফেলে।\n- কিন্তু Catherine প্রতিশ্রুতি ভঙ্গ করে অন্যত্র বিয়ে করলে Heathcliff নিরুদেশ হয়ে যায়।\n- যখন ফিরে আসে তখন সে অথেল সম্পদের মালিক।\n- সে তার মালিকের বাড়ি Wuthering Heights কিনে নেয় এবং এর পাশাপাশি প্রাক্তন প্রেমিকা Catherine এর ননদের সাথে প্রেমের অভিনয় করে সম্পত্তির লোভের তাকে বিয়ে করে।\n- পরবর্তীতে এই বিয়ে ভেঙ্গে যায় এবং Catherine মারা যায়। তার ভাই Hindley ও মারা যায়। তাদের সন্তানরা ধীরে ধীরে বড় হতে থাকে। এভাবে কাহিনি এর প্রজন্ম থাকে পরের প্রজন্মের মাঝে এগিয়ে যায়।\n• মূলত Heathcliff এর সামাজিক অবস্থা ও অমানবিক পরিস্থিতির কারণে তার এবং Catherine এর প্রেম ব্যাহত হয়। পরে Heathcliff তার প্রতি বিশ্বাসঘাতকতা ও অবহেলার প্রতিশোধ নিতে শুরু করে। বইটি প্রেম, ঈর্ষা, প্রতিশোধ, এবং মানুষের প্রকৃত স্বভাবের অন্ধকার দিকের গভীর বিশ্লেষণ তুলে ধরে। শেষ পর্যন্ত পরবর্তী প্রজন্মের মধ্যে কিছুটা শান্তি ও মীমাংসা দেখা যায়।\n• Important Characters\n- Catherine Earnshaw, Cathy Linton, Edgar Linton, Heathcliff, Etc.\n• Emily Bronte:\n- Charlotte Bronte এর ছোট বোন।\n- Wuthering Heights তার একমাত্র উপন্যাস এবং এই উপন্যাস ঘিরেই মূলত তার পরিচয়।\n- মাত্র ৩০ বছর বয়সে মারা যান।\nঅন্যান্য অপশনের ব্যাখ্যা:\nক) Jane Eyre (Charlotte Bronte): এটি Jane ও Rochester-এর প্রেমের গল্প। যদিও এতে বাধা-বিপত্তি আছে, কিন্তু এটি শেষ পর্যন্ত একটি happy ending এ পৌঁছায়। এতে বহু প্রজন্মব্যাপী প্রতিশোধ বা নিষ্ঠুরতা নেই। এটি মূলত নৈতিকতা, আত্মমর্যাদা এবং সত্যিকারের ভালোবাসার গল্প।\nখ) Emma (Jane Austen): এটি একটি রোমান্টিক কমেডি। Emma Woodhouse নামের এক তরুণী তার বন্ধুদের জীবনে মিলন ঘটানোর চেষ্টা করে এবং শেষে নিজের প্রেম খুঁজে পায়। এতে কোনো ধ্বংসাত্মক প্রেম, নিষ্ঠুরতা নেই।\nঘ) Persuasion (Jane Austen): এটিও Jane Austen-এর একটি রোমান্টিক উপন্যাস। Anne Elliot ও Captain Wentworth-এর বিচ্ছেদ এবং পুনর্মিলনের গল্প। এটি পরিপক্ব প্রেম, অনুশোচনা এবং দ্বিতীয় সুযোগের কাহিনী - intense, destructive love বা প্রজন্মব্যাপী প্রতিশোধ নেই।\nSource: Britannica."
+  },
+  "bcs50_q37": {
+   "explanation": "সঠিক উত্তর: ঘ) Inane and gaudy phraseology.\nRomantic Poetry এর মূল বৈশিষ্ট্যগুলো William Wordsworth-এর Preface to Lyrical Ballads (১৮০০)-এ স্পষ্টভাবে বর্ণিত। এটি রোমান্টিক যুগের ম্যানিফেস্টো হিসেবে পরিচিত।\nInane and gaudy phraseology (অর্থহীন ও অতিরঞ্জিত, চটকদার ভাষা) - এটা রোমান্টিক কবিতার বৈশিষ্ট্য নয়। বরং Wordsworth এই ধরনের ভাষাকে সমালোচনা করেছেন। তিনি ১৮শ শতাব্দীর neoclassical কবিতার \"gaudiness and inane phraseology\" (চটকদার ও অর্থহীন ভাষা)-কে প্রত্যাখ্যান করে রোমান্টিক যুগ শুরু করেন। তিনি বলেন, এই ধরনের ভাষা অনুভূতি প্রকাশের জন্য অযোগ্য এবং কৃত্রিম।\nরোমান্টিক কবিতার প্রধান বৈশিষ্ট্য:\nOrdinary life (সাধারণ জীবন): কবিতার বিষয়বস্তু হিসেবে humble and rustic life (সাধারণ মানুষের জীবন) বেছে নেয়া।\nEveryday language (প্রতিদিনের ভাষা): কবিতায় artificial বা fancy ভাষা নয়, বরং সাধারণ মানুষের প্রকৃত কথ্য ভাষা (language really used by men) ব্যবহার।\nExpression of feelings rather than action or plot (অনুভূতির প্রকাশ, কাহিনি বা অ্যাকশনের চেয়ে বেশি): Wordsworth বলেন, \"all good poetry is the spontaneous overflow of powerful feelings\" - কবিতা মূলত শক্তিশালী অনুভূতির স্বতঃস্ফূর্ত প্রকাশ, যা শান্ত মনে স্মরণ করে লেখা হয়।\n• Preface to Lyrical ballads লিখেছিলেন William Wordsworth.\n- এর প্রকাশনা English Literature এর উল্লেখযোগ্য পরিবর্তন এনেছিল, বিশেষত Subject and Style এর ক্ষেত্রে।\n- এই কাব্যগ্রন্থটিতে প্রকাশিত কবিতাগুলো বিষয়বস্তুর দিকে যেমন সরল তেমনি শব্দের ব্যবহারের দিক দিয়েও উচ্চাঙ্গের কিছু না।\n- অন্যভাবে বললে, এই কবিতাগুলো অলংকার বিবর্জিত এবং কৃত্রিমতা বিহীন।\n- সাধারণ মানুষের মুখে যে ভাষা প্রচলিত ছিল সেসব শব্দই তিনি এই কবিতাতে ব্যবহার করেন।\n• The Romantic Period is the shortest period of English Literature.\n-  ১৭৯৮ সালে William Wordsworth এবং S. T Coleridge রচিত Lyrical Ballads এর প্রকাশনার মাধ্যমে Romantic Period এর সূচনা হয়\n- ১৮৩২ সালে Reformation Act এর মাধ্যমে এই যুগের সমাপ্তি ঘটে।\n- এই যুগের স্থায়িত্বকাল মাত্র ৩৪ বছর (1798-1832).\nSource: Britannica.."
+  },
+  "bcs50_q38": {
+   "explanation": "সঠিক উত্তর: গ) Jaques.\nWilliam Shakespeare-এর \"As You Like It\" নাটকের সবচেয়ে বিখ্যাত monologue হলো \"Seven Ages of Man\" বক্তৃতা, যা Jaques নামক চরিত্র প্রদান করেন।\n- এই বক্তৃতাটি নাটকের Act II, Scene VII-এ আসে এবং শুরু হয় বিখ্যাত লাইন দিয়ে:\n\"All the world's a stage, And all the men and women merely players...\"\n• Jaques হলেন Duke Senior-এর সঙ্গে Forest of Arden-এ নির্বাসিত একজন মেলানকলিক (দুঃখী, চিন্তাশীল) সঙ্গী।\nতিনি খুবই দার্শনিক, জীবনকে নিয়ে নেতিবাচক ও ব্যঙ্গাত্মক দৃষ্টিভঙ্গি পোষণ করেন।\nAct II, Scene VII-এ তিনি এই বিখ্যাত স্পিচ দেন, যেখানে তিনি জীবনকে একটি নাটকের মঞ্চের সঙ্গে তুলনা করেন এবং মানুষের জীবনের সাতটি পর্যায় বর্ণনা করেন।\nSeven Ages of Man: Jaques মানুষের জীবনকে সাতটি পর্যায়ে ভাগ করেন:\n1. Infant. 2. Schoolboy. 3. Lover. 4. Soldier. 5. Justice.\n6. Pantaloon. 7. Second childishness.\n• As You Like It:\n- \"As You Like It\" is a pastoral comedy written by William Shakespeare.\n- 5 acts বিশিষ্ট এই comedy play টি ১৫৯৮-১৬০০ সালের মধ্যে লেখা।\n- ১৬২৩ সালে comedy টি First Folio এর অন্তর্ভুক্ত হয়ে প্রকাশিত হয়।\n- The Forest of Arden নামক একটি কাল্পনিক বনে অধিকাংশ কাহিনীর অবতারণা।\n- রোমান্টিক কমেডি ধাঁচের এই নাটকে Orlando এবং Rosalind এর প্রেমের কাহিনী বর্ণিত হয়েছে।\n• The Forest of Arden নামক একটি কাল্পনিক বনে অধিকাংশ কাহিনীর অবতারণা।\n- রোমান্টিক কমেডি ধাঁচের এই নাটকে  Orlando এবং Rosalind এর প্রেমের কাহিনী বর্ণিত হয়েছে।\n- ক্ষমতার দ্বন্দ্ব থেকে ছোটভাই Duke Frederick তার বড় ভাই  Duke Senior কে নির্বাসিত করে। এদিকে  Orlando কে তার ছোট ভাই Oliver নায্য অধিকার থেকে বঞ্চিত করে।\n- অপর দিকে, Oliver এবং Celia পরস্পরের প্রেমে পড়ে।\n- এভাবে নানা ঘটনা দূর্ঘটনার পর প্রেমিক যুগলের প্রেম পরিণতি পায় আর্ডেনের জঙ্গলে।\n• The important characters:\n- Rosalind (Heroine), Celia (Cousin of Rosalind), Orlando (Male lead), Oliver, Duke Senior, Duke Frederick, Touchstone, Audrey, etc.\n• Notable works:\n• Tragedy:\n- Hamlet, Othello, King Lear, Macbeth, Julius Caesar.\n• Comedy:\n- As You Like It, The Tempest, Twelfth Night, A Midsummer Night's Dream etc.\n• Famous poem:\n- Shall I Compare Thee to a Summer Day/Sonnet 18, The Rape of Lucrece, Venus and Adonis.\nSource: Britannica.."
+  },
+  "bcs50_q51": {
+   "explanation": "প্রশ্ন অনুসারে সঠিক উত্তর -  ক, গ এবং ঘ.\nপ্রশ্নটি Identify the Complex sentence হলে সঠিক উত্তর হতো (খ)।\n- যেহেতু প্রশ্ন অনুসারে অপশনে একাধিক উত্তর রয়েছে, তাই  এককভাবে সঠিক উত্তর রাখা সম্ভব হয় নি।\nক) Either you do it or you will be fined.\n- এখানে দুটি independent clause আছে:\n- 'You do it' ও 'You will be fined'.\n- এগুলো “either…or” দিয়ে যুক্ত।\n- এটি একটি compound sentence\nগ) Do it or I shall fine you.\n- প্রথম অংশ: Do it → independent clause.\n- দ্বিতীয় অংশ: I shall fine you → independent clause।\n- \"or\" দিয়ে যুক্ত।\n- এটি compound sentence.\nঘ) You have to do it, otherwise I will fine you.\n- এখানে দুটি independent clause আছে:\n- 'You have to do it' ও 'I will fine you'.\n- \"otherwise\" দিয়ে যুক্ত।\n- এটি compound sentence.\nতাই বলা যায় সঠিক উত্তর ক, গ এবং ঘ.\n• Compound sentence:\n- A compound sentence is a sentence that connects two independent clauses, typically with a coordinating conjunction like and or but.\n- They're best for combining two or more self-sufficient and related sentences into a single, unified one.\n- Compound sentence এ একের অধিক principal clause থাকে যাদেরকে co-ordinate clause বলা হয়।\n• অর্থাৎ Compound sentence এ দুই বা ততোধিক principal clause বা co-ordinate clause থাকে।\n- এছাড়া Compound sentence এ সাধারণত and, or, but, yet, so, therefore, otherwise, else, both and, either --- or, neither -- nor, not only --- but also ইত্যাদি co-ordinating conjunction দ্বারা দুইটি principal clause যুক্ত থাকে।\nAnother option,\nখ) Unless you do it, you will be fined.\n- এখানে একটি dependent clause আছে: Unless you do it (এটি alone complete অর্থ প্রকাশ করতে পারে না)।\n- আরেকটি independent clause: you will be fined.\n- তাই এটি complex sentence.\nSource: Advanced Learner's English Grammar & Composition by Chowdhury & Hossain."
+  },
+  "bcs50_q52": {
+   "explanation": "সঠিক উত্তর: খ) Edward FitzGerald.\n\"A Book of Verses underneath the Bough,\nA Jug of Wine, a Loaf of Bread - and Thou\nBeside me singing in the Wilderness...\"\n- এই বিখ্যাত লাইনগুলো - এই বিখ্যাত লাইনগুলো নেয়া হয়েছে The Rubaiyat of Omar Khayyam-এর থেকে।এই ইংরেজি ভার্সনটি আসলে Edward FitzGerald -এর অনুবাদ (translation/adaptation).\nসম্পূর্ণ quote হলো -\n“A book of verses underneath the bough\nA flask of wine, a loaf of bread and thou\nBeside me singing in the wilderness\nAnd wilderness is paradise now.”\n― Edward Fitzgerald's The Rubaiyat of Omar Khayyam.\n• The Rubaiyat of Omar Khayyam:\n- এটি রচনা করেন সাহিত্যিক Edward FitzGerald.\n- যুগ শ্রেষ্ঠ জ্যেতির্বিজ্ঞানী ওমার খৈয়ামের রচনা থেকে অনুপ্রাণিত।\n- এটি মূলত অনুবাদ নয় বরং মূল গ্রন্থকে সামনে রেখে মৌলিক রচনা।\n- এটি ইংরেজি সাহিত্যের ইতিহাসে একটি Classic হিসেবে বিবেচিত।\n- It is one of the most frequently quoted lyric poems, and many of its phrases are passed into common currency.\n- প্রথম প্রকাশিত হয় ১৮৫৯ সালে।\n- ইংরেজি সংস্করণে এই নামের সাথে যুক্ত হয়- \"the Astronomer-Poet of Persia\" বাক্যটি।\n• Edward FitzGerald:\n- Edward Fitzgerald belongs to the Victorian Period.\n- He was born on March 31, 1809, in England.\n- FitzGerald was educated at Trinity College, Cambridge, where he formed a lifelong friendship with William Makepeace Thackeray.\n• Notable Work:\n- The Rubaiyat of Omar Khayyam.\nSource: Britannica."
+  },
+  "bcs50_q57": {
+   "explanation": "• \"Areopagitica\" contains a defence of the right of freedom of speech and expression.\n• Areopagitica:\n- In full: Areopagitica: A Speech of Mr John Milton for the Liberty of Unlicenc’d Printing, to the Parliament of England.\n- Areopagitica হলো একটি বিখ্যাত prose pamphlet (গদ্য পুস্তিকা), যা ১৬৪৪ সালে প্রকাশিত হয়।\n- এটি printing censorship বা বই প্রকাশের পূর্ব অনুমতির (licensing) বিরুদ্ধে লেখা।\n- এটি মূলত মুদ্রণ ও প্রকাশনার স্বাধীনতা (Freedom of the Press) রক্ষার জন্য লেখা হয়েছিল।\n- ১৬৪৩ সালে ইংল্যান্ডের Parliament একটি আইন জারি করে, যার নাম Licensing Order। এই আইনে বলা হয় - কোনো বই বা লেখা প্রকাশের আগে অবশ্যই সরকারের অনুমতি নিতে হবে।\n- Milton এই আইনকে চিন্তার স্বাধীনতার ওপর আঘাত বলে মনে করেন এবং এর প্রতিবাদেই তিনি Areopagitica লেখেন।\n- Milton এতে যুক্তি দেন যে মত প্রকাশের স্বাধীনতা (the right of freedom of speech and expression) মানুষের বুদ্ধিবৃত্তিক ও নৈতিক বিকাশের জন্য অপরিহার্য।\n- নামটি এসেছে প্রাচীন গ্রিসের Areopagus সভা থেকে, যেখানে মুক্তভাবে বিচার ও বিতর্ক হতো।\n• John Milton (1608-1674):\n- He was born in London, England, in 1608.\n- তিনি ছিলেন একজন English poet, pamphleteer এবং historian.\n- তিনি William Shakespeare এর পর সবচেয়ে গুরুত্বপূর্ণ English author হিসেবে বিবেচিত।\n- মূলত কবি হিসেবে প্রসিদ্ধ হলেও মিল্টন কিছু উচ্চমানের রাজনৈতিক প্রবন্ধও লিখেছিলেন।\n- তাকে বলা হয় the Epic Poet. এছাড়া great master of Blank Verse ও বলা হয়।\n• Notable works:\n- Paradise Lost (Epic),\n- Paradise Regained (Epic),\n- Areopagitica (Prose),\n- Of Education (Prose),\n- Of Reformation Prose),\n- Lycidas (Elegy),\n- L’Allegro (lyric poem),\n- On the Morning of Christ’s Nativity (Early poem),\n- Comus (masque/ a type of theatre entertaining poetry),\n- On Shakespeare (First published poem),\n- Samson Agonistes (poetic drama),\n- A Treatise on Christian Doctrine, etc.\n• Sonnets:\n- On His Blindness,\n- On the Late Massacre, etc.\n• অন্য অপশনগুলোর ব্যাখ্যা:\nক) Holy Living and Holy Dying:\n- In full, The Rule and Exercises of Holy Living and Holy Dying হলো Jeremy Taylor রচিত বিখ্যাত ধর্মীয় প্রবন্ধমূলক গদ্যগ্রন্থ, যা প্রথম প্রকাশিত হয় ১৬৫০ সালে।\n- এটি ইংরেজ গৃহযুদ্ধ ও কমনওয়েলথ আমলের অস্থির সময়ে লেখা হয়েছিল, যখন বহু মানুষ নিয়মিত ধর্মীয় উপদেশ ও উপাসনা থেকে বঞ্চিত ছিলেন।\n- এতে প্রার্থনা, উপবাস, আত্মনিয়ন্ত্রণ, বিনয়, ক্ষমাশীলতা, দানশীলতা ও পবিত্রতার চর্চা সম্পর্কিত বিষয়গুলো বিস্তারিতভাবে আলোচনা করা হয়েছে।\nএটি একটি devotional religious work, freedom of speech বা expression নিয়ে নয়।\nগ) Religio Medici:\n- Sir Thomas Browne রচিত Religio Medici (অর্থ: A Doctor’s Religion) একটি বিখ্যাত দার্শনিক–ধর্মীয় প্রবন্ধ (prose work).\n- এটি একটি আত্মবিশ্লেষণধর্মী প্রবন্ধ, যেখানে তিনি একজন চিকিৎসক হিসেবে নিজের ব্যক্তিগত ধর্মীয় বিশ্বাস, যুক্তি ও সন্দেহ খোলামেলা ভাবে প্রকাশ করেছেন। এটি কোনো ধর্মতত্ত্বমূলক গ্রন্থ নয়; বরং একজন শিক্ষিত মানুষের ব্যক্তিগত বিশ্বাসের স্বীকারোক্তি।\nঘ) A Free Man’s Worship:\n- A Free Man’s Worship হলো Bertrand Russell-এর একটি বিখ্যাত দার্শনিক প্রবন্ধ (essay).\n- এতে Bertrand Russell মানুষের জীবন, ধর্ম, নৈতিকতা ও স্বাধীন চিন্তা নিয়ে গভীর দার্শনিক আলোচনা করেছেন।\n- এটি ব্যক্তিগত ও দার্শনিক স্বাধীনতা নিয়ে, আইনি বা রাজনৈতিকভাবে freedom of speech-এর defence নিয়ে নয়।\nSource: 1. Britannica.."
+  },
+  "bcs50_q71": {
+   "explanation": "সমাধান:\nধরি,\nমূলধন = P\nচক্রবৃদ্ধি হারে সুদের হার = r% বা r/100\nএবং সময় = 10 বছর\nআমরা জানি,\nA = P(1 + r/100​)n\n⇒ 2P = P(1 + r/100​)10 ; [এখানে A = 2P (দ্বিগুণ হচ্ছে) এবং n = 10]\n⇒ 2 = (1 + r/100​)10\n⇒ 1 + r/100 = 21/10\n⇒ 1 + r/100 = 1.0717  ; [21/10 = 1.0717]\n⇒ r/100 = 1.0717 - 1\n⇒ r/100 = 0.0717\n∴ r = 7.17\nসুতরাং, মুনাফার হার 7.17% হলে কিছু পরিমাণ টাকা চক্রবৃদ্ধি হারে 10 বছরে দ্বিগুণ হবে।\nপ্রশ্ন ৭২.\nক) পঞ্চম                    খ) সপ্তম                      গ) অষ্টম                     ঘ) নবম\nসঠিক উত্তর: গ) অষ্টম\n\nসমাধান:\nদেওয়া আছে,\n(x2 - 2 + 1/x2)7\n= {x2 - 2 × x × (1/x) + (1/x)2}7\n= {(x - 1/x)2}7  ; [(a - b)2 = a2 - 2ab + b2]\n= {x - (1/x)}14\nএখন, (a + b)n হলে মোট পদের সংখ্যা = n + 1\n∴ {x - (1/x)}14 এর মোট পদ সংখ্যা = 14 + 1 = 15 টি\nমধ্যপদ নির্ণয়:\nযেহেতু মোট পদের সংখ্যা বিজোড়, তাই মধ্যপদ হবে,\n∴ মধ্যপদ = (n + 1)/2 তম পদ\n= (15 + 1)/2 তম পদ\n= 16/2 তম পদ\n= 8 তম পদ\nসুতরাং, (x2 - 2 + 1/x2)7 এর বিস্তৃতিতে মধ্যপদ হলো 8 তম পদ।"
+  },
+  "bcs50_q75": {
+   "explanation": "সমাধান:\nদেওয়া শর্তে,\n0 < x < 1 → সবচেয়ে বড় মান হবে ঘ) x + 1\nধরি,\nx = 0.5 (0 থেকে 1-এর মধ্যে যেকোনো মান নিলেই একই ফলাফল আসবে)\nঅপশন ক) x = 0.5\nঅপশন খ) 2x = 2 × 0.5 = 1.0\nঅপশন গ) x2 = (0.5)2 = 0.25\nঅপশন ঘ) x + 1 = 0.5 + 1 = 1.5\nতুলনা করে পাই, 1.5 > 1.0 > 0.5 > 0.25\n⇒ x + 1 > 2x > x > x2\nতরাং, ঘ) x + 1 সবচেয়ে বড় হবে।\nপ্রশ্ন ৭৬.\nক) - 2/3         খ) - 3/2          গ) 2/3            ঘ) 3/2\nসঠিক উত্তর: ক) - 2/3\n\nসমাধান:\nএটি একটি গুণোত্তর ধারা।\nযার, ১ম পদ, a = - 1\nএবং সাধারণ অনুপাত, r = (1/2)/(- 1) = - 1/2 ; r < 1\nআমরা জানি,\nঅসীম ধারাটির যোগফল, S = a/(1 - r)  ; [r < 1]\n= (- 1)/{1 - (- 1/2)}\n= (- 1)/(1 + 1/2)\n= (- 1)/(3/2)\n= - 1 × (2/3)\n= - 2/3\nসুতরাং, অসীম ধারাটির যোগফল - 2/3 হবে।"
+  }
+ },
+ "notices": {
+  "kuet-admission-circular-2026-27": {
+   "summary": "KUET's 2026-27 undergraduate admission test (MCQ) is on 8 January 2027 at centres in Khulna, Dhaka and Rajshahi. Online applications closed on 10 December 2026 and the result is due on 21 January 2027. Check the official admission site before the test.",
+   "summary_bn": "কুয়েটের ২০২৬-২৭ স্নাতক ভর্তি পরীক্ষা (এমসিকিউ) ৮ জানুয়ারি ২০২৭ তারিখে খুলনা, ঢাকা ও রাজশাহী কেন্দ্রে হবে। অনলাইনে আবেদন ১০ ডিসেম্বর ২০২৬ শেষ হয়েছে। ফল প্রকাশের তারিখ ২১ জানুয়ারি ২০২৭। পরীক্ষার আগে অফিসিয়াল ভর্তি সাইট দেখে নিন।",
+   "meta_description": "কুয়েট (KUET) ভর্তি পরীক্ষা ২০২৬-২৭: এমসিকিউ পরীক্ষা ৮ জানুয়ারি ২০২৭, কেন্দ্র খুলনা, ঢাকা ও রাজশাহী। ফল ২১ জানুয়ারি।",
+   "exam_date": "2027-01-08",
+   "verified_on": "2026-12-17",
+   "apply_until": "2026-12-10"
+  },
+  "buet-admission-circular-2026-27": {
+   "summary": "BUET's 2026-27 undergraduate admission test is on 1 February 2027, moved from 16 January. Online applications run from 1 December 2026 to 7 January 2027, and the fee can be paid until 8 January. Check the official site, as dates can still change.",
+   "summary_bn": "বুয়েটের ২০২৬-২৭ স্নাতক ভর্তি পরীক্ষা ১৬ জানুয়ারির বদলে ১ ফেব্রুয়ারি ২০২৭ তারিখে হবে। অনলাইনে আবেদন ১ ডিসেম্বর ২০২৬ থেকে ৭ জানুয়ারি ২০২৭ পর্যন্ত, ফি জমা দেওয়া যাবে ৮ জানুয়ারি পর্যন্ত। তারিখ বদলাতে পারে, তাই অফিসিয়াল সাইট দেখে নিন।",
+   "meta_description": "বুয়েট (BUET) ভর্তি পরীক্ষা ২০২৬-২৭: পরীক্ষা ১ ফেব্রুয়ারি ২০২৭, আবেদন ৭ জানুয়ারি পর্যন্ত, ফি জমা ৮ জানুয়ারি পর্যন্ত।",
+   "exam_date": "2027-02-01",
+   "verified_on": "2026-12-17",
+   "changes": [
+    {
+     "at": "2026-12-17",
+     "new": "1 Feb 2027",
+     "old": "16 Jan 2027",
+     "field": "Exam date"
+    }
+   ],
+   "apply_until": "2027-01-07",
+   "apply_from": "2026-12-01"
+  },
+  "ku-admission-circular-2026-27": {
+   "summary": "Khulna University's 2026-27 admission tests are on 4 February 2027 (A and B units) and 5 February 2027 (C and D units), moved from 17 and 18 December 2026. Applications opened on 10 December 2026. Check the official site before the test.",
+   "summary_bn": "খুলনা বিশ্ববিদ্যালয়ের ২০২৬-২৭ ভর্তি পরীক্ষা ৪ ফেব্রুয়ারি (এ ও বি ইউনিট) এবং ৫ ফেব্রুয়ারি ২০২৭ (সি ও ডি ইউনিট)। আগে তারিখ ছিল ১৭ ও ১৮ ডিসেম্বর ২০২৬। আবেদন শুরু হয়েছে ১০ ডিসেম্বর ২০২৬। পরীক্ষার আগে অফিসিয়াল সাইট দেখে নিন।",
+   "meta_description": "খুলনা বিশ্ববিদ্যালয় (KU) ভর্তি পরীক্ষা ২০২৬-২৭: এ ও বি ইউনিট ৪ ফেব্রুয়ারি, সি ও ডি ইউনিট ৫ ফেব্রুয়ারি ২০২৭। আগে ছিল ১৭–১৮ ডিসেম্বর।",
+   "exam_date": "2027-02-04",
+   "verified_on": "2026-12-17",
+   "changes": [
+    {
+     "at": "2026-12-17",
+     "new": "4 Feb 2027",
+     "old": "17 Dec 2026",
+     "field": "Exam date"
+    }
+   ]
+  },
+  "mist-admission-circular-2026-27": {
+   "summary": "MIST's 2026-27 admission tests are on 5 February 2027 (C unit) and 6 February 2027 (A and B units). Applications run from 5 to 21 January 2027. Check the official admission site before you apply.",
+   "summary_bn": "এমআইএসটির ২০২৬-২৭ ভর্তি পরীক্ষা ৫ ফেব্রুয়ারি (সি ইউনিট) এবং ৬ ফেব্রুয়ারি ২০২৭ (এ ও বি ইউনিট)। আবেদন ৫ থেকে ২১ জানুয়ারি ২০২৭ পর্যন্ত। আবেদনের আগে অফিসিয়াল ভর্তি সাইট দেখে নিন।",
+   "meta_description": "MIST ভর্তি পরীক্ষা ২০২৬-২৭: সি ইউনিট ৫ ফেব্রুয়ারি, এ ও বি ইউনিট ৬ ফেব্রুয়ারি ২০২৭। আবেদন ৫ থেকে ২১ জানুয়ারি।",
+   "exam_date": "2027-02-05",
+   "verified_on": "2026-12-17",
+   "apply_until": "2027-01-21",
+   "apply_from": "2027-01-05"
+  },
+  "ruet-admission-circular-2026-27": {
+   "summary": "RUET's 2026-27 undergraduate admission test is on 28 January 2027. Online applications run from 12 December 2026 to 7 January 2027. Check the official admission site before you apply.",
+   "summary_bn": "রুয়েটের ২০২৬-২৭ স্নাতক ভর্তি পরীক্ষা ২৮ জানুয়ারি ২০২৭। অনলাইনে আবেদন ১২ ডিসেম্বর ২০২৬ থেকে ৭ জানুয়ারি ২০২৭ পর্যন্ত। আবেদনের আগে অফিসিয়াল ভর্তি সাইট দেখে নিন।",
+   "meta_description": "রুয়েট (RUET) ভর্তি পরীক্ষা ২০২৬-২৭: পরীক্ষা ২৮ জানুয়ারি ২০২৭, আবেদন ১২ ডিসেম্বর থেকে ৭ জানুয়ারি পর্যন্ত।",
+   "exam_date": "2027-01-28",
+   "verified_on": "2026-12-17",
+   "apply_until": "2027-01-07",
+   "apply_from": "2026-12-12"
+  },
+  "medical-mbbs-bds-admission-circular-2026-27": {
+   "summary": "The 2026-27 MBBS and BDS admission test is on 18 December 2026, from 10:00 to 11:15 am. It has 100 MCQs for 100 marks, and the pass mark is 40.",
+   "summary_bn": "২০২৬-২৭ শিক্ষাবর্ষের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা ১৮ ডিসেম্বর ২০২৬, সকাল ১০টা থেকে ১১টা ১৫ মিনিট। ১০০টি এমসিকিউতে ১০০ নম্বর, পাস নম্বর ৪০।",
+   "meta_description": "মেডিকেল (MBBS) ও ডেন্টাল (BDS) ভর্তি পরীক্ষা ২০২৬-২৭: ১৮ ডিসেম্বর ২০২৬, সকাল ১০টা। ১০০ নম্বরের এমসিকিউ, পাস নম্বর ৪০।",
+   "exam_date": "2026-12-18",
+   "verified_on": "2026-12-17",
+   "status": "exam"
+  },
+  "ju-admission-circular-2026-27": {
+   "summary": "Jahangirnagar University's 2026-27 admission tests run from 10 to 21 January 2027, unit by unit. Online applications closed on 15 December 2026. Check the official admission site for your unit's date and time.",
+   "summary_bn": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ২০২৬-২৭ ভর্তি পরীক্ষা ইউনিট অনুযায়ী ১০ থেকে ২১ জানুয়ারি ২০২৭ পর্যন্ত চলবে। অনলাইনে আবেদন ১৫ ডিসেম্বর ২০২৬ শেষ হয়েছে। আপনার ইউনিটের তারিখ ও সময় অফিসিয়াল ভর্তি সাইটে দেখে নিন।",
+   "meta_description": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (JU) ভর্তি পরীক্ষা ২০২৬-২৭: ১০ থেকে ২১ জানুয়ারি ২০২৭, ইউনিট অনুযায়ী আলাদা দিনে।",
+   "exam_date": "2027-01-10",
+   "verified_on": "2026-12-17",
+   "status": "exam",
+   "apply_until": "2026-12-15"
+  },
+  "nsi-job-circular-2026": {
+   "summary": "National Security Intelligence (NSI) is recruiting for 746 posts in 17 categories, from Assistant Director (Grade 9) to Office Helper (Grade 20). Online applications run from 3 December to 23 December 2026, 8:00 PM, through Teletalk.",
+   "summary_bn": "জাতীয় নিরাপত্তা গোয়েন্দা অধিদপ্তর (এনএসআই) সহকারী পরিচালক (৯ম গ্রেড) থেকে অফিস সহায়ক (২০তম গ্রেড) পর্যন্ত ১৭ ধরনের পদে ৭৪৬ জন নিয়োগ দেবে। টেলিটকের মাধ্যমে অনলাইনে আবেদন ৩ থেকে ২৩ ডিসেম্বর ২০২৬ রাত ৮টা পর্যন্ত।",
+   "eligibility": "Assistant Director: a first-class master's degree or at least a second-class honours degree, with computer skills. Field Officer: a bachelor's degree with at least second class, computer skills, and the height and chest measurements in the circular. Field Staff and Office Helper: SSC or equivalent. See the circular for the other posts.",
+   "age_limit": "18 to 32 years on 1 November 2026. Departmental candidates for posts 6, 10 and 12: up to 40 years.",
+   "fee": "Including the Teletalk charge: Tk 223 for posts 1–4, Tk 112 for posts 5–13 and Tk 56 for posts 14–17.",
+   "verified_on": "2026-12-17"
+  },
+  "ru-admission-2026-27": {
+   "title": "Rajshahi University admission test 2026-27 moved to February 2027",
+   "title_bn": "রাজশাহী বিশ্ববিদ্যালয় ভর্তি পরীক্ষা ২০২৬-২৭ পিছিয়ে ফেব্রুয়ারি ২০২৭-এ",
+   "summary": "Rajshahi University has moved its 2026-27 admission tests from January to February 2027, after the UGC postponed admission tests this year. B unit (Commerce) is on 12 February, C unit (Science) on 13 February and A unit (Humanities) on 20 February 2027. The dates were first set for 8, 9 and 16 January. Check the official admission site before the test, as dates can still change.",
+   "summary_bn": "ইউজিসি এ বছর ভর্তি পরীক্ষা পিছিয়ে দেওয়ায় রাজশাহী বিশ্ববিদ্যালয় ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি পরীক্ষা জানুয়ারি থেকে সরিয়ে ফেব্রুয়ারি ২০২৭-এ নিয়েছে। বি ইউনিট (বাণিজ্য) ১২ ফেব্রুয়ারি, সি ইউনিট (বিজ্ঞান) ১৩ ফেব্রুয়ারি এবং এ ইউনিট (মানবিক) ২০ ফেব্রুয়ারি ২০২৭। আগে তারিখ ছিল ৮, ৯ ও ১৬ জানুয়ারি। তারিখ আবার বদলাতে পারে, তাই পরীক্ষার আগে অফিসিয়াল ভর্তি সাইট দেখে নিন।",
+   "meta_description": "রাবি ভর্তি পরীক্ষা ২০২৬-২৭ পিছিয়ে ফেব্রুয়ারিতে: বি ইউনিট ১২, সি ইউনিট ১৩ ও এ ইউনিট ২০ ফেব্রুয়ারি ২০২৭। আগে ছিল জানুয়ারিতে। RU admission test 2027",
+   "exam_date": "2027-02-12",
+   "changes": [
+    {
+     "at": "2026-12-03",
+     "new": "12 Feb 2027",
+     "old": "8 Jan 2027",
+     "field": "Exam date"
+    }
+   ],
+   "verified_on": "2026-12-17"
+  }
+ }
+}

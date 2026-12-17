@@ -74,7 +74,7 @@ class BlogTest extends TestCase
             ->assertJsonPath('data.attachments.0.size', 11)
             ->assertJsonPath('data.cover_image', Storage::disk('public')->url('posts/covers/poster.jpg'));
 
-        $this->assertStringContainsString('<h2>Syllabus</h2>', $response->json('data.body'));
+        $this->assertStringContainsString('<h2 id="s1">Syllabus</h2>', $response->json('data.body'));
         $this->assertStringNotContainsString('<script', $response->json('data.body'));
     }
 

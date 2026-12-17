@@ -104,7 +104,7 @@
       "জান বখশ খাঁ"
     ],
     "answer": 2,
-    "explanation": "চাকমা রাজা জান বকশ খাঁ (Jan Bakhsh Khan, 1757–1787) ব্রিটিশ ইস্ট ইন্ডিয়া কোম্পানির বিরুদ্ধে 1776–1787 চাকমা বিদ্রোহের নেতৃত্ব দেন। পাঠ্যবইয়ে 'জুম্মা খান' নামেও উল্লেখিত — পরীক্ষার কী C।",
+    "explanation": "প্রচলিত উত্তর জুম্মা খান। চাকমা রাজা জান বখশ খাঁও (১৭৮০-এর দশক) ইস্ট ইন্ডিয়া কোম্পানির বিরুদ্ধে প্রতিরোধের নেতৃত্ব দেন।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -1036,8 +1036,8 @@
   {
     "ref": "bcs17_q48",
     "exam": "bcs-general",
-    "subject": "General Science",
-    "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1080,8 +1080,8 @@
   {
     "ref": "bcs17_q50",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1102,8 +1102,8 @@
   {
     "ref": "bcs17_q51",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1124,8 +1124,8 @@
   {
     "ref": "bcs17_q52",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1807,8 +1807,8 @@
   {
     "ref": "bcs17_q83",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1851,8 +1851,8 @@
   {
     "ref": "bcs17_q85",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -1873,8 +1873,8 @@
   {
     "ref": "bcs17_q86",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",
@@ -2159,8 +2159,8 @@
   {
     "ref": "bcs17_q99",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "17th BCS",
     "type": "mcq",

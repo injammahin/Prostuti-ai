@@ -30,12 +30,12 @@
     "source": "41st BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "রজশি জীিন রকবন্দ্রক উপন্যাস কোনবি?",
+    "body": "জেলে জীবন কেন্দ্রিক উপন্যাস কোনটি?",
     "options": [
       "গঙ্গা",
-      "পুতুিনার্শি ইবতকো",
-      "হাঁিুিীিাঁশকি উপকো",
-      "গৃহোহ"
+      "পুতুলনাচের ইতিকথা",
+      "হাঁসুলী বাঁকের উপকথা",
+      "গৃহদাহ"
     ],
     "answer": 0,
     "explanation": "",
@@ -466,8 +466,8 @@
   {
     "ref": "bcs41_q22",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "41st BCS",
     "type": "mcq",
@@ -2314,8 +2314,8 @@
   {
     "ref": "bcs41_q106",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Computer & ICT",
+    "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
     "difficulty": "medium",
     "source": "41st BCS",
     "type": "mcq",
@@ -3327,8 +3327,8 @@
   {
     "ref": "bcs41_q152",
     "exam": "bcs-general",
-    "subject": "International Affairs",
-    "topic": "আন্তর্জাতিক বিষয়াবলি",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "41st BCS",
     "type": "mcq",
@@ -3349,8 +3349,8 @@
   {
     "ref": "bcs41_q153",
     "exam": "bcs-general",
-    "subject": "International Affairs",
-    "topic": "আন্তর্জাতিক বিষয়াবলি",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "41st BCS",
     "type": "mcq",
@@ -4031,8 +4031,8 @@
   {
     "ref": "bcs41_q184",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "41st BCS",
     "type": "mcq",

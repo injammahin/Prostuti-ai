@@ -184,12 +184,12 @@
     "source": "23rd BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "নািীশ্নকিশ্নম্বাধশ্ননি রক্ষশ্নত্রিশ্নযাজয হলে -",
+    "body": "নারীকে সম্বোধনের ক্ষেত্রে প্রযোজ্য হলো-",
     "options": [
-      "কিযার্ীযাষু খ্)িুর্বিশ্নতষু",
-      "শ্রদ্ধাস্পোিু",
-      "িীবতভাজশ্ননষুি",
-      "অপশন 4"
+      "কল্যাণীয়েষু",
+      "সুচরিতেষু",
+      "শ্রদ্ধাস্পদাসু",
+      "প্রীতিভাজনেষু"
     ],
     "answer": 2,
     "explanation": "",
@@ -317,12 +317,12 @@
     "source": "23rd BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "'িামগরুশ্নডিোনা' কোবসব অেণ -",
+    "body": "'রামগরুড়ের ছানা' কথাটির অর্থ-",
     "options": [
-      "কাল্পবনক জন্তু খ্) রগামডামুশ্নখ্া রিাক",
-      "মুিবগ",
-      "পুিাশ্র্নাক্ত পাবখ্ি",
-      "অপশন 4"
+      "কাল্পনিক জন্তু",
+      "গোমড়ামুখো লোক",
+      "মুরগি",
+      "পুরাণোক্ত পাখি"
     ],
     "answer": 1,
     "explanation": "",
@@ -1104,8 +1104,8 @@
   {
     "ref": "bcs23_q51",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Computer & ICT",
+    "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
     "difficulty": "medium",
     "source": "23rd BCS",
     "type": "mcq",
@@ -1126,8 +1126,8 @@
   {
     "ref": "bcs23_q52",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "23rd BCS",
     "type": "mcq",
@@ -1148,8 +1148,8 @@
   {
     "ref": "bcs23_q53",
     "exam": "bcs-general",
-    "subject": "General Science",
-    "topic": "সাধারণ বিজ্ঞান",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "23rd BCS",
     "type": "mcq",
@@ -1478,8 +1478,8 @@
   {
     "ref": "bcs23_q68",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "International Affairs",
+    "topic": "আন্তর্জাতিক বিষয়াবলি",
     "difficulty": "medium",
     "source": "23rd BCS",
     "type": "mcq",

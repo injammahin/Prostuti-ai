@@ -25,6 +25,7 @@
         <section class="card mt-6 p-4 sm:p-6">
             <h2 class="text-xl font-semibold">{{ $exam['name'] }} — {{ $stage['type'] }}</h2>
             <p class="mt-2 text-sm">Total marks: {{ $stage['marks'] }} · Time: {{ $stage['duration'] }} · Negative: {{ $stage['negative'] }} · Pass: {{ $stage['pass'] }}</p>
+            @isset($stage['note'])<p class="mt-2 text-sm italic">{{ $stage['note'][0] }} <span class="bn" lang="bn">{{ $stage['note'][1] }}</span></p>@endisset
             @if ($stage['subjects'])
                 <table class="mt-4 w-full border-collapse text-sm">
                     <thead><tr><th class="border px-3 py-2 text-left">Subject / বিষয়ের নাম</th><th class="border px-3 py-2">Marks / নম্বর</th></tr></thead>

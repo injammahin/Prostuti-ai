@@ -43,7 +43,7 @@ class PastPaperController extends Controller
 
             return response()->json([
                 'papers' => collect([48, 42, 39])
-                    ->map(fn (int $number): array => self::paper($number, $own = $ready[$number] ?? 0, max(0, min(PastPapers::FULL_SET - $own, $all - $own))))
+                    ->map(fn (int $number): array => self::paper($number, $own = $ready[$number] ?? 0, max(0, min(PastPapers::size($number) - $own, $all - $own))))
                     ->values(),
             ]);
         }
@@ -61,7 +61,7 @@ class PastPaperController extends Controller
 
         return response()->json([
             'papers' => collect(PastPapers::numbers())
-                ->map(fn (int $number): array => self::paper($number, $own = $ready[$number] ?? 0, max(0, min(PastPapers::FULL_SET - $own, $all - $own))))
+                ->map(fn (int $number): array => self::paper($number, $own = $ready[$number] ?? 0, max(0, min(PastPapers::size($number) - $own, $all - $own))))
                 ->values(),
         ]);
     }

@@ -146,13 +146,22 @@ class Post extends Model
     /**
      * The article as safe HTML: images added in the editor get their public URL,
      * and anything the editor doesn't support (e.g. scripts) is dropped.
+     * Each h2 gets an id (s1, s2, …) so a table of contents can link to it.
      */
     public function renderedBody(): string
     {
-        return RichContentRenderer::make($this->body)
+        $section = 0;
+
+        $html = RichContentRenderer::make($this->body)
             ->fileAttachmentsDisk('public')
             ->fileAttachmentsVisibility('public')
             ->toHtml();
+
+        return (string) preg_replace_callback('/<h2(?=[\s>])/', function () use (&$section): string {
+            $section++;
+
+            return "<h2 id=\"s{$section}\"";
+        }, $html);
     }
 
     /**

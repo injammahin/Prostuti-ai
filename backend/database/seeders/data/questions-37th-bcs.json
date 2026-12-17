@@ -1037,8 +1037,8 @@
   {
     "ref": "bcs37_q48",
     "exam": "bcs-general",
-    "subject": "General Science",
-    "topic": "সাধারণ বিজ্ঞান",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -1213,8 +1213,8 @@
   {
     "ref": "bcs37_q56",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -1279,8 +1279,8 @@
   {
     "ref": "bcs37_q59",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -1631,8 +1631,8 @@
   {
     "ref": "bcs37_q75",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "International Affairs",
+    "topic": "আন্তর্জাতিক বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -1675,8 +1675,8 @@
   {
     "ref": "bcs37_q77",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -1851,8 +1851,8 @@
   {
     "ref": "bcs37_q85",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "International Affairs",
+    "topic": "আন্তর্জাতিক বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",
@@ -2542,10 +2542,10 @@
     "lang": "en",
     "body": "Shakespeare composed much of his plays in what sort of verse?",
     "options": [
-      "Alliterative",
+      "Alliterative verse",
       "Sonnet form",
-      "Iambic pentameterঘ) Dactylic Hexameter",
-      "অপশন 4"
+      "Iambic pentameter",
+      "Dactylic Hexameter"
     ],
     "answer": 2,
     "explanation": "",
@@ -3129,8 +3129,8 @@
   {
     "ref": "bcs37_q143",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "37th BCS",
     "type": "mcq",

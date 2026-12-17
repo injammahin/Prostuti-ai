@@ -426,12 +426,12 @@
     "source": "20th BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "বনতয মূধর্ণয-ষ কোন শসব্দিতণমান?",
+    "body": "নিত্য মূর্ধন্য-ষ কোন শব্দে বর্তমান?",
     "options": [
-      "কষ্ট খ্) উপবনষৎ",
-      "কিযার্ীসযষু",
-      "আষাঢ়ি",
-      "অপশন 4"
+      "কষ্ট",
+      "উপনিষৎ",
+      "কল্যাণীয়েষু",
+      "আষাঢ়"
     ],
     "answer": 3,
     "explanation": "",
@@ -1103,8 +1103,8 @@
   {
     "ref": "bcs20_q51",
     "exam": "bcs-general",
-    "subject": "Bangladesh Affairs",
-    "topic": "বাংলাদেশ বিষয়াবলি",
+    "subject": "Computer & ICT",
+    "topic": "কম্পিউটার ও তথ্যপ্রযুক্তি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",
@@ -1279,8 +1279,8 @@
   {
     "ref": "bcs20_q59",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",
@@ -1301,8 +1301,8 @@
   {
     "ref": "bcs20_q60",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",
@@ -1323,8 +1323,8 @@
   {
     "ref": "bcs20_q61",
     "exam": "bcs-general",
-    "subject": "Mathematics & Reasoning",
-    "topic": "গাণিতিক যুক্তি ও গণিত",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",
@@ -1521,8 +1521,8 @@
   {
     "ref": "bcs20_q70",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",
@@ -1587,8 +1587,8 @@
   {
     "ref": "bcs20_q73",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "20th BCS",
     "type": "mcq",

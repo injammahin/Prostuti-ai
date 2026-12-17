@@ -316,12 +316,12 @@
     "source": "24th BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "বনতয মূধণনয-ষ কোন শশ্নব্দিতণমান?",
+    "body": "নিত্য মূর্ধন্য-ষ কোন শব্দে বর্তমান?",
     "options": [
-      "কষ্ট খ্) উপবনষৎ",
-      "কিযার্ীশ্নযষু",
-      "আষাঢ়ি",
-      "অপশন 4"
+      "কষ্ট",
+      "উপনিষৎ",
+      "কল্যাণীয়েষু",
+      "আষাঢ়"
     ],
     "answer": 3,
     "explanation": "",
@@ -949,18 +949,18 @@
   {
     "ref": "bcs24_q44",
     "exam": "bcs-general",
-    "subject": "English",
-    "topic": "English Language & Literature",
+    "subject": "Mathematics & Reasoning",
+    "topic": "গাণিতিক যুক্তি ও গণিত",
     "difficulty": "medium",
     "source": "24th BCS",
     "type": "mcq",
     "lang": "en",
-    "body": "৯, ৩৬, ৮১, ১৪৪ - এি পসবতণীিংখ্যা কত?",
+    "body": "৯, ৩৬, ৮১, ১৪৪ - এর পরবর্তী সংখ্যা কত?",
     "options": [
-      "১৬৯ খ্) ২২৫",
+      "১৬৯",
+      "২২৫",
       "২৫৬",
-      "২৭২ি",
-      "অপশন 4"
+      "২৭২"
     ],
     "answer": 1,
     "explanation": "",
@@ -994,18 +994,18 @@
   {
     "ref": "bcs24_q46",
     "exam": "bcs-general",
-    "subject": "English",
-    "topic": "English Language & Literature",
+    "subject": "Mathematics & Reasoning",
+    "topic": "গাণিতিক যুক্তি ও গণিত",
     "difficulty": "medium",
     "source": "24th BCS",
     "type": "mcq",
     "lang": "en",
-    "body": "x + y = 7 এিং xy = 10 হলে (x - y)2 - এি মান কত?",
+    "body": "x + y = 7 এবং xy = 10 হলে (x - y)² এর মান কত?",
     "options": [
-      "3 খ্) 6",
+      "3",
+      "6",
       "9",
-      "12ি",
-      "অপশন 4"
+      "12"
     ],
     "answer": 2,
     "explanation": "",
@@ -1369,8 +1369,8 @@
   {
     "ref": "bcs24_q63",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "24th BCS",
     "type": "mcq",
@@ -1391,8 +1391,8 @@
   {
     "ref": "bcs24_q64",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "24th BCS",
     "type": "mcq",
@@ -1479,8 +1479,8 @@
   {
     "ref": "bcs24_q68",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "24th BCS",
     "type": "mcq",

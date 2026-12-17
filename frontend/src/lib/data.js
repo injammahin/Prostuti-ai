@@ -150,6 +150,7 @@ export const exams = [
         duration: "1 hour",
         negative: "0.25 per wrong answer",
         pass: "Merit-based",
+        note: ["Marks, time and negative marking are from previous Petrobangla exams. They are not confirmed for 2026, so check the admit card.", "নম্বর, সময় ও নেগেটিভ মার্কিং আগের পেট্রোবাংলা পরীক্ষার তথ্য। ২০২৬ সালের জন্য এগুলো এখনো নিশ্চিত নয়, প্রবেশপত্র দেখে নিন।"],
         subjects: [
           ["Bangla Language & Grammar", "বাংলা ভাষা ও ব্যাকরণ", 15],
           ["English Language & Grammar", "ইংরেজি ভাষা ও গ্রামার", 20],
@@ -200,6 +201,7 @@ export const exams = [
         duration: "1 hour",
         negative: "0.25 per wrong answer",
         pass: "Merit-based",
+        note: ["Marks, time and negative marking are from previous NSI exams. They are not confirmed for 2026, so check the admit card.", "নম্বর, সময় ও নেগেটিভ মার্কিং আগের এনএসআই পরীক্ষার তথ্য। ২০২৬ সালের জন্য এগুলো এখনো নিশ্চিত নয়, প্রবেশপত্র দেখে নিন।"],
         subjects: [
           ["Bangla Language & Literature", "বাংলা ভাষা ও সাহিত্য", 15],
           ["English Language & Grammar", "ইংরেজি ভাষা ও গ্রামার", 20],

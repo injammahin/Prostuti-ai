@@ -1410,8 +1410,8 @@
   {
     "ref": "bcs21_q65",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "21st BCS",
     "type": "mcq",
@@ -1432,8 +1432,8 @@
   {
     "ref": "bcs21_q66",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "21st BCS",
     "type": "mcq",
@@ -1608,8 +1608,8 @@
   {
     "ref": "bcs21_q74",
     "exam": "bcs-general",
-    "subject": "International Affairs",
-    "topic": "আন্তর্জাতিক বিষয়াবলি",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "21st BCS",
     "type": "mcq",

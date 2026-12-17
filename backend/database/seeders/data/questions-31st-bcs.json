@@ -728,18 +728,18 @@
   {
     "ref": "bcs31_q34",
     "exam": "bcs-general",
-    "subject": "General Science",
-    "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি",
+    "subject": "English",
+    "topic": "English Language and Literature",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
     "lang": "bn",
     "body": "Of the four alternatives, find the one that best fits into the blank space : While living in poverty, the poet had to _____ a great deal of sufferings.",
     "options": [
-      "see through ) put up with",
+      "see through",
+      "put up with",
       "pass by",
-      "fall backি",
-      "অপশন 4"
+      "fall back"
     ],
     "answer": 1,
     "explanation": "",
@@ -1015,8 +1015,8 @@
   {
     "ref": "bcs31_q47",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
@@ -1037,8 +1037,8 @@
   {
     "ref": "bcs31_q48",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
@@ -1059,8 +1059,8 @@
   {
     "ref": "bcs31_q49",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
@@ -1103,8 +1103,8 @@
   {
     "ref": "bcs31_q51",
     "exam": "bcs-general",
-    "subject": "International Affairs",
-    "topic": "আন্তর্জাতিক বিষয়াবলি",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
@@ -1301,8 +1301,8 @@
   {
     "ref": "bcs31_q60",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "International Affairs",
+    "topic": "আন্তর্জাতিক বিষয়াবলি",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
@@ -1873,18 +1873,18 @@
   {
     "ref": "bcs31_q86",
     "exam": "bcs-general",
-    "subject": "Bangladesh Affairs",
-    "topic": "বাংলাদেশ বিষয়াবলি",
+    "subject": "Mathematics & Reasoning",
+    "topic": "গাণিতিক যুক্তি ও গণিত",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "যবে a + b = 2, ab =1 হয় তশ্নি a এিং b এি মান যোক্রশ্নম-",
+    "body": "যদি a + b = 2, ab = 1 হয়, তবে a এবং b এর মান যথাক্রমে-",
     "options": [
-      "0, 2 খ্) 1, 1",
+      "0, 2",
+      "1, 1",
       "-1, 3",
-      "-3, -4ি",
-      "অপশন 4"
+      "-3, -4"
     ],
     "answer": 1,
     "explanation": "",
@@ -1940,18 +1940,18 @@
   {
     "ref": "bcs31_q89",
     "exam": "bcs-general",
-    "subject": "Bangladesh Affairs",
-    "topic": "বাংলাদেশ বিষয়াবলি",
+    "subject": "Mathematics & Reasoning",
+    "topic": "গাণিতিক যুক্তি ও গণিত",
     "difficulty": "medium",
     "source": "31st BCS",
     "type": "mcq",
     "lang": "bn",
-    "body": "1²+2²+3²+.....+x² - এি মান কত?",
+    "body": "1² + 2² + 3² + ..... + x² এর মান কত?",
     "options": [
-      "x(x+1)/2 খ্) x",
+      "x(x+1)/2",
+      "x",
       "{x(x+1)/2}²",
-      "x(x+1)(2x+1)/6ি",
-      "অপশন 4"
+      "x(x+1)(2x+1)/6"
     ],
     "answer": 3,
     "explanation": "",

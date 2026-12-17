@@ -170,7 +170,7 @@
       "একটি গুপ্ত কথা বলি"
     ],
     "answer": 0,
-    "explanation": "শুদ্ধ বাক্য 'একটি গোপন কথা বলি' (B/C) — 'গোপনীয়' বিশেষণ ভুল, 'গুপ্ত' গোপনীয় নয়। পরীক্ষার কী A হলেও B-ও শুদ্ধ — DISPUTED।",
+    "explanation": "প্রচলিত উত্তর: একটা গোপনীয় কথা বলি। তবে ‘গোপন কথা’ ব্যবহারটিও শুদ্ধ ও প্রচলিত।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false,
@@ -259,7 +259,7 @@
       "৫"
     ],
     "answer": 0,
-    "explanation": "[Note: প্রশ্ন ‘নিরক্ষরতা’র স্থলে ‘সাক্ষরতা’ হবে]",
+    "explanation": "৮ সেপ্টেম্বর আন্তর্জাতিক সাক্ষরতা দিবস। প্রশ্নে ‘নিরক্ষরতা’ ছাপা হলেও সঠিক নাম ‘সাক্ষরতা দিবস’।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -751,8 +751,8 @@
   {
     "ref": "bcs11_q35",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -774,8 +774,8 @@
   {
     "ref": "bcs11_q36",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -862,8 +862,8 @@
   {
     "ref": "bcs11_q40",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -884,8 +884,8 @@
   {
     "ref": "bcs11_q41",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -906,8 +906,8 @@
   {
     "ref": "bcs11_q42",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -972,8 +972,8 @@
   {
     "ref": "bcs11_q45",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -994,8 +994,8 @@
   {
     "ref": "bcs11_q46",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -1038,8 +1038,8 @@
   {
     "ref": "bcs11_q48",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -1126,8 +1126,8 @@
   {
     "ref": "bcs11_q52",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "11th BCS",
     "type": "mcq",
@@ -1948,10 +1948,10 @@
     "lang": "bn",
     "body": "ইস্পাত সাধারণ লোহা থেকে ভিন্ন। কারণ এতে–",
     "options": [
-      "বিশেষ ধরনের আকরিক ব্যবহার করা হয়েছে",
-      "সুনিয়ন্ত্রিত পরিমাণ কার্বন রয়েছে",
-      "সুনিয়ন্ত্রিত পরিমাণ কার্বন রয়েছে",
-      "সব বিজাতীয় দ্রব্য বের করে দেয়া হয়েছে"
+      "বিশেষ ধরনের আকরিক ব্যবহার করা হয়েছে",
+      "সুনিয়ন্ত্রিত পরিমাণ কার্বন রয়েছে",
+      "লোহাকে টেম্পারিং করা হয়েছে",
+      "সব বিজাতীয় দ্রব্য বের করে দেয়া হয়েছে"
     ],
     "answer": 1,
     "explanation": "লোহার সঙ্গে সুনিয়ন্ত্রিত মাত্রার কার্বন মিশিয়ে ইস্পাত তৈরি হয়। এত ০.১৫%-১.৫% কার্বন থাকে। ফলে এর স্থিতিস্থাপকতা বৃদ্ধি পায়।",

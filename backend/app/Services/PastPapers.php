@@ -8,13 +8,10 @@ use Illuminate\Support\Facades\Cache;
 
 /**
  * Previous BCS papers: how big the real papers were, which questions repeat between them, and which questions
- * from other papers fill a shorter paper up to a full 200-question set.
+ * from other papers stand in for the ones a paper is missing.
  */
 class PastPapers
 {
-    /** Every paper is shown as a set of this many questions. */
-    public const FULL_SET = 200;
-
     private const INDEX_KEY = 'past-papers:index';
 
     private const INDEX_MINUTES = 10;
@@ -104,12 +101,13 @@ class PastPapers
     }
 
     /**
-     * Questions from other papers that complete this one to a full set: a fixed, varied pick without repeats.
+     * Questions from other papers that complete this one to its real size: a fixed, varied pick without repeats.
      *
      * @return Collection<int, int> question ids
      */
     public static function fillers(int $number): Collection
     {
+        $size = self::size($number);
         $used = [];
         $ready = 0;
         $others = [];
@@ -127,7 +125,7 @@ class PastPapers
         $ids = [];
 
         foreach ($others as $row) {
-            if ($ready + count($ids) >= self::FULL_SET) {
+            if ($ready + count($ids) >= $size) {
                 break;
             }
 

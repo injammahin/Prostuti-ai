@@ -60,7 +60,7 @@
       "মধ্য এশিয়ায়"
     ],
     "answer": 2,
-    "explanation": "1991 UNDP HDR আঞ্চলিক গড় আয়ুতে অস্ট্রেলিয়া-নিউজিল্যান্ড (C) সর্বোচ্চ (~76 বছর), ইউরোপ ~74, উত্তর আমেরিকা ~75। বর্তমান 2022-এ শীর্ষ হংকং 85.5 — html solve আধুনিক। **DISPUTED**: আঞ্চলিক গড়ের সঠিক তুলনা পদ্ধতিভেদে ইউরোপকেও উত্তর হিসেবে দেখানো হতো।",
+    "explanation": "প্রশ্নের সময়ের (১৯৯০-এর দশকের শুরু) তথ্য অনুযায়ী অঞ্চলভিত্তিক গড় আয়ু সবচেয়ে বেশি ছিল অস্ট্রেলিয়া ও নিউজিল্যান্ডে।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -104,7 +104,7 @@
       "ভারত"
     ],
     "answer": 3,
-    "explanation": "1990 US Census: এশীয়দের মধ্যে ফিলিপাইন বংশোদ্ভূতদের সংখ্যা সর্বাধিক ছিল (পরবর্তীতে চীন অতিক্রম করে)। প্রশ্নে ফিলিপাইন → উত্তর A হলেও html কী D (ভারত) — **পাঠ্যবই/পরিসংখ্যান পরিবর্তনশীল**। পরীক্ষার কী D অনুযায়ী (ভারত)।",
+    "explanation": "প্রচলিত উত্তরপত্রে উত্তর ভারত। তবে ১৯৯০ সালের মার্কিন আদমশুমারিতে এশীয়দের মধ্যে চীনা ও ফিলিপিনোদের সংখ্যাই বেশি ছিল।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -1102,8 +1102,8 @@
   {
     "ref": "bcs13_q51",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1168,8 +1168,8 @@
   {
     "ref": "bcs13_q54",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1256,8 +1256,8 @@
   {
     "ref": "bcs13_q58",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1278,8 +1278,8 @@
   {
     "ref": "bcs13_q59",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1300,8 +1300,8 @@
   {
     "ref": "bcs13_q60",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1344,8 +1344,8 @@
   {
     "ref": "bcs13_q62",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1388,8 +1388,8 @@
   {
     "ref": "bcs13_q64",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1432,8 +1432,8 @@
   {
     "ref": "bcs13_q66",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1476,8 +1476,8 @@
   {
     "ref": "bcs13_q68",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "13th BCS",
     "type": "mcq",
@@ -1534,7 +1534,7 @@
       "৬৯০০ বর্গ কিলোমিটার"
     ],
     "answer": 2,
-    "explanation": "সুন্দরবনের বাংলাদেশ অংশ ~6,017 বর্গ কিমি (62% of total ~10,000); পশ্চিমবঙ্গসহ total ~10,000। পরীক্ষার বিকল্পে 5,800 (C) নিকটতম; D 6,900-ও কাছাকাছি। আধুনিক বন অধিদপ্তর 6,017 ব্যবহার করে — **DISPUTED** (C নিকটতম)।",
+    "explanation": "সুন্দরবনের বাংলাদেশ অংশের আয়তন প্রায় ৬,০১৭ বর্গ কিলোমিটার। বিকল্পগুলোর মধ্যে নিকটতম ৫৮০০ বর্গ কিলোমিটার, তাই এটিই প্রচলিত উত্তর।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false

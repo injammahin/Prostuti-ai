@@ -109,12 +109,12 @@ class LaunchFixesTest extends TestCase
             ->assertJsonPath('questions.0.id', $own->id);
     }
 
-    public function test_every_paper_is_completed_to_200_questions_from_other_papers_with_their_bcs_and_year(): void
+    public function test_every_paper_is_completed_to_its_real_size_from_other_papers_with_their_bcs_and_year(): void
     {
         $subject = Subject::factory()->create();
         $bodies = fn (int $paper, int $count): array => array_map(fn (int $n): string => "Paper {$paper} question {$n}", range(1, $count));
 
-        foreach ([20 => 100, 41 => 200] as $paper => $count) {
+        foreach ([20 => 100, 41 => 120] as $paper => $count) {
             foreach ($bodies($paper, $count) as $i => $body) {
                 Question::factory()->for($subject)->create(['source' => $paper === 20 ? '20th BCS' : '41st BCS', 'ref' => "bcs{$paper}_q".($i + 1), 'body' => $body]);
             }
@@ -123,23 +123,30 @@ class LaunchFixesTest extends TestCase
         // The same question asked again in the 41st BCS, with a different space and mark.
         Question::query()->where('ref', 'bcs41_q7')->first()->update(['body' => 'Paper 20  question 1?']);
 
-        $response = $this->getJson(route('api.v1.past-papers.show', 20))
+        // The preliminary had 100 questions up to the 34th BCS, so a complete old paper gets nothing added.
+        $this->getJson(route('api.v1.past-papers.show', 20))
             ->assertJsonPath('paper.total', 100)
             ->assertJsonPath('paper.questions', 100)
-            ->assertJsonPath('paper.shown', 200)
+            ->assertJsonPath('paper.shown', 100)
             ->assertJsonCount(100, 'questions')
-            ->assertJsonCount(100, 'extra_questions')
+            ->assertJsonCount(0, 'extra_questions')
             ->assertJsonPath('questions.0.also_in.0.name', '41st BCS')
-            ->assertJsonPath('questions.0.also_in.0.year', 2021)
-            ->assertJsonPath('extra_questions.0.from.name', '41st BCS')
-            ->assertJsonPath('extra_questions.0.from.year', 2021);
-
-        $extra = $response->collect('extra_questions');
-        $this->assertCount(100, $extra->pluck('body')->unique());
-        $this->assertNotContains('Paper 20  question 1?', $extra->pluck('body'));
+            ->assertJsonPath('questions.0.also_in.0.year', 2021);
 
         $this->postJson(route('api.v1.practice.store'), ['mode' => 'past_exam', 'paper' => '20th BCS', 'count' => 200])
             ->assertCreated()
-            ->assertJsonCount(200, 'questions');
+            ->assertJsonCount(100, 'questions');
+
+        // From the 35th on it has 200: the missing ones come from other papers, without the repeated question.
+        $extra = $this->getJson(route('api.v1.past-papers.show', 41))
+            ->assertJsonPath('paper.total', 200)
+            ->assertJsonPath('paper.questions', 120)
+            ->assertJsonPath('paper.shown', 200)
+            ->assertJsonCount(80, 'extra_questions')
+            ->assertJsonPath('extra_questions.0.from.name', '20th BCS')
+            ->collect('extra_questions');
+
+        $this->assertCount(80, $extra->pluck('body')->unique());
+        $this->assertNotContains('Paper 20 question 1', $extra->pluck('body'));
     }
 }

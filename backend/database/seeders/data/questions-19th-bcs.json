@@ -24,8 +24,8 @@
   {
     "ref": "bcs19_q2",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -46,8 +46,8 @@
   {
     "ref": "bcs19_q3",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -68,8 +68,8 @@
   {
     "ref": "bcs19_q4",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -178,8 +178,8 @@
   {
     "ref": "bcs19_q9",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -266,8 +266,8 @@
   {
     "ref": "bcs19_q13",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -508,8 +508,8 @@
   {
     "ref": "bcs19_q24",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -530,8 +530,8 @@
   {
     "ref": "bcs19_q25",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -588,7 +588,7 @@
       "৯ শতাংশ"
     ],
     "answer": 2,
-    "explanation": "পরিবেশ বিশেষজ্ঞদের মতে ভারসাম্য রক্ষায় মোট ভূমির ২৫% বনভূমি প্রয়োজন (প্রশ্ন ১২)। ১৯৯৮ সালে পাঠ্যবই/পরীক্ষার সময় বাংলাদেশে বনভূমির পরিমাণ ১৬% হিসেবে পড়ানো হতো — তাই অপশন C (১৬%) পরীক্ষার প্রত্যাশিত উত্তর। বর্তমান সরকারি হিসাব ১৭.০৮–১৭.৬২% (বন অধিদপ্তর) এবং FAO হিসাব ~১৪.৮% (১৯৯৮) → ~১১–১৪.৫% (সাম্প্রতিক); অপশনগুলো পুরনো। biddabari/bdquestionbank-এর আধুনিক সংস্করণে অপশন D-কে ১৩–১৭% দিয়ে সংশোধন করা হয়েছে, যা মূল ১৯৯৮ অপশন (৯%)-এর সাথে মেলে না — DISPUTED।",
+    "explanation": "পরীক্ষার সময় (১৯৯৮) পাঠ্যবইয়ে বাংলাদেশের বনভূমি মোট ভূমির ১৬ শতাংশ ধরা হতো। পরিবেশের ভারসাম্যের জন্য ২৫ শতাংশ বনভূমি প্রয়োজন। বর্তমান হিসাব আলাদা।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -596,8 +596,8 @@
   {
     "ref": "bcs19_q28",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -618,8 +618,8 @@
   {
     "ref": "bcs19_q29",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -640,8 +640,8 @@
   {
     "ref": "bcs19_q30",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -720,7 +720,7 @@
       "মজলিস"
     ],
     "answer": 1,
-    "explanation": "১৯৯৮ সালের পাঠ্যবইয়ে নেপালের পার্লামেন্টকে 'পঞ্চায়েত' বলা হতো — তাই পরীক্ষার প্রত্যাশিত উত্তর B। প্রকৃতপক্ষে পঞ্চায়েত ব্যবস্থা ১৯৯০ সালেই বিলুপ্ত হয়; ১৯৯০-এর সংবিধানে দ্বিকক্ষ বিশিষ্ট পার্লামেন্ট (প্রতিনিধি সভা + জাতীয় সভা) এবং ২০১৫-এর সংবিধানে Federal Parliament (House of Representatives + National Assembly) কার্যকর হয়। বর্তমান সঠিক নাম Federal Parliament, তাই প্রশ্নটি কালাতীতভাবে ত্রুটিপূর্ণ — DISPUTED।",
+    "explanation": "প্রচলিত উত্তর পঞ্চায়েত। তবে পঞ্চায়েত ব্যবস্থা ১৯৯০ সালে বিলুপ্ত হয়; নেপালের বর্তমান আইনসভার নাম ফেডারেল পার্লামেন্ট।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -882,8 +882,8 @@
   {
     "ref": "bcs19_q41",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -926,8 +926,8 @@
   {
     "ref": "bcs19_q43",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -948,8 +948,8 @@
   {
     "ref": "bcs19_q44",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",
@@ -1080,8 +1080,8 @@
   {
     "ref": "bcs19_q50",
     "exam": "bcs-special",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "19th BCS",
     "type": "mcq",

@@ -522,7 +522,7 @@
       "Since this morning"
     ],
     "answer": 1,
-    "explanation": "How long did you wait? — 'Till he came' (B) — duration until event; Till lunch/Until six o'clockও সম্ভব কিন্তু পরীক্ষার কী B।",
+    "explanation": "How long প্রশ্নে কতক্ষণ ধরে তা জানতে চাওয়া হয়। ‘Till he came’ অর্থ সে আসা পর্যন্ত, তাই এটিই প্রচলিত উত্তর।",
     "marks": 1,
     "negative_marks": 0.5,
     "cancelled": false
@@ -750,8 +750,8 @@
   {
     "ref": "bcs10_q35",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -772,8 +772,8 @@
   {
     "ref": "bcs10_q36",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -816,8 +816,8 @@
   {
     "ref": "bcs10_q38",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -838,8 +838,8 @@
   {
     "ref": "bcs10_q39",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -904,8 +904,8 @@
   {
     "ref": "bcs10_q42",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -926,8 +926,8 @@
   {
     "ref": "bcs10_q43",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -948,8 +948,8 @@
   {
     "ref": "bcs10_q44",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -1036,8 +1036,8 @@
   {
     "ref": "bcs10_q48",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -1080,8 +1080,8 @@
   {
     "ref": "bcs10_q50",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা ভাষা ও সাহিত্য",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",
@@ -1938,8 +1938,8 @@
   {
     "ref": "bcs10_q89",
     "exam": "bcs-general",
-    "subject": "General Science",
-    "topic": "সাধারণ বিজ্ঞান ও প্রযুক্তি",
+    "subject": "Geography & Environment",
+    "topic": "ভূগোল, পরিবেশ ও দুর্যোগ ব্যবস্থাপনা",
     "difficulty": "medium",
     "source": "10th BCS",
     "type": "mcq",

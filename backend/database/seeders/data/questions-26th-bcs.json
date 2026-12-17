@@ -1112,7 +1112,7 @@
     "options": [
       "ascertain",
       "assertain",
-      "ascertain",
+      "ascertane",
       "asartain"
     ],
     "answer": 0,
@@ -1806,8 +1806,8 @@
   {
     "ref": "bcs26_q83",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",
@@ -1872,8 +1872,8 @@
   {
     "ref": "bcs26_q86",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",
@@ -2026,8 +2026,8 @@
   {
     "ref": "bcs26_q93",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",
@@ -2554,8 +2554,8 @@
   {
     "ref": "bcs26_q118",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",
@@ -2576,8 +2576,8 @@
   {
     "ref": "bcs26_q119",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",
@@ -2620,8 +2620,8 @@
   {
     "ref": "bcs26_q121",
     "exam": "bcs-general",
-    "subject": "Geography & Environment",
-    "topic": "ভূগোল ও পরিবেশ",
+    "subject": "International Affairs",
+    "topic": "আন্তর্জাতিক বিষয়াবলি",
     "difficulty": "medium",
     "source": "26th BCS",
     "type": "mcq",

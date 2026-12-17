@@ -1366,8 +1366,8 @@
   {
     "ref": "bcs30_q63",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "30th BCS",
     "type": "mcq",
@@ -1388,8 +1388,8 @@
   {
     "ref": "bcs30_q64",
     "exam": "bcs-general",
-    "subject": "Bangla",
-    "topic": "বাংলা",
+    "subject": "Bangladesh Affairs",
+    "topic": "বাংলাদেশ বিষয়াবলি",
     "difficulty": "medium",
     "source": "30th BCS",
     "type": "mcq",

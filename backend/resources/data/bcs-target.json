@@ -235,5 +235,393 @@
     "barriers": ["bcs36_q200", "bcs35_q102"],
     "corruption": ["bcs44_q197"],
     "harm": ["bcs50_q191", "bcs50_q196"]
+  },
+  "ict/hardware": {
+    "cpu": ["bcs37_q1", "bcs36_q107", "bcs38_q97", "bcs38_q98", "bcs45_q101", "bcs45_q102", "bcs47_q155", "bcs50_q101", "bcs40_q168", "bcs47_q149", "bcs47_q150", "bcs46_q88"],
+    "io": ["bcs35_q57", "bcs36_q113", "bcs37_q6", "bcs40_q157", "bcs40_q170", "bcs43_q109", "bcs44_q107", "bcs36_q108", "bcs50_q109", "bcs35_q64", "bcs47_q138", "bcs50_q98"],
+    "ports": ["bcs44_q106", "bcs43_q101"],
+    "boot": ["bcs47_q156", "bcs41_q104", "bcs38_q99"]
+  },
+  "ict/internet": {
+    "basics": ["bcs30_q61", "bcs31_q41", "bcs33_q60", "bcs35_q62", "bcs40_q166", "bcs46_q96", "bcs43_q110", "bcs46_q95", "bcs41_q101", "bcs41_q105"],
+    "email": ["bcs38_q106", "bcs43_q100", "bcs37_q12", "bcs38_q95", "bcs44_q110"],
+    "social": ["bcs35_q66", "bcs36_q110", "bcs46_q92", "bcs40_q167", "bcs38_q107"],
+    "ecommerce": ["bcs35_q61", "bcs38_q103", "bcs50_q97", "bcs47_q151"]
+  },
+  "ict/number-system": {
+    "conversion": ["bcs40_q163", "bcs40_q165", "bcs43_q104", "bcs44_q108", "bcs45_q105", "bcs46_q89", "bcs50_q96", "bcs36_q104"],
+    "complement": ["bcs41_q113", "bcs50_q100"],
+    "gates": ["bcs36_q106", "bcs38_q96", "bcs37_q2", "bcs41_q111", "bcs45_q114", "bcs50_q106"],
+    "codes": ["bcs37_q7"]
+  },
+  "ict/mobile": {
+    "generations": ["bcs35_q68", "bcs44_q112", "bcs46_q93", "bcs40_q160"],
+    "wireless": ["bcs36_q102", "bcs36_q105", "bcs32_q80", "bcs37_q15", "bcs40_q159", "bcs41_q106", "bcs43_q103", "bcs44_q115", "bcs41_q112"],
+    "signals": ["bcs36_q103", "bcs40_q162", "bcs41_q114", "bcs50_q107", "bcs50_q110"]
+  },
+  "ict/network": {
+    "types": ["bcs46_q98", "bcs35_q60", "bcs35_q71", "bcs41_q103"],
+    "devices": ["bcs47_q152", "bcs45_q111", "bcs36_q111", "bcs43_q114", "bcs32_q78"],
+    "protocols": ["bcs37_q13", "bcs38_q105", "bcs45_q110", "bcs44_q114", "bcs50_q108", "bcs40_q156", "bcs50_q104", "bcs38_q104"],
+    "address": ["bcs37_q5", "bcs43_q105", "bcs44_q102", "bcs45_q108"],
+    "speed": ["bcs46_q100"]
+  },
+  "ict/software": {
+    "os": ["bcs35_q67", "bcs37_q3", "bcs37_q8", "bcs37_q9", "bcs43_q115", "bcs44_q109", "bcs46_q86", "bcs46_q90", "bcs40_q164", "bcs43_q107", "bcs38_q101"],
+    "programming": ["bcs36_q100", "bcs40_q169", "bcs46_q91", "bcs41_q109", "bcs41_q110", "bcs37_q14", "bcs47_q158", "bcs50_q105"],
+    "apps": ["bcs11_q96", "bcs19_q39", "bcs35_q59", "bcs35_q70", "bcs38_q102", "bcs44_q113"]
+  },
+  "ict/memory": {
+    "types": ["bcs29_q30", "bcs36_q99", "bcs36_q112", "bcs35_q58", "bcs35_q63", "bcs45_q106"],
+    "speed": ["bcs43_q113", "bcs46_q87", "bcs47_q157", "bcs47_q148"],
+    "units": ["bcs36_q101", "bcs45_q104"]
+  },
+  "ict/cloud-ai": {
+    "cloud": ["bcs37_q4", "bcs41_q102", "bcs43_q111", "bcs44_q103", "bcs44_q104", "bcs45_q115", "bcs46_q97", "bcs47_q153", "bcs50_q99"],
+    "ai": ["bcs43_q108", "bcs46_q99", "bcs47_q159"],
+    "emerging": ["bcs43_q102", "bcs47_q147", "bcs47_q160"]
+  },
+  "ict/cyber": {
+    "malware": ["bcs44_q105", "bcs44_q111", "bcs45_q107", "bcs50_q102"],
+    "attacks": ["bcs43_q112", "bcs45_q112"],
+    "protection": ["bcs40_q161", "bcs45_q109", "bcs46_q94", "bcs41_q108", "bcs43_q99"]
+  },
+  "ict/database": {
+    "dbms": ["bcs45_q103", "bcs50_q103", "bcs43_q106", "bcs35_q69"],
+    "sql": ["bcs35_q65", "bcs36_q109", "bcs44_q101", "bcs40_q158"]
+  },
+  "ict/history": {
+    "people": ["bcs20_q51", "bcs37_q10", "bcs28_q61"],
+    "kinds": ["bcs17_q1", "bcs23_q51", "bcs45_q113"]
+  },
+  "geography/bd-land": {
+    "position": ["bcs10_q89", "bcs12_q99", "bcs16_q74", "bcs20_q68", "bcs36_q129", "bcs17_q3", "bcs22_q56", "bcs14_q45", "bcs41_q132", "bcs45_q186", "bcs47_q123"],
+    "borders": ["bcs47_q121", "bcs35_q53", "bcs49_q43", "bcs26_q98", "bcs32_q63", "bcs41_q133", "bcs43_q184", "bcs22_q90", "bcs36_q128", "bcs32_q59", "bcs24_q62", "bcs37_q57", "bcs46_q121", "bcs35_q44", "bcs16_q70", "bcs48_q55", "bcs36_q165", "bcs34_q62"],
+    "landform": ["bcs17_q2", "bcs37_q69", "bcs38_q163", "bcs19_q26", "bcs38_q166", "bcs43_q183", "bcs37_q33", "bcs38_q111", "bcs17_q98", "bcs24_q70"],
+    "rivers": ["bcs21_q62", "bcs17_q50", "bcs22_q57", "bcs25_q34", "bcs25_q39", "bcs26_q92", "bcs29_q51", "bcs15_q40", "bcs34_q67", "bcs35_q91", "bcs37_q34", "bcs11_q36", "bcs50_q177", "bcs45_q182", "bcs46_q20", "bcs50_q178", "bcs48_q47", "bcs49_q54", "bcs30_q65", "bcs15_q7", "bcs44_q189", "bcs13_q68"],
+    "islands": ["bcs17_q4", "bcs35_q1", "bcs43_q189", "bcs41_q185", "bcs24_q55", "bcs33_q43", "bcs43_q182", "bcs27_q49", "bcs26_q100", "bcs24_q69", "bcs33_q41", "bcs35_q5", "bcs45_q156", "bcs17_q84", "bcs30_q66"],
+    "lakes": ["bcs35_q7", "bcs35_q15", "bcs36_q137", "bcs41_q145", "bcs12_q38"],
+    "forest": ["bcs19_q12", "bcs19_q27", "bcs36_q124", "bcs40_q10", "bcs43_q181", "bcs45_q140", "bcs35_q92", "bcs20_q66", "bcs25_q66"],
+    "minerals": ["bcs47_q128", "bcs43_q186", "bcs44_q185", "bcs45_q187", "bcs45_q149", "bcs42_q44", "bcs44_q190", "bcs45_q146", "bcs38_q128"]
+  },
+  "geography/disaster": {
+    "cycle": ["bcs35_q76", "bcs37_q41", "bcs44_q183", "bcs50_q181", "bcs35_q77"],
+    "bodies": ["bcs47_q130", "bcs36_q173", "bcs41_q186", "bcs38_q112", "bcs37_q40", "bcs40_q3"],
+    "hazards": ["bcs35_q75", "bcs40_q9", "bcs37_q39", "bcs35_q52", "bcs44_q182", "bcs38_q172", "bcs43_q187", "bcs46_q130", "bcs37_q42"],
+    "cyclone": ["bcs45_q185", "bcs50_q185", "bcs45_q190", "bcs35_q51"],
+    "flood": ["bcs40_q2", "bcs40_q5", "bcs43_q185", "bcs46_q129", "bcs43_q190", "bcs37_q35", "bcs37_q36", "bcs38_q164"],
+    "quake": ["bcs45_q188", "bcs36_q168", "bcs46_q127"]
+  },
+  "geography/world": {
+    "canals": ["bcs18_q83", "bcs23_q64", "bcs25_q42", "bcs32_q74", "bcs48_q65", "bcs48_q75", "bcs11_q55", "bcs41_q176", "bcs36_q145"],
+    "ocean": ["bcs33_q54", "bcs33_q55"],
+    "mountains": ["bcs47_q124", "bcs46_q123", "bcs50_q180", "bcs50_q184", "bcs45_q179"],
+    "nicknames": ["bcs23_q68", "bcs28_q79", "bcs45_q177", "bcs41_q189", "bcs37_q74", "bcs32_q75", "bcs28_q78", "bcs28_q80", "bcs23_q69", "bcs43_q173", "bcs46_q114", "bcs37_q73", "bcs24_q90", "bcs31_q59", "bcs45_q180", "bcs43_q172", "bcs22_q77", "bcs33_q53", "bcs43_q178", "bcs43_q179"]
+  },
+  "geography/climate-change": {
+    "ghg": ["bcs47_q113", "bcs47_q114", "bcs38_q162", "bcs41_q183", "bcs44_q187", "bcs46_q110", "bcs45_q189", "bcs46_q128", "bcs38_q169", "bcs44_q184", "bcs35_q39"],
+    "ozone": ["bcs41_q93", "bcs28_q98", "bcs15_q71"],
+    "cop": ["bcs47_q115", "bcs37_q27", "bcs46_q125", "bcs46_q116", "bcs46_q117"],
+    "bd-impact": ["bcs36_q170", "bcs36_q172", "bcs44_q188"]
+  },
+  "geography/weather": {
+    "layers": ["bcs47_q125", "bcs41_q95", "bcs35_q72", "bcs50_q183", "bcs46_q124", "bcs36_q171", "bcs18_q82"],
+    "elements": ["bcs38_q165", "bcs38_q168", "bcs37_q38", "bcs40_q8", "bcs41_q190", "bcs47_q129", "bcs42_q82"],
+    "clouds": ["bcs41_q187", "bcs41_q182", "bcs50_q182", "bcs36_q138", "bcs37_q37"]
+  },
+  "geography/lat-long": {
+    "lines": ["bcs47_q122", "bcs15_q8", "bcs46_q122", "bcs46_q126", "bcs44_q98", "bcs28_q99", "bcs50_q179"],
+    "seasons": ["bcs18_q81", "bcs32_q17", "bcs37_q28", "bcs50_q176", "bcs18_q76", "bcs18_q78", "bcs18_q79", "bcs18_q84", "bcs28_q100", "bcs41_q94"],
+    "tides": ["bcs16_q20", "bcs18_q85", "bcs29_q73"],
+    "maps": ["bcs40_q7"]
+  },
+  "geography/rocks": {
+    "rock-types": ["bcs40_q6", "bcs41_q181", "bcs44_q181"],
+    "interior": ["bcs47_q126", "bcs47_q127"],
+    "erosion": ["bcs35_q73"]
+  },
+  "bd-affairs/government": {
+    "parliament": ["bcs21_q57", "bcs25_q32", "bcs21_q58", "bcs21_q59", "bcs36_q127", "bcs37_q62", "bcs37_q63", "bcs37_q65", "bcs45_q133", "bcs49_q48", "bcs20_q60", "bcs48_q46", "bcs41_q160", "bcs43_q144", "bcs25_q29", "bcs39_q88"],
+    "elections": ["bcs28_q70", "bcs34_q64", "bcs40_q15", "bcs41_q136", "bcs13_q62", "bcs46_q25", "bcs19_q9", "bcs20_q59", "bcs43_q141", "bcs38_q129", "bcs38_q130", "bcs50_q149"],
+    "offices": ["bcs18_q50", "bcs39_q97", "bcs38_q134", "bcs39_q82", "bcs46_q24", "bcs49_q51", "bcs46_q12", "bcs33_q59", "bcs30_q67", "bcs50_q132", "bcs43_q160", "bcs21_q53", "bcs39_q89", "bcs46_q17"],
+    "local": ["bcs16_q47", "bcs25_q28", "bcs50_q130", "bcs43_q145", "bcs37_q66", "bcs36_q136", "bcs20_q53", "bcs28_q69", "bcs22_q83", "bcs50_q148", "bcs16_q48", "bcs47_q97", "bcs45_q143", "bcs38_q131", "bcs45_q155", "bcs29_q35", "bcs37_q67", "bcs21_q51", "bcs24_q68", "bcs45_q145", "bcs45_q144", "bcs36_q141", "bcs43_q147", "bcs49_q56", "bcs36_q164", "bcs43_q146"]
+  },
+  "bd-affairs/war-1971": {
+    "sectors": ["bcs15_q13", "bcs19_q24", "bcs20_q65", "bcs22_q60", "bcs23_q56", "bcs29_q46", "bcs18_q46", "bcs45_q141", "bcs48_q42", "bcs39_q72", "bcs43_q156", "bcs50_q136"],
+    "govt": ["bcs10_q35", "bcs14_q91", "bcs22_q78", "bcs34_q60", "bcs39_q63", "bcs48_q44", "bcs20_q57", "bcs33_q42", "bcs38_q116", "bcs44_q136", "bcs43_q137", "bcs41_q149", "bcs42_q49", "bcs46_q2", "bcs14_q17", "bcs49_q62"],
+    "gallantry": ["bcs13_q59", "bcs18_q47", "bcs48_q52", "bcs13_q60", "bcs14_q43", "bcs24_q63", "bcs41_q134", "bcs41_q135", "bcs20_q69", "bcs24_q51", "bcs44_q135", "bcs27_q34", "bcs27_q46", "bcs37_q71"],
+    "events": ["bcs20_q58", "bcs22_q72", "bcs29_q42", "bcs33_q51", "bcs35_q18", "bcs36_q121", "bcs36_q122", "bcs44_q151", "bcs11_q40", "bcs19_q13", "bcs36_q134", "bcs12_q45", "bcs20_q70", "bcs41_q22", "bcs47_q74", "bcs44_q176", "bcs40_q16", "bcs16_q85", "bcs35_q25", "bcs42_q72", "bcs35_q27", "bcs48_q57"],
+    "recognition": ["bcs16_q46", "bcs17_q83", "bcs36_q135", "bcs37_q70", "bcs41_q159", "bcs10_q54", "bcs22_q80", "bcs29_q39"],
+    "monuments": ["bcs13_q58", "bcs14_q13", "bcs48_q53", "bcs28_q66", "bcs26_q83", "bcs42_q61", "bcs33_q46", "bcs28_q65", "bcs27_q37", "bcs27_q39", "bcs18_q45", "bcs42_q93", "bcs45_q153", "bcs37_q64", "bcs32_q100", "bcs42_q30", "bcs42_q73"],
+    "after-war": ["bcs23_q57", "bcs47_q99"]
+  },
+  "bd-affairs/constitution": {
+    "adoption": ["bcs14_q77", "bcs42_q42", "bcs10_q36", "bcs20_q52", "bcs40_q29", "bcs48_q49", "bcs50_q129", "bcs43_q131", "bcs46_q15", "bcs44_q141"],
+    "articles-1": ["bcs35_q3", "bcs47_q89", "bcs41_q150", "bcs22_q70", "bcs31_q45", "bcs37_q68", "bcs38_q124", "bcs43_q138", "bcs46_q10", "bcs48_q41", "bcs50_q137", "bcs50_q141", "bcs45_q138", "bcs24_q56", "bcs21_q52", "bcs27_q32", "bcs39_q99", "bcs44_q154", "bcs41_q193", "bcs47_q193", "bcs41_q131", "bcs18_q49"],
+    "articles-2": ["bcs46_q26", "bcs45_q136", "bcs49_q45", "bcs44_q140", "bcs40_q30", "bcs42_q45", "bcs43_q159"],
+    "amendments": ["bcs21_q54", "bcs16_q14", "bcs20_q54", "bcs21_q60", "bcs41_q151", "bcs36_q126", "bcs47_q91", "bcs40_q27"],
+    "schedules": ["bcs39_q95", "bcs40_q17", "bcs45_q137", "bcs40_q28", "bcs41_q152", "bcs47_q90", "bcs44_q132", "bcs50_q150"],
+    "law": ["bcs38_q132", "bcs45_q152", "bcs47_q94"]
+  },
+  "bd-affairs/1952-1970": {
+    "language": ["bcs14_q78", "bcs35_q13", "bcs36_q119", "bcs36_q133", "bcs47_q72", "bcs47_q73", "bcs49_q41", "bcs38_q117", "bcs41_q144", "bcs42_q50", "bcs48_q54", "bcs50_q144", "bcs27_q44", "bcs42_q54", "bcs45_q132", "bcs34_q70", "bcs44_q131", "bcs41_q166"],
+    "politics": ["bcs21_q67", "bcs28_q64", "bcs37_q44", "bcs48_q48", "bcs38_q118", "bcs46_q27"],
+    "six-points": ["bcs22_q54", "bcs30_q68", "bcs36_q120", "bcs37_q45", "bcs38_q115", "bcs41_q140", "bcs43_q153", "bcs44_q150", "bcs45_q134", "bcs46_q3", "bcs40_q31", "bcs40_q32"],
+    "uprising": ["bcs47_q75", "bcs49_q52", "bcs41_q148", "bcs45_q135"]
+  },
+  "bd-affairs/agriculture": {
+    "crops": ["bcs47_q79", "bcs11_q45", "bcs40_q38", "bcs36_q123", "bcs37_q48", "bcs35_q74", "bcs11_q46", "bcs43_q157", "bcs42_q56", "bcs50_q134", "bcs22_q81", "bcs50_q128"],
+    "varieties": ["bcs32_q3", "bcs32_q64", "bcs36_q142", "bcs43_q148", "bcs43_q158", "bcs50_q145", "bcs48_q58"],
+    "fish": ["bcs14_q80", "bcs32_q62", "bcs35_q2", "bcs46_q13", "bcs36_q169", "bcs45_q148", "bcs19_q2", "bcs19_q43", "bcs35_q26", "bcs17_q48"],
+    "tea-jum": ["bcs17_q99", "bcs32_q67", "bcs44_q153", "bcs49_q53", "bcs11_q41", "bcs40_q19", "bcs36_q167", "bcs38_q119", "bcs35_q54", "bcs44_q152", "bcs45_q147"],
+    "institutes": ["bcs27_q35", "bcs26_q86", "bcs42_q67", "bcs37_q49", "bcs45_q166"]
+  },
+  "bd-affairs/economy": {
+    "snapshot": ["bcs44_q156", "bcs44_q157", "bcs44_q158", "bcs42_q70", "bcs38_q122", "bcs50_q131"],
+    "revenue": ["bcs24_q54", "bcs43_q134", "bcs46_q7", "bcs48_q56", "bcs25_q37", "bcs40_q26", "bcs47_q83", "bcs47_q87", "bcs47_q85", "bcs50_q126", "bcs50_q139"],
+    "export": ["bcs21_q68", "bcs22_q52", "bcs23_q53", "bcs33_q44", "bcs50_q143", "bcs37_q59", "bcs46_q19", "bcs47_q82", "bcs46_q28", "bcs46_q109", "bcs47_q112", "bcs47_q86", "bcs38_q142", "bcs49_q49"],
+    "plans": ["bcs38_q135", "bcs50_q135", "bcs48_q45", "bcs35_q24", "bcs45_q139", "bcs44_q160", "bcs46_q18", "bcs46_q14", "bcs50_q127", "bcs50_q138", "bcs50_q142", "bcs47_q81", "bcs40_q4"],
+    "banks": ["bcs14_q88", "bcs38_q123", "bcs37_q60", "bcs27_q47", "bcs43_q132", "bcs16_q45", "bcs47_q84", "bcs34_q68", "bcs25_q38", "bcs34_q66", "bcs37_q61", "bcs46_q6", "bcs40_q21", "bcs44_q142"]
+  },
+  "bd-affairs/ancient": {
+    "janapada": ["bcs48_q43", "bcs11_q52", "bcs30_q63", "bcs13_q51", "bcs25_q22", "bcs20_q56", "bcs41_q147", "bcs43_q136", "bcs44_q133", "bcs44_q134", "bcs38_q113", "bcs43_q154", "bcs46_q4", "bcs50_q133", "bcs41_q188", "bcs13_q54"],
+    "dynasties": ["bcs41_q155", "bcs41_q141", "bcs42_q43", "bcs46_q1", "bcs33_q45", "bcs41_q146", "bcs43_q135", "bcs44_q139", "bcs35_q6", "bcs28_q62", "bcs43_q143"],
+    "medieval": ["bcs10_q48", "bcs41_q142", "bcs44_q137", "bcs31_q46", "bcs21_q55", "bcs28_q63", "bcs41_q157", "bcs36_q132", "bcs42_q62", "bcs38_q114", "bcs44_q179"],
+    "buildings": ["bcs10_q44", "bcs12_q47", "bcs16_q49", "bcs36_q117", "bcs17_q86", "bcs17_q52", "bcs26_q95", "bcs11_q48"]
+  },
+  "bd-affairs/culture": {
+    "symbols": ["bcs19_q25", "bcs19_q44", "bcs30_q71", "bcs14_q90", "bcs16_q13", "bcs24_q53", "bcs36_q139", "bcs32_q66", "bcs30_q64", "bcs44_q149", "bcs36_q140", "bcs16_q64", "bcs19_q29", "bcs33_q48", "bcs49_q42", "bcs24_q59", "bcs45_q142"],
+    "museums": ["bcs10_q38", "bcs14_q14", "bcs19_q30", "bcs24_q60", "bcs22_q58", "bcs31_q42", "bcs33_q57", "bcs32_q65", "bcs12_q46", "bcs31_q47", "bcs22_q59", "bcs39_q7", "bcs37_q143"],
+    "artists": ["bcs10_q50", "bcs20_q63", "bcs35_q14", "bcs45_q154", "bcs18_q53", "bcs46_q21", "bcs43_q150", "bcs39_q65", "bcs17_q100"],
+    "sports": ["bcs30_q70", "bcs25_q40", "bcs37_q72", "bcs38_q136", "bcs47_q98", "bcs35_q23", "bcs46_q9", "bcs46_q30", "bcs21_q85", "bcs50_q157"],
+    "people": ["bcs47_q96", "bcs34_q69", "bcs46_q16", "bcs35_q12", "bcs32_q58", "bcs41_q158", "bcs26_q90", "bcs49_q46", "bcs43_q155", "bcs46_q23", "bcs46_q29", "bcs45_q157", "bcs22_q63", "bcs47_q100"]
+  },
+  "bd-affairs/population": {
+    "census": ["bcs47_q80", "bcs36_q130", "bcs38_q121", "bcs40_q20", "bcs44_q155", "bcs45_q159", "bcs46_q5", "bcs15_q5", "bcs27_q48", "bcs49_q57", "bcs43_q151", "bcs42_q46", "bcs37_q50", "bcs37_q53", "bcs37_q51", "bcs37_q54", "bcs27_q31"],
+    "ethnic": ["bcs14_q87", "bcs17_q85", "bcs36_q131", "bcs38_q120", "bcs40_q40", "bcs41_q153", "bcs43_q152", "bcs44_q147", "bcs45_q158", "bcs46_q8", "bcs46_q11", "bcs48_q50", "bcs49_q58", "bcs28_q67", "bcs31_q48"]
+  },
+  "bd-affairs/british": {
+    "company": ["bcs10_q39", "bcs16_q10", "bcs40_q37", "bcs39_q73", "bcs37_q46", "bcs44_q138", "bcs36_q118", "bcs22_q55", "bcs34_q65", "bcs41_q177", "bcs22_q88"],
+    "movements": ["bcs49_q59", "bcs35_q11", "bcs20_q55", "bcs21_q65", "bcs47_q71", "bcs49_q60", "bcs45_q131", "bcs38_q159"],
+    "partition": ["bcs29_q34", "bcs37_q43", "bcs40_q18", "bcs39_q80", "bcs41_q156", "bcs42_q92", "bcs44_q143", "bcs10_q43", "bcs22_q84", "bcs29_q32", "bcs31_q44", "bcs41_q143", "bcs47_q95", "bcs49_q47"]
+  },
+  "bd-affairs/foreign-recent": {
+    "membership": ["bcs27_q43", "bcs40_q14", "bcs22_q71", "bcs46_q22", "bcs27_q45", "bcs15_q87", "bcs31_q51", "bcs22_q62", "bcs27_q68", "bcs43_q140", "bcs40_q87", "bcs41_q138", "bcs42_q86", "bcs20_q67", "bcs46_q108", "bcs45_q161", "bcs43_q174", "bcs10_q57", "bcs22_q69", "bcs17_q67", "bcs21_q82", "bcs31_q50"],
+    "treaties": ["bcs19_q4", "bcs20_q64", "bcs21_q74", "bcs38_q139", "bcs50_q147", "bcs21_q61", "bcs22_q51", "bcs44_q171", "bcs48_q59", "bcs46_q103", "bcs47_q108", "bcs25_q30", "bcs12_q43", "bcs12_q44", "bcs38_q141", "bcs38_q148", "bcs41_q165", "bcs41_q171"],
+    "july": ["bcs49_q44", "bcs49_q55", "bcs49_q50", "bcs47_q92", "bcs47_q93", "bcs42_q71", "bcs42_q53", "bcs49_q78", "bcs46_q69"]
+  },
+  "bd-affairs/industry-places": {
+    "bridges": ["bcs19_q28", "bcs20_q61", "bcs21_q56", "bcs27_q41", "bcs48_q60", "bcs11_q42", "bcs16_q87", "bcs36_q166", "bcs50_q140"],
+    "factories": ["bcs14_q81", "bcs47_q88", "bcs24_q52", "bcs35_q29", "bcs32_q61", "bcs37_q56", "bcs20_q62", "bcs37_q58", "bcs30_q69", "bcs14_q79", "bcs45_q150"],
+    "power": ["bcs10_q42", "bcs12_q50", "bcs12_q49", "bcs48_q51", "bcs15_q6", "bcs44_q159", "bcs38_q140", "bcs32_q60", "bcs44_q186"],
+    "places": ["bcs15_q51", "bcs35_q28", "bcs28_q71", "bcs25_q31", "bcs29_q43", "bcs27_q40", "bcs22_q53", "bcs31_q49", "bcs34_q63", "bcs25_q33", "bcs25_q35"]
+  },
+  "intl-affairs/countries": {
+    "capitals": ["bcs48_q68", "bcs11_q59", "bcs11_q65", "bcs14_q46", "bcs15_q3", "bcs19_q32", "bcs22_q79", "bcs22_q85", "bcs23_q60", "bcs23_q72", "bcs30_q81", "bcs32_q71", "bcs33_q49", "bcs34_q78", "bcs40_q103", "bcs20_q77", "bcs36_q149"],
+    "parliaments": ["bcs11_q54", "bcs19_q33", "bcs34_q77", "bcs39_q85", "bcs39_q68", "bcs27_q56", "bcs28_q72", "bcs32_q77", "bcs28_q73", "bcs39_q86"],
+    "old-names": ["bcs11_q62", "bcs12_q65", "bcs17_q40", "bcs20_q90", "bcs27_q62", "bcs31_q53", "bcs34_q79", "bcs41_q175", "bcs49_q63", "bcs48_q79", "bcs50_q163", "bcs20_q76", "bcs28_q75", "bcs31_q54"],
+    "places": ["bcs10_q62", "bcs10_q68", "bcs10_q69", "bcs11_q63", "bcs11_q64", "bcs12_q66", "bcs14_q18", "bcs14_q50", "bcs15_q2", "bcs15_q15", "bcs15_q42", "bcs15_q85", "bcs17_q11", "bcs17_q37", "bcs17_q49", "bcs19_q31", "bcs19_q34", "bcs19_q35", "bcs19_q36", "bcs20_q79", "bcs20_q80", "bcs20_q83", "bcs21_q81", "bcs21_q86", "bcs23_q63", "bcs23_q73", "bcs24_q79", "bcs25_q53", "bcs25_q55", "bcs25_q58", "bcs31_q60", "bcs32_q68", "bcs32_q76", "bcs34_q71", "bcs34_q75", "bcs34_q76", "bcs35_q16", "bcs36_q162", "bcs38_q152", "bcs38_q167", "bcs40_q92", "bcs40_q99", "bcs40_q105", "bcs43_q165", "bcs43_q169", "bcs44_q163", "bcs44_q172", "bcs45_q163", "bcs45_q164", "bcs45_q165", "bcs45_q173", "bcs45_q175", "bcs45_q176", "bcs46_q104", "bcs49_q70", "bcs48_q74", "bcs12_q62", "bcs36_q150", "bcs47_q101", "bcs25_q43", "bcs11_q61", "bcs18_q65", "bcs28_q74", "bcs33_q19", "bcs14_q82", "bcs37_q75", "bcs43_q175", "bcs35_q42", "bcs28_q81", "bcs30_q76", "bcs31_q52"],
+    "civilisations": ["bcs24_q81", "bcs39_q81", "bcs39_q84", "bcs39_q91", "bcs41_q173", "bcs43_q180", "bcs45_q178", "bcs47_q104", "bcs18_q66", "bcs46_q113", "bcs44_q173", "bcs32_q70"]
+  },
+  "intl-affairs/un": {
+    "basics": ["bcs10_q58", "bcs10_q59", "bcs11_q58", "bcs16_q82", "bcs17_q38", "bcs19_q5", "bcs21_q71", "bcs21_q80", "bcs22_q68", "bcs23_q75", "bcs27_q55", "bcs29_q49", "bcs36_q161", "bcs37_q84", "bcs38_q156", "bcs39_q94", "bcs40_q102", "bcs41_q167", "bcs44_q177", "bcs44_q178", "bcs46_q118", "bcs48_q77", "bcs49_q71", "bcs36_q155", "bcs48_q61", "bcs50_q161", "bcs38_q154", "bcs43_q166", "bcs24_q73"],
+    "sg": ["bcs10_q56", "bcs48_q70", "bcs18_q73", "bcs20_q89", "bcs25_q52", "bcs17_q66", "bcs36_q144", "bcs47_q102", "bcs17_q10", "bcs36_q151"],
+    "agencies": ["bcs11_q53", "bcs13_q12", "bcs13_q14", "bcs13_q18", "bcs14_q49", "bcs15_q88", "bcs21_q87", "bcs23_q58", "bcs24_q75", "bcs25_q45", "bcs29_q36", "bcs29_q37", "bcs35_q50", "bcs36_q159", "bcs37_q79", "bcs38_q158", "bcs41_q179", "bcs42_q52", "bcs46_q102", "bcs47_q117", "bcs47_q119", "bcs48_q76", "bcs48_q78", "bcs41_q164", "bcs50_q169", "bcs47_q106", "bcs48_q80"],
+    "peace": ["bcs14_q47", "bcs43_q161", "bcs49_q65", "bcs44_q180", "bcs18_q56", "bcs24_q74", "bcs40_q86", "bcs40_q93", "bcs43_q176", "bcs46_q106", "bcs46_q115", "bcs36_q125", "bcs39_q77", "bcs47_q199", "bcs47_q200", "bcs37_q85", "bcs40_q95", "bcs35_q43", "bcs15_q56"]
+  },
+  "intl-affairs/alliances": {
+    "nato": ["bcs16_q51", "bcs17_q63", "bcs21_q72", "bcs41_q168", "bcs41_q169", "bcs46_q119", "bcs47_q105", "bcs48_q63", "bcs49_q61", "bcs50_q152", "bcs49_q73", "bcs50_q162", "bcs10_q61", "bcs33_q50"],
+    "saarc": ["bcs10_q53", "bcs17_q72", "bcs20_q86", "bcs21_q77", "bcs22_q67", "bcs29_q50", "bcs36_q160", "bcs38_q155", "bcs20_q85", "bcs40_q100", "bcs22_q66", "bcs22_q89", "bcs21_q69"],
+    "eu": ["bcs24_q77", "bcs29_q38", "bcs42_q75", "bcs45_q167", "bcs45_q181", "bcs48_q73", "bcs49_q72"],
+    "oic-cw": ["bcs10_q60", "bcs14_q63", "bcs22_q61", "bcs27_q53", "bcs38_q144", "bcs14_q85", "bcs15_q86", "bcs25_q54", "bcs36_q154", "bcs12_q63", "bcs22_q65", "bcs14_q17", "bcs22_q87", "bcs17_q12", "bcs22_q86", "bcs25_q41", "bcs36_q156", "bcs40_q101", "bcs23_q62", "bcs49_q75", "bcs13_q20", "bcs44_q165", "bcs27_q66", "bcs14_q16", "bcs21_q83", "bcs46_q105"],
+    "ngo": ["bcs11_q68", "bcs16_q38", "bcs25_q56", "bcs27_q64", "bcs30_q78", "bcs32_q69", "bcs34_q73", "bcs36_q158", "bcs37_q87", "bcs38_q157", "bcs41_q161", "bcs43_q163", "bcs48_q71", "bcs30_q80"]
+  },
+  "intl-affairs/economic-bodies": {
+    "bretton": ["bcs10_q66", "bcs14_q62", "bcs15_q41", "bcs16_q50", "bcs23_q61", "bcs24_q78", "bcs24_q87", "bcs37_q32", "bcs37_q80", "bcs37_q81", "bcs37_q82", "bcs41_q178", "bcs42_q65", "bcs43_q168", "bcs50_q155", "bcs50_q156", "bcs50_q166", "bcs39_q71", "bcs47_q197", "bcs47_q198"],
+    "wto": ["bcs30_q73", "bcs50_q165", "bcs13_q9", "bcs13_q15", "bcs14_q64", "bcs19_q38", "bcs11_q60", "bcs23_q71", "bcs50_q168", "bcs42_q58", "bcs34_q72", "bcs44_q166", "bcs45_q169", "bcs44_q167"],
+    "groups": ["bcs15_q84", "bcs24_q86", "bcs30_q75", "bcs40_q89", "bcs45_q171", "bcs37_q31", "bcs40_q98", "bcs48_q64", "bcs50_q160", "bcs50_q164", "bcs13_q16", "bcs17_q64", "bcs39_q76", "bcs47_q120", "bcs11_q67", "bcs13_q8", "bcs47_q118", "bcs12_q67"]
+  },
+  "intl-affairs/conflicts": {
+    "world-wars": ["bcs10_q63", "bcs10_q65", "bcs12_q55", "bcs20_q84", "bcs35_q32", "bcs36_q147", "bcs36_q148", "bcs48_q67", "bcs49_q66", "bcs49_q67", "bcs16_q52", "bcs39_q98", "bcs24_q71", "bcs24_q72"],
+    "middle-east": ["bcs10_q55", "bcs12_q56", "bcs12_q59", "bcs13_q13", "bcs15_q53", "bcs17_q46", "bcs19_q40", "bcs23_q65", "bcs23_q66", "bcs23_q76", "bcs24_q85", "bcs25_q44", "bcs25_q47", "bcs25_q51", "bcs25_q57", "bcs27_q69", "bcs31_q58", "bcs34_q74", "bcs37_q86", "bcs42_q59", "bcs42_q69", "bcs42_q91", "bcs44_q161", "bcs44_q175", "bcs47_q103", "bcs47_q109", "bcs50_q158", "bcs50_q175", "bcs16_q35", "bcs16_q19"],
+    "asia-europe": ["bcs12_q60", "bcs13_q7", "bcs13_q10", "bcs13_q11", "bcs14_q83", "bcs16_q39", "bcs20_q81", "bcs20_q88", "bcs20_q91", "bcs24_q76", "bcs28_q76", "bcs35_q40", "bcs38_q148", "bcs39_q90", "bcs40_q88", "bcs42_q74", "bcs43_q171", "bcs44_q162", "bcs44_q168", "bcs45_q172", "bcs47_q111", "bcs47_q116", "bcs48_q69", "bcs49_q69", "bcs49_q79", "bcs50_q170", "bcs17_q82", "bcs18_q75", "bcs31_q57", "bcs47_q107"],
+    "africa": ["bcs10_q64", "bcs10_q67", "bcs24_q84", "bcs23_q77", "bcs41_q172", "bcs50_q167", "bcs16_q18", "bcs16_q83", "bcs16_q84", "bcs27_q54", "bcs21_q73", "bcs46_q111", "bcs46_q112"]
+  },
+  "intl-affairs/theory-history": {
+    "theory": ["bcs38_q145", "bcs39_q66", "bcs46_q120", "bcs50_q154", "bcs38_q151", "bcs39_q75", "bcs35_q34", "bcs17_q65", "bcs16_q37", "bcs44_q164", "bcs18_q61", "bcs50_q153", "bcs50_q172", "bcs35_q48", "bcs38_q153", "bcs45_q174", "bcs40_q97", "bcs46_q107", "bcs20_q78", "bcs49_q64"],
+    "revolutions": ["bcs12_q64", "bcs31_q55", "bcs37_q83", "bcs38_q150", "bcs42_q66", "bcs42_q68", "bcs42_q78", "bcs49_q80", "bcs14_q61", "bcs35_q35", "bcs38_q160", "bcs31_q56", "bcs19_q7", "bcs27_q57", "bcs27_q59", "bcs37_q88", "bcs45_q170"]
+  },
+  "intl-affairs/leaders": {
+    "current": ["bcs21_q75", "bcs28_q77", "bcs29_q48", "bcs45_q168", "bcs49_q77", "bcs27_q60", "bcs27_q67", "bcs39_q79", "bcs41_q170"],
+    "books": ["bcs18_q64", "bcs23_q59", "bcs24_q80", "bcs24_q89", "bcs35_q47", "bcs40_q90", "bcs49_q74", "bcs18_q69", "bcs25_q48"],
+    "people": ["bcs14_q19", "bcs14_q84", "bcs18_q67", "bcs18_q68", "bcs18_q74", "bcs23_q67", "bcs23_q70", "bcs30_q74", "bcs33_q18", "bcs36_q163", "bcs43_q170", "bcs17_q13", "bcs24_q88", "bcs37_q11", "bcs11_q56"]
+  },
+  "intl-affairs/security": {
+    "nuclear": ["bcs21_q79", "bcs27_q58", "bcs27_q63", "bcs27_q65", "bcs36_q153", "bcs38_q146", "bcs41_q162", "bcs39_q67"],
+    "bases": ["bcs16_q36", "bcs22_q73", "bcs32_q73", "bcs35_q33", "bcs41_q174", "bcs43_q164", "bcs50_q173", "bcs40_q91", "bcs37_q76"]
+  },
+  "intl-affairs/climate-treaties": {
+    "treaties": ["bcs15_q54", "bcs21_q89", "bcs25_q59", "bcs35_q45", "bcs35_q46", "bcs37_q89", "bcs38_q147", "bcs40_q94", "bcs40_q96", "bcs42_q64", "bcs42_q89", "bcs42_q90", "bcs43_q167", "bcs44_q170", "bcs44_q174", "bcs48_q62", "bcs48_q72", "bcs49_q68", "bcs50_q151", "bcs50_q159", "bcs50_q171", "bcs50_q174", "bcs36_q152", "bcs13_q17", "bcs35_q36"]
+  },
+  "intl-affairs/awards-days": {
+    "nobel": ["bcs48_q66", "bcs27_q70", "bcs32_q72", "bcs42_q47", "bcs18_q71"],
+    "days": ["bcs11_q57", "bcs14_q48", "bcs17_q36", "bcs30_q79", "bcs36_q146", "bcs43_q162", "bcs43_q177", "bcs46_q101", "bcs42_q95"],
+    "sports": ["bcs11_q66", "bcs13_q19", "bcs15_q43", "bcs15_q44", "bcs17_q39", "bcs18_q70", "bcs19_q18", "bcs29_q57", "bcs33_q56", "bcs38_q143", "bcs45_q162", "bcs12_q57"]
+  },
+  "english/writers-works": {
+    "shakespeare": ["bcs16_q57", "bcs29_q26", "bcs29_q29", "bcs35_q154", "bcs35_q165", "bcs36_q41", "bcs36_q48", "bcs36_q50", "bcs37_q113", "bcs37_q122", "bcs39_q42", "bcs40_q138", "bcs40_q143", "bcs40_q155", "bcs41_q40", "bcs41_q47", "bcs41_q49", "bcs43_q55", "bcs43_q69", "bcs44_q38", "bcs44_q41", "bcs44_q49", "bcs45_q69", "bcs46_q157", "bcs46_q160", "bcs47_q58", "bcs47_q64", "bcs48_q30", "bcs50_q38", "bcs50_q47", "bcs32_q56"],
+    "early": ["bcs12_q32", "bcs46_q163", "bcs13_q78", "bcs35_q163", "bcs36_q39", "bcs37_q114", "bcs37_q115", "bcs38_q49", "bcs38_q61", "bcs38_q68", "bcs40_q137", "bcs40_q147", "bcs40_q153", "bcs41_q62", "bcs43_q40", "bcs43_q41", "bcs44_q47", "bcs44_q54", "bcs44_q60", "bcs44_q67", "bcs44_q69", "bcs14_q37", "bcs45_q46", "bcs46_q158", "bcs28_q34", "bcs15_q12", "bcs47_q56", "bcs47_q66", "bcs49_q30", "bcs49_q31", "bcs50_q50", "bcs50_q57", "bcs49_q39"],
+    "romantic": ["bcs36_q49", "bcs36_q53", "bcs36_q60", "bcs36_q63", "bcs35_q142", "bcs37_q120", "bcs37_q123", "bcs15_q96", "bcs28_q47", "bcs38_q48", "bcs40_q139", "bcs40_q144", "bcs41_q46", "bcs43_q51", "bcs43_q53", "bcs43_q60", "bcs43_q66", "bcs44_q56", "bcs44_q61", "bcs45_q51", "bcs45_q55", "bcs47_q61", "bcs47_q68", "bcs48_q32", "bcs50_q35", "bcs50_q56", "bcs13_q79", "bcs15_q64", "bcs17_q92", "bcs38_q53", "bcs48_q36", "bcs45_q48"],
+    "victorian": ["bcs11_q22", "bcs17_q56", "bcs29_q25", "bcs29_q28", "bcs36_q38", "bcs36_q45", "bcs36_q56", "bcs37_q121", "bcs38_q58", "bcs40_q125", "bcs40_q140", "bcs40_q145", "bcs40_q146", "bcs41_q41", "bcs41_q50", "bcs41_q51", "bcs43_q59", "bcs45_q41", "bcs45_q54", "bcs45_q56", "bcs46_q156", "bcs47_q59", "bcs47_q65", "bcs48_q24", "bcs49_q23", "bcs49_q37", "bcs50_q33", "bcs50_q36", "bcs50_q52", "bcs39_q38", "bcs35_q174"],
+    "modern": ["bcs10_q30", "bcs28_q37", "bcs12_q28", "bcs12_q29", "bcs12_q30", "bcs13_q77", "bcs13_q80", "bcs35_q145", "bcs35_q149", "bcs35_q157", "bcs35_q158", "bcs36_q52", "bcs36_q65", "bcs36_q66", "bcs36_q70", "bcs37_q112", "bcs38_q67", "bcs40_q141", "bcs41_q48", "bcs41_q52", "bcs41_q59", "bcs41_q60", "bcs41_q63", "bcs41_q64", "bcs41_q65", "bcs42_q7", "bcs43_q46", "bcs43_q47", "bcs44_q44", "bcs44_q46", "bcs44_q51", "bcs44_q62", "bcs45_q42", "bcs47_q57", "bcs47_q60", "bcs47_q62", "bcs47_q67", "bcs47_q69", "bcs47_q70", "bcs50_q43", "bcs50_q54", "bcs43_q42", "bcs40_q154"],
+    "american": ["bcs10_q29", "bcs12_q31", "bcs11_q23", "bcs13_q81", "bcs14_q93", "bcs37_q126", "bcs43_q49", "bcs43_q52", "bcs43_q54", "bcs44_q55", "bcs46_q162", "bcs47_q63", "bcs35_q175", "bcs42_q17", "bcs29_q27"],
+    "world": ["bcs10_q31", "bcs38_q62", "bcs43_q48", "bcs46_q165", "bcs42_q11", "bcs40_q142", "bcs42_q20", "bcs36_q62", "bcs11_q34"]
+  },
+  "english/vocabulary": {
+    "synonyms": ["bcs10_q27", "bcs10_q28", "bcs11_q19", "bcs12_q33", "bcs13_q72", "bcs13_q73", "bcs13_q74", "bcs13_q75", "bcs15_q33", "bcs15_q93", "bcs16_q42", "bcs17_q23", "bcs17_q58", "bcs26_q56", "bcs28_q33", "bcs28_q44", "bcs30_q22", "bcs31_q21", "bcs31_q22", "bcs32_q38", "bcs32_q39", "bcs33_q65", "bcs33_q66", "bcs33_q73", "bcs35_q143", "bcs36_q67", "bcs37_q128", "bcs40_q123", "bcs43_q61", "bcs44_q65", "bcs45_q47", "bcs47_q47", "bcs48_q38", "bcs49_q36", "bcs50_q46", "bcs18_q25", "bcs18_q26", "bcs18_q27", "bcs18_q28", "bcs24_q40", "bcs27_q14", "bcs32_q47", "bcs45_q50", "bcs38_q38", "bcs37_q109", "bcs46_q59"],
+    "antonyms": ["bcs10_q26", "bcs11_q20", "bcs12_q35", "bcs13_q82", "bcs14_q74", "bcs15_q94", "bcs16_q90", "bcs17_q22", "bcs17_q59", "bcs24_q39", "bcs30_q23", "bcs30_q24", "bcs31_q23", "bcs31_q24", "bcs32_q40", "bcs32_q41", "bcs35_q171", "bcs36_q51", "bcs36_q58", "bcs37_q111", "bcs38_q44", "bcs40_q124", "bcs41_q37", "bcs43_q36", "bcs44_q66", "bcs45_q62", "bcs46_q154", "bcs47_q55", "bcs48_q27", "bcs50_q40", "bcs31_q38", "bcs31_q39"],
+    "idioms": ["bcs10_q34", "bcs26_q70", "bcs11_q29", "bcs11_q30", "bcs26_q75", "bcs13_q90", "bcs14_q7", "bcs14_q8", "bcs14_q9", "bcs14_q10", "bcs14_q36", "bcs14_q38", "bcs14_q39", "bcs14_q96", "bcs43_q38", "bcs15_q34", "bcs17_q73", "bcs17_q94", "bcs23_q25", "bcs26_q74", "bcs34_q56", "bcs23_q26", "bcs23_q39", "bcs24_q37", "bcs25_q76", "bcs27_q12", "bcs27_q28", "bcs28_q46", "bcs44_q64", "bcs29_q23", "bcs30_q32", "bcs30_q33", "bcs30_q34", "bcs31_q40", "bcs32_q54", "bcs32_q55", "bcs32_q57", "bcs33_q63", "bcs33_q64", "bcs33_q76", "bcs33_q79", "bcs35_q168", "bcs36_q47", "bcs36_q69", "bcs37_q106", "bcs45_q37", "bcs38_q39", "bcs38_q45", "bcs40_q132", "bcs41_q42", "bcs42_q16", "bcs44_q68", "bcs46_q136", "bcs46_q138", "bcs47_q46", "bcs48_q21", "bcs48_q34", "bcs49_q35", "bcs50_q48", "bcs50_q58", "bcs43_q68", "bcs22_q31", "bcs31_q37", "bcs45_q45", "bcs16_q2", "bcs17_q95"],
+    "one-word": ["bcs14_q35", "bcs38_q59", "bcs43_q50", "bcs14_q72", "bcs14_q73", "bcs15_q36", "bcs26_q65", "bcs15_q97", "bcs16_q41", "bcs26_q66", "bcs16_q43", "bcs16_q44", "bcs16_q55", "bcs16_q56", "bcs26_q68", "bcs16_q58", "bcs26_q69", "bcs16_q91", "bcs16_q92", "bcs16_q93", "bcs16_q94", "bcs25_q84", "bcs25_q85", "bcs27_q17", "bcs28_q36", "bcs30_q26", "bcs30_q25", "bcs30_q40", "bcs31_q25", "bcs31_q26", "bcs33_q71", "bcs33_q72", "bcs33_q75", "bcs35_q147", "bcs35_q159", "bcs35_q161", "bcs35_q162", "bcs35_q167", "bcs35_q170", "bcs37_q104", "bcs48_q22", "bcs39_q23", "bcs39_q25", "bcs39_q27", "bcs39_q29", "bcs39_q30", "bcs39_q33", "bcs39_q35", "bcs39_q43", "bcs40_q122", "bcs40_q127", "bcs40_q128", "bcs40_q136", "bcs40_q150", "bcs41_q61", "bcs42_q4", "bcs42_q8", "bcs43_q37", "bcs43_q56", "bcs45_q39", "bcs45_q53", "bcs45_q64", "bcs45_q70", "bcs46_q155", "bcs47_q36", "bcs48_q35", "bcs49_q26", "bcs50_q44", "bcs13_q71", "bcs13_q76", "bcs20_q35", "bcs15_q35", "bcs15_q37", "bcs15_q95", "bcs17_q74", "bcs17_q75", "bcs17_q76", "bcs17_q77", "bcs24_q38", "bcs17_q91", "bcs20_q29", "bcs20_q34", "bcs24_q36", "bcs27_q29", "bcs37_q132", "bcs37_q134", "bcs22_q33", "bcs22_q34", "bcs22_q35", "bcs38_q63", "bcs34_q57", "bcs44_q40", "bcs17_q61"],
+    "analogy": ["bcs18_q29", "bcs18_q30", "bcs18_q31", "bcs20_q21", "bcs20_q22", "bcs20_q23", "bcs20_q24", "bcs21_q22", "bcs21_q23", "bcs21_q24", "bcs21_q26", "bcs22_q21", "bcs22_q22", "bcs22_q23", "bcs22_q24", "bcs23_q23", "bcs28_q25", "bcs34_q55", "bcs28_q26", "bcs28_q27", "bcs28_q49", "bcs29_q20", "bcs29_q21", "bcs29_q22", "bcs34_q59", "bcs32_q51", "bcs32_q52", "bcs32_q53", "bcs35_q153", "bcs37_q127", "bcs39_q37"]
+  },
+  "english/blanks": {
+    "tense": ["bcs10_q20", "bcs10_q24", "bcs13_q84", "bcs14_q75", "bcs14_q95", "bcs20_q26", "bcs21_q39", "bcs22_q27", "bcs23_q22", "bcs23_q32", "bcs23_q33", "bcs24_q25", "bcs24_q27", "bcs26_q78", "bcs24_q28", "bcs26_q73", "bcs24_q29", "bcs26_q79", "bcs24_q32", "bcs25_q70", "bcs25_q87", "bcs26_q53", "bcs28_q28", "bcs28_q29", "bcs28_q42", "bcs28_q45", "bcs29_q11", "bcs29_q18", "bcs35_q160", "bcs36_q42", "bcs36_q57", "bcs36_q61", "bcs37_q102", "bcs38_q43", "bcs43_q62", "bcs13_q86", "bcs44_q52", "bcs45_q60", "bcs46_q147", "bcs46_q146", "bcs15_q9"],
+    "agreement": ["bcs29_q17", "bcs33_q67", "bcs33_q68", "bcs42_q12", "bcs48_q33", "bcs45_q36", "bcs30_q29"],
+    "conditional": ["bcs10_q19", "bcs13_q85", "bcs23_q21", "bcs25_q86", "bcs26_q58", "bcs27_q11", "bcs34_q54", "bcs35_q151", "bcs36_q54", "bcs45_q49", "bcs39_q26", "bcs42_q13", "bcs48_q40", "bcs24_q23", "bcs17_q57", "bcs26_q48"],
+    "modal": ["bcs13_q88", "bcs18_q35", "bcs18_q38", "bcs18_q40", "bcs38_q50", "bcs32_q44", "bcs33_q74", "bcs46_q144", "bcs46_q145", "bcs25_q75", "bcs28_q40", "bcs29_q16", "bcs24_q26"],
+    "right-word": ["bcs12_q27", "bcs13_q83", "bcs14_q92", "bcs15_q21", "bcs18_q23", "bcs18_q32", "bcs18_q33", "bcs18_q34", "bcs18_q36", "bcs18_q37", "bcs18_q39", "bcs20_q25", "bcs20_q28", "bcs20_q30", "bcs20_q31", "bcs20_q32", "bcs20_q33", "bcs21_q28", "bcs21_q30", "bcs21_q38", "bcs26_q77", "bcs45_q59", "bcs21_q40", "bcs22_q28", "bcs22_q29", "bcs22_q30", "bcs27_q24", "bcs22_q32", "bcs23_q28", "bcs23_q30", "bcs23_q31", "bcs23_q34", "bcs23_q40", "bcs24_q21", "bcs24_q22", "bcs24_q24", "bcs24_q30", "bcs24_q31", "bcs25_q68", "bcs25_q69", "bcs25_q71", "bcs25_q73", "bcs25_q79", "bcs25_q81", "bcs25_q82", "bcs25_q83", "bcs26_q49", "bcs26_q57", "bcs26_q59", "bcs26_q60", "bcs26_q61", "bcs26_q62", "bcs26_q64", "bcs27_q26", "bcs27_q30", "bcs28_q35", "bcs28_q41", "bcs29_q12", "bcs29_q14", "bcs29_q31", "bcs30_q27", "bcs30_q28", "bcs30_q39", "bcs31_q27", "bcs31_q28", "bcs31_q34", "bcs32_q45", "bcs35_q141", "bcs35_q156", "bcs35_q164", "bcs38_q46", "bcs38_q70", "bcs39_q24", "bcs37_q103", "bcs39_q31", "bcs40_q152", "bcs42_q10", "bcs42_q15", "bcs45_q44", "bcs45_q65", "bcs46_q135"],
+    "comprehension": ["bcs18_q41", "bcs18_q42", "bcs18_q43", "bcs18_q44", "bcs18_q24", "bcs20_q37", "bcs20_q38", "bcs20_q39", "bcs20_q40", "bcs21_q29", "bcs26_q71", "bcs21_q33", "bcs21_q34", "bcs21_q35", "bcs21_q36", "bcs22_q36", "bcs22_q37", "bcs22_q38", "bcs22_q39", "bcs22_q40", "bcs33_q78", "bcs33_q80", "bcs37_q101", "bcs37_q105", "bcs37_q110", "bcs28_q21", "bcs28_q22", "bcs28_q23", "bcs28_q24", "bcs34_q44", "bcs35_q166"]
+  },
+  "english/parts-clause": {
+    "pos": ["bcs37_q133", "bcs37_q136", "bcs38_q51", "bcs39_q32", "bcs39_q39", "bcs40_q148", "bcs41_q38", "bcs41_q43", "bcs41_q45", "bcs41_q68", "bcs42_q9", "bcs44_q63", "bcs44_q70", "bcs47_q38", "bcs47_q39", "bcs47_q40", "bcs48_q31", "bcs49_q29", "bcs49_q33", "bcs50_q41", "bcs50_q42", "bcs50_q45", "bcs35_q144", "bcs35_q150", "bcs35_q172", "bcs35_q173", "bcs25_q77", "bcs12_q24", "bcs40_q149", "bcs46_q132", "bcs46_q133", "bcs49_q38", "bcs41_q66", "bcs38_q69", "bcs36_q44", "bcs11_q33"],
+    "noun": ["bcs10_q32", "bcs10_q33", "bcs38_q55", "bcs43_q43", "bcs44_q50", "bcs11_q21", "bcs44_q39", "bcs11_q28", "bcs27_q21", "bcs12_q21", "bcs28_q48", "bcs12_q34", "bcs12_q36", "bcs36_q59", "bcs41_q39", "bcs43_q44", "bcs43_q63", "bcs47_q49", "bcs39_q40", "bcs35_q148", "bcs40_q130", "bcs42_q6", "bcs38_q57", "bcs47_q52"],
+    "verbals": ["bcs11_q26", "bcs37_q137", "bcs38_q41", "bcs38_q56", "bcs40_q131", "bcs41_q55", "bcs41_q57", "bcs42_q5", "bcs43_q45", "bcs47_q42", "bcs47_q53", "bcs49_q22", "bcs50_q32", "bcs47_q41", "bcs41_q69", "bcs49_q25", "bcs50_q60", "bcs29_q19"],
+    "clause": ["bcs28_q32", "bcs37_q107", "bcs37_q108", "bcs38_q60", "bcs40_q133", "bcs41_q36", "bcs44_q48", "bcs46_q134", "bcs46_q139", "bcs46_q140", "bcs47_q48", "bcs49_q32", "bcs50_q39"],
+    "sentences": ["bcs11_q25", "bcs27_q23", "bcs45_q52", "bcs37_q131", "bcs38_q47", "bcs40_q134", "bcs45_q63", "bcs46_q141", "bcs46_q142", "bcs47_q54", "bcs44_q57", "bcs42_q19", "bcs50_q55"]
+  },
+  "english/preposition": {
+    "rules": ["bcs11_q27", "bcs26_q80", "bcs28_q31", "bcs15_q50", "bcs44_q36", "bcs14_q76", "bcs14_q94", "bcs21_q27", "bcs26_q76", "bcs45_q58", "bcs25_q72", "bcs27_q22", "bcs28_q30", "bcs28_q43", "bcs29_q15", "bcs29_q13", "bcs42_q14", "bcs43_q57", "bcs43_q58", "bcs43_q70", "bcs45_q57", "bcs46_q148", "bcs46_q149", "bcs49_q34", "bcs50_q34", "bcs41_q58", "bcs12_q26", "bcs22_q26", "bcs20_q27", "bcs26_q63", "bcs21_q21"],
+    "appropriate": ["bcs10_q25", "bcs27_q20", "bcs11_q24", "bcs13_q87", "bcs22_q25", "bcs24_q33", "bcs23_q36", "bcs23_q37", "bcs24_q34", "bcs25_q74", "bcs25_q80", "bcs26_q43", "bcs26_q44", "bcs26_q47", "bcs26_q50", "bcs26_q54", "bcs26_q72", "bcs21_q37", "bcs27_q25", "bcs27_q27", "bcs28_q38", "bcs28_q50", "bcs31_q35", "bcs31_q36", "bcs33_q61", "bcs33_q62", "bcs36_q37", "bcs36_q40", "bcs36_q46", "bcs36_q68", "bcs38_q42", "bcs40_q151", "bcs44_q59", "bcs45_q38", "bcs45_q66", "bcs47_q43", "bcs48_q23"]
+  },
+  "english/correction": {
+    "rules": ["bcs10_q21", "bcs10_q22", "bcs10_q23", "bcs11_q31", "bcs11_q32", "bcs12_q22", "bcs12_q23", "bcs14_q6", "bcs15_q61", "bcs16_q1", "bcs16_q3", "bcs27_q19", "bcs16_q4", "bcs16_q40", "bcs17_q21", "bcs17_q25", "bcs17_q93", "bcs23_q27", "bcs23_q35", "bcs25_q78", "bcs26_q41", "bcs26_q42", "bcs26_q46", "bcs26_q52", "bcs27_q13", "bcs36_q71", "bcs28_q39", "bcs30_q30", "bcs30_q31", "bcs31_q29", "bcs31_q30", "bcs32_q48", "bcs32_q49", "bcs32_q50", "bcs33_q69", "bcs35_q169", "bcs36_q64", "bcs37_q130", "bcs38_q37", "bcs41_q56", "bcs43_q67", "bcs45_q43", "bcs45_q67", "bcs46_q150", "bcs46_q151", "bcs46_q152", "bcs46_q153", "bcs47_q51", "bcs48_q28", "bcs49_q40"]
+  },
+  "english/ages": {
+    "timeline": ["bcs15_q10", "bcs16_q59", "bcs36_q43", "bcs37_q125", "bcs38_q40", "bcs38_q65", "bcs46_q164", "bcs46_q161", "bcs48_q26", "bcs50_q37"],
+    "groups": ["bcs15_q62", "bcs15_q63"]
+  },
+  "english/literary-terms": {
+    "figures": ["bcs37_q117", "bcs37_q124", "bcs38_q54"],
+    "poetry": ["bcs37_q116", "bcs37_q118", "bcs37_q119", "bcs46_q159", "bcs48_q39"],
+    "drama": ["bcs35_q152", "bcs36_q55"]
+  },
+  "english/voice": {
+    "tense": ["bcs16_q5", "bcs20_q36", "bcs26_q45", "bcs26_q55", "bcs27_q15", "bcs30_q36", "bcs40_q135", "bcs41_q54", "bcs45_q40", "bcs45_q61", "bcs48_q25", "bcs37_q135"],
+    "special": ["bcs15_q22", "bcs17_q24", "bcs21_q25", "bcs23_q38", "bcs30_q35", "bcs35_q146", "bcs38_q52", "bcs39_q34", "bcs43_q65", "bcs44_q43", "bcs44_q45", "bcs47_q50", "bcs49_q28", "bcs50_q53"]
+  },
+  "english/number-gender": {
+    "number": ["bcs33_q70", "bcs37_q129", "bcs38_q36", "bcs38_q110", "bcs39_q36", "bcs40_q129", "bcs41_q53", "bcs42_q2", "bcs42_q3", "bcs44_q37", "bcs47_q37", "bcs49_q27"],
+    "gender": ["bcs34_q58", "bcs40_q121", "bcs41_q70", "bcs43_q39", "bcs47_q44", "bcs49_q24", "bcs50_q59"]
+  },
+  "english/spelling": {
+    "list": ["bcs12_q25", "bcs17_q60", "bcs26_q67", "bcs26_q51", "bcs30_q37", "bcs30_q38", "bcs31_q31", "bcs31_q32", "bcs31_q33", "bcs38_q64", "bcs39_q28", "bcs40_q126", "bcs41_q44", "bcs42_q18", "bcs43_q64", "bcs44_q42", "bcs44_q53", "bcs45_q68", "bcs47_q45", "bcs48_q29", "bcs49_q21", "bcs50_q49"]
+  },
+  "english/narration": {
+    "rules": ["bcs24_q35", "bcs27_q16", "bcs38_q66", "bcs42_q1", "bcs48_q37", "bcs50_q31"],
+    "degree": ["bcs41_q67", "bcs44_q58", "bcs46_q143", "bcs32_q42", "bcs32_q43", "bcs32_q46"],
+    "translation": ["bcs18_q22", "bcs23_q24", "bcs33_q77"]
+  },
+  "mental/verbal": {
+    "relation": ["bcs41_q118", "bcs43_q126", "bcs44_q117", "bcs46_q48", "bcs46_q51", "bcs48_q89", "bcs34_q12", "bcs34_q13"],
+    "coding": ["bcs43_q122", "bcs44_q119", "bcs44_q128", "bcs46_q49", "bcs47_q177", "bcs48_q99", "bcs37_q176", "bcs40_q190", "bcs40_q194", "bcs45_q125"],
+    "analogy": ["bcs47_q176", "bcs48_q94", "bcs46_q54", "bcs41_q127", "bcs43_q120", "bcs39_q44", "bcs44_q118", "bcs42_q57"],
+    "odd": ["bcs46_q50", "bcs48_q96", "bcs43_q118", "bcs36_q90", "bcs43_q124", "bcs38_q79"],
+    "statement": ["bcs44_q126", "bcs45_q118", "bcs45_q129", "bcs34_q11", "bcs50_q83", "bcs50_q84", "bcs43_q125"]
+  },
+  "mental/problem-solving": {
+    "calendar": ["bcs17_q29", "bcs28_q55", "bcs34_q8", "bcs37_q190", "bcs38_q76", "bcs38_q77", "bcs41_q119", "bcs44_q122", "bcs48_q95", "bcs49_q93", "bcs50_q85", "bcs50_q86"],
+    "clock": ["bcs41_q121", "bcs48_q98", "bcs50_q92", "bcs14_q26", "bcs11_q84", "bcs34_q18"],
+    "direction": ["bcs28_q56", "bcs37_q185", "bcs38_q82", "bcs39_q51", "bcs40_q200", "bcs41_q130", "bcs43_q116", "bcs44_q130", "bcs46_q46", "bcs47_q181", "bcs48_q88", "bcs50_q90"],
+    "ranking": ["bcs50_q95", "bcs47_q182"],
+    "everyday": ["bcs28_q51", "bcs28_q52", "bcs28_q53", "bcs28_q57", "bcs28_q58", "bcs28_q59", "bcs45_q117", "bcs45_q120", "bcs49_q95", "bcs35_q187", "bcs42_q87"]
+  },
+  "mental/spelling-language": {
+    "spelling": ["bcs46_q57", "bcs50_q81", "bcs50_q89"],
+    "jumble": ["bcs38_q170", "bcs46_q47", "bcs28_q54", "bcs41_q116", "bcs44_q127"]
+  },
+  "mental/mechanical": {
+    "lever": ["bcs49_q98"],
+    "gear": ["bcs47_q186", "bcs49_q97", "bcs41_q122", "bcs37_q186"],
+    "mirror": ["bcs41_q117", "bcs36_q178", "bcs38_q94", "bcs44_q124", "bcs50_q93"],
+    "physics": ["bcs46_q52", "bcs37_q189", "bcs37_q192", "bcs50_q87", "bcs50_q88"]
+  },
+  "mental/space": {
+    "counting": ["bcs44_q120"],
+    "figures": ["bcs13_q95", "bcs50_q82"]
+  },
+  "mental/numerical": {
+    "series": ["bcs38_q78", "bcs44_q123", "bcs44_q129", "bcs45_q127", "bcs48_q90", "bcs50_q91", "bcs35_q186", "bcs36_q92", "bcs36_q97", "bcs42_q76", "bcs45_q116", "bcs45_q122", "bcs49_q94"],
+    "missing": ["bcs35_q199", "bcs46_q56", "bcs43_q123", "bcs44_q125"],
+    "operation": ["bcs36_q89", "bcs39_q47", "bcs39_q54", "bcs35_q193"],
+    "quick": ["bcs37_q187", "bcs37_q188", "bcs50_q94", "bcs36_q73", "bcs36_q74", "bcs41_q123", "bcs41_q124", "bcs45_q119", "bcs45_q128", "bcs43_q119", "bcs43_q121", "bcs28_q60"]
+  },
+  "math/algebra": {
+    "formula": ["bcs10_q76", "bcs10_q84", "bcs11_q82", "bcs14_q59", "bcs16_q68", "bcs16_q69", "bcs20_q48", "bcs20_q50", "bcs22_q46", "bcs24_q46", "bcs25_q93", "bcs27_q6", "bcs30_q57", "bcs31_q86", "bcs31_q92", "bcs33_q32", "bcs34_q17", "bcs35_q179", "bcs35_q190", "bcs36_q84", "bcs40_q177", "bcs41_q80", "bcs41_q83", "bcs45_q76", "bcs46_q35", "bcs48_q81"],
+    "reciprocal": ["bcs25_q96", "bcs31_q96", "bcs32_q36", "bcs36_q85", "bcs36_q86", "bcs37_q194", "bcs38_q86", "bcs40_q180", "bcs43_q83", "bcs47_q164", "bcs50_q77"],
+    "factor": ["bcs10_q83", "bcs11_q83", "bcs12_q70", "bcs12_q72", "bcs12_q73", "bcs12_q75", "bcs13_q91", "bcs24_q50", "bcs25_q99", "bcs30_q51", "bcs30_q60", "bcs31_q94", "bcs31_q95", "bcs32_q28", "bcs32_q32", "bcs32_q34", "bcs44_q85", "bcs45_q71", "bcs45_q74", "bcs47_q166", "bcs49_q92", "bcs50_q67", "bcs50_q68"],
+    "equation": ["bcs11_q76", "bcs15_q29", "bcs15_q76", "bcs17_q31", "bcs17_q45", "bcs18_q91", "bcs31_q85", "bcs31_q87", "bcs33_q38", "bcs35_q189", "bcs40_q179", "bcs43_q72", "bcs46_q36", "bcs48_q100", "bcs49_q89", "bcs50_q73", "bcs44_q77", "bcs41_q73"],
+    "word": ["bcs11_q73", "bcs12_q78", "bcs13_q97", "bcs13_q99", "bcs14_q25", "bcs18_q86", "bcs18_q92", "bcs20_q41", "bcs22_q41", "bcs22_q47", "bcs22_q49", "bcs27_q4", "bcs29_q2", "bcs30_q43", "bcs34_q5", "bcs34_q6", "bcs37_q179"]
+  },
+  "math/percent": {
+    "percent": ["bcs10_q82", "bcs11_q69", "bcs11_q79", "bcs12_q77", "bcs18_q94", "bcs22_q42", "bcs23_q46", "bcs23_q47", "bcs23_q49", "bcs24_q42", "bcs25_q95", "bcs27_q2", "bcs30_q59", "bcs31_q82", "bcs31_q83", "bcs35_q176", "bcs35_q188", "bcs36_q76", "bcs36_q96", "bcs37_q191", "bcs38_q85", "bcs41_q75", "bcs41_q76", "bcs41_q125", "bcs42_q97", "bcs43_q121", "bcs45_q73"],
+    "profit": ["bcs10_q71", "bcs10_q74", "bcs13_q92", "bcs16_q30", "bcs18_q95", "bcs22_q44", "bcs24_q41", "bcs27_q1", "bcs32_q22", "bcs36_q75", "bcs37_q178", "bcs38_q72", "bcs39_q59", "bcs40_q176", "bcs42_q63", "bcs44_q72", "bcs48_q82", "bcs49_q96"],
+    "interest": ["bcs10_q81", "bcs14_q97", "bcs16_q32", "bcs20_q49", "bcs25_q94", "bcs37_q177", "bcs38_q108", "bcs39_q48", "bcs40_q175", "bcs41_q84", "bcs43_q82", "bcs46_q32", "bcs47_q163", "bcs50_q71"]
+  },
+  "math/permutation": {
+    "permutation": ["bcs23_q43", "bcs35_q184", "bcs45_q84", "bcs46_q43", "bcs50_q79"],
+    "combination": ["bcs35_q181", "bcs36_q73", "bcs37_q184", "bcs38_q71", "bcs39_q46", "bcs40_q186", "bcs41_q79", "bcs43_q74", "bcs46_q53", "bcs47_q173", "bcs48_q91"],
+    "probability": ["bcs36_q74", "bcs37_q199", "bcs38_q92", "bcs41_q71", "bcs42_q98", "bcs43_q75", "bcs44_q83", "bcs45_q83", "bcs46_q45", "bcs47_q175", "bcs48_q92", "bcs49_q87", "bcs49_q99", "bcs50_q65"]
+  },
+  "math/geometry": {
+    "angles": ["bcs12_q74", "bcs12_q84", "bcs16_q65", "bcs17_q32", "bcs30_q46", "bcs32_q29", "bcs34_q7", "bcs36_q93", "bcs38_q89", "bcs40_q183", "bcs43_q81", "bcs44_q80", "bcs11_q84", "bcs34_q18"],
+    "triangle": ["bcs10_q75", "bcs10_q85", "bcs14_q28", "bcs14_q56", "bcs15_q75", "bcs16_q66", "bcs17_q7", "bcs18_q99", "bcs25_q90", "bcs30_q48", "bcs30_q49", "bcs32_q20", "bcs33_q21", "bcs33_q25", "bcs34_q15", "bcs36_q83", "bcs37_q182", "bcs38_q90", "bcs41_q78", "bcs43_q84", "bcs44_q74", "bcs45_q82", "bcs46_q41", "bcs48_q85", "bcs49_q84", "bcs49_q100", "bcs50_q63"],
+    "circle": ["bcs12_q69", "bcs15_q26", "bcs30_q47", "bcs30_q55", "bcs31_q98", "bcs36_q81", "bcs37_q183", "bcs43_q85"],
+    "coordinate": ["bcs13_q93", "bcs15_q27", "bcs17_q43", "bcs25_q92", "bcs45_q75", "bcs47_q172", "bcs50_q74"]
+  },
+  "math/log": {
+    "indices": ["bcs14_q60", "bcs17_q6", "bcs31_q90", "bcs33_q28", "bcs33_q29", "bcs33_q31", "bcs33_q33", "bcs33_q35", "bcs34_q14", "bcs36_q80", "bcs38_q88", "bcs39_q45", "bcs40_q181", "bcs41_q81", "bcs43_q79", "bcs44_q82", "bcs45_q78", "bcs46_q37"],
+    "log": ["bcs13_q94", "bcs30_q53", "bcs31_q93", "bcs32_q33", "bcs35_q191", "bcs35_q194", "bcs36_q79", "bcs37_q196", "bcs38_q87", "bcs40_q182", "bcs41_q85", "bcs42_q88", "bcs43_q71", "bcs44_q71", "bcs44_q75", "bcs45_q77", "bcs46_q38", "bcs47_q168", "bcs48_q84", "bcs49_q83", "bcs50_q64"]
+  },
+  "math/numbers": {
+    "types": ["bcs10_q70", "bcs10_q78", "bcs12_q71", "bcs16_q34", "bcs18_q89", "bcs22_q45", "bcs25_q97", "bcs27_q9", "bcs29_q1", "bcs29_q3", "bcs29_q5", "bcs30_q42", "bcs31_q88", "bcs32_q18", "bcs32_q25", "bcs34_q3", "bcs36_q91", "bcs38_q81", "bcs39_q61", "bcs41_q128", "bcs50_q75"],
+    "lcm": ["bcs10_q79", "bcs12_q82", "bcs16_q33", "bcs17_q8", "bcs17_q35", "bcs21_q45", "bcs22_q43", "bcs30_q41", "bcs35_q178", "bcs36_q77", "bcs38_q73", "bcs39_q49", "bcs40_q173", "bcs43_q77", "bcs48_q87", "bcs50_q62"],
+    "fraction": ["bcs10_q80", "bcs11_q78", "bcs13_q96", "bcs14_q27", "bcs15_q74", "bcs15_q77", "bcs18_q88", "bcs21_q50", "bcs22_q50", "bcs24_q48", "bcs24_q49", "bcs29_q4", "bcs29_q9", "bcs29_q10", "bcs30_q54", "bcs31_q91", "bcs31_q100", "bcs32_q27", "bcs32_q30", "bcs32_q31", "bcs33_q30", "bcs34_q1", "bcs35_q185", "bcs37_q188", "bcs39_q56", "bcs39_q57", "bcs40_q193", "bcs41_q82", "bcs41_q123", "bcs41_q124", "bcs46_q31"]
+  },
+  "math/series": {
+    "ap": ["bcs23_q44", "bcs24_q47", "bcs25_q89", "bcs15_q28", "bcs18_q100", "bcs36_q78", "bcs36_q87", "bcs37_q180", "bcs38_q74", "bcs38_q75", "bcs44_q76", "bcs48_q83", "bcs49_q85"],
+    "gp": ["bcs17_q34", "bcs34_q9", "bcs35_q192", "bcs37_q181", "bcs39_q58", "bcs41_q72", "bcs42_q76", "bcs43_q80", "bcs44_q78", "bcs45_q79", "bcs45_q116", "bcs47_q167", "bcs47_q169", "bcs49_q90", "bcs50_q91"],
+    "special": ["bcs11_q72", "bcs12_q80", "bcs23_q45", "bcs24_q44", "bcs25_q100", "bcs27_q10", "bcs31_q89", "bcs32_q21", "bcs33_q24", "bcs35_q186", "bcs36_q92", "bcs36_q97", "bcs40_q185", "bcs44_q79", "bcs45_q122", "bcs48_q90", "bcs49_q94"]
+  },
+  "math/mensuration": {
+    "quad": ["bcs11_q70", "bcs14_q57", "bcs14_q58", "bcs17_q30", "bcs20_q46", "bcs21_q48", "bcs24_q45", "bcs25_q91", "bcs30_q45", "bcs31_q84", "bcs32_q26", "bcs33_q27", "bcs33_q39", "bcs34_q2", "bcs36_q82", "bcs37_q197", "bcs39_q53", "bcs42_q96", "bcs47_q162"],
+    "triangle": ["bcs10_q72", "bcs12_q76", "bcs20_q44", "bcs23_q42", "bcs24_q43", "bcs27_q8", "bcs31_q99", "bcs32_q35", "bcs38_q84", "bcs41_q77", "bcs44_q81", "bcs50_q80"],
+    "circle": ["bcs11_q75", "bcs13_q98", "bcs18_q98", "bcs27_q7", "bcs32_q19", "bcs32_q23", "bcs34_q4", "bcs35_q195", "bcs42_q79", "bcs45_q81", "bcs46_q42", "bcs47_q170", "bcs48_q93"],
+    "solid": ["bcs11_q85", "bcs12_q81", "bcs14_q53", "bcs15_q17", "bcs25_q88", "bcs33_q22", "bcs33_q26", "bcs42_q94", "bcs46_q40", "bcs49_q81", "bcs49_q82"]
+  },
+  "math/ratio": {
+    "ratio": ["bcs10_q77", "bcs11_q77", "bcs12_q83", "bcs15_q73", "bcs16_q67", "bcs17_q9", "bcs17_q44", "bcs20_q45", "bcs21_q43", "bcs21_q44", "bcs21_q47", "bcs22_q48", "bcs23_q41", "bcs30_q50", "bcs34_q10", "bcs35_q177", "bcs37_q193", "bcs40_q174", "bcs45_q72", "bcs46_q33", "bcs50_q66"],
+    "work": ["bcs16_q31", "bcs18_q93", "bcs18_q96", "bcs20_q42", "bcs21_q49", "bcs25_q98", "bcs27_q3", "bcs28_q53", "bcs30_q44", "bcs31_q81", "bcs33_q37", "bcs38_q80", "bcs43_q119", "bcs47_q171", "bcs48_q86"],
+    "speed": ["bcs11_q71", "bcs11_q74", "bcs12_q79", "bcs13_q100", "bcs17_q33", "bcs18_q97", "bcs20_q43", "bcs21_q41", "bcs21_q46", "bcs23_q48", "bcs32_q24", "bcs42_q81", "bcs45_q128", "bcs48_q97", "bcs49_q91"]
+  },
+  "math/sets": {
+    "sets": ["bcs32_q37", "bcs33_q23", "bcs34_q16", "bcs36_q72", "bcs37_q198", "bcs38_q91", "bcs40_q184", "bcs43_q73", "bcs45_q85", "bcs46_q44", "bcs47_q174", "bcs49_q88", "bcs50_q69", "bcs50_q78"],
+    "venn": ["bcs21_q42", "bcs35_q183", "bcs17_q42", "bcs31_q97", "bcs44_q73"]
+  },
+  "math/inequality": {
+    "rules": ["bcs30_q52", "bcs35_q180", "bcs37_q195", "bcs38_q83", "bcs39_q50", "bcs39_q55", "bcs40_q178", "bcs41_q74", "bcs42_q99", "bcs43_q76", "bcs43_q78", "bcs44_q84", "bcs46_q34", "bcs47_q165", "bcs49_q86", "bcs50_q70"]
+  },
+  "math/stats-trig": {
+    "stats": ["bcs10_q73", "bcs11_q80", "bcs18_q87", "bcs18_q90", "bcs20_q47", "bcs23_q50", "bcs27_q5", "bcs33_q20", "bcs33_q34", "bcs35_q182", "bcs42_q60", "bcs50_q61"],
+    "trig": ["bcs30_q58", "bcs42_q77", "bcs45_q80"]
   }
 }

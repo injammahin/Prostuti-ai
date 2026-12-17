@@ -238,6 +238,11 @@ function Chip({ active, onClick, label, count }) {
 }
 
 function SectionBody({ section, tone }) {
+  const tables = section.tables ?? (section.table ? [section.table] : [])
+  const tips = [section.tip ?? []].flat()
+  // Worked examples stack on phones, so the answer never hides behind a sideways scroll.
+  const stacks = (table) => table.head.length > 2 && table.head.at(-1) === "উত্তর"
+
   return (
     <>
       {section.rows && (
@@ -254,12 +259,15 @@ function SectionBody({ section, tone }) {
           ))}
         </dl>
       )}
-      {section.table && (
-        <div className="overflow-x-auto rounded-xl border">
-          <table className="bn w-full text-left text-[0.9rem]" style={{ minWidth: `${section.table.head.length * 8.5}rem` }}>
-            <thead className={cn(tone.soft, tone.text)}>
+      {tables.map((table, t) => (
+        <div key={t} className="overflow-x-auto rounded-xl border">
+          <table
+            className={cn("bn w-full text-left text-[0.9rem]", stacks(table) && "max-sm:block max-sm:[&_:is(tbody,tr,td)]:block")}
+            style={stacks(table) ? undefined : { minWidth: `${table.head.length * 8.5}rem` }}
+          >
+            <thead className={cn(tone.soft, tone.text, stacks(table) && "max-sm:hidden")}>
               <tr>
-                {section.table.head.map((cell, i) => (
+                {table.head.map((cell, i) => (
                   <th key={i} className="px-3.5 py-2.5 font-bold">
                     {cell}
                   </th>
@@ -267,10 +275,19 @@ function SectionBody({ section, tone }) {
               </tr>
             </thead>
             <tbody className="divide-y">
-              {section.table.rows.map((row, r) => (
-                <tr key={r} className="even:bg-muted/30">
+              {table.rows.map((row, r) => (
+                <tr key={r} className={cn("even:bg-muted/30", stacks(table) && "max-sm:py-2")}>
                   {row.map((cell, c) => (
-                    <td key={c} className={cn("px-3.5 py-2 align-top leading-relaxed", c === 0 && "font-medium")}>
+                    <td
+                      key={c}
+                      className={cn(
+                        "px-3.5 py-2 align-top leading-relaxed",
+                        c === 0 && "font-medium",
+                        stacks(table) && "max-sm:py-0.5",
+                        stacks(table) && c === row.length - 1 && cn("font-semibold", tone.text),
+                      )}
+                    >
+                      {stacks(table) && c > 0 && <span className="text-muted-foreground font-normal sm:hidden">{table.head[c]}: </span>}
                       <Rich text={cell} />
                     </td>
                   ))}
@@ -279,7 +296,7 @@ function SectionBody({ section, tone }) {
             </tbody>
           </table>
         </div>
-      )}
+      ))}
       {section.list && (
         <ul className="space-y-2">
           {section.list.map((item, i) => (
@@ -292,7 +309,9 @@ function SectionBody({ section, tone }) {
           ))}
         </ul>
       )}
-      {section.tip && <Note icon={faLightbulb} text={section.tip} className="border-emerald-500 bg-emerald-500/8 [&>svg]:text-emerald-600" />}
+      {tips.map((tip) => (
+        <Note key={tip} icon={faLightbulb} text={tip} className="border-emerald-500 bg-emerald-500/8 [&>svg]:text-emerald-600" />
+      ))}
       {section.warn && <Note icon={faCircleExclamation} text={section.warn} className="border-amber-500 bg-amber-500/10 [&>svg]:text-amber-600" />}
     </>
   )

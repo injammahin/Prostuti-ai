@@ -1,0 +1,92 @@
+/** Notes for spelling, dictionary order, jumbled words and word relations. **bold** marks what to memorise. Section ids match the question groups in the API. */
+export default {
+  intro: "এখানকার প্রশ্ন বাংলা ও ইংরেজির পড়ার সঙ্গেই তৈরি হয়ে যায়।",
+  sections: [
+    {
+      id: "spelling",
+      title: "বানান",
+      tables: [
+        {
+          head: ["শুদ্ধ ইংরেজি", "শুদ্ধ ইংরেজি"],
+          rows: [
+            ["Gazette", "Conscientious"],
+            ["Encyclopedia", "Miscellaneous"],
+            ["Lieutenant", "Questionnaire"],
+            ["Committee", "Accommodation"],
+            ["Bureaucracy", "Occurrence"],
+            ["Privilege", "Pneumonia"],
+            ["Maintenance", "Surveillance"],
+            ["Restaurant", "Connoisseur"],
+            ["Entrepreneur", "Itinerary"],
+          ],
+        },
+        {
+          head: ["শুদ্ধ বাংলা", "যে ভুল হয়"],
+          rows: [
+            ["মুমূর্ষু", "মুমুর্ষু"],
+            ["শিরশ্ছেদ", "শিরচ্ছেদ"],
+            ["পিপীলিকা", "পিপিলীকা"],
+            ["নিরীক্ষণ", "নীরিক্ষণ"],
+            ["দৌরাত্ম্য", "দৌরাত্ব"],
+            ["আকাঙ্ক্ষা", "আকাঙ্খা"],
+            ["অধ্যবসায়", "অধ্যাবসায়"],
+            ["শুশ্রূষা", "শুশ্রুষা"],
+            ["মনোযোগ", "মনযোগ"],
+            ["সমীচীন", "সমিচিন"],
+            ["স্বায়ত্তশাসন", "স্বায়ত্বশাসন"],
+            ["মিথস্ক্রিয়া", "মিথষ্ক্রিয়া"],
+            ["দ্বন্দ্ব", "দন্দ"],
+            ["উচ্ছ্বাস", "উচ্ছাস"],
+            ["ইতিমধ্যে / ইতোমধ্যে", "ইতমধ্যে"],
+          ],
+        },
+      ],
+    },
+    {
+      id: "jumble",
+      title: "এলোমেলো অক্ষর ও অভিধানের ক্রম",
+      rows: [
+        ["অভিধানের ইংরেজি ক্রম", "প্রথম অক্ষর, সমান হলে দ্বিতীয়, তারপর তৃতীয়"],
+        ["উদাহরণ", "Pastel, Pebble, Postal, Pragmatic, Protect (৩৫৪২১) (৪৬তম)"],
+        ["বাংলা অভিধানে", "অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ, ং ঃ ঁ, ক থেকে হ"],
+        ["ছোট শব্দ আগে", "car, card, care, careful"],
+      ],
+      table: {
+        head: ["এলোমেলো", "শব্দ", "ধরন"],
+        rows: [
+          ["RAPIS", "PARIS", "শহর"],
+          ["ONDLON", "LONDON", "শহর"],
+          ["KOTYO", "TOKYO", "শহর"],
+          ["NAPAJ", "JAPAN", "দেশ"],
+          ["RAFCNE", "FRANCE", "দেশ"],
+          ["GEYPT", "EGYPT", "দেশ"],
+          ["GROENA", "ORANGE", "ফল"],
+          ["LPAEP", "APPLE", "ফল"],
+          ["GTIRE", "TIGER", "প্রাণী"],
+          ["SREHO", "HORSE", "প্রাণী"],
+          ["রা ত্র হো অ", "অহোরাত্র", "বাংলা"],
+          ["এই ইংরেজি বাক্যের ৫ম ব্যঞ্জন: The fifth …", "T, h, f, f, **t**", "t"],
+        ],
+      },
+      tip: "আগে অপশনের শব্দ দেখুন, প্রথম অক্ষর মিলিয়ে বাদ দিন; সব সাজাতে হয় না।",
+    },
+    {
+      id: "words",
+      title: "শব্দের সম্পর্ক",
+      table: {
+        head: ["ধরন", "উদাহরণ"],
+        rows: [
+          ["ইংরেজি সমার্থক", "abandon = leave; brave = courageous; rapid = swift"],
+          ["ইংরেজি বিপরীত", "expand × contract; victory × defeat; ancient × modern"],
+          ["বাংলা সমার্থক", "অগ্নি = অনল, পাবক, হুতাশন; চাঁদ = শশী, বিধু, সুধাংশু"],
+          ["বাংলা বিপরীত", "অনুরাগ × বিরাগ; ঐচ্ছিক × আবশ্যিক; আকুঞ্চন × প্রসারণ"],
+          ["লুকানো শব্দ", "IMPORTANT-এ ant, port; SOMETHING-এ thing, me"],
+          ["সাধারণ অক্ষর", "_AT, _AP, _AN-এর আগে C: cat, cap, can"],
+          ["যুক্ত করা", "foot + ball, ball + room: মাঝের শব্দ ball"],
+          ["Palindrome", "LEVEL, MADAM, RADAR, NOON, CIVIC"],
+          ["সব স্বরবর্ণ আছে", "EDUCATION, FACETIOUS"],
+        ],
+      },
+    },
+  ],
+}

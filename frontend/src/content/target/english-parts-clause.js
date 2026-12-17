@@ -1,0 +1,148 @@
+/** Notes for Parts of speech, verbals, phrases, clauses and sentence types. **bold** marks what to memorise. Section ids match the question groups in the API. */
+export default {
+  intro: "একই শব্দ বাক্যভেদে আলাদা part of speech হয়। শব্দ নয়, কাজ দেখে চিনুন।",
+  sections: [
+    {
+      id: "pos",
+      title: "Parts of speech চেনা",
+      rows: [
+        ["Coordinating conjunction (FANBOYS)", "for, and, nor, but, or, yet, so"],
+        ["Correlative", "either…or, neither…nor, not only…but also, both…and"],
+        ["Subordinating", "because, although, if, when, since, unless, that"],
+        ["Syntax", "বাক্য গঠনের শাস্ত্র; Morphology শব্দ গঠনের"],
+      ],
+      table: {
+        head: ["শব্দ", "বাক্য", "Part of speech"],
+        rows: [
+          ["fast", "Don't drive so **fast**!", "Adverb"],
+          ["fast", "a **fast** car", "Adjective"],
+          ["past", "The river flows **past** the village.", "Preposition"],
+          ["still", "**Still** waters run deep.", "Adjective"],
+          ["down", "The sun went **down**.", "Adverb"],
+          ["home", "It's time to go **home**.", "Adverb"],
+          ["near", "The day is drawing **near**.", "Adverb"],
+          ["up", "on the **up**", "Noun"],
+          ["better", "Sound travels **better** in water.", "Adverb"],
+          ["but", "What can we do **but** sit and wait?", "Preposition (except অর্থে)"],
+          ["but", "He could not win **but** learnt a lot.", "Conjunction"],
+          ["but", "There is no man **but** hates him.", "Relative pronoun"],
+          ["above", "the **above** address", "Adjective"],
+          ["that", "Who's **that**?", "Pronoun"],
+          ["provided", "I shall help you **provided** you obey me.", "Conjunction"],
+          ["regarding, following, including, except, concerning", "He died **following** the incident.", "Preposition"],
+          ["like", "He climbed the tree **like** a cat.", "Preposition"],
+          ["cowardly, leisurely, friendly, lovely, daily", "a **cowardly** attack", "Adjective (-ly হলেও)"],
+          ["warning", "The **warning** falls on deaf ears.", "Noun"],
+        ],
+      },
+    },
+    {
+      id: "noun",
+      title: "Noun-এর ধরন, determiner ও শব্দ গঠন",
+      rows: [
+        ["Determiner", "article, this/that, my, some, any, no, much, each; যেমন Bring me **that** book."],
+        ["Distributive pronoun", "each, either, neither"],
+        ["Prefix a-", "**amoral**, atypical; non- = **nonpartisan**; in- = incapable; dis- = disagree"],
+      ],
+      tables: [
+        {
+          head: ["Noun", "উদাহরণ"],
+          rows: [
+            ["Proper", "Dhaka, Padma"],
+            ["Common", "river, girl, king"],
+            ["Collective", "cattle, herd, army, team, jury"],
+            ["Material", "mutton, gold, water"],
+            ["Abstract", "honesty, beauty, childhood"],
+          ],
+        },
+        {
+          head: ["মূল", "রূপ"],
+          rows: [
+            ["able / ability", "verb: **enable**"],
+            ["short", "verb: **shorten**"],
+            ["number", "verb: **number**"],
+            ["beauty", "verb: **beautify**; adjective beautiful"],
+            ["know", "noun: **knowledge**"],
+            ["laugh", "noun: **laughter**"],
+            ["waste", "noun: **wastage**"],
+            ["heart", "adjective: **hearty / heartening**; verb hearten"],
+            ["people", "adjective: **populous**"],
+            ["courage", "verb: **encourage**"],
+            ["large", "verb: **enlarge**"],
+            ["high", "noun: **height**; verb heighten"],
+            ["broad", "noun: **breadth**; verb broaden"],
+            ["danger", "verb: **endanger**"],
+            ["sole, pure", "noun: **soleness, purity**; verb purify"],
+          ],
+        },
+      ],
+    },
+    {
+      id: "verbals",
+      title: "Gerund, participle, infinitive ও verb",
+      table: {
+        head: ["ধরন", "চেনার উপায়", "উদাহরণ"],
+        rows: [
+          ["Gerund", "V-ing, noun-এর কাজ (subject, object, preposition-এর পরে)", "He started **teaching** Hamlet. tired of **walking**"],
+          ["Present participle", "V-ing, adjective-এর কাজ", "a **rolling** stone; the **flying** bird"],
+          ["Past participle", "V3, adjective-এর কাজ", "a **lost** opportunity; a **retired** officer"],
+          ["Infinitive", "to + base; let, make-এর পরে to ছাড়া", "I will not let you **go**."],
+          ["Transitive", "object আছে", "She **sings** a song."],
+          ["Intransitive", "object নেই", "She **sleeps** four hours. Someone **sneezed**."],
+          ["দুই রকমই", "break, open, stop, grow", "The glass **broke**. He **broke** the glass."],
+          ["Linking verb", "be, seem, become, look + adjective", "She looks **happy**."],
+        ],
+      },
+      tip: "V-ing-এর আগে preposition বা possessive থাকলে **gerund**; noun-কে বর্ণনা করলে **participle**।",
+    },
+    {
+      id: "clause",
+      title: "Phrase ও clause",
+      table: {
+        head: ["ধরন", "চেনার উপায়", "উদাহরণ"],
+        rows: [
+          ["Noun clause", "what? প্রশ্নের উত্তর", "We know **that the earth is a planet**."],
+          ["Noun clause", "tell-এর object", "Tell me **why you did this**."],
+          ["Noun clause (apposition)", "noun-এর সমার্থক", "His dream **that he will be a cadre** came true."],
+          ["Adjective / relative clause", "আগের noun-কে চেনায়", "This is the book **I lost**."],
+          ["Adverbial clause", "when, where, why, if-এর উত্তর", "Strike **while the iron is hot**."],
+          ["Noun phrase", "subject বা object", "**To win a prize** is my ambition."],
+          ["Adjective phrase", "noun-এর পরে বর্ণনা", "a man **to depend on**"],
+          ["Adverb phrase", "কীভাবে, কোথায়", "He ran **with great speed**."],
+          ["Prepositional phrase", "preposition দিয়ে শুরু", "waiting **for the bus**"],
+        ],
+      },
+      tip: "Clause-এ subject ও finite verb দুটোই থাকে, phrase-এ থাকে না।",
+    },
+    {
+      id: "sentences",
+      title: "Sentence types ও transformation",
+      rows: [
+        ["Topic sentence", "paragraph-এর মূল ভাব বলে (৪২ ও ৪৪তম)"],
+        ["Transition sentence", "এক ভাব থেকে আরেকটিতে যাওয়ার সেতু (৫০তম)"],
+      ],
+      tables: [
+        {
+          head: ["ধরন", "উদাহরণ"],
+          rows: [
+            ["Imperative", "Stand up. Shut up!"],
+            ["Optative", "May Allah help you."],
+            ["Exclamatory", "What a beautiful bird it is!"],
+            ["Simple (এক finite verb)", "In spite of being poor, he is honest."],
+            ["Complex (subordinate clause আছে)", "Though he is poor, he is honest."],
+            ["Compound (and, but, or, else)", "He is poor **but** honest."],
+          ],
+        },
+        {
+          head: ["Simple", "Complex", "Compound"],
+          rows: [
+            ["By working hard, he passed.", "As he worked hard, he passed.", "He worked hard and passed."],
+            ["A rolling stone gathers no moss.", "A stone that rolls gathers no moss.", "A stone rolls and gathers no moss."],
+            ["Being ill, he was absent.", "Since he was ill, he was absent.", "He was ill and so he was absent."],
+            ["A corrupt man cannot win respect.", "A man who is corrupt cannot win respect.", "A man is corrupt and cannot win respect."],
+          ],
+        },
+      ],
+    },
+  ],
+}

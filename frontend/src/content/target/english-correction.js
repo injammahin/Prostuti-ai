@@ -1,0 +1,43 @@
+/** Notes for Sentence correction: common errors with rules. **bold** marks what to memorise. Section ids match the question groups in the API. */
+export default {
+  intro: "ভুল বাক্য চেনার জন্য নিচের ১৮টি নিয়মই যথেষ্ট।",
+  sections: [
+    {
+      id: "rules",
+      title: "সবচেয়ে বেশি আসা ভুল ও সঠিক রূপ",
+      table: {
+        head: ["ভুল", "সঠিক", "নিয়ম"],
+        rows: [
+          ["One of my friend are a lawyer.", "One of my friends is a lawyer.", "one of + plural noun + singular verb"],
+          ["He was hung for murder.", "He was hanged for murder.", "ফাঁসি = hanged"],
+          ["The picture was hanged on the wall.", "The picture was hung on the wall.", "ঝোলানো = hung"],
+          ["Why you have done this?", "Why have you done this?", "প্রশ্নে auxiliary আগে"],
+          ["Paper is made of wood.", "Paper is made from wood.", "উপাদান বদলে গেলে from"],
+          ["He is comparatively better.", "He is better.", "double comparative নয়"],
+          ["This is a very unique case.", "This is a unique case.", "unique, perfect, ideal-এর আগে very নয়"],
+          ["He insisted to see her.", "He insisted on seeing her.", "insist on + V-ing"],
+          ["He refrained to take drugs.", "He refrained from taking drugs.", "refrain from + V-ing"],
+          ["He discussed about the matter.", "He discussed the matter.", "discuss + object"],
+          ["You had better to leave.", "You had better leave.", "had better + base"],
+          ["The doctor saw my pulse.", "The doctor took (felt) my pulse.", "সঠিক verb"],
+          ["The girl burst into tear.", "The girl burst into tears.", "idiom"],
+          ["She speaks English like English.", "She speaks English like the English.", "the English = ইংরেজ জাতি"],
+          ["All of it depend on you.", "All of it depends on you.", "it = singular"],
+          ["The land is belonged to him.", "The land belongs to him.", "belong passive হয় না"],
+          ["His failure resulted for lack of…", "His failure resulted from lack of…", "result from (কারণ), result in (ফল)"],
+          ["Laziness is detrimental for success.", "Laziness is detrimental to success.", "detrimental to"],
+          ["Everybody have gone there.", "Everybody has gone there.", "everybody = singular"],
+          ["The train is running in time.", "The train is running on time.", "on time = নির্ধারিত সময়ে; in time = সময়ের আগে"],
+          ["I, you and he are present.", "You, he and I are present.", "ভালো অর্থে 2-3-1; দোষ স্বীকারে 1-2-3"],
+          ["Let you and he be witnesses.", "Let you and him be witnesses.", "let + objective case"],
+          ["Nile is longest river.", "The Nile is the longest river.", "নদী ও superlative-এ the"],
+          ["The sceneries are charming.", "The scenery is charming.", "scenery, furniture, information, advice uncountable"],
+          ["He is too weak that he can't walk.", "He is so weak that he can't walk.", "so…that"],
+          ["I saw him yesterday night.", "I saw him last night.", "last night"],
+          ["Though he is rich but he is unhappy.", "Though he is rich, he is unhappy.", "though ও but একসঙ্গে নয়"],
+          ["There is trees on both the side.", "There are trees on both sides.", "both + plural"],
+        ],
+      },
+    },
+  ],
+}

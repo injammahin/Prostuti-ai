@@ -51,8 +51,8 @@ export default function SignupPrompt() {
             <DialogTitle className="text-xl text-white">{L("Continue in 1 click", "১ ক্লিকে চালিয়ে যান")}</DialogTitle>
             <DialogDescription className="text-white/80">
               {L(
-                `${signup.reason ? `Sign in free to ${signup.reason}.` : "Keep everything you do in one place."} 100% free forever.`,
-                `${signup.reason ? "এই সুবিধাটি ব্যবহার করতে ফ্রি সাইন ইন করুন।" : "আপনার সব প্রস্তুতি এক জায়গায় রাখুন।"} চিরকাল সম্পূর্ণ ফ্রি।`
+                signup.reason ? `Log in or create a free account to ${signup.reason}.` : "Log in or create a free account to keep your preparation in one place.",
+                signup.reason ? "এই সুবিধাটি পেতে লগইন করুন অথবা বিনামূল্যে অ্যাকাউন্ট খুলুন।" : "আপনার সব প্রস্তুতি এক জায়গায় রাখতে লগইন করুন অথবা বিনামূল্যে অ্যাকাউন্ট খুলুন।"
               )}
             </DialogDescription>
           </DialogHeader>

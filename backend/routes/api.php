@@ -5,6 +5,7 @@ use App\Http\Controllers\Api\V1\AiChatController;
 use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AiVivaController;
 use App\Http\Controllers\Api\V1\AuthController;
+use App\Http\Controllers\Api\V1\BcsTargetController;
 use App\Http\Controllers\Api\V1\CatalogController;
 use App\Http\Controllers\Api\V1\CurrentAffairController;
 use App\Http\Controllers\Api\V1\DailyQuizController;
@@ -75,6 +76,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('share-links/{slug}', [ShareLinkController::class, 'show'])->name('share-links.show');
     Route::get('past-papers', [PastPaperController::class, 'index'])->name('past-papers');
     Route::get('past-papers/{number}', [PastPaperController::class, 'show'])->where('number', '[a-zA-Z0-9-]+')->name('past-papers.show');
+    Route::get('bcs-target/{subject}/{topic}', [BcsTargetController::class, 'show'])->name('bcs-target.show');
     Route::get('question-bank', [QuestionBankController::class, 'index'])->name('question-bank');
     Route::get('questions/search', [QuestionSearchController::class, 'index'])->name('questions.search');
     Route::get('topic-frequency', [TopicFrequencyController::class, 'index'])->name('topic-frequency');

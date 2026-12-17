@@ -178,6 +178,11 @@ export const pastPapersApi = {
   },
 }
 
+/** "52nd BCS Target": the previous questions of one topic with answers, newest paper first. */
+export const bcsTargetApi = {
+  show: (subject, topic) => api(`/bcs-target/${encodeURIComponent(subject)}/${encodeURIComponent(topic)}`),
+}
+
 /** Unrestricted subject + topic question bank reader. */
 export const questionBankApi = {
   list: ({ exam = "", subject = "", topic = "all", q = "", page = 1, perPage = 50 } = {}) => {

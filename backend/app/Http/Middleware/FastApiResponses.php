@@ -15,7 +15,7 @@ class FastApiResponses
 {
     /** Routes whose answer is the same for every visitor. */
     private const PUBLIC_ROUTES = [
-        'api.v1.settings', 'api.v1.notices', 'api.v1.posts', 'api.v1.past-papers', 'api.v1.past-papers.show',
+        'api.v1.settings', 'api.v1.notices', 'api.v1.posts', 'api.v1.past-papers', 'api.v1.past-papers.show', 'api.v1.bcs-target.show',
         'api.v1.model-tests.index', 'api.v1.model-tests.show',
     ];
 

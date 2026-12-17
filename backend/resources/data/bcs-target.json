@@ -1,0 +1,136 @@
+{
+  "bangla/modern-writers": {
+    "rabindranath": ["bcs47_q32", "bcs48_q10", "bcs10_q11", "bcs10_q13", "bcs13_q27", "bcs13_q40", "bcs14_q2", "bcs14_q99", "bcs15_q23", "bcs16_q61", "bcs18_q19", "bcs19_q21", "bcs20_q5", "bcs21_q17", "bcs22_q5", "bcs22_q6", "bcs22_q17", "bcs24_q2", "bcs25_q4", "bcs25_q17", "bcs26_q28", "bcs27_q79", "bcs28_q12", "bcs30_q17", "bcs33_q99", "bcs34_q87", "bcs34_q89", "bcs34_q93", "bcs35_q125", "bcs35_q129", "bcs36_q30", "bcs36_q33", "bcs37_q153", "bcs37_q168", "bcs38_q5", "bcs38_q12", "bcs39_q2", "bcs40_q53", "bcs40_q57", "bcs41_q1", "bcs41_q14", "bcs43_q4", "bcs44_q22", "bcs44_q23", "bcs44_q148", "bcs45_q24", "bcs45_q27", "bcs46_q192", "bcs49_q10", "bcs11_q1", "bcs12_q7", "bcs31_q5", "bcs26_q37"],
+    "nazrul": ["bcs47_q7", "bcs48_q6", "bcs48_q12", "bcs48_q13", "bcs10_q12", "bcs14_q1", "bcs16_q60", "bcs19_q16", "bcs20_q6", "bcs20_q16", "bcs21_q4", "bcs22_q7", "bcs22_q8", "bcs22_q16", "bcs24_q3", "bcs24_q9", "bcs25_q3", "bcs26_q23", "bcs26_q34", "bcs26_q40", "bcs28_q14", "bcs29_q93", "bcs31_q3", "bcs32_q90", "bcs36_q14", "bcs36_q31", "bcs37_q160", "bcs38_q7", "bcs39_q16", "bcs40_q71", "bcs41_q25", "bcs44_q12", "bcs44_q27", "bcs44_q145", "bcs45_q29", "bcs46_q195", "bcs49_q8", "bcs50_q10", "bcs22_q15", "bcs43_q34"],
+    "vidyasagar": ["bcs21_q2", "bcs23_q3", "bcs35_q124", "bcs38_q35", "bcs43_q31", "bcs45_q21", "bcs46_q188"],
+    "mosharraf": ["bcs47_q33", "bcs20_q4", "bcs26_q18", "bcs28_q10", "bcs28_q13", "bcs30_q16", "bcs39_q3", "bcs44_q33", "bcs45_q26", "bcs36_q21", "bcs37_q162"],
+    "madhusudan": ["bcs12_q8", "bcs13_q36", "bcs21_q3", "bcs25_q8", "bcs25_q20", "bcs29_q99", "bcs31_q6", "bcs34_q86", "bcs36_q32", "bcs38_q9", "bcs45_q33", "bcs49_q3", "bcs40_q70"],
+    "bankim": ["bcs47_q35", "bcs12_q9", "bcs13_q24", "bcs16_q63", "bcs23_q6", "bcs29_q53", "bcs30_q13", "bcs31_q2", "bcs33_q97", "bcs35_q128", "bcs40_q52", "bcs40_q69", "bcs43_q12", "bcs44_q21", "bcs46_q190", "bcs16_q7", "bcs32_q98"],
+    "thirties": ["bcs47_q34", "bcs48_q14", "bcs12_q11", "bcs13_q31", "bcs16_q89", "bcs23_q4", "bcs28_q15", "bcs39_q10", "bcs41_q29", "bcs43_q16", "bcs44_q29", "bcs46_q194"],
+    "jasimuddin": ["bcs47_q8", "bcs14_q98", "bcs24_q4", "bcs31_q4", "bcs34_q94", "bcs36_q17", "bcs38_q8", "bcs40_q68"],
+    "drama": ["bcs48_q11", "bcs10_q4", "bcs13_q35", "bcs14_q3", "bcs18_q21", "bcs21_q5", "bcs21_q19", "bcs26_q6", "bcs26_q7", "bcs26_q14", "bcs26_q20", "bcs26_q27", "bcs27_q71", "bcs27_q85", "bcs28_q9", "bcs34_q88", "bcs35_q127", "bcs36_q16", "bcs36_q19", "bcs38_q6", "bcs40_q58", "bcs42_q34", "bcs46_q191", "bcs46_q197", "bcs50_q27", "bcs38_q13", "bcs16_q6", "bcs28_q11", "bcs15_q65"],
+    "women-muslim": ["bcs47_q28", "bcs11_q6", "bcs11_q13", "bcs11_q14", "bcs13_q29", "bcs15_q25", "bcs18_q20", "bcs29_q52", "bcs29_q88", "bcs29_q92", "bcs32_q91", "bcs35_q132", "bcs37_q151", "bcs38_q1", "bcs39_q12", "bcs43_q13", "bcs43_q14", "bcs43_q32", "bcs43_q33", "bcs44_q1", "bcs50_q9", "bcs18_q48", "bcs24_q11", "bcs29_q40", "bcs44_q26", "bcs45_q31", "bcs46_q189"],
+    "bd-poets": ["bcs47_q30", "bcs47_q31", "bcs10_q16", "bcs12_q51", "bcs15_q20", "bcs17_q78", "bcs20_q8", "bcs22_q10", "bcs22_q14", "bcs27_q88", "bcs28_q16", "bcs29_q85", "bcs31_q10", "bcs34_q95", "bcs35_q135", "bcs35_q136", "bcs36_q34", "bcs37_q154", "bcs37_q158", "bcs38_q2", "bcs41_q5", "bcs41_q20", "bcs41_q21", "bcs45_q34", "bcs46_q196", "bcs46_q198", "bcs49_q20", "bcs50_q23"],
+    "bd-fiction": ["bcs47_q29", "bcs48_q15", "bcs14_q32", "bcs20_q7", "bcs20_q13", "bcs20_q15", "bcs20_q18", "bcs21_q64", "bcs23_q5", "bcs24_q5", "bcs25_q5", "bcs25_q6", "bcs26_q29", "bcs28_q17", "bcs28_q18", "bcs28_q19", "bcs32_q99", "bcs34_q96", "bcs34_q97", "bcs35_q131", "bcs35_q134", "bcs36_q20", "bcs36_q35", "bcs38_q4", "bcs39_q5", "bcs39_q6", "bcs40_q55", "bcs40_q72", "bcs41_q24", "bcs41_q35", "bcs43_q6", "bcs43_q19", "bcs44_q31", "bcs44_q32", "bcs44_q34", "bcs45_q32", "bcs46_q199", "bcs50_q15", "bcs40_q34"],
+    "fiction": ["bcs11_q18", "bcs13_q39", "bcs22_q11", "bcs24_q13", "bcs27_q81", "bcs30_q2", "bcs32_q86", "bcs32_q89", "bcs35_q137", "bcs36_q28", "bcs36_q29", "bcs37_q152", "bcs40_q54", "bcs41_q2", "bcs41_q4", "bcs41_q26", "bcs43_q7", "bcs45_q28", "bcs50_q1", "bcs50_q21"],
+    "prose": ["bcs47_q17", "bcs48_q7", "bcs11_q16", "bcs14_q5", "bcs15_q31", "bcs15_q68", "bcs17_q71", "bcs17_q80", "bcs17_q87", "bcs18_q54", "bcs20_q17", "bcs21_q1", "bcs22_q1", "bcs22_q2", "bcs24_q1", "bcs24_q10", "bcs24_q14", "bcs25_q1", "bcs25_q7", "bcs26_q3", "bcs26_q11", "bcs26_q16", "bcs26_q17", "bcs26_q19", "bcs26_q33", "bcs27_q80", "bcs27_q89", "bcs28_q6", "bcs29_q84", "bcs29_q87", "bcs29_q90", "bcs30_q3", "bcs32_q92", "bcs33_q100", "bcs34_q84", "bcs34_q90", "bcs35_q126", "bcs36_q25", "bcs37_q140", "bcs37_q172", "bcs38_q11", "bcs38_q14", "bcs39_q4", "bcs41_q19", "bcs43_q5", "bcs44_q30", "bcs45_q6", "bcs45_q22", "bcs45_q23", "bcs45_q30", "bcs45_q35", "bcs46_q168", "bcs46_q187", "bcs46_q193", "bcs12_q20", "bcs28_q8", "bcs31_q1", "bcs15_q69", "bcs37_q169", "bcs27_q82", "bcs45_q5", "bcs26_q12", "bcs31_q20"],
+    "lines": ["bcs47_q6", "bcs47_q18", "bcs11_q7", "bcs12_q2", "bcs12_q17", "bcs13_q57", "bcs15_q1", "bcs16_q95", "bcs17_q88", "bcs17_q96", "bcs19_q20", "bcs19_q22", "bcs21_q18", "bcs21_q20", "bcs26_q15", "bcs26_q32", "bcs27_q87", "bcs29_q97", "bcs30_q10", "bcs33_q84", "bcs33_q95", "bcs34_q92", "bcs34_q98", "bcs35_q21", "bcs38_q3", "bcs40_q59", "bcs40_q73", "bcs41_q7", "bcs41_q13", "bcs41_q23", "bcs43_q20", "bcs44_q24", "bcs45_q25", "bcs24_q16", "bcs44_q35"]
+  },
+  "bangla/medieval": {
+    "charyapada": ["bcs17_q16", "bcs28_q1", "bcs29_q82", "bcs30_q1", "bcs30_q7", "bcs33_q81", "bcs34_q80", "bcs35_q118", "bcs35_q119", "bcs37_q146", "bcs37_q155", "bcs38_q31", "bcs40_q60", "bcs41_q33", "bcs42_q28", "bcs43_q18", "bcs45_q16", "bcs46_q181", "bcs49_q18", "bcs50_q11", "bcs47_q1", "bcs43_q11"],
+    "srikrishna": ["bcs47_q2", "bcs48_q8", "bcs28_q4", "bcs29_q89", "bcs38_q30", "bcs44_q19", "bcs46_q183"],
+    "alaol": ["bcs47_q27", "bcs17_q17", "bcs27_q72", "bcs29_q91", "bcs31_q7", "bcs36_q23", "bcs42_q37", "bcs46_q185", "bcs35_q121"],
+    "mangal": ["bcs47_q26", "bcs17_q41", "bcs23_q1", "bcs26_q8", "bcs28_q2", "bcs35_q122", "bcs36_q22", "bcs43_q15", "bcs44_q18", "bcs23_q7", "bcs43_q128", "bcs44_q25"],
+    "vaishnava": ["bcs47_q16", "bcs21_q15", "bcs22_q3", "bcs26_q37", "bcs28_q3", "bcs36_q18", "bcs37_q145", "bcs37_q157", "bcs38_q34", "bcs40_q67", "bcs41_q32", "bcs44_q20", "bcs44_q35", "bcs45_q18", "bcs49_q2", "bcs21_q16", "bcs22_q13", "bcs26_q5", "bcs40_q66"],
+    "translation": ["bcs31_q13", "bcs43_q25"],
+    "romance": ["bcs48_q1", "bcs12_q6", "bcs12_q18", "bcs13_q28", "bcs23_q2", "bcs29_q86", "bcs37_q156", "bcs38_q32", "bcs43_q17", "bcs45_q19", "bcs46_q184", "bcs45_q20"],
+    "folk": ["bcs11_q15", "bcs12_q12", "bcs12_q14", "bcs22_q4", "bcs28_q5", "bcs30_q11", "bcs31_q19", "bcs33_q82", "bcs35_q133", "bcs36_q24", "bcs37_q147", "bcs50_q5", "bcs50_q26", "bcs50_q29", "bcs26_q10", "bcs41_q12", "bcs26_q1", "bcs14_q68", "bcs33_q83", "bcs46_q186", "bcs50_q18", "bcs38_q33"],
+    "ages": ["bcs32_q84", "bcs34_q81", "bcs34_q82", "bcs34_q83", "bcs40_q64", "bcs45_q17", "bcs46_q182"]
+  },
+  "bangla/spelling": {
+    "nattva": ["bcs20_q20", "bcs21_q9", "bcs24_q15", "bcs36_q7"],
+    "misuse": ["bcs47_q11", "bcs47_q19", "bcs24_q7", "bcs38_q16", "bcs42_q41", "bcs50_q7", "bcs10_q3", "bcs47_q22"],
+    "sentences": ["bcs10_q6", "bcs12_q3", "bcs33_q89", "bcs35_q105", "bcs37_q170", "bcs44_q16", "bcs35_q103", "bcs45_q11", "bcs49_q12"],
+    "rules": ["bcs47_q12", "bcs46_q178", "bcs47_q21"],
+    "words": ["bcs48_q16", "bcs10_q2", "bcs11_q5", "bcs12_q5", "bcs13_q38", "bcs14_q4", "bcs15_q78", "bcs18_q18", "bcs20_q2", "bcs21_q7", "bcs21_q13", "bcs25_q19", "bcs30_q18", "bcs31_q16", "bcs32_q93", "bcs33_q86", "bcs33_q92", "bcs33_q98", "bcs35_q104", "bcs35_q139", "bcs35_q140", "bcs36_q36", "bcs37_q142", "bcs37_q166", "bcs37_q174", "bcs38_q15", "bcs38_q20", "bcs39_q20", "bcs39_q41", "bcs40_q46", "bcs40_q187", "bcs40_q188", "bcs41_q9", "bcs41_q34", "bcs42_q25", "bcs42_q26", "bcs43_q28", "bcs44_q13", "bcs45_q3", "bcs46_q179", "bcs50_q30"]
+  },
+  "bangla/magazines-war": {
+    "firsts": ["bcs47_q5", "bcs47_q76", "bcs15_q32", "bcs17_q18", "bcs25_q2", "bcs25_q9", "bcs33_q94", "bcs37_q141", "bcs37_q167", "bcs50_q12", "bcs28_q7"],
+    "language": ["bcs48_q11", "bcs10_q4", "bcs10_q16", "bcs12_q51", "bcs13_q57", "bcs16_q62", "bcs18_q21", "bcs19_q20", "bcs20_q14", "bcs21_q5", "bcs28_q17", "bcs32_q99", "bcs34_q92", "bcs34_q98", "bcs40_q73", "bcs41_q7", "bcs44_q145"],
+    "war-novels": ["bcs20_q7", "bcs24_q5", "bcs28_q18", "bcs34_q97", "bcs35_q137", "bcs39_q5", "bcs40_q54", "bcs41_q26", "bcs43_q19", "bcs50_q15"],
+    "war-drama-poems": ["bcs36_q16", "bcs38_q2", "bcs41_q23", "bcs16_q12"],
+    "war-memoirs": ["bcs19_q22", "bcs29_q97", "bcs35_q21", "bcs35_q134", "bcs39_q6", "bcs35_q22"],
+    "magazines": ["bcs13_q37", "bcs14_q34", "bcs15_q24", "bcs15_q67", "bcs16_q29", "bcs16_q99", "bcs16_q100", "bcs22_q9", "bcs24_q3", "bcs26_q13", "bcs27_q73", "bcs27_q75", "bcs28_q14", "bcs29_q94", "bcs30_q20", "bcs34_q91", "bcs35_q123", "bcs36_q26", "bcs36_q27", "bcs38_q10", "bcs40_q56", "bcs41_q31", "bcs42_q29", "bcs43_q35", "bcs44_q28", "bcs44_q148", "bcs50_q2", "bcs27_q74", "bcs36_q15"]
+  },
+  "bangla/phonetics": {
+    "changes": ["bcs35_q117", "bcs41_q16", "bcs44_q2", "bcs49_q7", "bcs50_q16", "bcs43_q24"],
+    "conjuncts": ["bcs36_q3", "bcs38_q25", "bcs23_q8"],
+    "pronunciation": ["bcs47_q14", "bcs41_q8", "bcs42_q51", "bcs43_q8"],
+    "consonants": ["bcs13_q22", "bcs30_q14", "bcs37_q163"],
+    "vowels": ["bcs47_q3", "bcs43_q22", "bcs45_q7", "bcs46_q166"],
+    "basics": ["bcs14_q71", "bcs18_q1", "bcs29_q81", "bcs35_q110", "bcs36_q1", "bcs36_q2", "bcs37_q149", "bcs38_q17", "bcs40_q189", "bcs41_q11", "bcs41_q28", "bcs45_q1", "bcs45_q2", "bcs46_q169", "bcs49_q17", "bcs50_q4", "bcs47_q13", "bcs14_q69", "bcs32_q95", "bcs49_q16"]
+  },
+  "bangla/parts-of-speech": {
+    "reduplication": ["bcs48_q9", "bcs10_q9", "bcs20_q9", "bcs42_q40", "bcs43_q27"],
+    "roots": ["bcs10_q7", "bcs12_q1", "bcs43_q1", "bcs44_q11"],
+    "particles": ["bcs13_q26", "bcs18_q11", "bcs24_q8", "bcs39_q14", "bcs45_q9"],
+    "pronouns": ["bcs13_q33", "bcs22_q19", "bcs24_q19", "bcs39_q22", "bcs45_q13", "bcs15_q66", "bcs16_q97"],
+    "adjectives": ["bcs14_q70", "bcs15_q91", "bcs35_q112", "bcs36_q6", "bcs36_q12", "bcs50_q13", "bcs23_q14"],
+    "verbs": ["bcs13_q30", "bcs15_q92", "bcs21_q10", "bcs39_q9", "bcs50_q25", "bcs21_q11"],
+    "nouns": ["bcs14_q100", "bcs20_q1", "bcs39_q13", "bcs18_q7", "bcs11_q17", "bcs46_q172"]
+  },
+  "bangla/sentence": {
+    "transform": ["bcs48_q2", "bcs41_q30", "bcs43_q3", "bcs49_q6", "bcs50_q8", "bcs36_q8"],
+    "punctuation": ["bcs23_q16", "bcs33_q93"],
+    "gender": ["bcs18_q6", "bcs23_q9", "bcs18_q4"],
+    "number": ["bcs18_q10", "bcs18_q15", "bcs49_q5", "bcs26_q39"],
+    "types": ["bcs14_q30", "bcs17_q90", "bcs18_q2", "bcs18_q8", "bcs25_q16", "bcs26_q35", "bcs33_q90", "bcs43_q29", "bcs44_q17", "bcs32_q96", "bcs21_q11"],
+    "qualities": ["bcs47_q24", "bcs18_q16", "bcs29_q96", "bcs35_q113", "bcs38_q29", "bcs41_q6", "bcs42_q36", "bcs49_q1"]
+  },
+  "bangla/synonyms": {
+    "water": ["bcs23_q11", "bcs35_q107", "bcs46_q180"],
+    "living": ["bcs32_q81", "bcs31_q17", "bcs49_q14", "bcs47_q15"],
+    "nature": ["bcs48_q18", "bcs48_q19", "bcs11_q3", "bcs30_q8", "bcs31_q12", "bcs32_q94", "bcs33_q91", "bcs37_q173", "bcs38_q24", "bcs38_q171", "bcs39_q18", "bcs44_q3"],
+    "others": ["bcs47_q23", "bcs11_q9", "bcs23_q18", "bcs36_q13", "bcs39_q11", "bcs45_q8", "bcs50_q6", "bcs50_q14", "bcs22_q12", "bcs28_q20", "bcs40_q42", "bcs21_q14", "bcs30_q4", "bcs37_q144", "bcs35_q109", "bcs48_q3", "bcs37_q175", "bcs50_q17"]
+  },
+  "bangla/terms-translation": {
+    "translators": ["bcs10_q18", "bcs16_q98", "bcs26_q12", "bcs47_q4"],
+    "asked": ["bcs47_q10", "bcs15_q11", "bcs16_q26", "bcs32_q82", "bcs33_q88", "bcs35_q106", "bcs36_q9", "bcs37_q159", "bcs38_q19", "bcs40_q45", "bcs42_q32", "bcs43_q26", "bcs45_q15", "bcs46_q176", "bcs49_q13", "bcs30_q6", "bcs31_q15", "bcs26_q1", "bcs40_q50", "bcs37_q171"]
+  },
+  "bangla/samas": {
+    "karmadharaya": ["bcs25_q14", "bcs30_q5", "bcs35_q116", "bcs41_q15", "bcs42_q35", "bcs43_q30", "bcs13_q34", "bcs27_q86"],
+    "dvandva": ["bcs20_q10", "bcs25_q12", "bcs32_q87", "bcs37_q148"],
+    "tatpurusha": ["bcs37_q150", "bcs38_q23", "bcs46_q175", "bcs49_q19", "bcs50_q20"],
+    "bahuvrihi": ["bcs17_q68", "bcs26_q36", "bcs36_q5", "bcs50_q24", "bcs39_q17"],
+    "others": ["bcs48_q20", "bcs23_q20", "bcs31_q9", "bcs44_q5"],
+    "basics": ["bcs11_q2", "bcs29_q100"]
+  },
+  "bangla/word-origin": {
+    "meaning": ["bcs14_q66", "bcs17_q70", "bcs37_q139", "bcs45_q10", "bcs46_q170", "bcs32_q88"],
+    "hybrid": ["bcs26_q4", "bcs36_q10"],
+    "portuguese-turkish": ["bcs17_q53", "bcs23_q10", "bcs31_q8", "bcs38_q18", "bcs40_q44", "bcs42_q31", "bcs10_q1"],
+    "persian-arabic": ["bcs26_q24", "bcs43_q21", "bcs45_q4", "bcs50_q19"],
+    "other-languages": ["bcs44_q8", "bcs12_q19", "bcs27_q77", "bcs26_q26", "bcs32_q83"],
+    "native": ["bcs10_q17", "bcs17_q69", "bcs29_q83", "bcs44_q10", "bcs38_q21", "bcs40_q47", "bcs41_q27", "bcs46_q167"]
+  },
+  "bangla/suffix": {
+    "prefix": ["bcs10_q15", "bcs12_q4", "bcs15_q19", "bcs16_q9", "bcs16_q28", "bcs17_q19", "bcs17_q81", "bcs24_q18", "bcs26_q25", "bcs27_q78", "bcs30_q15", "bcs32_q85", "bcs37_q164", "bcs39_q1", "bcs41_q18", "bcs46_q171", "bcs49_q9", "bcs26_q38"],
+    "taddhita": ["bcs27_q83", "bcs36_q4", "bcs40_q49", "bcs41_q10", "bcs46_q173", "bcs49_q11"],
+    "krit": ["bcs16_q8", "bcs18_q9", "bcs18_q12", "bcs35_q114", "bcs38_q22", "bcs38_q28", "bcs40_q43", "bcs42_q22", "bcs12_q15"],
+    "basics": ["bcs45_q12", "bcs39_q13", "bcs18_q7", "bcs35_q111"]
+  },
+  "bangla/antonyms": {
+    "asked": ["bcs47_q20", "bcs11_q10", "bcs15_q80", "bcs24_q6", "bcs25_q10", "bcs33_q87", "bcs35_q108", "bcs38_q27", "bcs39_q83", "bcs40_q75", "bcs42_q21", "bcs42_q24", "bcs45_q14", "bcs46_q177", "bcs50_q28"]
+  },
+  "bangla/sandhi": {
+    "exceptions": ["bcs15_q79", "bcs27_q84", "bcs31_q11", "bcs44_q15"],
+    "visarga": ["bcs23_q13", "bcs39_q8", "bcs46_q174", "bcs49_q15", "bcs38_q26"],
+    "consonant": ["bcs30_q9"],
+    "basics": ["bcs18_q14", "bcs18_q17"],
+    "vowel": ["bcs10_q8", "bcs29_q95", "bcs35_q115", "bcs36_q11", "bcs50_q3"]
+  },
+  "bangla/idioms": {
+    "proverbs": ["bcs10_q10", "bcs23_q15", "bcs42_q48", "bcs10_q14", "bcs21_q12", "bcs24_q12", "bcs26_q31"],
+    "asked": ["bcs48_q17", "bcs10_q5", "bcs13_q21", "bcs13_q23", "bcs14_q31", "bcs14_q33", "bcs14_q67", "bcs22_q20", "bcs23_q19", "bcs32_q97", "bcs33_q96", "bcs37_q138", "bcs40_q61", "bcs43_q2", "bcs20_q3", "bcs44_q7", "bcs44_q14", "bcs11_q4", "bcs47_q15", "bcs18_q3", "bcs18_q13", "bcs20_q12", "bcs20_q19", "bcs21_q6", "bcs40_q62", "bcs12_q16"]
+  },
+  "bangla/prefix-case": {
+    "prefix": ["bcs10_q15", "bcs12_q4", "bcs15_q19", "bcs16_q9", "bcs16_q28", "bcs17_q19", "bcs17_q81", "bcs24_q18", "bcs26_q25", "bcs27_q78", "bcs30_q15", "bcs32_q85", "bcs37_q164", "bcs39_q1", "bcs41_q18", "bcs46_q171", "bcs49_q9"],
+    "case": ["bcs48_q4", "bcs12_q10", "bcs24_q20", "bcs25_q15", "bcs39_q15", "bcs40_q41", "bcs43_q9", "bcs40_q74"],
+    "asked": ["bcs48_q5", "bcs11_q11", "bcs12_q13", "bcs13_q25", "bcs25_q11", "bcs42_q39", "bcs50_q22", "bcs44_q6", "bcs16_q25", "bcs17_q89", "bcs24_q17", "bcs15_q18", "bcs20_q11", "bcs21_q8", "bcs40_q48", "bcs43_q23", "bcs44_q9", "bcs40_q63", "bcs40_q51", "bcs41_q17"]
+  },
+  "bangla/lines-characters": {
+    "characters-19": ["bcs47_q26", "bcs48_q8", "bcs23_q1", "bcs28_q4", "bcs12_q9", "bcs13_q24", "bcs15_q31", "bcs16_q63", "bcs23_q6", "bcs25_q4", "bcs26_q17", "bcs33_q97", "bcs36_q30", "bcs38_q12", "bcs41_q14", "bcs44_q21", "bcs44_q23", "bcs45_q24", "bcs46_q190", "bcs46_q192"],
+    "characters-20": ["bcs11_q18", "bcs26_q29", "bcs44_q31", "bcs49_q8"],
+    "old-lines": ["bcs47_q16", "bcs17_q41", "bcs46_q184", "bcs21_q16", "bcs23_q7", "bcs26_q5", "bcs43_q11", "bcs44_q25"],
+    "tagore-nazrul-lines": ["bcs44_q35", "bcs13_q40", "bcs14_q1", "bcs36_q33", "bcs37_q168", "bcs40_q53", "bcs11_q1"],
+    "modern-lines": ["bcs47_q6", "bcs12_q2", "bcs15_q1", "bcs16_q29", "bcs16_q95", "bcs17_q88", "bcs17_q96", "bcs26_q32", "bcs27_q87", "bcs30_q10", "bcs33_q84", "bcs34_q95", "bcs38_q3", "bcs40_q59", "bcs40_q69", "bcs43_q16", "bcs43_q20", "bcs44_q24", "bcs45_q25", "bcs15_q69", "bcs37_q162", "bcs37_q169", "bcs24_q16"]
+  },
+  "bangla/metre-voice": {
+    "figures": ["bcs31_q18", "bcs44_q4"],
+    "metre": ["bcs33_q81", "bcs17_q20", "bcs25_q18", "bcs25_q20", "bcs30_q12", "bcs30_q17", "bcs36_q8", "bcs37_q165", "bcs45_q33"],
+    "voice": ["bcs41_q30"],
+    "numbers": ["bcs20_q9", "bcs42_q40", "bcs43_q27", "bcs48_q9", "bcs10_q9"],
+    "pen-names": ["bcs14_q5", "bcs19_q21", "bcs26_q33", "bcs30_q2", "bcs31_q10", "bcs32_q92", "bcs34_q93", "bcs38_q14", "bcs43_q5", "bcs43_q7", "bcs50_q23"],
+    "early-prose": ["bcs47_q17", "bcs48_q7", "bcs26_q11", "bcs26_q16", "bcs29_q84", "bcs34_q84", "bcs36_q25", "bcs38_q11", "bcs39_q4", "bcs45_q6", "bcs46_q187", "bcs27_q82", "bcs47_q4"]
+  }
+}

@@ -27,6 +27,7 @@ import {
   faLock,
   faFileLines,
   faBookOpen,
+  faBullseye,
   faTrophy,
   faFire,
   faBolt,
@@ -70,6 +71,7 @@ const groups = [
       { to: "/app/model-test", key: "tests", icon: faStopwatch },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
+      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
@@ -113,6 +115,7 @@ const titles = {
   "/app/live-exams": "liveExams",
   "/app/test": "tests",
   "/app/bcs-papers": "papers",
+  "/app/bcs-target": "bcsTarget",
   "/app/topic-map": "topicMap",
   "/app/notices": "notices",
   "/app/current-affairs": "currentAffairs",
@@ -221,14 +224,23 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
       className={({ isActive }) =>
         cn(
           "group relative flex h-11 items-center gap-3 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-foreground/80 transition-colors hover:bg-muted hover:text-foreground",
-          isActive && "active bg-secondary font-semibold text-primary hover:bg-secondary hover:text-primary"
+          isActive && "active bg-secondary font-semibold text-primary hover:bg-secondary hover:text-primary",
+          item.highlight && "nav-highlight my-1 font-semibold text-white hover:text-white"
         )
       }
     >
-      <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/70 transition-colors group-[.active]:bg-primary group-[.active]:text-primary-foreground">
+      <span
+        className={cn(
+          "grid size-8 shrink-0 place-items-center rounded-lg transition-colors",
+          item.highlight ? "bg-white/20" : "bg-muted/70 group-[.active]:bg-primary group-[.active]:text-primary-foreground"
+        )}
+      >
         <FontAwesomeIcon icon={item.icon} className="text-[0.9rem]" />
       </span>
       <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{label}</span>
+      {item.highlight && (
+        <span className={cn("shrink-0 rounded-full bg-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-950 transition-opacity duration-200", collapsed && "opacity-0")}>{L("New", "নতুন")}</span>
+      )}
       {item.soon && <Pill className={cn("text-[0.6rem] transition-opacity duration-200", collapsed && "opacity-0")}>{L("Soon", "শীঘ্রই")}</Pill>}
       {item.soon && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-warning transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
     </NavLink>

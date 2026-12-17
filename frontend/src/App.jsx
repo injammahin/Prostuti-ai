@@ -103,6 +103,9 @@ const Session = a(() => import("@/pages/app/Session"))
 const ModelTests = a(() => import("@/pages/app/ModelTests"))
 const TestRun = a(() => import("@/pages/app/TestRun"))
 const PastPapers = a(() => import("@/pages/app/PastPapers"))
+const BcsTarget = a(() => import("@/pages/app/BcsTarget"))
+const BcsTargetTopic = a(() => import("@/pages/app/BcsTargetTopic"))
+const BcsTargetPractice = a(() => import("@/pages/app/BcsTargetPractice"))
 const PaperSolutions = a(() => import("@/pages/app/PaperSolutions"))
 const TestResult = a(() => import("@/pages/app/TestResult"))
 const Written = a(() => import("@/pages/app/Written"))
@@ -362,6 +365,10 @@ function AppRoutes() {
           <Route path="test/*" element={<Navigate to="/app/model-test" replace />} />
           <Route path="bcs-papers" element={<PastPapers />} />
           <Route path="bcs-papers/:number" element={<PaperSolutions />} />
+          <Route path="bcs-target" element={<BcsTarget />} />
+          <Route path="bcs-target/:subject" element={<BcsTarget />} />
+          <Route path="bcs-target/:subject/:topic" element={<BcsTargetTopic />} />
+          <Route path="bcs-target/:subject/:topic/practice" element={<BcsTargetPractice />} />
           <Route path="topic-map" element={<TopicMap />} />
           <Route path="written/*" element={<Navigate to="/app/practice" replace />} />
           <Route path="written" element={<Navigate to="/app/practice" replace />} />

@@ -1,0 +1,63 @@
+<?php
+
+namespace App\Http\Controllers\Api\V1;
+
+use App\Http\Controllers\Controller;
+use App\Http\Resources\QuestionResource;
+use App\Models\Question;
+use App\Services\PastPapers;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\File;
+
+/**
+ * "52nd BCS Target": the previous BCS questions of one syllabus topic, newest paper first.
+ */
+class BcsTargetController extends Controller
+{
+    /** Topics of each subject open to guests: the first ones in the file, which keeps the page's order. */
+    private const FREE_TOPICS = 3;
+
+    /**
+     * A question asked in several papers with the same options is given once, with the other papers in `also_in`.
+     * `groups` are the parts of the topic's notes it belongs to.
+     */
+    public function show(Request $request, string $subject, string $topic): JsonResponse
+    {
+        /** @var array<string, array<string, list<string>>> $topics "subject/topic" => [part of the notes => question refs] */
+        $topics = File::json(resource_path('data/bcs-target.json'));
+        $groups = $topics["{$subject}/{$topic}"] ?? null;
+        abort_if($groups === null, 404);
+
+        $place = collect($topics)->keys()->filter(fn (string $key): bool => str_starts_with($key, "{$subject}/"))->values()->search("{$subject}/{$topic}");
+        abort_if($place >= self::FREE_TOPICS && ! $request->user('sanctum'), 401, 'Log in to open this topic.');
+
+        $groupsByRef = [];
+        foreach ($groups as $group => $refs) {
+            foreach ($refs as $ref) {
+                $groupsByRef[$ref][] = $group;
+            }
+        }
+
+        return response()->json([
+            'questions' => Question::query()
+                ->live()
+                ->with('subject')
+                ->whereIn('ref', array_keys($groupsByRef))
+                ->get()
+                ->sortBy([
+                    fn (Question $a, Question $b): int => (int) $b->source <=> (int) $a->source,
+                    fn (Question $a, Question $b): int => $a->numberOnPaper() <=> $b->numberOnPaper(),
+                ])
+                ->groupBy(fn (Question $question): string => PastPapers::textKey($question->body.collect($question->options)->sort()->implode('')))
+                ->map(fn (Collection $same): array => [
+                    ...(new QuestionResource($same->first()))->revealAnswer()->resolve(),
+                    'groups' => $same->flatMap(fn (Question $question): array => $groupsByRef[$question->ref])->unique()->values(),
+                    'paper' => PastPapers::label((int) $same->first()->source),
+                    'also_in' => $same->skip(1)->map(fn (Question $question): array => PastPapers::label((int) $question->source))->values(),
+                ])
+                ->values(),
+        ]);
+    }
+}

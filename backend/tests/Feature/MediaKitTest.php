@@ -46,6 +46,8 @@ class MediaKitTest extends TestCase
             ->get('/admin/media-kit')
             ->assertOk()
             ->assertSee('bcs question')
+            ->assertSee('Total clicks')
+            ->assertSee('Active users')
             ->assertSee('Audience & engagement', false)
             ->assertSee('37')
             ->assertDontSee('Connect Google Search Console and Analytics');

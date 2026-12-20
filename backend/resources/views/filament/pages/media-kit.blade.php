@@ -137,6 +137,58 @@
         .mk-cta { border-radius: 1.5rem; padding: 1.75rem; text-align: center; color: #fff; background: linear-gradient(135deg, #4f46e5, #0891b2); }
         .mk-cta h3 { font-size: 1.35rem; font-weight: 800; } .mk-cta p { color: #e0e7ff; font-size: .9rem; margin-top: .35rem; }
 
+
+        /* Google-style interactive chart */
+        .mk-tiles { display: grid; gap: 0; border-radius: 1rem; overflow: hidden; border: 1px solid rgba(148,163,184,.25); }
+        @media (max-width: 900px) { .mk-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+        .mk-tile { position: relative; text-align: left; padding: 1rem 1.1rem 1.05rem; background: #fff; border-right: 1px solid rgba(148,163,184,.2); transition: background .25s, color .25s, transform .2s; color: #334155; cursor: pointer; }
+        .dark .mk-tile { background: rgba(255,255,255,.02); color: #cbd5e1; }
+        .mk-tile:last-child { border-right: 0; }
+        .mk-tile:not(.is-on):not(.is-static):hover { background: color-mix(in srgb, var(--c) 7%, transparent); }
+        .mk-tile.is-on { color: #fff; box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
+        .mk-tile.is-static { cursor: default; background: linear-gradient(180deg, rgba(148,163,184,.06), transparent); }
+        .mk-tile-top { display: flex; align-items: center; gap: .45rem; font-size: .78rem; font-weight: 600; }
+        .mk-check { display: inline-flex; width: 1rem; height: 1rem; border-radius: .25rem; border: 2px solid var(--c, #fff); align-items: center; justify-content: center; }
+        .mk-check svg { width: .75rem; height: .75rem; opacity: 0; }
+        .mk-tile.is-on .mk-check { border-color: #fff; background: rgba(255,255,255,.25); }
+        .mk-tile.is-on .mk-check svg { opacity: 1; }
+        .mk-tile b { display: block; font-size: 1.9rem; font-weight: 800; letter-spacing: -.03em; margin-top: .35rem; line-height: 1.1; }
+        .mk-delta { display: flex; align-items: baseline; gap: .35rem; margin-top: .35rem; font-size: .74rem; font-weight: 700; }
+        .mk-delta.up { color: #059669; } .mk-delta.down { color: #dc2626; }
+        .mk-tile.is-on .mk-delta { color: #fff; }
+        .mk-delta small { font-weight: 500; opacity: .7; font-size: .68rem; }
+        .mk-plot-wrap { margin-top: 1.4rem; padding: 0 .25rem; }
+        .mk-plot { position: relative; height: 280px; cursor: crosshair; }
+        .mk-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .mk-grid-lines { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; }
+        .mk-grid-lines i { display: block; border-top: 1px dashed rgba(148,163,184,.28); }
+        .mk-grid-lines i:last-child { border-top-style: solid; border-color: rgba(148,163,184,.45); }
+        .mk-cross { position: absolute; top: 0; bottom: 0; width: 1px; background: linear-gradient(180deg, transparent, rgba(100,116,139,.55) 12%, rgba(100,116,139,.55)); pointer-events: none; }
+        .mk-point { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 99px; background: #fff; border: 3px solid var(--c); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 22%, transparent), 0 2px 6px rgba(15,23,42,.25); pointer-events: none; }
+        .mk-tip { position: absolute; top: 8px; transform: translateX(14px); min-width: 12rem; padding: .7rem .85rem; border-radius: .8rem; background: rgba(15,23,42,.94); color: #fff; box-shadow: 0 18px 40px -12px rgba(15,23,42,.55); backdrop-filter: blur(8px); pointer-events: none; z-index: 5; }
+        .mk-tip.is-right { transform: translateX(calc(-100% - 14px)); }
+        .mk-tip-date { font-size: .7rem; font-weight: 700; letter-spacing: .03em; color: #94a3b8; margin-bottom: .45rem; text-transform: uppercase; }
+        .mk-tip-row { display: flex; justify-content: space-between; gap: 1rem; font-size: .8rem; padding: .15rem 0; }
+        .mk-tip-row span { display: flex; align-items: center; gap: .45rem; color: #e2e8f0; }
+        .mk-tip-row i { width: .6rem; height: .6rem; border-radius: 99px; }
+        .mk-tip-row b { font-variant-numeric: tabular-nums; }
+        .mk-xaxis { position: relative; height: 1.6rem; margin-top: .4rem; }
+        .mk-xaxis span { position: absolute; transform: translateX(-50%); font-size: .7rem; color: #94a3b8; white-space: nowrap; }
+        .mk-xaxis span:first-child { transform: none; }
+
+        /* Hover polish */
+        .mk-card { transition: box-shadow .25s, transform .25s; }
+        .mk-card:hover { box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 22px 45px -22px rgba(15,23,42,.28); }
+        .mk-row[data-tip] { position: relative; padding: .2rem .35rem; margin: 0 -.35rem; border-radius: .5rem; transition: background .15s; cursor: default; }
+        .mk-row[data-tip]:hover { background: rgba(99,102,241,.06); }
+        .mk-row[data-tip]:hover::after { content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap; padding: .35rem .6rem; border-radius: .5rem; background: #0f172a; color: #fff; font-size: .7rem; font-weight: 600; z-index: 10; box-shadow: 0 10px 25px -10px rgba(15,23,42,.6); }
+        .mk-table tbody tr { transition: background .15s; }
+        .mk-table tbody tr:hover { background: rgba(66,133,244,.05); }
+        .mk-fill { transition: width .6s cubic-bezier(.2,.8,.2,1); }
+        .mk-hs { transition: transform .2s, background .2s; } .mk-hs:hover { transform: translateY(-2px); background: rgba(255,255,255,.12); }
+        .mk-ad { transition: transform .2s, border-color .2s, box-shadow .2s; } .mk-ad:hover { transform: translateY(-3px); border-style: solid; box-shadow: 0 14px 30px -18px rgba(79,70,229,.5); }
+        .mk-inv div { transition: transform .2s; } .mk-inv div:hover { transform: translateY(-3px); }
+
         @media print {
             .fi-sidebar, .fi-topbar, .fi-header, .mk-noprint { display: none !important; }
             .fi-main { padding: 0 !important; max-width: none !important; }
@@ -206,42 +258,9 @@
             <div class="mk-err">⚠️ {{ $gsc['error'] }}</div>
         @endif
         @if ($gscOk)
-            @php
-                $t = $gsc['totals']; $p = $gsc['previous'];
-                $kpis = [
-                    ['k1', 'Clicks', $compact($t['clicks']), $delta($t['clicks'], $p['clicks'])],
-                    ['k2', 'Impressions', $compact($t['impressions']), $delta($t['impressions'], $p['impressions'])],
-                    ['k3', 'Avg. CTR', $t['ctr'].'%', $delta($t['ctr'], $p['ctr'])],
-                    ['k4', 'Avg. position', $t['position'], $delta($t['position'], $p['position'], true)],
-                ];
-                $clicks = array_column($gsc['daily'], 'clicks');
-                $impr = array_column($gsc['daily'], 'impressions');
-                $maxQ = max(array_column($gsc['queries'], 'clicks') ?: [1]) ?: 1;
-            @endphp
             <section class="mk-card">
                 <div class="mk-h"><h3>🔎 Google Search performance</h3><span class="mk-src gsc">Search Console</span></div>
-                <div class="mk-kpis">
-                    @foreach ($kpis as [$class, $label, $value, $change])
-                        <div class="mk-kpi {{ $class }}">
-                            <span>{{ $label }}</span><b>{{ $value }}</b>
-                            @if ($change)<em style="background: {{ $change['good'] ? 'rgba(255,255,255,.22)' : 'rgba(127,29,29,.45)' }}">{{ $change['text'] }}</em>@endif
-                        </div>
-                    @endforeach
-                </div>
-                <div class="mk-chart" style="margin-top:1.25rem">
-                    <svg viewBox="0 0 600 160" preserveAspectRatio="none">
-                        <defs>
-                            <linearGradient id="mkg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
-                            <linearGradient id="mkg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".3"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>
-                        </defs>
-                        <path d="{{ $path($impr, 600, 160, true) }}" fill="url(#mkg1)"/>
-                        <path d="{{ $path($impr) }}" fill="none" stroke="#8b5cf6" stroke-width="2" vector-effect="non-scaling-stroke"/>
-                        <path d="{{ $path($clicks, 600, 160, true) }}" fill="url(#mkg2)"/>
-                        <path d="{{ $path($clicks) }}" fill="none" stroke="#2563eb" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-                    </svg>
-                    <div class="mk-axis"><span>{{ $gsc['daily'][0]['date'] ?? '' }}</span><span>{{ end($gsc['daily'])['date'] ?? '' }}</span></div>
-                    <div class="mk-legend"><span><i class="mk-dot" style="background:#2563eb"></i>Clicks</span><span><i class="mk-dot" style="background:#8b5cf6"></i>Impressions (own scale)</span></div>
-                </div>
+                @include('filament.pages.partials.media-kit-chart', ['chart' => $gscChart, 'id' => 'gsc'])
             </section>
 
             <div class="mk-grid wide">
@@ -269,7 +288,7 @@
                     @php $devTotal = array_sum(array_column($gsc['devices'], 'clicks')) ?: 1; @endphp
                     <div class="mk-rows">
                         @foreach ($gsc['devices'] as $row)
-                            <div class="mk-row">
+                            <div class="mk-row" data-tip="{{ number_format($row['clicks']) }} clicks · {{ number_format($row['impressions']) }} impressions · CTR {{ $row['ctr'] }}%">
                                 <span class="n">{{ ucfirst(strtolower($row['key'])) }}</span><span class="v">{{ round($row['clicks'] / $devTotal * 100) }}%</span>
                                 <div class="mk-track"><div class="mk-fill" style="width: {{ round($row['clicks'] / $devTotal * 100) }}%; background: {{ $deviceColors[strtolower($row['key'])] ?? '#6366f1' }}"></div></div>
                             </div>
@@ -279,7 +298,7 @@
                     @php $cTotal = max(array_column($gsc['countries'], 'clicks') ?: [1]) ?: 1; @endphp
                     <div class="mk-rows">
                         @foreach ($gsc['countries'] as $row)
-                            <div class="mk-row">
+                            <div class="mk-row" data-tip="{{ number_format($row['clicks']) }} clicks · {{ number_format($row['impressions']) }} impressions · position {{ $row['position'] }}">
                                 <span class="n">{{ strtoupper($row['key']) }}</span><span class="v">{{ number_format($row['clicks']) }}</span>
                                 <div class="mk-track"><div class="mk-fill" style="width: {{ round($row['clicks'] / $cTotal * 100) }}%"></div></div>
                             </div>
@@ -311,40 +330,9 @@
             <div class="mk-err">⚠️ {{ $ga['error'] }}</div>
         @endif
         @if ($gaOk)
-            @php
-                $t = $ga['totals']; $p = $ga['previous'];
-                $minutes = floor($t['averageSessionDuration'] / 60).'m '.round(fmod($t['averageSessionDuration'], 60)).'s';
-                $kpis = [
-                    ['k1', 'Active users', $compact($t['activeUsers']), $delta($t['activeUsers'], $p['activeUsers'])],
-                    ['k2', 'Sessions', $compact($t['sessions']), $delta($t['sessions'], $p['sessions'])],
-                    ['k3', 'Engagement rate', round($t['engagementRate'] * 100, 1).'%', $delta($t['engagementRate'], $p['engagementRate'])],
-                    ['k4', 'Avg. session time', $minutes, $delta($t['averageSessionDuration'], $p['averageSessionDuration'])],
-                ];
-                $users = array_column($ga['daily'], 'users');
-                $views = array_column($ga['daily'], 'views');
-                $newShare = $t['activeUsers'] > 0 ? round($t['newUsers'] / $t['activeUsers'] * 100) : 0;
-            @endphp
             <section class="mk-card">
                 <div class="mk-h"><h3>📈 Audience & engagement</h3><span class="mk-src ga">Analytics 4</span></div>
-                <div class="mk-kpis">
-                    @foreach ($kpis as [$class, $label, $value, $change])
-                        <div class="mk-kpi {{ $class }}"><span>{{ $label }}</span><b>{{ $value }}</b>@if ($change)<em>{{ $change['text'] }}</em>@endif</div>
-                    @endforeach
-                </div>
-                <div class="mk-chart" style="margin-top:1.25rem">
-                    <svg viewBox="0 0 600 160" preserveAspectRatio="none">
-                        <defs>
-                            <linearGradient id="mkg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity=".3"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></linearGradient>
-                            <linearGradient id="mkg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59e0b" stop-opacity=".3"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></linearGradient>
-                        </defs>
-                        <path d="{{ $path($views, 600, 160, true) }}" fill="url(#mkg4)"/>
-                        <path d="{{ $path($views) }}" fill="none" stroke="#f59e0b" stroke-width="2" vector-effect="non-scaling-stroke"/>
-                        <path d="{{ $path($users, 600, 160, true) }}" fill="url(#mkg3)"/>
-                        <path d="{{ $path($users) }}" fill="none" stroke="#0891b2" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-                    </svg>
-                    <div class="mk-axis"><span>{{ $ga['daily'][0]['date'] ?? '' }}</span><span>{{ end($ga['daily'])['date'] ?? '' }}</span></div>
-                    <div class="mk-legend"><span><i class="mk-dot" style="background:#0891b2"></i>Users</span><span><i class="mk-dot" style="background:#f59e0b"></i>Page views (own scale)</span><span>🆕 {{ $newShare }}% new visitors</span></div>
-                </div>
+                @include('filament.pages.partials.media-kit-chart', ['chart' => $gaChart, 'id' => 'ga'])
             </section>
 
             <div class="mk-grid three">
@@ -354,7 +342,7 @@
                         <div class="mk-h"><h3>{{ $heading }}</h3><span class="mk-src ga">GA4</span></div>
                         <div class="mk-rows">
                             @forelse ($ga[$key] as $row)
-                                <div class="mk-row">
+                                <div class="mk-row" data-tip="{{ number_format($row['value']) }} {{ $unit }}">
                                     <span class="n">{{ $row['key'] }}</span><span class="v">{{ $compact($row['value']) }}</span>
                                     <div class="mk-track"><div class="mk-fill" style="width: {{ round($row['value'] / $max * 100) }}%"></div></div>
                                 </div>
@@ -372,7 +360,7 @@
                     @php $max = max(array_column($ga['pages'], 'value') ?: [1]) ?: 1; @endphp
                     <div class="mk-rows">
                         @foreach ($ga['pages'] as $row)
-                            <div class="mk-row">
+                            <div class="mk-row" data-tip="{{ number_format($row['value']) }} page views">
                                 <span class="n">{{ $row['key'] }}</span><span class="v">{{ $compact($row['value']) }}</span>
                                 <div class="mk-track"><div class="mk-fill" style="width: {{ round($row['value'] / $max * 100) }}%"></div></div>
                             </div>

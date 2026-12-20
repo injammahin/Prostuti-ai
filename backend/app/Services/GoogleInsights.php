@@ -101,8 +101,8 @@ class GoogleInsights
     public static function forget(): void
     {
         foreach ([7, 28, 90] as $days) {
-            Cache::forget("media-kit:gsc:{$days}");
-            Cache::forget("media-kit:ga:{$days}");
+            Cache::forget("media-kit:gsc-v2:{$days}");
+            Cache::forget("media-kit:ga-v2:{$days}");
         }
         Cache::forget('media-kit:realtime');
     }
@@ -110,7 +110,7 @@ class GoogleInsights
     /**
      * Search Console for the last $days days, with the period before for comparison.
      *
-     * @return array{totals?: array<string, float>, previous?: array<string, float>, daily?: list<array{date: string, clicks: float, impressions: float}>, queries?: list<array<string, mixed>>, pages?: list<array<string, mixed>>, countries?: list<array<string, mixed>>, devices?: list<array<string, mixed>>, error?: string}|null
+     * @return array{totals?: array<string, float>, previous?: array<string, float>, daily?: list<array{date: string, clicks: float, impressions: float, ctr: float, position: float}>, queries?: list<array<string, mixed>>, pages?: list<array<string, mixed>>, countries?: list<array<string, mixed>>, devices?: list<array<string, mixed>>, error?: string}|null
      */
     public static function searchConsole(int $days): ?array
     {
@@ -118,7 +118,7 @@ class GoogleInsights
             return null;
         }
 
-        return self::remember("media-kit:gsc:{$days}", function () use ($days): array {
+        return self::remember("media-kit:gsc-v2:{$days}", function () use ($days): array {
             // Search Console data arrives about two days late.
             $end = now()->subDays(2);
             $start = $end->copy()->subDays($days - 1);
@@ -155,6 +155,8 @@ class GoogleInsights
                     'date' => $row['keys'][0],
                     'clicks' => (float) $row['clicks'],
                     'impressions' => (float) $row['impressions'],
+                    'ctr' => round($row['ctr'] * 100, 2),
+                    'position' => round((float) $row['position'], 1),
                 ], $query(['date'], $days)),
                 'queries' => $rows(['query'], 12),
                 'pages' => $rows(['page'], 10),
@@ -167,7 +169,7 @@ class GoogleInsights
     /**
      * Google Analytics 4 for the last $days days, with the period before for comparison.
      *
-     * @return array{totals?: array<string, float>, previous?: array<string, float>, daily?: list<array{date: string, users: float, views: float}>, pages?: list<array<string, mixed>>, channels?: list<array<string, mixed>>, countries?: list<array<string, mixed>>, cities?: list<array<string, mixed>>, devices?: list<array<string, mixed>>, error?: string}|null
+     * @return array{totals?: array<string, float>, previous?: array<string, float>, daily?: list<array{date: string, users: float, views: float, sessions: float}>, pages?: list<array<string, mixed>>, channels?: list<array<string, mixed>>, countries?: list<array<string, mixed>>, cities?: list<array<string, mixed>>, devices?: list<array<string, mixed>>, error?: string}|null
      */
     public static function analytics(int $days): ?array
     {
@@ -175,7 +177,7 @@ class GoogleInsights
             return null;
         }
 
-        return self::remember("media-kit:ga:{$days}", function () use ($days): array {
+        return self::remember("media-kit:ga-v2:{$days}", function () use ($days): array {
             $current = ['startDate' => ($days - 1).'daysAgo', 'endDate' => 'today'];
             $previous = ['startDate' => ($days * 2 - 1).'daysAgo', 'endDate' => $days.'daysAgo'];
             $metrics = ['activeUsers', 'newUsers', 'sessions', 'screenPageViews', 'engagementRate', 'averageSessionDuration'];
@@ -210,7 +212,7 @@ class GoogleInsights
             $daily = self::gaReport([
                 'dateRanges' => [$current],
                 'dimensions' => [['name' => 'date']],
-                'metrics' => [['name' => 'activeUsers'], ['name' => 'screenPageViews']],
+                'metrics' => [['name' => 'activeUsers'], ['name' => 'screenPageViews'], ['name' => 'sessions']],
                 'orderBys' => [['dimension' => ['dimensionName' => 'date']]],
                 'limit' => $days,
             ]);
@@ -222,6 +224,7 @@ class GoogleInsights
                     'date' => preg_replace('/^(\d{4})(\d{2})(\d{2})$/', '$1-$2-$3', $row['dimensionValues'][0]['value']),
                     'users' => (float) $row['metricValues'][0]['value'],
                     'views' => (float) $row['metricValues'][1]['value'],
+                    'sessions' => (float) ($row['metricValues'][2]['value'] ?? 0),
                 ], $daily['rows'] ?? []),
                 'pages' => $list('pagePath', 'screenPageViews', 10),
                 'channels' => $list('sessionDefaultChannelGroup', 'sessions', 6),

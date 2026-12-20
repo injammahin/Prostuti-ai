@@ -56,6 +56,7 @@ class AdminPanelProvider extends PanelProvider
             ->sidebarCollapsibleOnDesktop()
             ->maxContentWidth(Width::Full)
             ->spa()
+            ->spaUrlExceptions(fn (): array => [url('/admin/google/*')])
             ->resourceCreatePageRedirect('index')
             ->resourceEditPageRedirect('index')
             ->unsavedChangesAlerts()

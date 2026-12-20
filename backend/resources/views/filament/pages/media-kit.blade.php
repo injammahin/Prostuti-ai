@@ -189,15 +189,14 @@
             <section class="mk-setup mk-noprint">
                 <h3>⚙️ Connect Google Search Console and Analytics</h3>
                 <ol>
-                    <li>In <b>console.cloud.google.com</b>, create a project and turn on the <b>Google Search Console API</b> and the <b>Google Analytics Data API</b>.</li>
-                    <li>Under <b>IAM &amp; Admin → Service accounts</b>, create a service account, then <b>Keys → Add key → JSON</b>, and download the file.</li>
-                    <li>Upload it to the server as <code>storage/app/private/google-service-account.json</code> and set <code>GOOGLE_SERVICE_ACCOUNT=storage/app/private/google-service-account.json</code> in <code>.env</code>.</li>
-                    <li>Search Console → <b>Settings → Users and permissions → Add user</b>: {{ $serviceEmail ? '' : 'the service account e-mail' }}<code>{{ $serviceEmail }}</code> with <b>Restricted</b> access. Then in <code>.env</code> set <code>GOOGLE_SEARCH_CONSOLE_SITE=sc-domain:bd3schools.com</code> (or the URL-prefix property, e.g. <code>https://bd3schools.com/</code>).</li>
-                    <li>Analytics → <b>Admin → Property access management → +</b>: add the same e-mail as <b>Viewer</b>. Copy the <b>Property ID</b> (numbers) from Property details into <code>GOOGLE_ANALYTICS_PROPERTY=</code>.</li>
-                    <li>Run <code>php artisan config:clear &amp;&amp; php artisan optimize</code>.</li>
+                    <li>In <b>console.cloud.google.com</b> (APIs &amp; Services → Library), turn on the <b>Google Search Console API</b> and the <b>Google Analytics Data API</b>.</li>
+                    <li>Credentials → OAuth client (Web application) with the redirect URI <code>{{ url('/admin/google/callback') }}</code>.</li>
+                    <li>In <code>.env</code> set <code>GOOGLE_MEDIA_KIT_CLIENT_ID</code>, <code>GOOGLE_MEDIA_KIT_CLIENT_SECRET</code>, <code>GOOGLE_SEARCH_CONSOLE_SITE=sc-domain:bd3schools.com</code> and <code>GOOGLE_ANALYTICS_PROPERTY=</code> (the GA4 Property ID, numbers only). Then run <code>php artisan config:clear &amp;&amp; php artisan optimize</code>.</li>
+                    <li>OAuth consent screen → <b>Audience</b>: add your Google account as a test user, or press <b>Publish app</b> (in Testing mode Google ends the connection after 7 days).</li>
+                    <li>Press <b>Connect Google</b> above and sign in with the account that owns Search Console and Analytics.</li>
                 </ol>
                 <p class="mk-note" style="margin-top:.75rem">
-                    Status: key {{ $hasKey ? '✅' : '❌' }} · Search Console {{ $gscReady ? '✅' : '❌' }} · Analytics {{ $gaReady ? '✅' : '❌' }}
+                    Status: OAuth client {{ $oauthReady ? '✅' : '❌' }} · Google connected {{ $hasKey ? '✅' : '❌' }} · Search Console {{ $gscReady ? '✅' : '❌' }} · Analytics {{ $gaReady ? '✅' : '❌' }}
                 </p>
             </section>
         @endif

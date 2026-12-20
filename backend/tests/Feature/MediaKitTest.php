@@ -3,9 +3,11 @@
 namespace Tests\Feature;
 
 use App\Models\User;
+use App\Services\GoogleInsights;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
 class MediaKitTest extends TestCase
@@ -49,5 +51,43 @@ class MediaKitTest extends TestCase
             ->assertDontSee('Connect Google Search Console and Analytics');
 
         Http::assertSent(fn ($request): bool => str_contains($request->url(), 'properties/123456:runReport'));
+    }
+
+    public function test_admin_connects_google_with_oauth(): void
+    {
+        Storage::fake('local');
+        config([
+            'services.google.media_kit_client_id' => 'client-id',
+            'services.google.media_kit_client_secret' => 'client-secret',
+            'services.google.search_console_site' => 'sc-domain:example.com',
+        ]);
+        Http::fake([
+            'oauth2.googleapis.com/*' => Http::sequence()
+                ->push(['refresh_token' => 'refresh-1', 'access_token' => 'a'])
+                ->push(['access_token' => 'access-2']),
+            'www.googleapis.com/webmasters/*' => Http::response(['rows' => [['keys' => ['primary question'], 'clicks' => 5, 'impressions' => 50, 'ctr' => 0.1, 'position' => 4]]]),
+        ]);
+        $admin = User::factory()->admin()->create();
+
+        $redirect = $this->actingAs($admin)->get('/admin/google/connect')->assertRedirect()->headers->get('Location');
+        $this->assertStringStartsWith('https://accounts.google.com/o/oauth2/v2/auth?', $redirect);
+        parse_str((string) parse_url($redirect, PHP_URL_QUERY), $query);
+        $this->assertSame('offline', $query['access_type']);
+
+        $this->actingAs($admin)->get('/admin/google/callback?code=abc&state='.$query['state'])->assertRedirect('/admin/media-kit');
+        $this->assertTrue(GoogleInsights::connectedWithOauth());
+
+        $this->actingAs($admin)->get('/admin/media-kit')->assertOk()->assertSee('primary question');
+        Http::assertSent(fn ($request): bool => ($request['grant_type'] ?? null) === 'refresh_token' && $request['refresh_token'] === 'refresh-1');
+    }
+
+    public function test_google_callback_rejects_a_wrong_state(): void
+    {
+        $this->actingAs(User::factory()->admin()->create())
+            ->withSession(['media-kit-google-state' => 'right'])
+            ->get('/admin/google/callback?code=abc&state=wrong')
+            ->assertRedirect('/admin/media-kit');
+
+        $this->assertFalse(GoogleInsights::connectedWithOauth());
     }
 }

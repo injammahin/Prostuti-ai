@@ -37,7 +37,10 @@ return [
 
     'google' => [
         'client_id' => env('GOOGLE_CLIENT_ID'),
-        // Admin media kit: a service account key (path to the JSON file, or the JSON itself).
+        // Admin media kit: an OAuth client (redirect URI https://<site>/admin/google/callback), connected once from the page …
+        'media_kit_client_id' => env('GOOGLE_MEDIA_KIT_CLIENT_ID'),
+        'media_kit_client_secret' => env('GOOGLE_MEDIA_KIT_CLIENT_SECRET'),
+        // … or a service account key (path to the JSON file, or the JSON itself).
         'service_account' => env('GOOGLE_SERVICE_ACCOUNT'),
         // e.g. sc-domain:bd3schools.com or https://bd3schools.com/
         'search_console_site' => env('GOOGLE_SEARCH_CONSOLE_SITE'),

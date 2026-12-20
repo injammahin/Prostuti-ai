@@ -3,15 +3,17 @@
 namespace App\Services;
 
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Storage;
 use RuntimeException;
 use Throwable;
 
 /**
  * Live numbers from Google Search Console and Google Analytics 4 for the admin media kit.
  *
- * Signs in with a Google Cloud service account (a JSON key file) without any extra package: the
- * service account's e-mail must be added as a user in Search Console and in the GA4 property.
+ * Signs in with the admin's own Google account (an OAuth client, connected once from the media kit; the
+ * refresh token is kept encrypted in private storage), or with a service account key file. No extra package.
  */
 class GoogleInsights
 {
@@ -19,9 +21,65 @@ class GoogleInsights
 
     private const CACHE_MINUTES = 30;
 
+    private const TOKEN_FILE = 'google-media-kit.token';
+
     public static function hasKey(): bool
     {
-        return self::credentials() !== null;
+        return self::refreshToken() !== null || self::credentials() !== null;
+    }
+
+    /** The OAuth client is set in .env, so the admin can connect a Google account. */
+    public static function oauthReady(): bool
+    {
+        return filled(config('services.google.media_kit_client_id')) && filled(config('services.google.media_kit_client_secret'));
+    }
+
+    public static function authorizationUrl(string $redirectUri, string $state): string
+    {
+        return 'https://accounts.google.com/o/oauth2/v2/auth?'.http_build_query([
+            'client_id' => config('services.google.media_kit_client_id'),
+            'redirect_uri' => $redirectUri,
+            'response_type' => 'code',
+            'scope' => self::SCOPES,
+            'access_type' => 'offline',
+            'prompt' => 'consent',
+            'include_granted_scopes' => 'true',
+            'state' => $state,
+        ]);
+    }
+
+    /** Swaps the code Google sent back for a refresh token and keeps it. */
+    public static function connect(string $code, string $redirectUri): void
+    {
+        $response = Http::asForm()->timeout(30)->post('https://oauth2.googleapis.com/token', [
+            'code' => $code,
+            'client_id' => config('services.google.media_kit_client_id'),
+            'client_secret' => config('services.google.media_kit_client_secret'),
+            'redirect_uri' => $redirectUri,
+            'grant_type' => 'authorization_code',
+        ]);
+
+        $refreshToken = $response->json('refresh_token');
+
+        if ($response->failed() || ! $refreshToken) {
+            throw new RuntimeException('Google: '.($response->json('error_description') ?? 'no refresh token was returned, remove the app\'s access in your Google account and try again.'));
+        }
+
+        Storage::disk('local')->put(self::TOKEN_FILE, Crypt::encryptString((string) $refreshToken));
+        Cache::forget('media-kit:google-token');
+        self::forget();
+    }
+
+    public static function disconnect(): void
+    {
+        Storage::disk('local')->delete(self::TOKEN_FILE);
+        Cache::forget('media-kit:google-token');
+        self::forget();
+    }
+
+    public static function connectedWithOauth(): bool
+    {
+        return self::refreshToken() !== null;
     }
 
     public static function searchConsoleReady(): bool
@@ -252,6 +310,21 @@ class GoogleInsights
     private static function token(): string
     {
         return Cache::remember('media-kit:google-token', now()->addMinutes(50), function (): string {
+            if ($refreshToken = self::refreshToken()) {
+                $response = Http::asForm()->timeout(30)->post('https://oauth2.googleapis.com/token', [
+                    'client_id' => config('services.google.media_kit_client_id'),
+                    'client_secret' => config('services.google.media_kit_client_secret'),
+                    'refresh_token' => $refreshToken,
+                    'grant_type' => 'refresh_token',
+                ]);
+
+                if ($response->failed()) {
+                    throw new RuntimeException('Google sign-in: '.($response->json('error_description') ?? $response->status()).'. Connect Google again.');
+                }
+
+                return (string) $response->json('access_token');
+            }
+
             $credentials = self::credentials() ?? throw new RuntimeException('Google service account key is missing.');
             $encode = fn (string $value): string => rtrim(strtr(base64_encode($value), '+/', '-_'), '=');
             $now = time();
@@ -278,6 +351,17 @@ class GoogleInsights
 
             return (string) $response->json('access_token');
         });
+    }
+
+    private static function refreshToken(): ?string
+    {
+        try {
+            return Storage::disk('local')->exists(self::TOKEN_FILE)
+                ? Crypt::decryptString(Storage::disk('local')->get(self::TOKEN_FILE))
+                : null;
+        } catch (Throwable) {
+            return null;
+        }
     }
 
     /**

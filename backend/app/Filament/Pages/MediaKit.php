@@ -52,6 +52,19 @@ class MediaKit extends Page
     protected function getHeaderActions(): array
     {
         return [
+            Action::make('connect')
+                ->label(GoogleInsights::connectedWithOauth() ? 'Reconnect Google' : 'Connect Google')
+                ->icon(Heroicon::OutlinedLink)
+                ->color(GoogleInsights::connectedWithOauth() ? 'gray' : 'primary')
+                ->visible(GoogleInsights::oauthReady())
+                ->url(route('filament.admin.google.connect')),
+            Action::make('disconnect')
+                ->label('Disconnect')
+                ->icon(Heroicon::OutlinedXMark)
+                ->color('danger')
+                ->requiresConfirmation()
+                ->visible(GoogleInsights::connectedWithOauth())
+                ->action(fn () => GoogleInsights::disconnect()),
             Action::make('refresh')
                 ->label('Refresh from Google')
                 ->icon(Heroicon::OutlinedArrowPath)
@@ -80,7 +93,7 @@ class MediaKit extends Page
             'ga' => GoogleInsights::analytics($this->days),
             'realtime' => GoogleInsights::realtimeUsers(),
             'hasKey' => GoogleInsights::hasKey(),
-            'serviceEmail' => GoogleInsights::serviceAccountEmail(),
+            'oauthReady' => GoogleInsights::oauthReady(),
             'gscReady' => GoogleInsights::searchConsoleReady(),
             'gaReady' => GoogleInsights::analyticsReady(),
             'own' => [

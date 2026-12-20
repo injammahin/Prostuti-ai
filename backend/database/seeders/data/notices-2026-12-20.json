@@ -1,0 +1,184 @@
+{
+  "create": [
+    {
+      "publish": true,
+      "slug": "bbs-job-circular-2026-196-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Bangladesh Bureau of Statistics (BBS)",
+      "org_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)",
+      "url": "https://bbs.gov.bd",
+      "apply_url": "https://bbs.teletalk.com.bd",
+      "published_on": "2026-12-16",
+      "apply_from": "2026-12-17",
+      "apply_until": "2026-12-31",
+      "title": "196 posts: Statistical Assistant, Junior Statistical Assistant and others",
+      "title_bn": "বিবিএস নিয়োগ বিজ্ঞপ্তি ২০২৬: ১৯৬ পদ",
+      "vacancies": "196",
+      "posts": [
+        {"name": "Statistical Assistant (পরিসংখ্যান সহকারী)", "grade": "13", "vacancies": "24"},
+        {"name": "Junior Statistical Assistant (জুনিয়র পরিসংখ্যান সহকারী)", "grade": "13", "vacancies": "45"},
+        {"name": "Other posts (15 types, see the official circular)", "grade": "13-20", "vacancies": "127"}
+      ],
+      "eligibility": "Qualifications differ by post; see the official circular for each of the 17 post types. Grade 13 posts pay Tk 24,000 to 58,000.",
+      "age_limit": "18 to 32 years on 1 December 2026.",
+      "fee": "Post no. 1-14: Tk 112; post no. 15-17: Tk 56 (Teletalk SMS within 72 hours).",
+      "how_to_apply": [
+        "Go to bbs.teletalk.com.bd between 17 December 2026 (10:00 am) and 31 December 2026 (5:00 pm).",
+        "Fill in the form and upload your photo and signature.",
+        "Pay the fee by SMS from a Teletalk prepaid number within 72 hours.",
+        "Keep the applicant copy, user ID and password for the admit card."
+      ],
+      "summary": "The Bangladesh Bureau of Statistics (BBS) will recruit 196 people in grades 13 to 20, including 24 Statistical Assistants and 45 Junior Statistical Assistants (grade 13, Tk 24,000 to 58,000). Age limit: 18 to 32 years on 1 December 2026. Online applications run from 17 December 2026, 10:00 am to 31 December 2026, 5:00 pm. Check the official circular for the full post list and qualifications.",
+      "summary_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরো ১৩ থেকে ২০তম গ্রেডে ১৯৬ জন নিয়োগ দেবে। এর মধ্যে পরিসংখ্যান সহকারী ২৪ জন ও জুনিয়র পরিসংখ্যান সহকারী ৪৫ জন (১৩তম গ্রেড, ২৪,০০০–৫৮,০০০ টাকা)। বয়স ১ ডিসেম্বর ২০২৬ তারিখে ১৮–৩২ বছর। আবেদন ফি ১–১৪ নম্বর পদে ১১২ টাকা, ১৫–১৭ নম্বর পদে ৫৬ টাকা। অনলাইনে আবেদন ১৭ ডিসেম্বর সকাল ১০টা থেকে ৩১ ডিসেম্বর ২০২৬ বিকেল ৫টা পর্যন্ত। পূর্ণ পদতালিকা ও যোগ্যতা অফিসিয়াল বিজ্ঞপ্তিতে দেখুন।",
+      "meta_description": "BBS job circular 2026: 196 posts in grades 13-20. Age 18-32, fee Tk 112/56. Apply online at bbs.teletalk.com.bd by 31 December 2026, 5 pm."
+    },
+    {
+      "publish": true,
+      "slug": "djmu-job-circular-2026-14-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Directorate of July Mass Uprising (DJMU)",
+      "org_bn": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "url": "https://djmu.gov.bd",
+      "apply_url": "https://djmu.teletalk.com.bd",
+      "published_on": "2026-12-16",
+      "apply_from": "2026-12-20",
+      "apply_until": "2027-01-20",
+      "title": "14 posts in 6 categories (grades 11-20)",
+      "title_bn": "জুলাই গণঅভ্যুত্থান অধিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬: ১৪ পদ",
+      "vacancies": "14",
+      "posts": [
+        {"name": "Assistant Accounts Officer (সহকারী হিসাবরক্ষণ কর্মকর্তা)", "grade": "11", "vacancies": "1"},
+        {"name": "Computer Operator (কম্পিউটার অপারেটর)", "grade": "13", "vacancies": "2"},
+        {"name": "Senior Assistant (উচ্চমান সহকারী)", "grade": "14", "vacancies": "2"},
+        {"name": "Office Assistant-cum-Computer Typist (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)", "grade": "16", "vacancies": "3"},
+        {"name": "Driver (গাড়িচালক)", "grade": "16", "vacancies": "2"},
+        {"name": "Office Assistant (অফিস সহায়ক)", "grade": "20", "vacancies": "4"}
+      ],
+      "eligibility": "Assistant Accounts Officer: master's, or 2nd class bachelor's (Hons) in Business Administration/Commerce, with computer skills. Computer Operator: bachelor's (Hons) in Science, typing 25 wpm Bangla / 30 wpm English. Senior Assistant: at least 2nd class bachelor's, typing 25/30 wpm. Office Assistant-cum-Computer Typist: HSC (2nd division), typing 20/20 wpm. Driver: SSC and a light-vehicle licence. Office Assistant: SSC or equivalent.",
+      "age_limit": "18 to 32 years on 1 December 2026. Affidavits are not accepted.",
+      "fee": "Grade 11: Tk 168; grades 13-16: Tk 112; grade 20 and disadvantaged candidates: Tk 56. Pay with two Teletalk SMS to 16222 within 72 hours.",
+      "how_to_apply": [
+        "Go to djmu.teletalk.com.bd between 20 December 2026 (10:00 am) and 20 January 2027 (5:00 pm).",
+        "Fill in the form and upload your photo and signature.",
+        "Send the two Teletalk SMS to 16222 and pay the fee within 72 hours.",
+        "Keep the applicant copy, user ID and password for the admit card."
+      ],
+      "summary": "The Directorate of July Mass Uprising (Ministry of Liberation War Affairs) will hire 14 people in 6 post categories, grades 11 to 20 (Tk 20,000 to 60,500). Posts: Assistant Accounts Officer (1), Computer Operator (2), Senior Assistant (2), Office Assistant-cum-Computer Typist (3), Driver (2) and Office Assistant (4). Age 18 to 32 on 1 December 2026. Apply online from 20 December 2026, 10:00 am to 20 January 2027, 5:00 pm. Memo no. 48.04.0000.000.000.0001.11.0038.26-369.",
+      "summary_bn": "মুক্তিযুদ্ধ বিষয়ক মন্ত্রণালয়ের জুলাই গণঅভ্যুত্থান অধিদপ্তর ৬ ক্যাটাগরিতে ১৪ জন নিয়োগ দেবে (১১–২০তম গ্রেড)। পদ: সহকারী হিসাবরক্ষণ কর্মকর্তা ১, কম্পিউটার অপারেটর ২, উচ্চমান সহকারী ২, অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক ৩, গাড়িচালক ২, অফিস সহায়ক ৪। বয়স ১ ডিসেম্বর ২০২৬ তারিখে ১৮–৩২ বছর (এফিডেভিট গ্রহণযোগ্য নয়)। আবেদন ফি ১৬৮/১১২/৫৬ টাকা। অনলাইনে আবেদন ২০ ডিসেম্বর ২০২৬ সকাল ১০টা থেকে ২০ জানুয়ারি ২০২৭ বিকেল ৫টা পর্যন্ত, djmu.teletalk.com.bd ঠিকানায়।",
+      "meta_description": "DJMU job circular 2026: 14 posts, grades 11-20. Age 18-32, fee Tk 56-168. Apply at djmu.teletalk.com.bd, 20 Dec 2026 to 20 Jan 2027."
+    },
+    {
+      "publish": true,
+      "slug": "dc-office-jashore-job-circular-2026-43-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Deputy Commissioner's Office, Jashore",
+      "org_bn": "জেলা প্রশাসকের কার্যালয়, যশোর",
+      "url": "https://jashore.gov.bd",
+      "apply_url": "https://dcjashore.teletalk.com.bd",
+      "published_on": "2026-11-30",
+      "apply_from": "2026-12-02",
+      "apply_until": "2026-12-31",
+      "title": "43 posts: Office Assistant and Security Guard",
+      "title_bn": "যশোর ডিসি অফিস নিয়োগ বিজ্ঞপ্তি ২০২৬: ৪৩ পদ",
+      "vacancies": "43",
+      "posts": [
+        {"name": "Office Assistant (অফিস সহায়ক)", "grade": "20", "vacancies": "42"},
+        {"name": "Security Guard (নিরাপত্তা প্রহরী)", "grade": "20", "vacancies": "1"}
+      ],
+      "eligibility": "Only permanent residents of Jashore district may apply. Those who applied under the earlier circular need not apply again.",
+      "how_to_apply": [
+        "Go to dcjashore.teletalk.com.bd between 2 December 2026 (10:00 am) and 31 December 2026 (5:00 pm).",
+        "Applications are accepted online only; direct or postal applications are rejected.",
+        "Pay the fee by Teletalk SMS within 72 hours and keep the applicant copy."
+      ],
+      "summary": "The Deputy Commissioner's Office, Jashore will hire 43 people: 42 Office Assistants and 1 Security Guard (grade 20). Only permanent residents of Jashore district can apply, online only, until 31 December 2026, 5:00 pm. Candidates who applied under the earlier circular do not need to reapply.",
+      "summary_bn": "যশোর জেলা প্রশাসকের কার্যালয়ে ৪৩ জন নিয়োগ: অফিস সহায়ক ৪২ ও নিরাপত্তা প্রহরী ১ (২০তম গ্রেড)। শুধু যশোর জেলার স্থায়ী বাসিন্দারা ৩১ ডিসেম্বর ২০২৬ বিকেল ৫টা পর্যন্ত অনলাইনে আবেদন করতে পারবেন। আগের বিজ্ঞপ্তিতে যাঁরা আবেদন করেছেন, তাঁদের নতুন করে আবেদন করতে হবে না।",
+      "meta_description": "Jashore DC Office job circular 2026: 42 Office Assistant, 1 Security Guard. Jashore residents only. Apply at dcjashore.teletalk.com.bd by 31 Dec."
+    },
+    {
+      "publish": true,
+      "slug": "dc-office-rajshahi-job-circular-2026-9-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Deputy Commissioner's Office, Rajshahi",
+      "org_bn": "জেলা প্রশাসকের কার্যালয়, রাজশাহী",
+      "url": "https://rajshahi.gov.bd",
+      "apply_url": "https://dcrajshahi.teletalk.com.bd",
+      "published_on": "2026-12-08",
+      "apply_from": "2026-12-08",
+      "apply_until": "2026-12-31",
+      "title": "9 posts in 3 categories",
+      "title_bn": "রাজশাহী ডিসি অফিস নিয়োগ বিজ্ঞপ্তি ২০২৬: ৯ পদ",
+      "vacancies": "9",
+      "eligibility": "Only permanent residents of Rajshahi district may apply. Post names, grades and qualifications are in the official circular.",
+      "how_to_apply": [
+        "Go to dcrajshahi.teletalk.com.bd and apply by 31 December 2026 (5:00 pm).",
+        "Pay the fee by Teletalk SMS within 72 hours and keep the applicant copy."
+      ],
+      "summary": "The Deputy Commissioner's Office, Rajshahi will hire 9 people in 3 post categories. Only permanent residents of Rajshahi district can apply, online until 31 December 2026, 5:00 pm. Read the official circular for post names, grades and qualifications before applying.",
+      "summary_bn": "রাজশাহী জেলা প্রশাসকের কার্যালয়ে ৩ ক্যাটাগরিতে ৯ জন নিয়োগ দেওয়া হবে। শুধু রাজশাহী জেলার স্থায়ী বাসিন্দারা ৩১ ডিসেম্বর ২০২৬ বিকেল ৫টা পর্যন্ত অনলাইনে আবেদন করতে পারবেন। পদের নাম, গ্রেড ও যোগ্যতা অফিসিয়াল বিজ্ঞপ্তিতে দেখে নিন।",
+      "meta_description": "Rajshahi DC Office job circular 2026: 9 posts in 3 categories for Rajshahi residents. Apply at dcrajshahi.teletalk.com.bd by 31 December 2026."
+    },
+    {
+      "publish": false,
+      "slug": "ministry-of-religious-affairs-job-circular-2026-10-posts",
+      "type": "circular",
+      "category": "govt",
+      "org": "Ministry of Religious Affairs",
+      "org_bn": "ধর্ম বিষয়ক মন্ত্রণালয়",
+      "url": "https://mora.gov.bd",
+      "published_on": "2026-12-18",
+      "apply_until": "2027-01-10",
+      "title": "10 posts",
+      "title_bn": "ধর্ম বিষয়ক মন্ত্রণালয় নিয়োগ বিজ্ঞপ্তি ২০২৬: ১০ পদ",
+      "vacancies": "10",
+      "summary": "The Ministry of Religious Affairs has published a circular for 10 posts. Applications close on 10 January 2027. Post names, grades, age limit, fee and the apply link are in the official circular on mora.gov.bd.",
+      "summary_bn": "ধর্ম বিষয়ক মন্ত্রণালয়ে ১০টি পদে নিয়োগ বিজ্ঞপ্তি। আবেদনের শেষ তারিখ ১০ জানুয়ারি ২০২৭। পদের নাম, গ্রেড, বয়স, ফি ও আবেদনের লিংক mora.gov.bd-এর অফিসিয়াল বিজ্ঞপ্তিতে দেখুন।",
+      "meta_description": "Ministry of Religious Affairs job circular 2026: 10 posts. Apply by 10 January 2027. See the official circular on mora.gov.bd."
+    }
+  ],
+  "update": [
+    {
+      "slug": "50th-bcs-final-result-status",
+      "type": "result",
+      "status": "result",
+      "url": "https://bpsc.gov.bd",
+      "title": "50th BCS final result: 1,879 recommended (1,434 cadre, 445 non-cadre)",
+      "title_bn": "৫০তম বিসিএসের চূড়ান্ত ফল প্রকাশ: ১,৮৭৯ জন সুপারিশপ্রাপ্ত",
+      "summary": "BPSC published the 50th BCS final result on 15 December 2026. 1,879 candidates are provisionally recommended: 1,434 for cadre posts and 445 for non-cadre posts. To check: open bpsc.gov.bd or bpsc.teletalk.com.bd, go to the notice/result section, download the 50th BCS final result PDF and search your registration number (Ctrl+F).",
+      "summary_bn": "১৫ ডিসেম্বর ২০২৬ পিএসসি ৫০তম বিসিএসের চূড়ান্ত ফল প্রকাশ করেছে। ১,৮৭৯ জন সাময়িকভাবে সুপারিশপ্রাপ্ত: ক্যাডারে ১,৪৩৪ ও নন-ক্যাডারে ৪৪৫ জন। ফল দেখতে bpsc.gov.bd বা bpsc.teletalk.com.bd-এর নোটিশ/ফলাফল অংশ থেকে PDF নামিয়ে রেজিস্ট্রেশন নম্বর খুঁজুন (Ctrl+F)।",
+      "meta_description": "50th BCS final result 2026: BPSC recommended 1,879 candidates (1,434 cadre, 445 non-cadre) on 15 Dec. How to download the result PDF."
+    },
+    {
+      "slug": "52nd-bcs-circular-status",
+      "title": "52nd BCS circular: still not published (update 20 December)",
+      "title_bn": "৫২তম বিসিএসের বিজ্ঞপ্তি এখনো প্রকাশ হয়নি (২০ ডিসেম্বর হালনাগাদ)",
+      "summary": "A PSC member had said the 52nd BCS circular could come on 14 or 15 December, but it has not been published as of 20 December 2026. PSC sources say it can come in December only after the vacancy requisition arrives from the Ministry of Public Administration. It is expected to be a general BCS, with the preliminary planned for the last week of March 2027. This is not an official announcement; we will update this page as soon as BPSC publishes the circular.",
+      "summary_bn": "১৪ বা ১৫ ডিসেম্বর বিজ্ঞপ্তি আসার কথা বলা হলেও ২০ ডিসেম্বর ২০২৬ পর্যন্ত ৫২তম বিসিএসের বিজ্ঞপ্তি প্রকাশ হয়নি। জনপ্রশাসন মন্ত্রণালয় থেকে শূন্য পদের চাহিদাপত্র এলেই ডিসেম্বরে বিজ্ঞপ্তি দেওয়া সম্ভব বলে পিএসসি সূত্র জানিয়েছে। এটি সাধারণ বিসিএস হওয়ার সম্ভাবনাই বেশি; প্রিলিমিনারি মার্চ ২০২৭-এর শেষ সপ্তাহে নেওয়ার পরিকল্পনা আছে। এটি অফিসিয়াল ঘোষণা নয়; বিজ্ঞপ্তি প্রকাশ হলেই এই পাতা হালনাগাদ করা হবে।",
+      "meta_description": "৫২তম বিসিএস বিজ্ঞপ্তি কবে? Not published as of 20 Dec 2026. PSC is waiting for the vacancy requisition; preliminary planned for late March 2027."
+    },
+    {
+      "slug": "8th-ntrca-heads-viva-2026",
+      "title": "NTRCA head & assistant head viva over: result soon, posting not decided",
+      "title_bn": "প্রতিষ্ঠান প্রধান ও সহকারী প্রধান নিয়োগ: মৌখিক পরীক্ষার ফল শিগগিরই, পদায়নের সিদ্ধান্ত হয়নি",
+      "summary": "The 36-day viva for head, assistant head, principal, vice-principal, superintendent and assistant superintendent posts ran from 15 October to 9 December 2026, and 14,942 MCQ-qualified candidates took part. NTRCA says the result is being prepared and will be published soon; no date was announced as of 19 December. It is not yet decided whether selected candidates will be posted before or after the private teacher transfer process ends.",
+      "summary_bn": "প্রতিষ্ঠান প্রধান, সহকারী প্রধান, অধ্যক্ষ, উপাধ্যক্ষ, সুপার ও সহকারী সুপার পদে ১৫ অক্টোবর থেকে ৯ ডিসেম্বর ২০২৬ পর্যন্ত ৩৬ দিনের মৌখিক পরীক্ষায় ১৪,৯৪২ জন অংশ নেন। এনটিআরসিএ জানিয়েছে ফল তৈরি হচ্ছে, শিগগিরই প্রকাশ হবে; ১৯ ডিসেম্বর পর্যন্ত তারিখ ঘোষণা হয়নি। বেসরকারি শিক্ষক বদলি প্রক্রিয়ার আগে না পরে পদায়ন হবে, সে সিদ্ধান্ত এখনো হয়নি।",
+      "meta_description": "NTRCA head & assistant head viva result: viva ended 9 Dec with 14,942 candidates. Result expected soon; posting decision pending."
+    },
+    {
+      "slug": "51st-bcs-special-exam-held-result-2026",
+      "title": "51st BCS (Special) MCQ result: expected soon",
+      "title_bn": "৫১তম বিশেষ বিসিএস এমসিকিউ ফল: শিগগিরই প্রত্যাশিত",
+      "summary": "The 51st BCS (Special) MCQ test for 5,000 posts was held on 11 December 2026 (10 am to 12 pm, 25 Dhaka centres). PSC has not announced a result date yet; some news outlets expect it around 20 December. Those who pass will sit a 100-mark viva. Check bpsc.gov.bd and bpsc.teletalk.com.bd for the result.",
+      "summary_bn": "৫,০০০ পদের ৫১তম বিশেষ বিসিএসের এমসিকিউ পরীক্ষা ১১ ডিসেম্বর ২০২৬ (সকাল ১০টা–দুপুর ১২টা, ঢাকার ২৫টি কেন্দ্রে) অনুষ্ঠিত হয়েছে। পিএসসি এখনো ফলের তারিখ ঘোষণা করেনি; কিছু সংবাদমাধ্যম ২০ ডিসেম্বরের কাছাকাছি ফল আশা করছে। উত্তীর্ণদের ১০০ নম্বরের মৌখিক পরীক্ষা হবে। ফল দেখুন bpsc.gov.bd ও bpsc.teletalk.com.bd-এ।",
+      "meta_description": "৫১তম বিশেষ বিসিএস ফল: MCQ held 11 Dec 2026 for 5,000 posts. Result date not yet announced. How to check on bpsc.gov.bd."
+    }
+  ]
+}

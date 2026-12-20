@@ -1,0 +1,444 @@
+{
+ "exam": "৩৪তম বিসিএস লিখিত",
+ "number": 34,
+ "year": "2014",
+ "answers_by": "নিজস্ব সমাধান; BPSC লিখিত পরীক্ষার উত্তর প্রকাশ করে না",
+ "missing_subjects": [
+  "গাণিতিক যুক্তি",
+  "মানসিক দক্ষতা"
+ ],
+ "subjects": [
+  {
+   "key": "bangla",
+   "name": "বাংলা",
+   "papers": [
+    {
+     "head": [
+      "২৯৪",
+      "থায়ামিন",
+      "বাংলা প্রথম পত্র",
+      "বিষয় কোডঃ ০০১",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "[দ্রষ্টব্যঃ- ডান পাশে উল্লিখিত সংখ্যা প্রশ্নের পূর্ণমান জ্ঞাপক।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "(ক) বাক্যগুলো শুদ্ধ করুনঃ ১/২ x ১২ = ৬\n(১) তিনি স্বচ্ছল পরিবারের সন্তান।\n(২) এ খবরটি অত্যান্ত বেদনাদায়ক।\n(৩) মুখস্তবিদ্যা পরিহার করা দরকার।\n(৪) তিনি পৈত্রিক ভিটায় বসবাস করেন।\n(৫) সুশিক্ষিত ব্যক্তি মাত্রই সশিক্ষিত।\n(৬) এটি একটি অনুবাদিত গ্রন্থ।\n(৭) আমি অপমান হয়েছি।\n(৮) এ ব্যক্তি সকলের মাঝে বয়স্ক।\n(৯) এ তো তার দূর্লভ সৌভাগ্য।\n(১০) তোমার সঙ্গে আমার একটা গোপন পরামর্শ আছে।\n(১১) বালকটি আরোগ্য হয়েছে।\n(১২) সাভার ট্র্যাজেডির শোকসভায় বিশিষ্ট বুদ্ধিজীবি, বিজ্ঞানী, দার্শনিক প্রমুখগণ শ্রদ্ধাঞ্জলী নিবেদন করেন।\n(খ) যথার্থ শব্দ বা শব্দগুচ্ছ দ্বারা শূন্যস্থান পূরণ করুন: ১ x ৬ = ৬\n(১) সুখের দিনে অমন ——— মাছি কত দেখা যায়।\n(২) পরীক্ষায় পাস করার জন্য সে ——— পণ করেছে।\n(৩) তার সঙ্গে ———- দেখা হয়।\n(৪) তাঁর অকাল মৃত্যু এ সংসারে ———– হয়ে দেখা দিল।\n(৫) ছলের টাকা ———- যায়।\n(৬) আমার কাঁধে ভারী জোয়াল, তুমি তো ভাই ———- ।\n(গ) ছয়টি বাক্যে প্রবাদটির নিহিতার্থ ব্যাখ্যা করুন: ১ x ৬ = ৬\nআগে-পিছে লন্ঠন, কাজের বেলা ঠন্ঠন্!\n(ঘ) বাগধারা ব্যবহার করে বাক্যরচনা করুন: ১ x ৬ = ৬\nটনক নড়া; ডামাডোল; কাষ্ঠহাসি; গোড়ায়; লেফাফা দুরস্ত; লেজে গোবরে।\n(ঙ) বাংলা পরিভাষা লিখুন: ১ x ৬ = ৬\nAbrogate; Booking; Bibliography; Execute; Agenda; Deed.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "ভাব-সম্প্রসারণ করুন: ২০\nমানুষের মৃত্যু হলে তবুও মানব থেকে যায়।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "সারমর্ম লিখুন: ১০ x ২ = ২০\n(ক) হে চিরদীপ্ত, সুপ্তি ভাসাও\nজাগার গানে;\nতোমার শিখাটি উঠুক জ্বলিয়া\nসবার প্রাণে।\nছায়া ফেলিয়াছে প্রলয়ের নিশা,\nআঁধারে ধরণী হারায়েছে দিশা।\nতুমি দাও বুকে অমৃতের তৃষা\nআলোর ধ্যানে!\nধ্বংস তিলক আঁকে চক্রীরা\nবিশ্ব-ভালে।\nহৃদয় ধর্ম বাঁধা পরিয়াছে\nস্বার্থ-জালে।\n(খ) নিন্দুকেওে বাসি আমি সবার চেয়ে ভালো\nযুগ জনমের বন্ধু আমার আঁধার ঘরের আলো।\nসবাই মোরে ছাড়তে পারে বন্ধু যারা আছে\nনিন্দুক সে তো ছায়ার মত থাকবে পাছে পাছে।\nবিশ্বজনে নিঃস্ব কওে পবিত্রতা আনে\nসাধকজনে বিস্তারিতে তার মত কে জানে?",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "অতি সংক্ষেপে উত্তর লিখুন: ২ x ১৫ = ৩০\n(ক) ‘চর্যাপদ’ কত সালে এবং কোন স্থান থেকে উদ্ধার করা হয়?\n(খ) বাংলা লিপির উৎস কি?\n(গ) ‘মোসলেম ভারত’ পত্রিকার সম্পাদক কে ছিলেন?\n(ঘ) ‘চন্ডীদাস সমস্যা’ কী?\n(ঙ) আরাকান রাজসভায় বাংলা সাহিত্য চর্চা করেছেন এমন দুই জন লেখকের নাম লিখুন।\n(চ) বাংলা সাহিত্যে ‘ভোরের পাখি’ কে? কেন তাঁকে ভোরের পাখি বলা হয়েছে?\n(ছ) ঈশ্বরচন্দ্র বিদ্যাসাগরের প্রকৃত নাম কী? কোন প্রতিষ্ঠান থেকে তিনি ‘বিদ্যাসাগর’ উপাধি\nলাভ করেন?\n(জ) বৈশ্বিক প্রেক্ষাপটে প্রতিনিধিত্বশীল চারটি ভাষাগোষ্ঠীর নাম লিখুন।\n(ঝ) রবীন্দ্রনাথ ঠাকুরের চারটি নাটকের নাম লিখুন।\n(ঞ) বঙ্কিমচন্দ্রের ত্রয়ী উপন্যাসের নাম লিপিবদ্ধ করুন।\n(ট) বাংলাদেশে প্রথম কোথায় ও কবে ছাপাখানা প্রতিষ্ঠিত হয়েছিল?\n(ঠ) ‘মজলুম আদিব’ কে? এ নামে তিনি কোন গ্রন্থ রচনা করেন?\n(ড) রশীদ করীমের চারটি উপন্যাসের নাম লিখুন।\n(ঢ) ‘পৃথক পলঙ্কে’র লেখক কে? তিনি কোন সনে মৃত্যুবরণ করেন?\n(ণ) ‘বুদ্ধিবৃত্তির নতুন বিন্যাস’ কী? এর লেখক কে?",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-written-bangla-1st-paper/"
+    },
+    {
+     "head": [
+      "২৯৬",
+      "দানিয়ুব",
+      "বাংলা দ্বিতীয় পত্র",
+      "বিষয় কোডঃ ০০২",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "[দ্রষ্টব্যঃ- প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যে কোনো একটি বিষয়ে রচনা লিখুনঃ- ৪০\n(ক) বাংলাদেশ রাষ্ট্রের উত্থানে নারীর অবদান;\n(খ) তথ্য-প্রযুক্তি ও নতুন গণমাধ্যম;\n(গ) বাংলাদেশের পোশাক-শিল্পে বৈদেশিক বিনিয়োগঃ সংকট ও সম্ভাবনা;\n(ঘ) রবীন্দ্রনাথ ঠাকুরঃ কবি ও কর্মী;\n(ঙ) বিকেন্দ্রীকরণ ও পল্লী-উন্নয়ন।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "বন্ধনীর মধ্যে বর্ণিত সঙ্কেতের ইঈিতে একটি প্রবন্ধ লিখুনঃ- ৪০\n(ক) জনসংখ্যা সমস্যা জন-সম্পদে রূপান্তরে কর্মমুখী শিক্ষাঃ\n(কর্মমুখী শিক্ষা কী? বর্তমান শিক্ষা ব্যবস্থা; কর্মমুখী শিক্ষার গুরুত্ব;\nবাংলাদেশে কর্মমুখী শিক্ষার বর্তমান পরিস্থিতি; যৃগোপযোগী নতুন নতুন\nক্ষেত্রে কর্মমুখী শিক্ষার প্রসার; প্রশিক্ষিত জন-সম্পদের কর্মসংস্থানের\nউদ্যোগ; শ্রম বাজাওে প্রশিক্ষিত জন-সম্পদের ভূমিকা।)\n(খ) সাম্প্রদায়িক সম্প্রীতি ও বাংলাদেশঃ\n(সাম্প্রদায়িকতা; অসাম্প্রদায়িক বাংলাদেশ রাষ্ট্রের জন্ম; ধর্ম নিরপেক্ষতা ও\nবাংলাদেশের সংবিধান; ধর্ম ও রাষ্ট্রের সম্পর্ক; বাংলাদেশে সাম্প্রদায়িক\nসম্প্রীতি; সম্প্রীতির লক্ষ্যে করণীয়।)\n(গ) লৈঙ্গিক সমতাবোধঃ\n(লৈঙ্গিক সমতার ধারণা; কেন নিভাজন; অসমতা কি প্রাকৃতিক?; অসমতার\nউৎসে সমাজের ভূমিকা; সমতা ও সামাজিক প্রগতি; নারী-পুরুষ-যৌথতা ও\nভবিষ্যতের বাংলাদেশ।)",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "যে কোনো একটি বিষয়ে পত্র লিখুনঃ- ২০\n(ক) আপনার এলাকার অনুন্নত শিক্ষা-প্রতিষ্ঠানগুলোর প্রভূত উন্নয়নকারী একজন\nবিদ্যোৎসাহী প্রবীণ শিক্ষকের সংবর্ধনা উপলক্ষে একটি মানপত্র রচনা করুন।\n(খ) আপনার শহরের ঐতিহ্যবাহী বৈশাখী মেলার মাঠ সরকারি স্থাপনার কাজে\nব্যবহার করার সিদ্ধান্ত হওয়ার নাগরিক জীবনে সমন্বয়ধর্মী দেশজ সংস্কৃতির\nচর্চার নেতিবাচক প্রভাব পড়তে পারে-এ আশঙ্কা জানিয়ে এবং মাঠটির\nসংস্কৃতিক গুরুত্ব ব্যাখ্যা করে একে রক্ষার জন্য সংস্কৃতি মন্ত্রণালয়ের সচিবের\nনিকট আবেদনপত্র লিখুন।\n(গ) রাজধানীর কোন বিশিষ্ট পুস্তক প্রকাশক ও বিক্রেতার নিকট বিভাগভিত্তিক\nঅনুমোদিত এজেন্সি চেয়ে আবেদনপত্র লিখুন।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-written-bangla-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "english",
+   "name": "ইংরেজি",
+   "papers": [
+    {
+     "head": [
+      "২৯৫",
+      "আমাজন",
+      "FIRST PAPER",
+      "Subject Code: 003",
+      "Time allowed —3 hours",
+      "Full marks—l00",
+      "[N.B. — The ﬁgures in the right margin indicate full marks. Answer all the questions. ]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "Translate into Bangla:- 20\nMan is liable to some troubles from which society cannot save him—he has always suffered from death, sorrow, disappointments of various kinds and disease, etc. It is only self-conﬁdence and a absolute reliance on God that can save him from them. If he gains self-conﬁdence and devotion to God, even the direct misfortune will not be able to upset him in any way. Strong in his own power, he will face all his troubles with a smiling face. But our students are deprived of this education under the present system. It has to be reintroduced if our men, and for that matter the country, are to be saved.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "Translate into English – 20\nআমরা যে অত্যাধুনিক পৃথিবীর বাসিন্দা সে পৃথিবী আদিম সমাজ ও আমাদের পূর্ব পূরূষদের পৃথিবী থেকে সম্পূর্ন আলাদা। এটি একটি পরষ্পর সম্পর্কিত পৃথিবী যেখানে এক দেশের ঘটনাবলি সহজেই অন্য দেশের ঘটনাবলির উপর প্রভাব বিস্তার করে। কোন দেশে বন্যা, দুর্ভিক্ষ, মহামারী বা মানবিক বিপর্যয় দেখা দিলে তা সাথে সাথে আমাদের গোচরে আসে, বলা যায় – চক্ষের নিমিষে। এ ব্যাপারে সব থেকে কার্যকরী ভূমিকা পালন করে ইন্টারনেট, উপগ্রহ চ্যানেলগুলো ও সংবাদপত্র। এদের কল্যানে সমস্ত পৃথিবী একটি বইশ্বিক গ্রামে পরিনত হয়েছে। হোক সে পৃথিবীর অগম্য প্রত্যন্ত অঞ্চলসমুহ যেমন উত্তর ও দক্ষিন মেরু, গভীর স্বাপদসঙ্কুল অরণ্য যেমন আমাজন ও আফ্রিকা, অজানা রহস্য ঘেরা ঐতিহাসিক ঘটনা যেমন মিশরের পিরামিড অথবা টাইটানিকের সলিল সমাধি, শেষ পর্যন্ত সবকিছুই আমাদের কাছে উন্মোচিত হয়।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "Amplify the idea in one of the following:— 20\n(a) Man is born free but everywhere he is in chains.\n(b) Procrastination is the thief of time.\n(c) ‘The old order changeth yielding place to the new.’",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write a précis of the following passage:- 15\nCultural diversity is the quality of diverse or different cultures, as opposed to monoculture, as in the global monoculture or a homogenization of cultures, akin to cultural decay. For example, before Hawaii was conquered by Europeans, the culturally diverse Hawaiian culture existed in the world and contributed to the world’s cultural diversity. Now Hawaii has been westernized, the vast majority of its culture has been replaced with Western or American culture.\nThe phrase ‘cultural diversity’ can also refer to different cultures having respect for each other’s differences. The phrase ‘cultural diversity’ is sometimes misused to mean the variety of human societies or culture in a speciﬁc region, or in the world as a whole; but these phenomena are multiculturalism rather than cultural diversity.\nBy analogy with biodiversity, which is thought to be essential to the long term survival of life on earth, it can be argued that cultural diversity may be vital for the long term survival of humanity, and that the conservation of indigenous cultures may be as important ‘to mankind as the conservation of species and ecosystem is to life in, general. The general conference of UNESCO took this position in 2001 asserting in article l of the Universal Declaration on Cultural Diversity that cultural diversity is as necessary for humankind as biodiversity is for nature. This position is rejected by some people on several grounds.\nFirstly, like most evolutionary accounts of human nature, the importance of cultural diversity for survival may be an untestable hypothesis, which can neither be proved nor disarmed. Secondly, it can be argued that it is unethical deliberately to conserve less developed societies because this will deny people within those societies the beneﬁts of technological and medical advances, enjoyed by those of us in the developed world.\nIn the same way, it is unethical to promote poverty in undeveloped nations as cultural diversity. It is also unethical to promote all religious practices simply because they contribute to cultural diversity. Particularly, there are some practices that are recognized by the WHO and UN as unethical such as female genital mutilation, burning the widow on the husbands burial pyre, polygamy, human sacriﬁce, etc.",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "Fill in the blanks (any five) :— 5\n(a) He debarred me——— going.\n(b) He was reduced—— skeleton.\n(c) He said this—oath.\n(d) He came———power very soon.\n(e) We set off———the cave again.\n(f) He could not call————my name.\n(g) He is —— sentence of death.",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "Frame sentences with the following expressions (any five) :— 5\n(a) A wolf in sheep’s clothing\n(b) Gift of the gab\n(c) Helter skelter\n(d) Rank and file\n(e) Foot the bill\n(f) Fight shy of\n(g) Carry the day.",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "Correct the following sentences (any five):— 5\n(a) The secretary absented from the meeting.\n(b) Can he play piano?\n(c) The patient was born to the hospital.\n(d) Each man and each boy did their best.\n(e) Everything including the books were bought.\n(f) He made less mistakes than I.\n(g) Can you tell me where does he live?\n(h) I don’t enjoy to look after children.",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "Change the narration of the given sentences (any five):— 5\n(a) The prisoner said to the Judge, “By Allah! I have not stolen the money, I am wrongly accused.’’\n(b) The people said to their Chairman, “Let us repair the road with our own means.”\n(c) The Principal said to the students, “Don’t waste your time in futile argument, listen to your subject teacher if you ﬁnd anything confusing.”\n(d) “Congratulations on your brilliant success!” said Azim to his friend cheerfully.\n(e) “I wish l were a billionaire!” said his father with a deep sigh.\n(f) He said to me, “May you be happy.”\n(g) Alexander said to Porus, “How do you desire to be treated?”",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "Use the correct form of verbs shown in the parentheses:— 5\nThe barbarous Pakistan army (launch) their orgy of blood, death and destruction on the sleeping Bangladesh on the night of 25 March, 1971. They (strike) them with all their military power. They (butcher) thousands of innocent and helpless people on that night. Gradually our freedom ﬁghters started (give) counter attacks. Finally the tyrannical forces (court) ignominious defeat for their savagery.",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-written-english-1st-paper/"
+    },
+    {
+     "head": [
+      "২৯৪",
+      "হালদা",
+      "SECOND PAPER",
+      "Subject Code: 004",
+      "Time allowed—3 hours",
+      "Full marks-100",
+      "[N.B. — The figures in the right margin indicate full marks. Answer all the questions.]",
+      "l. Write an essay on any one of the following:— 30",
+      "(a) Green Revolution;",
+      "(b) Dreams;",
+      "(c) Need for consensus in Nation Building: A Bangladesh Perspective."
+     ],
+     "questions": [
+      {
+       "no": 2,
+       "text": "Write an essay on any one of the following topics according to the given guidelines:— 30\na) Emancipation of Women:\n(i) Introduction\n(ii) What you mean by emancipation of women\n(iii) Why emancipation of women is crucially important for society in general\n(iv) The status of women in the developed world\n(v) The status of women in the underdeveloped and developing societies\n(vi) Why emancipation of women is an imperative in Bangladesh\n(vii) Conclusion\n(b) Political Violence:\n(i) What you mean by violence\n(ii) When violence becomes ‘political’\n(iii) Its manifestations\n(iv) Circumstances leading to political violence\n(v) Reasons advanced for and against it\n(vi) Possible effects of continued political violence on the body-politic ‘\n(vii) Political violence in the Bangladesh perspective\n(viii) Conclusion",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "(a) Write a letter to a friend expressing your anxieties over forces threatening to harm the cherished ideals of our Liberation War. 20\nOr,\n(b) Write a letter to the editor of a newspaper about slums in every city of Bangladesh and solution to the problem.",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write an objective report on any one of the following:— 20\n(a) Fire on a garment factory\n(b) A vote centre\n(c) Cyber cafe",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-english-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "bangladesh",
+   "name": "বাংলাদেশ বিষয়াবলি",
+   "papers": [
+    {
+     "head": [
+      "২৯৪",
+      "বাবুই",
+      "বাংলাদেশ/ প্রথম পত্র",
+      "বিষয় কোডঃ ০০৫",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "[দ্রষ্টব্যঃ- প্রার্থীদিগকে ১নং প্রশ্নের থেকে ৬নং প্রশ্নের মধ্য হতে চারটি এবং অবশিষ্ট প্রশ্নের যে কোনো চারটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "১৮৭১ সাল হতে ২০১১ সাল পর্যন্ত জনগণনাসমূহে প্রপ্ত তথ্য অনুযায়ী এদেশের ডেমোগ্রাফিক বৈশিষ্ট্য বর্ণনা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "বাংলাদেশের অভ্যুদয়ে বাঙালি সংস্কৃতি কিভাবে প্রাণশক্তি হিসেবে কাজ করেছে? ১৫",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "১৯৪৭ উত্তর সময়ে বাংলাদেশ অঞ্চলে বাংলা সাহিত্যের যে বিকাশ সাধিত হয়েছে এর বর্ণনা দিন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "বাংলাদেশে জলসেচন কর্মে জলসম্পদের অপচয় সম্পর্কে বিশদভাবে লিখুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "বাংলাদেশে মানবসম্পন বিকাশে প্রচলিত শিক্ষা ব্যবস্থার তাৎপর্য ব্যাখ্যা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "বাংলাদেশে অর্থনীতির বিকাশের জন্য এ যাবত গৃহীত কৌশল ও নীতিসমূহের সমালোচনামূলক পর্যালোচনা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "টীকা লিখুন (যে কোনো পাঁচটি): – ২ x ৫ = ১০\n(ক) GNP;\n(খ) লোকগীতি;\n(গ) পিন্টমিডিয়া;\n(ঘ) ললিতকলা;\n(ঙ) কাব্যসাহিত্য;\n(চ) সুশীলসমাজ;\n(ছ) নগর সভ্যতা।",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "(ক) সমুদ্রজলস্ফীতি জনিত কারণে বাংলাদেশের কি বিপদ ঘটতে পারে? ৫\n(খ) বৃষ্টিপাত হ্রাসজনিত কারণে বাংলাদেশে এর কি প্রভাব পড়তে পারে? ৫",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "(ক) বাংলাদেশে পরমাণু বিদ্যুতের সম্ভাবনা কি? ৫\n(খ) বাংলাদেশের তাপবিদ্যুৎ কেন্দ্রগুলো ভবিষ্যতে কি সঙ্কটে পড়তে পারে? ৫",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "(ক) বাংলাদেশে কি কি পরমাণু খনিজ আছে? ২\n(খ) অ্যাপারেল্স্ উৎপাদনে বাংলাদেশের অবস্থান কি? ২\n(গ) চিনি শোধন শিল্পে বাংলাদেশের সাফল্য কি? ২\n(ঘ) বন্যপ্রাণি সংরক্ষণে বাংলাদেশের সাফল্য ও ব্যর্থতা কি? ৪",
+       "answer": null
+      },
+      {
+       "no": 11,
+       "text": "(ক) বাংলাদেশে প্রাথমিক ও গণশিক্ষা ব্যবস্থার অগ্রগতি কতটুকু? ৪\n(খ) বাংলাদেশের উচ্চ শিক্ষা বিকাশে অ-সরকারি বিশ্ববিদ্যালয়সমূহের ভূমিকা ৬\nব্যাখ্যা করুন।",
+       "answer": null
+      },
+      {
+       "no": 12,
+       "text": "সংক্ষিপ্ত বর্ণনা দিন:- ২ x ৫ = ১০\n(ক) ম্যানগ্রোভ অরণ্য;\n(খ) বিপন্ন প্রণীকূল;\n(গ) পর্ণমোচি বৃক্ষেও বন;\n(ঘ) পরমাণু শক্তি কমিশন;\n(ঙ) তিতাস গ্যাস ক্ষেত্র।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-bangladesh-1st-paper/"
+    },
+    {
+     "head": [
+      "২৯৪",
+      "এশিয়া",
+      "বাংলাদেশ/ দ্বিতীয় পত্র",
+      "বিষয় কোড: ০০৬",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "[দ্রষ্টব্যঃ- প্রার্থীদিগকে ১নং প্রশ্নের এবং অবশিষ্ট প্রশ্নের যে কোনো চারটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান সমান।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান কোন সালের কোন তারিখ হতে কার্যকর হয়? এতে বিধৃত\nমৌলিক অধিকারসমূহ বর্ণনা করুন এবং কি পরিস্থিতিতে এবং কোন অনুযায়ী মৌলিক অধিকার\nসাময়িকভাবে স্থগিত করা যায়?",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "সুশাসন জনপ্রশাসনের একটি সর্বগৃহীত বৈশিষ্ট্য হিসেবে স্বীকৃত। বিষয়টি ব্যাখ্যাপূর্বক সুশাসন\nএর উপওে বিস্তারিত আলোচনা করুন। সুশাসন প্রতিষ্টায় বাংলাদেশের সাফল্য ব্যর্থতা এবং\nআপনার মতামত বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের আলোকে নিুের যে কোনো চারটি প্রশ্নের উত্তর লিখুন ঃ-\n(ক) সংবিধানে রাষ্ট্রধর্ম সম্পর্কিত বিধান কি?\n(খ) সংবিধানের প্রাধান্য বলতে কি বোঝায় তা অনুচ্ছেদ উল্লেখপূর্বক বর্ণনা করুন।\n(গ) সংবিধানে রাষ্ট্রের মৌলিক দায়িত্ব হিসাবে নাগরিকদের জন্য কি কি বিষয়সমূহ অর্জন\nনিশ্চিত করার কথা বলা হয়েছে?\n(ঘ) চলাফেরার ও সমাবেশের স্বাধীনতা সম্পর্কিত সংবিধানের বিধানদ্বয় কি কি এবং তা\nকোন কোন অনুচ্ছেদে রয়েছে?\n(ঙ) জাতীয় সংসদেও সদস্য নির্বাচিত হওয়ার যোগ্যতা ও অযোগ্যতা উল্লেখ করুন।",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "জাতিয় শিক্ষানীতি ২০১৩ এর মৌলিক বৈশিষ্ট্যসমূহ উল্লেখ করুন। এই শিক্ষানীতি\nবাংলাদেশের শিক্ষা ব্যবস্থার কি ধরনের সংস্কার নিশ্চিত করতে পারে-বিস্তারিত বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "বাংলাদেশের ভৌগলিক বৈশিষ্ট্যসমূহ আলোচনা করুন। সংক্ষেপে বাংলাদেশের সাংস্কৃতিক\nবৈশিষ্ট্য ও ঐতিহ্য আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "বাজার অর্থনীতির প্রেক্ষাপটে বাংলাদেশের উন্নয়ন পরিকল্পনার প্রাসঙ্গিকতা প্রাতিষ্ঠানিক কাঠামো\nপ্রক্রিয়া ও পদ্ধতি সম্পর্কে বিস্তারিত আলোকপাত করুন।",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "সিভিল সোসাইটি কি? এর বৈশিষ্ট্যসমূহসহ লিখুন। বাংলাদেশে সিভিল সোসাইটির সঠিক রূপ,\nকার্যক্রম এবং সরকারের সাথে এর সম্পর্ক বিষয়ে আলোচনা করুন এবং এর কাঙ্খিত ভূমিকা\nঊাংলাদেশে কি হতে পারে বলে আপনি মনে করেন তাও উল্লেখ করুন।",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "বাংলাদেশে ঋণ প্রদানে আইএমএফ, বিশ্বব্যাংক ও এডিবির সমধর্মী শর্তগুলো কি কি? সকল\nশর্তই কি পরিহার করতে পারলে তা পরিহার করা উচিত এবং শর্তগুলো সঠিক বা আংশিক\nজনস্বার্থের অনুকূল কি? মতামত দিন।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-bangladesh-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "international",
+   "name": "আন্তর্জাতিক বিষয়াবলি",
+   "papers": [
+    {
+     "head": [
+      "২৯৫",
+      "শীতল",
+      "আন্তর্জাতিক বিষয়াবলি",
+      "বিষয় কোডঃ ০০৭",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "[দ্রষ্টব্যঃ- প্রার্থীদিগকে ১নং আথবা ২নং প্রশ্ন এবং অবশিষ্ট প্রশ্নের যে কোনো চারটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে ।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যে কোনো পাঁচটি প্রশ্নের উত্তর দিনঃ- ৪ x ৫ = ২০\n(ক) জেনেভা কনভেনশন কি এবং এর মূল উদ্দেশ্য কি?\n(খ) ট্যারিফ ও ট্যাক্্র এর মধ্যে পার্থক্য উদাহরণসহ আলোচনা করুন।\n(গ) সমুদ্রসীমা বিষয়ক আন্তর্জাতিক আদালত বা ট্রাইব্যুনালের কাজ কি? এর সদর দপ্তর কোথায়?\n(ঘ) কূটনীতিকগণ কর্মরত অবস্থায় কোনো দেশে কি ধরনের সুবিধাদি ও দায়মুক্তি (Immunities) পায়ে থাকেন?\n(ঙ)Balance of Power বলতে কি বুঝায়?\n(চ) উপনিবেশবাদ এবং নব-উপনিবেশবাদ বলতে কি বুঝায়? উদাহরণসহ লিখুন।\n(ছ) কিয়োটো চুক্তি কি? এ চুক্তিটি কি উদ্দেশ্যে, কোথায় স্বাক্ষরিত হয়েছিল?",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "টীকা লিখুন (যে কোনো পাঁচটি) ৪ x ৫ = ২০\n(ক) জাপানের আইনসভা;\n(খ) বিশ্বায়ন (Globalization);\n(গ) এশিয়ান হাইওয়ে;\n(ঘ) এ্যামব্যাসেডর ও হাইকমিশনার;\n(ঙ) বাংলাদেশ-ভারত মৈত্রী ও সহযোগিতা চুক্তি;\n(চ) নিরাপত্তা পরিষদে অস্থায়ী সদস্য দেশের ভূমিকা;\n(ছ) World Economic Forum.",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "(ক) বিংশ শতাব্দী প্রথম মহামন্দা (Great Depression) কখন শুরু হয় এবং এর পিছনে কি কি কারণ ছিল? ১০\n(খ) নুরেমবার্গ বিচার বলতে কি বুঝায়? এখানে কাদেও বিচার করা হয়? ১০",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "(ক) ষোড়শ জোট নিরপেক্ষ আন্দোলনের শীর্ষ সম্মেলন করে, কোথায় অনুষ্ঠিত হয়? ৪\n(খ) বিশ্ব রাজনীতিতে জোট নিরপেক্ষ আন্দোলনের ভূমিকা ও কর্মপদ্ধতি সংক্ষেপে আলোচনা করুন। ১০\n(গ) জোট নিরপেক্ষ আন্দোলনের মূলনীতিগুলো লিখুন। ৬",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "(ক) APEC কি? এ সংস্থাটি কত সালে, কাদের উদ্যেগে প্রতিষ্ঠিত হয়? ৪\n(খ) APEC এর মূল তিনটি কর্মক্ষেএ সম্পর্কে সংক্ষেপে আলোচনা করুন। ৪ x ৩ = ১২\n(গ) APEC কর্তৃক অনুসারিত নীতিমালাগুলো সদস্য দেশগুলোর জন্য কোনো সমস্যা সৃষ্টি করেছে কি? কওে থাকলে পয়েন্ট আকারে লিখুন। ৪",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "(ক) অর্থনৈতিক কূটনীতির সংজ্ঞা দিন। বর্তমান বিশ্ব ব্যবস্থায় অর্থনৈতিক কূটনীতির গুরুত্ব বৃদ্ধি পাওয়ার কারণসমূহ বিশ্লেষণ করুন। ১০\n(খ) মার্কিন যুক্তরাষ্ট্রেও পররাষ্ট্রনীতির নিয়ামকগুলো সাম্প্রতিক সময়ের আলোকে বিশ্লেষণ করুন। ১০",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "(ক) নিরাপত্তা পরিষদের অস্থায়ী সদস্যপদ সৌদি আরব কর্তৃক প্রত্যাখ্যানের কারণগুলো আলোচনা করুন। ১০\n(খ) পণ্য বিনিময় বা বার্টার অব কমোডিটিস বলতে কি বুঝায়? কোন পরিস্থিতিতে পণ্য বিনিময় চুক্তি সম্পাদিত হয়? ১০",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "(ক) সন্ত্রাসবাদ কি? “মুসলিম বিশ্ব সন্ত্রাসের শিকার”-এ বক্তব্যের সাথে আপনি কি একমত? ব্যাখ্যা দিন। ১০\n(খ) জাতিগত সংঘাত বলতে কি বুঝায়? এই সংঘাত সৃষ্টির মূল কারণগুলো বর্ণনা করুন। ১০",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-international-affairs/"
+    }
+   ]
+  },
+  {
+   "key": "science",
+   "name": "সাধারণ বিজ্ঞান ও প্রযুক্তি",
+   "papers": [
+    {
+     "head": [
+      "২৯৫",
+      "বাবুই",
+      "বিষয় কোডঃ ০১০",
+      "নির্ধারিত সময়-৩ ঘণ্টা",
+      "পূর্ণমান-১০০",
+      "সাধারণ বিজ্ঞান",
+      "মান-৫০",
+      "(প্রার্থীদিগকে ১নং প্রশ্নের উত্তর এবং ২নং হতে ৫নং প্রশ্নের যে কোনো তিনটির উত্তর দিতে হবে)"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "(ক) লাউড স্পিকার কি? এটি কিভাবে কাজ করে? ৪\n(খ) RUBY LASER এর গঠন বর্ণনা করুন। ৪\n(গ) চৌম্বক বলরেখা বলতে কি বুঝেন? এর ধর্মাবলি লিখুন। ৪\n(ঘ) ডেঙ্গু হিমোরেজিক ফিভার এর লক্ষণসমূহ কি কি? এর চিকিৎসা উল্লেখ করুন। ৪\n(ঙ) একটি সাধারণ বিদ্যুৎ কোষের গঠন প্রণালী বর্ণনা করুন। ৪",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "(ক) বৈদ্যুতিক কোষ এবং ব্যাটারীর মধ্যে পার্থক্য নিরূপণ করুন। ২.৫\n(খ) পুকুরের চেয়ে সমুদ্রেও পানিতে সাঁতার কাটা সহজ কেন? ২.৫\n(গ) ‘ডিজিটাল’ এবং ‘এনালগ’ এ দুটি শব্দ দিয়ে ইলেকট্রনিক সরঞ্জামের ক্ষেত্রে কি\nবুঝানো হয়?\n(ঘ) নাইট্রোজেন চক্র কি? সংক্ষেপে লিখুন। ২.৫",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "(ক) চন্দ্রগ্রহণ ও সূর্যগ্রহণের মধ্যে পার্থক্য লিখুন। ২.৫\n(খ) শব্দ দূষণ কি? এর ফলে কি ক্ষতি হয়? ২.৫\n(গ) একটি বাতির গায়ে 220V-25W লেখা আছে-কথাটির অর্থ কি? ২.৫\n(ঘ) মোটর গাড়ীর ইঞ্জিনে ব্যবহৃত কোষে বিশুদ্ধ পানি দিতে হয় কেন? ২.৫",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "(ক) হীরকের সংকট কোণ ২৮ ডিগ্রি বলতে কি বুঝায়? ২.৫\n(খ) সামুদ্রিক জলোচ্ছাস কি এবং কেন ঘটে? ২.৫\n(গ) গামা রশ্মি কি? এর প্রভাবে মানুষের কি কি ক্ষতি হতে পার? ২.৫\n(ঘ) পেট্রোল ইঞ্জিন এবং ডিজেল ইঞ্জিন গঠনের মূল পার্থক্য কি? ২.৫",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "(ক) এল.ডি.এল ও এইচ.ডি.এল কি? মানবদেহে এদেও কাজ কি? ২.৫\n(খ) রক্তের Rh ফ্যাক্টর কি? এটি কেন গুরুত্বপূর্ণ? ২.৫\n(গ) IC কি? এর সুবিধাগুলো লিখুন। ২.৫\n(ঘ) স্বরকম্পের প্রয়োগ (Application of Beats) লিখুন। ২.৫\nপ্রযুক্তি\nমান-৫০\n(প্রার্থীদিগকে ৬নং প্রশ্নের উত্তর এবং ৭নং হতে ১০নং প্রশ্নের যে কোনো তিনটির উত্তর দিতে হবে)",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "(ক) সিপিইউ (CPU) এবং মাইক্রোপ্রসেসরের মধ্যে পার্থক্য লিখুন। ৪\n(খ) টিলিকমিউনিকেশন কি? স্যাটেলাইট কমিউনিকেশন ও অপটিক্যাল কমিউনিকেশন ৪\nসিস্টেমের মধ্যে পার্থক্য লিখুন।\n(গ) ই-কমার্স (E-commerce) কি? আধুনিক বিশ্বে এর ক্রমবর্ধমান প্রয়োগ নিয়ে ৪\nআলোচনা করুন।\n(ঘ) LED কি? এটি কিভাবে কাজ করে? ৪\n(ঙ) নিউক্লিয়ার পাওয়ার জেনারেটর কিভাবে বিদ্যুৎ উৎপন্ন করে তা বিস্তারিত ৪\nআলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "(ক) ট্রানজিস্টার কিভাবে অ্যামপ্লিফায়ার হিসাবে কাজ করে আলোচনা করুন। ৫\n(খ) কম্পাইলার কি? এর কাজগুলি কি? ৫",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "(ক) রাডার কি? এটি কিভাবে কাজ করে? ৫\n(খ) ডেটা প্রসেসিং কি? এর ধাপগুলো লিখুন। ৫",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "(ক) জেনারেটর ও মটরের মধ্যে পার্থক্য লিখুন। ২.৫\n(খ) ৬ষ্ঠ প্রজন্মের কম্পিউটারের বৈশিষ্ট্য লিখুন। ২.৫\n(গ) ই-মেইল কি? ইহা কিভাবে কাজ করে? ২.৫\n(ঘ) টেলিভিশনের পিকচার টিউবের কাজ কি? ২.৫",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "(ক) ডেটা ও ইনফরমেশনের সংজ্ঞা লিখুন।\n(খ) অপটিক্যাল ফাইবার (Optical Fiber) কি? এই ফাইবার এর প্রয়োগ ২.৫\nউল্লেখ করুন।\n(গ) হাইলেভেল ও লোলেভেল প্রোগ্রামিং ল্যাংগুয়েজ এর মধ্যে দু’টি পার্থক্য লিখুন। ২.৫\n(ঘ) Laser Printing প্রযুক্তি বলতে কি বুঝিন? ২.৫",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/34th-bcs-general-science-and-technology/"
+    }
+   ]
+  }
+ ]
+}

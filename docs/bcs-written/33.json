@@ -1,0 +1,462 @@
+{
+ "exam": "৩৩তম বিসিএস লিখিত",
+ "number": 33,
+ "year": "2012",
+ "answers_by": "নিজস্ব সমাধান; BPSC লিখিত পরীক্ষার উত্তর প্রকাশ করে না",
+ "missing_subjects": [
+  "আন্তর্জাতিক বিষয়াবলি",
+  "মানসিক দক্ষতা"
+ ],
+ "subjects": [
+  {
+   "key": "bangla",
+   "name": "বাংলা",
+   "papers": [
+    {
+     "head": [
+      "কোড নামঃ বৈশাখ",
+      "বিষয় কোড: ০০১",
+      "পত্রঃ প্রথম",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "(ক) বানান, শব্দ প্রয়োগ ও বিন্যাস, ভাষারীতি ইত্যাদি শুদ্ধ করে নিচের বাক্যগুলো পুনরায় লিখুনঃ\n(১) এসব লোকগুলোকে আমি চিনি।\n(২) তুমি আমার কাছে আরও প্রিয়তর।\n(৩) শুধুমাত্র গায়ের জোরে কাজ হয় না।\n(৪) তিনি নিরহঙ্কারী ও নিরপরাধী মানুষ।\n(৫) সে গাছ হইতে অবতরণ করিল।\n(৬) অচিরেই বাংলাদেশ একটি সমৃদ্ধশালী দেশে পরিণত হবে।\n(৭) আসছে আগামীকাল কলেজ বন্ধ থাকবে।\n(৮) তার দারিদ্র্যতায় কষ্ট পেয়েছি আর সৌজন্যতায় মুগ্ধ হয়েছি।\n(৯) আমি অপমান হয়েছি।\n(১০) ইতোমধ্যে\n(১১) নিরপরাধী লোক কাকেও ভয় করে না।\n(১২) অপরাহ্ন লিখতে অনেকেই ভুল করে।\n(খ) শূন্যস্থান পূরণ করুনঃ-\nবিদ্যা মানুষের মূল্যবান…………, সে বিষয়ে সন্দেহ নাই। কিন্তু………….তদপেক্ষাও মূল্যবান। অতএব, কেবল বিদ্বান বলিয়াই কোন লোক………….. লাভেরযোগ্য বলিয়া বিবেচিত হইতে পারে না। চরিত্রহীন লোক যদি নানা…………..আপনার………পূর্ণ করিয়াও থাকে, তথাপি তাহার………….পরিত্যাগ করাই শ্রেয়।\n(গ) ছয়টি পূর্ণ বাক্যে নিচের প্রবাদটির নিহিতার্থ প্রকাশ করুনঃ-\nপুষ্প আপনার জন্য কোটে না।\n(ঘ) নিচের শ্বদগুলো দিয়ে পূর্ণবাক্য রচনা করুনঃ-\nসান্ত্বনা, ঊর্দ্ব, ধিক্কৃত, আশস, অচিন্ত্য, কটূক্তি।\n(ঙ) নির্দেশানুযায়ী বাক্যগুলো রূপান্তর করুনঃ-\n(১) শিক্ষক আমাকে উপদেশ দিলেন এবং বিদায় করলেন। (সরল বাক্য)\n(২) যখন বিপদ আসে, তখন দুঃখও আসে। (যৌগিক বাক্য)\n(৩) বিদ্বান লোক সর্বত্র আদরণীয়। (জটিল বাক্য)\n(৪) সে যেমন কৃপণ তেমন চালাক। (যৌগিক বাক্য)\n(৫) সে এমএ পাস করেছে বটে কিন্তু জ্ঞানলাভ করতে পারেনি। (জটিল বাক্য)\n(৬) যখন বৃষ্টি থামলো, তখন আমরা স্কুলে রওনা হলাম। (যৌগিক বাক্য)",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "যে কোনো একটির ভাব-সম্প্রসারণ লিখুন (অনধিক ২০টি বাক্):-\n(ক) শৃঙ্খলিত সিংহের চেয়ে স্বাধীন গাধা উত্তম।\n(খ) ক্ষুধার রাজ্যে পৃথিবী গদ্যময়।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "সারমর্ম লিখুনঃ-\n(ক) একদা ছিল না জুতা চরণযুগলে\nদহিল হৃদয় মম সেই ক্ষোভানলে।\nঘীরে ধীরে চুপি চুপি দুঃখাকুল মনে\nগেলাম ভজনালয়ে ভজন কারণে।\nদেখি সেথা একজন পদ নাহি তার\nঅমনি জুতার খেদ ঘুচিল আমার।\nপরের ধুঃখের কথা করিলে চিন্তন\nআপনার মনে দুঃখ থাকে কতক্ষণ।\n(খ) মহাসমুদ্রের শত বৎসরের কল্লোল কেহ যদি এমন করিয়া বাঁধিয়া রাখিতে\nপারিত যে, সে ঘুমাইয়া পড়া শিশুটির মতো চুপ করিয়া থাকিত, তবে\nসেই নীরব মহাশব্দের সহিত এই লাইব্রেরির তুলনা হইত। এখানে ভাষা\nচুপ করিয়া আছে, প্রবাহ স্থির হইয়া আছে, মানবাত্মার অমর আলোক\nকালো অক্ষরের শৃঙ্খলে কাগজের কারাগারে বাঁধা পড়িয়া আছে।\nইহারা সহসা যদি বিদ্রোহী হইয়া উঠে, নিস্তব্ধতা ভাঙ্গিয়া ফেলে অক্ষরের বেড়া\nদগ্ধ করিয়া আছে, প্রবাহ স্থির হইয়া আছে, মানবাত্মার অমর আলোক\nকঠিন বরফের মধ্যে যেমন কত কত বন্যা বাঁধা আছে, তেমনি এই\nলাইব্রেরির মধ্যে মানব হৃদয়ের বন্যা কে বাঁধিয়া রাখিয়াছে।",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "অতি সংক্ষেপে নিচের প্রশ্নগুলোর উত্তর লিখুনঃ-\n(ক) চর্যাপদ কে আবিষ্কার করেন?\n(খ) বাংলা গদ্যের জনক কে?\n(গ) প্রাবন্ধিক হিসেবে হুমায়ুন আজাদের কৃতিত্ব আলোচনা করুন।\n(ঘ) রবীন্দ্রনাথ ঠাকুর রচিত তিনটি ছোটগল্পের নাম লিখুন।\n(ঙ) বড়ৃচণ্ডীদাস রচিত কাব্যরি নাম লিখুন।\n(চ) তিনটি মঙ্গল কাব্যের নাম লিখুন।\n(ছ) ‘অবসরের গান’ কবিতাটি কার রচনা?\n(জ) মানিক বন্দ্যোপাধ্যায়ের তিনটি উপন্যাসের নাম লিখুন।\n(ঝ) ভাষা আন্দোলনভিত্তিক দুটি কবিতার নাম লিখুন।\n(ঞ) মুক্তিযুদ্ধভিত্তিক তিনটি উপন্যাসের নাম লিখুন।\n(ট) বঙ্গবন্ধুর অসমাপ্ত আতœজীবনী সম্পর্কে তিনটি বাক্য রচনা করুন।\n(ঠ) বাংলাদেশের তিনজন বিশিষ্ট নাট্যকারের নাম লিখুন।\n(ড) বাংলা সাহিত্যের তিনজন শ্রেষ্ঠ উপন্যাসিকের নাম লিখুন।\n(ঢ) বৈষ্ণব পদাবলির তিনজন শ্রেষ্ট পদকর্তার নাম লিখুন।\n(ণ) কোন তিন কবির নাম যথাক্রমে কবিকণ্ঠহার, কবিকঙ্কন ও রায়গুণাকর।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-bangla-1st-paper/"
+    },
+    {
+     "head": [
+      "বিষয় কোড: ০০২",
+      "পত্রঃ দ্বিতীয়",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যে কোন একটি বিষয়ে রচনা লিখুন:\nক) মুক্তিযুদ্ধের চেতনার পটভূমিতে গণতান্ত্রিক সমাজ;\nখ) দুর্নীতিমুক্ত সমাজ গঠনে সমাজশক্তির ভূমিকা।\nগ) বাংলাদেশে পাট শিল্পের ভবিষ্যৎ\nঘ) বাঙালিদের বুদ্ধির মুক্তি আন্দালন ও বাংলা সাহিত্য;\nঙ) বাংলাদেশে ফোকলোর চর্চা।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "বন্ধনীর মধ্যে উল্লিখিত সংকেতের ইঙ্গিতে একটি প্রবন্ধ লিখুন;\nক) পরিবেশ আন্দোলন:\n(পরিবেশের সংজ্ঞা, পরিবেশ আন্দোলনের সুচনা, পরিবেশ আন্দোলনের কারণসমূহ বিশ্ব পরিবেশ সচেতনতা, পরিবেশ আন্দোলনে বাংলাদেশের ভূমিকা, পরিবেশ আন্দোলনে বিশ্ব সমাজের করণীয়, পরিবেশ আন্দোলনে সরকারি-বেসরকারি সহযোগিতা, উপসংহার।\nখ) নারীর ক্ষমতাযন:\n(সূচনা, বিশ্ব প্রেক্ষাপট, বাংলাদেশ প্রেক্ষাপট, প্রশাসনিক পর্যায়ে নারীর অবস্থান, নারীর ক্ষমতায়ন প্রক্রিয়া ও বাস্তব প্রেক্ষাপট, নারীর ক্ষমতায়নে প্রতিবন্ধকতা, নারীর ক্ষমতায়নে সরকারের গৃহীত পদক্ষেপ, উপসংহার।\nগ) নিয়মাবর্তিতা ও শৃঙ্খলাবোধ:\n(ভূমিকা, নিয়মানুবর্তিতার প্রয়োজনীয়তা, সমাজ ও জাতীয় জীবনে নিয়মানুবর্তিতা, নিয়মানুশীলনের প্রস্তুতিকাল, নিয়মানুবর্তিতা ব্যক্তি স্বাধীনতার অন্তরায় নয়, নিয়মানুবর্তিতা ভঙ্গের পরিণতি, নিয়মানুবর্তিতার ফলাফল, উপসংহার।)",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "যে কেন একটি বিষয়ে রচনা লিখুন:\nক) বিদ্যালয়ে মহাবিদ্যালয়ের পাঠ্যপুস্তকে ইতিহাস বিকৃতিগত ত্র“টি সংশোধন ও সঠিক ইতিহাস সংরকষণে কতিপয় কার্যকর প্রস্তাব জানিয়ে শিক্ষামন্ত্রী বরাবর একটি স্মারকলিপি রচনা করুন।\nখ) আপনার অঞ্চলেরকৃষকদের কৃষিপণ্যের ন্যায়সঙ্গত মূল্য প্রাপ্তি নিশ্চিত করতে একটি কমিউনিটি খাদ্য গুদাম নির্মাণ প্রয়োজন’ মর্মে জাতীয় দৈনিকে প্রকাশের জন্য একটি পত্র লিখুন।\nগ) মহল্লার পাশে শিশুদের খেলার মাঠে ইদানিং মাদকাসক্তদের আনাগোনা বেড়ে যাওয়ার উদ্বেগ প্রকাশ করে, পৌর মেয়রকে পত্র লিখুন।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-bangla-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "english",
+   "name": "ইংরেজি",
+   "papers": [
+    {
+     "head": [
+      "FIRST PAPER",
+      "Subject Code: 003",
+      "Time allowed: 3 Hours",
+      "Full Marks: 100",
+      "[NB.-The figures in the right margin indicate marks. Answer all the questions.]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "Translate Into Bangla:\nThe students of Bangladesh played a significant role during the freedom struggle in 1971. Their sacrifice, zeal, heroism, and gallantry constitute an important part of our national history. During the nine-month struggle, numerous students left their places of learning, and underwent military training to fight against the Pakistani armed forces. The student community of this country have always been conscious about their sociopolitical responsibilities. They have created the tradition of sacrificing their tender lives for the cause of mother tongue, democracy, and homeland. In 1952, they faced bullets or gun-shots, and ultimately Bangla was made one of the state languages of Pakistan. They led a mass movement in 1969 to free Bangabandhu Sheikh Mujibur Rahman who was falsely implicated in the so-called “Agartala Conspiracy Case.” They brought down the existing regime from the pinnacle of power. However, the students should not assume that their duties are over. They should remember that it is hard to win freedom, but it -is harder to preserve it.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "Translate into English:\nবেগম রোকেয়া তাঁর সাহিত্যকর্মে রচনার জন্য তৎকালীন বাঙালী সমাজে পরিচিতি অর্জন করতে সক্ষম হয়েছিলেন। তাঁর সমকালে শুধু নারী সমাজের মধ্যে নয়, অনেক প্রতিষ্ঠিত পুরুষ লেখকদের মধ্যেও রোকেয়ার ন্যয় বুদ্ধিদীপ্ত অসাম্প্রদায়িক ও উদার লেখক ছিলেন বিরল। রোকেয়া বাড়ি বাড়ি ঘুরতেন এবং নারী শিক্ষার তাৎপর্য সম্পর্কে অভিভাবকদের বুঝাতেন। এজন্য তাঁকে অনেক সমালোচনা, তিরস্কার সহ্য করতে হয়েছিল। কিন্তু অদম্য সাহস ও ইস্পাত কঠিন মনোবলের জন্য তিনি কখনও পিছু হটেননি।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "Amplify the idea in one of the following:\na. Actions speak louder than words.\nb. Heard music is sweet but those unheard is sweeter.\nc. A silver lining exists even in the darkest cloud.",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write a precis of the following passage:\nPoor people spend a much bigger share of their overall spending on food than on energy. If the use of food crops for bio-fuels increases, commodity prices Increase, making these crops less accessible to the poor. It is estimated that the rapid increase in, global bio-fuel production will push global corn prices up to 41 per cent, oil-seeds prices to 76 per cent, and wheat prices to 30 per cent by 2020. Thus, these price increases of foods will lead to more expenses in food, and will also affect diet quality and nutrition level.\nThe rising prices can be successfully handled if crop yield is increased substantially. But what is more important is to frame a pragmatic bio-fuel policy to regulate ethanol production from trees and grasses. These steps will have positive impact on the country’s economic growth.",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "Fill in the blanks (any five):\na) Rini is worst _____ figure-work.\nb) Humayun is senior to Tipu _____ three years.\nc) We had to depend _____ our parents until 2000.\nd) Our university will organise a show _____ its campus.\ne) I was subsequently placed _____ the inquiry committee.\nf) They, have been working in this office _____ 2005.\ng) Yasmin Is married _____ Rizwan.",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "Frame sentences with the following prepositions (any five):\na) Benefit of doubt;\nb) Pave the way;\nc) Give in;\nd) Turn in;\ne) Back out;\nf) Apple of discord;\ng) In harness;\nh) Come of.",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "Correct the following sentences:\na) Maradona was born in a poor family.\nb) Razi could not attend the meeting timely.\nc) This incident has occurred ten years ago.\nd) Kalpon’s father died due to a road mishap.\ne) There is no alternative for knowledge acquisition.\nf) Let us ponder about this problem.\ng) Our car took an U-tern near the Mohammadpur bus stand.\nh) After Rapty completed her M. Ed., she joined a secondary school.",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "Change the form of the voice (any five):\na) My book is read by many.\nb) Tell me the tale.\nc) I placed the personal to him.\nd) All respect Seraj for his uprightness.\ne) Munni was singing a modern song.\nf) Did you take the therapy?\ng) Onions sell at high prices.",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "Use the correct form of verbs shown in the parentheses:\nThe Montana Supreme Court (have) ruled that physicians (can) not be (prosecute) for (prescribe) lethal drugs for patients who (are) terminally ill. In New Zealand a bill to permit assisted suicide is (await) parliamentary approval.",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-english-1st-paper/"
+    },
+    {
+     "head": [
+      "Subject Code: 004",
+      "Paper: Second",
+      "Time: 3 Hours",
+      "Full Marks: 100",
+      "[NB.Answer all the questions. The figures in the right margin Indicate full marks.]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "Write an essay on any one of the following;\na) Conflicts between Old and New Values:\nb) Science and Religion:\nc) Reading books.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "Write an essay on any one of the following topics according to the given guidelines:\na. Industrialization in Bangladesh:\ni) Introduction.\nii) Present industrial condition In Bangladesh\niii) Benefits of industrialization\niv) Bad effects of industrialization,\nv) Arguments for more industry\nvi) Arguments against more industry\nvii) Conclusion.\nb. Influence of western culture on Bangladeshi society:\ni) What is culture\nii) Necessity of respect to our culture\niii) How is western culture intruding into our culture\niv) Positive sides of accepting western culture\nv) Influence of western culture a youngsters\nvi) Conclusion.",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "a. Write a letter to the Mayor of your city drawing his/her attention to the indiscriminate dumping of rubbish in the city area and requesting him to take approptiate measures.\nOr,\nb. Write a letter to your friend advising him/her to choose the teaching profession.",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write an objective report on any one of the following:\na. Smoking in public transport;\nb. Price hike;\nc. A SSC Examination Center.",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-english-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "bangladesh",
+   "name": "বাংলাদেশ বিষয়াবলি",
+   "papers": [
+    {
+     "head": [
+      "কোড নামঃ কার্তিক",
+      "বিষয় কোড: ০০৫",
+      "পত্রঃ প্রথম",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: প্রার্থীদিগকে যে কোনো আটটি প্রশ্নের উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান সমান।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যুদ্ধাপরাধ কি? যুদ্ধাপরাধীদের বিচারের জন্য কয়টি ট্রাইব্যুনাল গঠন করা হয়েছে? যুদ্ধাপরাধীদের বিচারের যৌক্তিকতা বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "টেকসই উন্নয়ন বলতে কি বুঝায়? বাংলাদেশে টেকসই উন্নয়নে অন্তরায়গুলি কি কি?",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "দুর্নীতি আমাদের জাতীয় উন্নয়নের অন্যতম প্রধান অন্তরায়। এক্ষেত্রে দুর্নীতি দমন কমিশন প্রকৃত কার্যকরি ভূমিকা গ্রহণ করতে পারছে না কেন্য",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "বাংলাদেশকে পৃথিবীর বৃহত্তম ব-দ্বীপ বলা হয় কেন? সংশ্লিষ্ট ভৌগোলিক তথ্যসমূহ উল্লেখপূর্বক বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "সামাজিক অস্থিরতা বলতে কি বুঝায়? বাংলাদেশে সামাজিক অস্থিরতা বৃদ্ধির কারণ ও এর প্রতিকার আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "বাংলাদেশের মুক্তিযুদ্ধ চলাকালে চীন ও যুক্তরাষ্ট্রের বৈরী মনোভাবের কারণ কি ছিল? আমাদের পররাষ্ট্র নীতির মূল বৈশিষ্ট্য আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "বাংলাদেশের স্বাধীনতা আন্দোলনে সংস্কৃতির অবদান আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "বাংলাদেশের প্রধান উপজাতি কতটি এবং কি কি? প্রধান তিনটি উপজাতি সম্পর্কে সংক্ষেপে আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "অবাধ, সুষ্ঠু ও নিরপেক্ষ নির্বাচনে নির্বাচন কমিশনের ভূমিকা কি? বাংলাদেশে নির্বাচন কমিশনের দুর্বল দিকগুলি আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "বাংলাদেশের অর্থনীতিতে বৈদেশিক কর্মসংস্থানের গুরুত্ব আলোচনা করুন। এক্ষেত্রে বোয়েসেল ( Bangladesh Overseas Employment and Service Ltd ) ও বায়রা (Bangladesh Association of International Recruiting Agencies) ভূমিকা আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 11,
+       "text": "আওয়ামী মুসলিম লীগের নাম কেন আওয়ামী লীগ করা হয়? কত সালে আওয়ামী লীগ নামকরণ করা হয়?",
+       "answer": null
+      },
+      {
+       "no": 12,
+       "text": "টীকা লিখুন (যে কোনো চারটি):\n(ক) ডেসটিনি ২০০০ লিঃ;\n(খ) হলমার্ক গ্ররপ লিঃ;\n(গ) রাম সাগর; আয়কর মেলা;\n(ঙ) ন্যায়পাল;\n(চ) হযরত খান জাহান আলী (রাঃ)।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-bangladesh-1st-paper/"
+    },
+    {
+     "head": [
+      "কোড নামঃ মাঘ",
+      "বিষয় কোড: ০০৬",
+      "পত্রঃ দ্বিতীয়",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্যঃ বাংলা অথবা ইংরেজি যে কোনো একটি ভাষায় উত্তর দেওয়া যাবে। প্রার্থীদিককে ১ নম্বর প্রশ্নের এবং অবশিষ্ট প্রশ্নের যে কোনো সাতটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যে কোনো আটটি প্রশ্নের দিনঃ\n(ক) বাংলাদেশের সর্বোচ্চ পর্বত শৃঙ্গের নাম কি?\n(খ) বাংলাদেশের ক্ষুদ্রতম বিভাগ কোনটি?\n(গ) আয়তনে বাংলাদেশের বৃহত্তম জেলা কোনটি?\n(ঘ) বঙ্গদেশে কবে আর্যদের আবির্ভিব ঘটে?\n(ঙ) কোন মুসলিম সর্বপ্রথম সমগ্র বাংলাদেশের অধিপতি হন?\n(চ) মুগল সাম্রাজের প্রতিষ্ঠাতা কে?\n(ছ) পলাশীর যুদ্ধ কবে সংঘটিত হয়?\n(জ) বাংলাদেশের সর্বোচ্চ খেতাব কোনটি?\n(ঝ) DPT–এর পূর্ণরূপ কি?\n(ঞ) TT-এর পূর্ণরূপ কি?",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "বাংলাদেশের দশটি সুন্দরতম পর্যটন কেন্দ্রের নাম কি?",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "(ক) বাংলাদেশের ভূ-প্রকৃতি কিরূপ?\n(খ) বাংলাদেশের কোন কোন এলাকা নিয়ে পার্বত্য চট্টগ্রাম গঠিত?",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "(ক) ছিট মহল কি?\n(খ) স্ট্রিপ ম্যাপ কি?",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "(ক) আবহাওয়া বলতে কি বুঝায়?\n(খ) ঢাকায় শায়েস্তা খানের নির্মিত কীর্তিগুলি কি কি?\n(গ) পলাশীর যুদ্ধ কবে সংঘটিত হয়?",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "(ক) বঙ্গবঙ্গ কি?\n(খ) রাষ্ট্রভাষা বাংলার দাবিতে সর্বদলীয় কেন্দ্রিয় রাষ্ট্রভাষা পরিষদ কবে গঠিত হয়?\n(গ) বাংলাদেশের স্বাধীনতা সংগ্রামের নায়ক কে?",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "(ক) স্বাধীনতা যুদ্ধকালে বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল?\n(খ) কবে কোথয় স্বাধীন বাংলাদেশের প্রতিষ্ঠার শপথ নেয়া হয় ?\n(গ) শহীদ আন্তর্জাতিক মাতৃভাষা দিবস কবে?",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "(ক) নদী কাহকে বলে?\n(খ) বাংলাদেশের একমাত্র প্রবাল দ্বীপ কোনটি ?\n(গ) বাংলাদেশের বৃহত্তর ব-দ্বীপ কোনটি?",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "(ক) ঢাকায় অবস্থিত এশিয়ার বৃত্তহম ডায়বেটিক হাসপাতাল কোনটি?\n(খ) বঙ্গোপসাগর কোন মহাদেশের অংশবিশেষ?\n(গ) বঙ্গোপসাগরের সীমারেখা কি?",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "(ক) পৃথিবীর মানুষ সবচেয়ে বেশি মাত্রায় আক্রান্ত হয় কোন দূষণ প্রক্রিয়ায়?\n(খ) নিসর্গ কর্মসূচী কি?\n(গ) বাংলাদেশের প্রাথমিক শিক্ষা কত ধরনের এবং কি কি?",
+       "answer": null
+      },
+      {
+       "no": 11,
+       "text": "(ক) সংবিধান কি?\n(খ) বাংলাদেশ সংবিধানের মূল চার নীতি কি কি?\n(গ) বঙ্গবন্ধুর (শেখ মুজিবুর রহমান)-এর প্রতিকৃতি সংরক্ষণ বাধ্যতামূলক করা হয়েছে সংবিধানের কোন অনুচ্ছেদে?",
+       "answer": null
+      },
+      {
+       "no": 12,
+       "text": "(ক) মহামান্য রাষ্ট্রপতি কাদেরকে শপথ বাক্য পাঠ করান?\n(খ) মহামান্য রাষ্ট্রপতি পদাধিকার বলে কোন কোন সংস্থার প্রধান?",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-bangladesh-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "math",
+   "name": "গাণিতিক যুক্তি",
+   "papers": [
+    {
+     "head": [
+      "কোড নামঃ আশ্বিন",
+      "বিষয় কোড: ০০৮",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ৫০",
+      "[দ্রষ্টব্য: ইংরেজি অথবা বাংলা যে কোনো একটি ভাষায় প্রশ্নের উত্তর দিতে হবে। তবে টেকনিক্যাল শব্দগুলো ইংরেজিতে লেখা চলবে। প্রার্থীদিগকে যে কোনো পাঁচটি প্রশ্নের উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "(ক) সরল করুন: [সূত্রটি চিত্রে: 33_math_0.png]\n(খ) দুইটি সংখ্যার গ.সা.গু, অন্তর ও ল.সা.গু যথাক্রমে ১২, ৬০, ২৪৪৮। সংখ্যা দুইটি নির্ণয় করুন।",
+       "answer": "(খ) ২০৪ ও ১৪৪"
+      },
+      {
+       "no": 2,
+       "text": "(ক) চারটি সমানুপাতিক রাশির প্রান্তীয় রাশি দুইটির ঘুণফল ২০০। ১ম রাশি : ২য় রাশি = ১ : ২, ২য় রাশি : ৪র্থ রাশি= ১ : ৪ হলে সংখ্যা চারটি নির্ণয় করুন।\n(খ) একটি পিপায় তিনটি নল আছে প্রথম দুটি দ্বারা যথাক্রমে p ও q মিনিটে পিপাটি পূর্ণ হয় এবং তৃতীয়টি দ্বারা r মিনিটে পরিপূর্ণ পিপাটি পানি শূন্য হয়। তিনটি নল এক সঙ্গে খুলে দিলে s মিনিট পর ৩য় নলটি বন্ধ করা হলে কত সময়ে পিপাটি পূর্ণ হবে?",
+       "answer": "(ক) ৫, ১০, ২০, ৪০; (খ) মোট সময় = s + {1 − s(1/p + 1/q − 1/r)} ÷ (1/p + 1/q) = {pq/(p+q)}(1 + s/r) মিনিট"
+      },
+      {
+       "no": 3,
+       "text": "(ক) একটি দ্রব্য বিক্রয় করে উৎপাদনকারী, পাইকারী বিক্রেতা ও খুচরা বিক্রেতা প্রত্যেক ২০% লাভ করে। যদি একটি দ্রব্যের খুচরা বিক্রয়মূল্য ২১.৬০ টাকা হয়, তাহলে দ্রব্যটির উৎপাদন খরচ কত?\n(খ) এক ব্যক্তি x টাকা ৪% সরল মুনাফা ও y টাকা ৫% সরল মুনাফায় বিনিয়োগ করে বার্ষিক মুনাফা পান ৯২০ টাকা। যদি তিনি x টাকা ৫% সরল মুনাফা ও y টাকা ৪% সরল মুনাফায় বিনিয়োগ করতেন তবে তাঁর বার্ষিক মুণাফা হত ৪৪০ টাকা। x ও y এর মান নির্ণয় করুন।",
+       "answer": "(ক) ১২.৫০ টাকা; (খ) ছাপা ৪৪০ টাকায় ধনাত্মক সমাধান হয় না; সংখ্যাটি ৮৮০ হলে x = ৮,০০০ ও y = ১২,০০০ টাকা"
+      },
+      {
+       "no": 4,
+       "text": "একটি কাজ ক ২০ দিনে, খ ৩০ দিনে এবং গ ৬০ দিনে করতে পারে। প্রথম দিন হতে প্রতি তৃতীয় দিনে খ এবং প্রতি চতুর্থ দিনে গ, ক-কে সাহায্য করলে ঐ কাজটি কত দিনে সম্পন্ন হবে?",
+       "answer": "১৫½ দিন"
+      },
+      {
+       "no": 5,
+       "text": "উৎপাদকে বিশ্লেষণ করুন:\n(i) x² + x − (a+1)(a+2)\n(ii) 16x² − 25y² − 8xz + 10yz\n(iii) x⁴ − 4x + 3",
+       "answer": "(i) (x − a − 1)(x + a + 2); (ii) (4x − 5y)(4x + 5y − 2z); (iii) (x − 1)²(x² + 2x + 3)"
+      },
+      {
+       "no": 6,
+       "text": "(ক) যদি 2x = 2/x + 3 হয়, তবে প্রমাণ করুন যে, 8x³ = 8/x³ + 63\n(খ) যদি 1/a³ + 1/b³ + 1/c³ = 3/(abc) হয়, তবে প্রমাণ করুন যে ab + bc + ca = 0 অথবা a = b = c",
+       "answer": "(ক) 2x − 2/x = 3; ঘন করলে 8x³ − 8/x³ = 27 + 3·4·3 = 63। (খ) p³+q³+r³−3pqr = ½(p+q+r){(p−q)²+(q−r)²+(r−p)²} = 0, যেখানে p = 1/a, q = 1/b, r = 1/c; তাই p+q+r = 0 ⇒ ab+bc+ca = 0, অথবা a = b = c।"
+      },
+      {
+       "no": 7,
+       "text": "একটি নদীর তীরে কোন এক স্থানে দাঁড়িয়ে একজন লোক দেখলো যে, ঠিক সোজাসুজি অপর তীরে অবস্থিত একটি স্তম্ভের উন্নতি কোণ 60°। ঐ স্থান থেকে 25 মিটার পিছিয়ে গিয়ে দেখলো যে, স্থম্ভটির উন্নতি কোণ 30° হয়েছে। স্তম্ভটির উচ্চতা ও নদীর বিস্তার নির্ণয় করুন।",
+       "answer": "নদীর বিস্তার 12.5 মিটার, স্তম্ভের উচ্চতা 12.5√3 ≈ 21.65 মিটার"
+      },
+      {
+       "no": 8,
+       "text": "△ABC এর ∠B ও ∠C এর সমদ্বিখণ্ডকদ্বয় O বিন্দুতে মিলিত হলে প্রমাণ করুন যে, ∠BOC = 90° + ½∠A",
+       "answer": "প্রমাণ: ∠BOC = 180° − ½(∠B + ∠C) = 180° − ½(180° − ∠A) = 90° + ½∠A।"
+      },
+      {
+       "no": 9,
+       "text": "(ক) প্রমাণ করুন যে, বৃত্তে অন্তর্লিখিত চতুর্ভুজের যে কোনো দুইটি বিপরীত কোণের সমষ্টি দুই সমকোণ।\n(খ) ABC ত্রিভুজে ∠B = 90°, AB = 6 সে.মি. ও BC = 12 সে.মি.। যদি D শীর্ষবিন্দু B থেকে AC বাহুর উপর লম্বের পাদবিন্দু হয়, তাহলে AD এর দৈর্ঘ্য কত?",
+       "answer": "(ক) বৃত্তস্থ কোণ একই চাপের কেন্দ্রস্থ কোণের অর্ধেক; দুই বিপরীত কোণের কেন্দ্রস্থ কোণের সমষ্টি 360°, তাই কোণ দুইটির সমষ্টি 180°। (খ) AD = AB²/AC = 36/(6√5) = 6/√5 ≈ 2.68 সে.মি."
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-math/",
+     "scans": [
+      "images/33_math_0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science",
+   "name": "সাধারণ বিজ্ঞান ও প্রযুক্তি",
+   "papers": [
+    {
+     "head": [
+      "কোড নামঃ JUNE",
+      "বিষয় কোড: ০১০",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: বাংলা অথবা ইংরেজি যে কোনো একটি ভাষায় প্রশ্নের উত্তর দিতে হবে। তবে টেকনিক্যাল শব্দগুলো ইংরেজিতে লেখা চলবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]",
+      "সাধারণ বিজ্ঞান",
+      "মান—৫০",
+      "(প্রার্থীদিগকে ১নং প্রশ্নের উত্তর এবং ২নং হতে ৫নং প্রশ্নের যে কোনো তিনটির উত্তর দিতে হবে।)"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "(ক) লেজার (LASER) কি? এর প্রয়োগ আলোচনা করুন।\n(খ) সাধারণ পানি ও কঠিন পানি এর মধ্যে পার্থক্য কি? পানি খরতার কারণ কি? এবং কিভাবে তা দূর করা যায়?\n(গ) মানবদেহে রক্তের গ্র“পগুলো কি কি? মানবদেহে কিডনীর কাজ কি?\n(ঘ) CFC কি? এটা কি ক্ষতি করে?\n(ঙ) ‘পৃথিবী একটি বিরাট চুম্বক’—ব্যাখ্যা করুন।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "(ক) Systolic ও Diastolic Pressure বলতে কি বুঝায় ব্যাখ্যা করুন।\n(খ) ডায়াবেটিক ও ইনসুলিন-এর মধ্যে সম্পর্ক ব্যাখ্যা করুন।\n(গ) হিমোগ্লোবিন কি? এর কাজ কি?\n(ঘ) অতি পরিচিত পাঁচটি পানিবাহি রোগের নাম লিখুন।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "(ক) ‘VIBGYOR’ কি? আকাশ নীল দেখায় কেন?\n(খ) প্রতিধ্বনি কি? প্রতিধ্বনির কয়েকটি ব্যবহার উল্লেখ করুন।\n(গ) বৈদ্যুতিক নিরাপত্তা ফিউজ ও আর্থ তার কি? বৈদ্যুতিক সার্কিটে এদের ব্যবহারের সুবিধা লিখুন।\n(ঘ) X-ray কি? চিকিৎসা বিজ্ঞানে X-ray -এর গুরুত্ব কি?",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "(ক) রঙিন টিভিতে কোন কোন আলোকে রশ্মি ব্যবহার করা হয়? এ সব রশ্মি কিভাবে সৃষ্টি করা যায়?\n(খ) ‘রকেট’ কি? ইহা কি কৌশলে কাজ করে?\n(গ) ‘বজ্রপাত’ কি? ইহা কিভাবে রোধ করা যায়?\n(ঘ) ‘নিয়ন’ গ্যাস কোথায় পাওয়া যায়? এ গ্যাস কিভাবে কাজে লাগে?",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "(ক) Vaccine কি? ভ্যাক্সিন (Vaccine)- এর প্রয়োগ লিখুন।\n(খ) ইনসুলিন কি? এর কাজ কি?\n(গ) প্রোটিন কি? এর তিনটি গুরুত্ব লিখুন।\n(ঘ) কেমোথেরাপি কি? ইহা কেন ব্যবহার করা হয়?\nপ্রযুক্তি\nমান—৫০\n(প্রার্থীদিগকে ৬নং প্রশ্নের উত্তর এবং ৭নং হতে ১০নং প্রশ্নের যে কোনো তিনটির উত্তর দিতে হবে।)",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "(ক) পঞ্চম প্রজন্ম কম্পিউটার বলতে কি বুঝায়? এর বৈশিষ্ট্যগুলি লিখুন।\n(খ) ট্রান্সফর্মার কি? ট্রান্সফর্মারের প্রধান উপাদানগুলো কি কি?\n(গ) মনিটর প্রিন্টার ও কিবোর্ডের কার্যপদ্ধতি লিখুন।\n(ঘ) স্যাটেলাইট কি? ইহা কত প্রকার ও কি কি?\n(ঙ) ভোল্টেজ স্ট্যাবিলাইজার কি? বিভিন্ন প্রকার ভোল্টেজ স্ট্যাবিলাইজারের সুবিধা ও অসুবিধা উল্লেখ করুন।",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "(ক) ইনপুট ও আউটপুট ডিভাইস কাকে বলে? উদাহরণসহ লিখুন।\n(খ) একটি ডিসি মোটরের গঠন ও কার্যপ্রণালী বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "(ক) TCP/IP কি? UPS কি? এটি কেন ব্যবহার করা হয়?\n(খ) ইন্টারনেট কি? ইন্টারনেট ব্যবহারে সুবিধা ও অসুবিধাগুলো বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "(ক) কম্পিউটার (সফ্টওয়ার) এর সোর্স কোড কি? সোর্স কোড উন্নয়নে ব্যবহার হয় এমন দু’টি সফ্টওয়ার এর নাম লিখুন।\n(খ) কম্পিউটার সিস্টেম হ্যাকিং বলতে কি বুঝায়? হ্যাকিং এর একটি উদাহরণ লিখুন।\n(গ) কম্পিউটার ভাইরাস কিভাবে কাজ করে? ভাইরাস প্রতিরোধে ব্যবহার হয় এমন দু’টি সফ্টওয়ার এর নাম লিখুন।\n(ঘ) ডিজিটাল স্বাক্ষর কি এবং তা কেন গুরুত্বপূর্ণ?",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "(ক) Machine Language কি? Compiler কিভাবে কাজ করে?\n(খ) কম্পিউটারে সাধারণত কি কি পোর্ট থাকে? কোন পোর্ট-এ প্রিন্টার সংযোগ দেয়া হয়?\n(গ) HTML-এর পূর্ণরূপ লিখুন। HTML কিভাবে কাজ করে?\n(ঘ) LAN কি? কম্পিউটার নেটওয়ার্কে ব্যবহৃত তারবিহিন প্রযুক্তির নাম কি? এ প্রযুক্তির মূল অসুবিধা কি?",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/33rd-bcs-written-general-science-and-technology/"
+    }
+   ]
+  }
+ ]
+}

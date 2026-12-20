@@ -1,0 +1,919 @@
+{
+ "exam": "৩২তম বিসিএস লিখিত",
+ "number": 32,
+ "year": "2012",
+ "answers_by": "নিজস্ব সমাধান; BPSC লিখিত পরীক্ষার উত্তর প্রকাশ করে না",
+ "missing_subjects": [
+  "গাণিতিক যুক্তি",
+  "সাধারণ বিজ্ঞান ও প্রযুক্তি"
+ ],
+ "subjects": [
+  {
+   "key": "bangla",
+   "name": "বাংলা",
+   "papers": [
+    {
+     "head": [
+      "বিষয় কোড: ০০১",
+      "পত্রঃ প্রথম",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "ক) বানান, শব্দ প্রয়োগ ও বিন্যাস, ভাষারীতি ইত্যদি শুদ্ধ করে নিচের বাক্যগুলো পুনরায় লিখুন: ০.৫x১২ = ৬\n১) দৈন্যতা প্রশংসনীয় নয়।\n২) ছাত্রীগণের মধ্যে অনুপস্থিতের সংখ্যা কম।\n৩) এমন অসহ্যনীয় ব্যাথা আমি আর কখনও অনুভব করি নাই।\n৪) আকণ্ঠ পর্যন্ত ভোজনে স্বাস্থ্যহানি ঘটে।\n৫) আবশ্যকীয় ব্যায়ে কার্পণ্যতা অনুচিত।\n৬) তাহার বৈমাত্রেয় সহোদর অসুস্থ।\n৭) সমুদয় সভ্যগণ আসিয়াছেন।\n৮) পাতায় পাতায় পরে নিশির শিশির।\n৯) ঝন্ঝা শেষ হইতে না হতে কুঝঝটি অনঢলটি ছাইয়া ফেললো।\n১০) পৈত্রিক সম্পত্তির মাধ্যমে ভদ্রস্থতা রক্ষা হয়, মহদুপকারও হয়।\n১১) সকলে একত্রিত হয়ে ধুমপান পরিত্যয্য ঘোষনা করিলেন।\n১২) অনুবাদিত কবিতাটি পড়ে সে উচ্ছাসে উচ্ছল হয়ে উঠল।\nখ। শূন্যস্থান পূরণ করুনঃ ৬\nআজকের দুনিয়াটা আর্শ্যভাবে অর্থের না …… উপর নির্ভরশীল। লাভ ও লোভের দুর্নিবার গতি কেবল—যাবার নেশায় লক্ষ্যহীন প্রচন্ড—শুধুই আত্মাবিনাশের পথে এগিয়ে চলেছে; মানুষ যদি এই মূড়তাকে – না করতে পারে, তবে— কথাটাই হয়তো লোপ পেয়ে যাবে। মানুষের জীবন আজ এমন এক– এসে ৗেছেছে, যেখান থেকে আর হয়তো—উপায় নেই; এবার উঠবার সিঁড়িটা না খুঁজলেই নয়।\nগ। ছয়টি পূর্ণবাক্যে নিচের প্রবাদটির নিহিতার্থ প্রকাশ করুনঃ- ৬\nযে কহে বিস্তর মিছা, যে কহে বিস্তর।\nঘ। নিচের শব্দগুলো দিয়ে পূর্ণবাক্য রচনা করুনঃ ৬\nঅম্বয়, কমা, আনুনাসিক, ছাঁচ, টোকা, সারসংক্ষেপ।\nঙ। নির্দেশানুযায়ী বাক্যগুলো রূপান্তর করুনঃ ৬\n১) ধনীরা প্রায়ই কুপণ হয়। (জটিরল বাক্য)।\n২) মিথ্যা বলার জন্র তোমার পাপ হবে। (যৌগিক বাক্য)।\n৩) যিনি পরের উপকার করেন, তাঁকে সবাই শ্রদ্ধা করে। (সরল বাক্য)\n৪) সবাই অধীনতার বন্ধন ছিন্ন করতে চায়। (প্রশ্নাত্মক বাক্য)\n৫) আরও কথা আছে। (নেতিবাচক বাক্য)।\n৬) তাঁর আদর্শ বিষ্মরণযোগ্য নয। (অস্তিবাচক বাক্য)।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "যে কোনো একটি প্রবাদের ভাব-সম্প্রসারণ করুন (অনধিক ২০টি বাক্যে): ২০\nক) জন্ম হোক যথা তথা কর্ম হোক ভাল।\nখ) জ্ঞানহীন মানুষ পশুর সমান।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "সারমর্ম লিখুনঃ ১০x২ = ২০\nক) সবারে বাসিব ভাল, করিব না আত্মপর ভেদ\nসংসারে গড়িব এক নতুন সমাজ।\nমানুষের সাথে কভু মানুষের রবে না বিচ্ছেদ-\nসর্বত্র মৈত্রীর ভাব করিবে বিরাজ।\nদেশে দেশে যুগে যুগে কত যুদ্ধ কত না সংঘাত।\nমানুষে মানুষে হল কত হানাহানি।\nএবার মোদের পূন্যে সমুদিবে প্রেমের প্রভাত\nসোল্লাসে গাহিবে সবে সৌহার্দের বাণী।\nখ। বিশ্বের যা কিছু মহান সৃষ্টি চির-কল্যাণকর।\nঅর্ধেক তার করিয়াছে নারী, অর্ধেক তার নর।\nবিশ্বে যা কিছু এল পাপ-তাপ বেদনা অশ্র“বারি\nঅর্ধেক তার আনিয়াছে নর, অর্ধেক তার নারী।\nনরককুন্ড বলিয়া কে তোমা করে নারী হেয়-জ্ঞান?\nতারে বল, আদি-পাপ নারী নহে, সে যে নর-শয়তান।\nঅথবা,\nপাপ যে, শয়তান যে .. নর নাহে নারী নহে,\nক্লীব সে, তার সে নর ও নারীতে সমান মিশিয়া রহে।\nএ বিশ্বে যত ফুটিয়াছে ফুল, ফলিয়াছে যত ফল,\nনারী দিল তাহে রূপ, রস-মধু-গন্ধ সুনির্মল।",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "অতি সংক্ষেপে নিচের প্রশ্নগুলোর উত্তর লিখুনঃ ২x১৫ = ৩০\nক) ‘সান্ধ্য ভাষা’ কী? এ ভাষায় কোন সাহিত্য রচিত হয়েছে, সংক্ষেপে লিখুন।\nখ) বিখ্যাত চারজন বৈষ্নব পদকর্তার সংক্ষিপ্ত পরিচয় দিন।\nগ) আলাওলকে পন্ডিত কবি’ বলা হয় কেন?\nঘ) ‘লায়লী মজনু’ কাব্যের প্রেমের স্বরুপ আলোচনা করুন।\nঙ) ‘মেঘনাদবধ’ কাব্যের সর্গ সংখ্যা কত এবং কী কী ?\nচ) সংক্ষেপে কপালকুন্ডলা চরিত্রের স্বরুপ নির্ণয় করুন।\nছ) ‘গৃহদাহ’ উপন্যাসে সুরেশ চরিত্রটি সংক্ষেপে আলোচনা করুন।\nজ) ‘সধবার একাদশী’ কি সার্থক প্রহসন? আলোচনা করুন।\nঝ) লোকসাহিত্য বলতে কী বুঝেন? এর প্রধান শাখা কী কী ?\nঞ) ‘পাখির কাছে ফুলের কাছে’ কার রচনা? তাঁর রচিত তিনটি কাব্যের নাম লিখুন।\nট) কবি কায়কোবাদের প্রকৃত নম কী? তাঁর লেখা ‘অশ্রমালা’ কাব্যের কাহিনী সংক্ষেপে লিপিবদ্ধ করুন।\nঠ) গ্রিক ট্রাজেডি ‘ইডিপাস’ বাংলায় অনুবাদ করেন কে ? তাঁর রচিত তিনটি কাব্যের নাম লিখুন।\nড) সৈয়দ মুজতবা আলীর চারটি গ্রন্থের নাম লিখুন।\nঢ) ‘নারী জাগরণের অগ্রদূত’ বেগম রোকেয়ার ‘সুলতানার স্বপ্ন’ রচনাটির কাহিনী সংক্ষেপে বিবৃত করুন।\nণ) যুক্তিয্দ্ধু বিষয়ক একটি উপন্যাস সম্বন্ধে সংক্ষেপে বর্ণনা করুন।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-written-bangla-1st-paper/"
+    }
+   ]
+  },
+  {
+   "key": "english",
+   "name": "ইংরেজি",
+   "papers": [
+    {
+     "head": [
+      "FIRST PAPER",
+      "Subject Code: 003",
+      "Time allowed: 3 Hours",
+      "Full Marks: 100",
+      "[NB.-The figures in the right margin indicate marks. Answer all the questions.]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "Translate Into Bangla.: 20\nTwentieth century marked a turning point In our realisation for protection of mankind. It was evident more than ever before that advancement In science In the form of rapid Industrialisation has given rise to severe atmospheric degradation. Emission of Green House Gases (GHGs) into the atmosphere of our planes Earth. due to unabated race for growth and development by developed economies, Is the root cause of global warming. Developed as well as developing nations are now facing increased natural calamities like cyclones, floods, droughts etc. being caused due to global warming induced climate change. Climate change incidences have become global concerns for the whole of mankind. For addressing this, global leaders resolved under the auspices of United Nations to reduce emissions of GHGs to minimize global warming which, in its turn will help protect mankind from adverse Impacts of climate change. Bangladesh and other coastal and Island nations are most vulnerable to climate change In extreme events. As such, Bangladesh, along wing other climate vulnerable developing nations should move all UN bodies to make developed economies to cut GHGs emissions to required levels for a cooler planet, Earth.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "Translate into English:- 20\nআমাদের দেশের অধিকাংশ লোকের জন্য বিশুদ্ধ পানীয় জলের সরবরাহের ববস্থা না থাকায় তাহাদের কোন নিরাপত্তা নাই। কারণ তাহাদের অধিকাংশই গ্রামে বাস করে এবং সরাসরি কূপ, পুকুর ও নদী হইতে পানি সংগ্রহ করে। গ্রামবাসীরা জীবাণু সম্পর্কে কিছুই জানে না বলিয়া কলেরা আমাশয় ও অন্যান্য পানিবাহিত রোগের শিকারে পরিণত হয়। যে সকল গ্রামবাসী নদীর তীরে বাস করে তাহারা নদীতে যে কেবল স্নান করে ও ময়রা কাপড়-চোপড় ধোয় তাহাই নহে বরং ইহার মধ্যে সব রকমের আবর্জনা ও ময়লা নিক্ষেপ করে। শেষ পর্যন্ত নদী একটি খোলা নর্দমার মত ক্লেদাক্ত হইয়া উঠে। এই পানি যে সকল রকমের মারাত্মক জীবানুতে পূর্ণ তাহা না জানিয়াই তাহারা এই দূষিত পানি পান করিয়া থাকে।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "Amplify the idea In one of the following: 20\na. A little learning is a dangerous thing.\nb. A thing of beauty is a joy forever.\nc. Uneasy lies the head that wears the crown.",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write a precis of the following passage: 15\nFriendship is not a mere catchword or watchword but a feeling of goodwill and sympathy.Love and affection existing between two persons. It is a divine feeling which springs from similarity of tastes, feelings and sentiments and even of ideals and ideology, sometimes from similarity of tastes, feelings and sentiments and even of ideals and ideology, sometimes from gratitude and often from close association and observation. It soothes a man in his distress, alleviates his sufferings, sustains him in his misfortunes and helps him brave the theories of life and make his life meaningful. Time may come and does come to one when one cannot express one’s feelings to one’s brothers, sisters, parents, superiors and juniors. The feelings, emotions and sentiments become too heavy and until and unless one who undergoes these cannot confide them to and only friends to whom one can reveal one’s secrets and feelings. But one should bear in mind that summer or fair weather friends can do much harm and can lead one to be ruined morally, physically and socially. So right choice is a must, A true friend is one who stands by his friend in danger, smiles away his grief encourage him in good and noble deeds, prevent him from wrongdoing and gives counsels to brave the theories of life. Such a friend we need most and need to seek.",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "Fill in the blanks (any five). 5\na. The porter was overwhelmed —— wonder.\nb. He is jealous —— my fame.\nc The young man was dressed —— silk.\nd. I am opposed —— your proposal.\ne. I have no prejudice —— her.\nf. The judge acquitted him —— the charge.\ng. He is cordial —— Rahim.",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "Make sentences with the following:(any five). 5\na. Day after day;\nb. Through thick and thin;\nc. Black sheep;\nd. Null and void;\ne. A man of letters;\nf. An apple of discord;\ng. Heart and soul.",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "Correct the following (any five) 5\na. He is confident to get a scholarship.\nb. He will come here just now.\nc. One of the students absent today.\nd. Rahim refrained to pay the fee.\ne. I am here for about a week.\nf. Do now speak a lie.\ng. Everybody loves a cup of tea.",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "Change the voice (any five) 5\na. His pen has been stolen.\nb. He made me do the work.\nc. I was annoyed with him.\nd. Fire burnt the ship.\ne. A storm has uprated the tree.\nf. Read the book.\ng. The thief was caught.",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "Transform the following sentences as directed (any five) 5:\na. There were two peaple on board. (complex sentence)\nb. The porter was very fortunate. (Exclamatory)\nc. Don’t make any mistake (Passive)\nd. My mother said to me, “Where are you going today (indirect speech)\ne. Foyot’s Is a restaurant. (interrogative)\nf. What a fine bird it Is ! (Assertive)\ng. When the thief saw the police, he ran away. (Simple).",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-english-first-paper-2012-2/"
+    },
+    {
+     "head": [
+      "Subject Code: 004",
+      "Paper: Second",
+      "Time: 3 Hours",
+      "Full Marks: 100",
+      "[NB.Answer all the questions. The figures in the right margin Indicate full marks.]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "Write an essay on any one of the following: 30\na. The Freedom of the Press in Democracy;\nb. Preserving Our Forest Resources;\nc. The Need for National Unity.",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "Write an essay on any of the following topics according to the given guidelines:- 30\na) Independence Day Celebration:\ni. Introduction;\nii. Historical background;\niii. Declaration of Independence of Bangladesh;\niv. Celebration of the day;\nv. Significance of the day;\nvi. Promises;\nvii. Conclusion.\nb) Information and Communications Technology:\ni. Introduction;\nii. Definition;\niii. The use of computers, the internet, video etc;\nIv. Its present stage in Bangladesh;\nv. Government Steps and quick expansion of ICT In our country;\nvi. Contribution of private sectors to ICT.\nvii. Role of BTCL;\nviii. ITC for national advancement;\nix. Conclusion.",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "a). The population of Bangladesh is increasing in geometric progression. This rapid increase in population has an adverse effect on our national economy and development.\nNow write a letter to the Editor of a newspaper to raise public awareness about population explosion.\nOR\nb) Write a letter to your Australian friend about the different types of People living in harmony in our country.",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "Write an objective report on any one of the following: 20\na. Moral Education;\nb.: A Polling Centre (Station);\nc. Price Hike.",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-english-2nd-paper-2012/"
+    }
+   ]
+  },
+  {
+   "key": "bangladesh",
+   "name": "বাংলাদেশ বিষয়াবলি",
+   "papers": [
+    {
+     "head": [
+      "বিষয় কোড: ০০৫",
+      "পত্রঃ প্রথম",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্য: প্রার্থীদিগকে যে কোনো দশটি প্রশ্নের উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান সমান। বাংলা অথবা ইংরেজী যে কোনো একটি ভাষায় প্রশ্নের উত্তর দিতে হবে। সকল প্রশ্নের মান সমাান।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "১৯৪৭ সালের পর হতে বাঙ্গালী জাতীয়তাবাদের উদ্ভব সম্পর্কে সংক্ষেপে আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "বাংরাদেশকে পৃথিবীর বৃহত্তম ব-দ্বীপ বলা হয় কেন? সংশ্লিষ্ট ভৌগলিক তথ্যসমুহ উল্লেখপুবৃক বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "সংবিধান সংশোধন বলতে কী বুঝায়? বাংলাদেশের সংবিধান কতবার সংশোধন করা হয়েছে এবং পঞ্চাদশ সংবিধান সংশোধনের উল্লেখযোগ্য দিকগুলো আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "মধ্যম আয়ের দেশ বলতে কী বুঝেন? মধ্যম আয়ের দেশ হিসেবে বাংলাদেশকে কিভাবে গড়ে তোলা যায়?",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "স্থানীয় সরকার পর্যায়ে ক্ষমতার বিকেন্দ্রীকরণ ব্যতীত সত্যিকার অর্থে প্রশাসনিক বিকেন্দ্রীকরণ সম্ভভ নয়-বিশ্লেষণ সহকারে ব্যাখ্যা করুন।",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "ই, পি, জেড কি? ই পি জেড কিভাবে শিল্প উন্নয়ন ভূমিকা রাখছে?",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "বর্তমানে গ্যাস সংকট মোকাবিলায় সরকার কী কী ব্যবস্থা গ্রহণ করেছে? সম্প্রতি বাংলাদেশ কর্তৃক সমুদ্র বিজয় এতে কী প্রভাব ফেলবে বলে মনে করেন?",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "দারিদ্র বিমোচন বলতে কী বুঝায় ? এ বিষয়ে বাংলাদেশের সাফল্য বা ব্যর্থতা বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "বাংলাদেশের জনাধিক্যের কারণ এবং সামগ্রিক অর্থনৈতিক উন্নয়নে জনসংখ্যা সমস্যা সমাধানের উপায়গুলো আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "বাংলাদেশের নিরক্ষরতা ২০২১ সালের মধ্যে দুরকরণে কী কী কৌশল ও পদক্ষেপ গ্রহণ করা প্রয়োজন বলে মনে করেন?",
+       "answer": null
+      },
+      {
+       "no": 11,
+       "text": "বাংলাদেশের প্রধান প্রধান উপজাতি কতটি এবং কী কী? প্রধান তিনটি উপজাতি সম্পর্কে সংক্ষেপে আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 12,
+       "text": "GDP-তে শিল্পখাতের অবদান তুলে ধরুন। বাংলাদেশে শিল্পখাতে বিদ্যমান সমস্যা ও তা সমাধানে আপনার সুপারিশ কী ?",
+       "answer": null
+      },
+      {
+       "no": 13,
+       "text": "বাংলাদেশে রাষ্ট্রায়ত্ত প্রতিষ্ঠানের গুরুত্ব কতটুকু? এদের কর্মদক্ষতা বৃদ্ধির জন্য কী কী করণীয় বলে আনি মনে করেন?",
+       "answer": null
+      },
+      {
+       "no": 14,
+       "text": "বাংলাদেশে সরকারি- বেসরকারী অংশীদারিত্বের (পিপিপি) আওতার ব্যক্তিখাতকে সম্পৃক্ত করা প্রয়োজনীয়তা কী ? এ যাবৎ কী কী প্রকল্প পিপিপি এর আওতার বাস্তবায়িত হচ্ছে?",
+       "answer": null
+      },
+      {
+       "no": 15,
+       "text": "বাংলাদেশে পুঁজি বাজারের সম্ভাবনা কতটুকু? পুঁজি বাজারের ব্যিমান সমস্যা কিভাবে দূর করা যায় বলে আপনি মনে করেন?",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-written-bangladesh-affairs-1st-paper/"
+    },
+    {
+     "head": [
+      "বিষয় কোড: ০০৬",
+      "পত্রঃ দ্বিতীয়",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্যঃ বাংলা অথবা ইংরেজি যে কোনো একটি ভাষায় উত্তর দেওয়া যাবে। প্রার্থীদিককে ১ নম্বর প্রশ্নের এবং অবশিষ্ট প্রশ্নের যে কোনো সাতটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "সংবিধানের সংশ্লিষ্ট অনুচ্ছেদ অনুসরণে টীকা লিখুন (যে কোন চারটি):\nক) সংযুক্ত তহবিল;\nখ) রাষ্ট্রপতির দায়মুক্তি;\nগ) ধর্মীয় স্বাধীনতা\nঘ) সম্পূরক মঞ্জুরী\nঙ) অর্থ বিল;\nচ) ন্যায়পাল।",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "সামাজিক নিরাপত্তা বেষ্টনী কর্মসূচী বলতে কী বোঝেন? বাংলাদেশ সরকার কর্তৃক বাস্তবায়নাধীন পাঁচটি কর্মসূচি বাস্তাবয়ন সস্যা ও ফলাফল সম্বন্ধে আলোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "সহস্রাব্দ উন্নয়ন লক্ষ্য বলতে কী বোঝেন? নির্ধারিত লক্ষ্যগুলি অর্জনে বাংলাদেশের বর্তমান অগ্রগতি পর্যালোচনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "বাংলাদেশে নারী উন্নয়নের উদ্যোগগুলি আলোচনা করে আরও কোনো নতুন উদ্যোগের সুপারিশ করেন কি? কী কী? বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "সংবিধানের সংশ্লিষ্ট অনুচ্ছেদ অনুযায়ী নির্বাচন কমিশন গঠন ও উহার কার্যাবলি আলোচনা করিয়া উহাতে কোনে পরিবর্তন সুপারিশ করেন কি?",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "বাংলাদেশের প্রধানমন্ত্রী অতিমাত্রায় ক্ষমতার অধিকারী’- এ উক্তির পক্ষে ও বিপক্ষে আপনার বক্তব্য উপস্থাপন করুন।",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "১৯৭২ সালের বাংলাদেশ সংবিধানে বিধৃত রাষ্ট্র পরিচালনার মুলনীতিসমূহ বর্ণনা করুন। সংবিধানের পঞ্চদশ সংশোধনের প্রেক্ষিতে কী কী পরিবর্তন সাধিত হয়েছে?",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "বাংলাদেশের ভৌগলিক বৈশিষ্ট্যসমূহ আলোচনা করুন। বাংলাদেশের সংস্কৃতি ও ঐতিহ্য বৈচিত্রে পরিপূর্ণ- আপনি ইহা কিভাবে ব্যাখ্যা করবেন?",
+       "answer": null
+      },
+      {
+       "no": 9,
+       "text": "সুশীল সমাজ বলতে কী বোঝেন? তাদের ভূমিকা মূল্যায়ন করুন। আপনি কি মনে রেন সুশীল সমাজ ও রাজনৈতিক দলের মত দ্বিধাবিভক্ত? যুক্তি দিয়ে বর্ণনা করুন।",
+       "answer": null
+      },
+      {
+       "no": 10,
+       "text": "জলবায়ূ পরিবর্তনজনিত কারণে বাংলাদেশে কী কী বিরূপ প্রভাব পড়েছে এবং পড়তে পারে বণৃনা করে সরকারের গৃহীত প্রস্তবমুলক ব্যবস্থার বর্ণনা দিন।",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-written-bangladesh-affairs-2nd-paper/"
+    }
+   ]
+  },
+  {
+   "key": "international",
+   "name": "আন্তর্জাতিক বিষয়াবলি",
+   "papers": [
+    {
+     "head": [
+      "বিষয় কোড: ০০৭",
+      "নির্ধারিত সময়ঃ ৩ ঘন্টা",
+      "পূর্ণমানঃ ১০০",
+      "[দ্রষ্টব্যঃ বাংলা অথবা ইংরেজি যে কোনো একটি ভাষায় উত্তর দেওয়া যাবে। প্রার্থীদিককে ১ এবং ২ নম্বর প্রশ্নের এবং অবশিষ্ট প্রশ্নের যে কোনো চারটির উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান প্রশ্নের শেষ প্রান্তে দেখানো হয়েছে।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "যে কোন দশটি প্রশ্নের উত্তর দিন: ২x১০ = ২০\nক) পার্বত্য চট্টগ্রাম চুক্তি, যা সাধারণভাবে শান্তিচুক্তি নামে পরিচিত, কত তারিখে কোন সনে সম্পাদিত হয়?\nখ) মুক্তিযুদ্ধ চলাকালে বাংলাদেশকে স্বীকৃতি প্রদানকারি প্রথম দেশ কোনটি? কোন তারিখে এই স্বীকৃতি প্রদান করা হয়?\nগ) ফেসবুক কী ? এর আবিস্কারক কে?\nঘ) ICIMOD কী ? এ সংস্থার সদস্য কারা?\nঙ) ভারতীয় পার্লামেন্টের কক্ষ দুটির নাম কী?\nচ) কিয়োটা প্রটোকল কোথায় গৃহীত হয়? এর মেয়াদ কখন শেষ হবে?\nছ) Witness to surrender এবং Surrender at Dhaka বই দুটির লেখক কারা?\nজ) জাতিসংঘের নিরাপত্তা পরিষদর কোন কোন সদস্য রাষ্ট্রের ‘ভেটো’ প্রয়োগের ক্ষমতা রয়েছে?\nঞ) কোন সনে বাংলাকে ভাগ করা হয়? ঐ সময় ভারতের গর্ভনর জেনারেল কে ছিলেন?\nট) ওসামা বিন লাদেনকে হত্যাকারী মার্কিন বাহিনীর বিশেষ ইউনিটের নাম কী ?\nঠ) ইসলামী সম্মেলন সংস্থার বর্তমান মহাসচিব কে? তিনি কোন দেশের নাগরিক ?\nড) বিখ্যাত গ্যাটিসবার্গ বক্তৃতা (Gettysburg Address) কে, কখন প্রদান করেন?",
+       "answer": null
+      },
+      {
+       "no": 2,
+       "text": "টীকা লিখুন (যে কোনো পাঁচটি): ৪x৫ = ২০\nক) জাতিসংঘের সহস্রাব্দের লক্ষ্যমাত্রা (MDGs):\nখ) আরব বসন্ত (Arab Spring)।\nগ) জলবায়ূ পরিবর্তন (Climate Change):\nঘ) দারিদ্র বিমোচন কৌশলপত্র (PRSP):\nঙ) বিশ্বায়ন (Globalization) :\nচ) ইন্টারপোল (Interpol);",
+       "answer": null
+      },
+      {
+       "no": 3,
+       "text": "বাংলাদেশ ও ভারতের মধ্যে কয়টি অভিন্ন নদী রয়েছে? উভয দেশের পানি বন্টন সমস্যাটির সমাধান কিভাবে হতে পারে আলোচনা করুন । ১৫",
+       "answer": null
+      },
+      {
+       "no": 4,
+       "text": "স্নায়ুযুদ্ধ কি? স্নায়ুযুদ্ধ পরবর্তী বিশ্বের রাজনীতির প্রকৃতি ও প্রবণতা সম্পর্কে আলোচনা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 5,
+       "text": "মিয়ানমারের সাথে বাংলাদেশের সম্পর্কের টানা-পোড়েন পর্যালোচনা করে উভয় দেশের মধ্যে সর্ম্পকোন্নয়নের জন্য করণীয় সম্পর্কে আলোচনা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 6,
+       "text": "আঞ্চলিক সহযোগিতার ফোরাম হিসেবে সার্ক (SAARC) এর সাফল্য ও ব্যর্থতা নিয়ে আলোচনা করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 7,
+       "text": "জাতিসংঘ শান্তি মিশনে বাংলাদেশী শান্তিরক্ষীদের ভুমিকা ও অবদানের মূল্যায়ন করুন। ১৫",
+       "answer": null
+      },
+      {
+       "no": 8,
+       "text": "গ্রীসের অর্থনৈতিক মন্দা ইউরোজোনে কী বিরুপ প্রভাব ফেলেছে? সংকট উত্তরণে ইউরোজোনের দেশগুলি কী কী পদক্ষেপ নিয়েছে? ১৫",
+       "answer": null
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-written-international-affairs/"
+    }
+   ]
+  },
+  {
+   "key": "mental",
+   "name": "মানসিক দক্ষতা",
+   "papers": [
+    {
+     "head": [
+      "বিষয় কোড: ০০৯",
+      "বিষয়ঃ মানসিক দক্ষতা",
+      "নির্ধারিত সময়ঃ ১ ঘন্টা",
+      "পূর্ণমানঃ ৫০",
+      "[দ্রষ্টব্যঃ সকল প্রশ্নের উত্তর দিতে হবে। প্রত্যেক প্রশ্নের মান সমান।]"
+     ],
+     "questions": [
+      {
+       "no": 1,
+       "text": "একটি রাষ্ট্রের ___ থাকতেই হবে।",
+       "answer": "(গ) সার্বভৌমত্ব",
+       "options": {
+        "ক": "প্রেসিডেন্ট",
+        "খ": "প্রধানমন্ত্রী",
+        "গ": "সার্বভৌমত্ব",
+        "ঘ": "সংসদ"
+       }
+      },
+      {
+       "no": 2,
+       "text": "২০ ফুট লম্বা একটি দন্ড এমনভাবে কেটে দুভাগ করা হল যে ছোট অংশটি বড় অংশের দুই তৃতীয়াংশ হয়। ছোট অংশের দৈর্ঘ্য কত ফুট ?",
+       "answer": "(ঘ) ৮",
+       "options": {
+        "ক": "৪",
+        "খ": "৫",
+        "গ": "৬",
+        "ঘ": "৮"
+       }
+      },
+      {
+       "no": 3,
+       "text": "নিচের এলোমেলো শব্দগুলো সঠিকভাবে সাজারে একটি অর্থপূর্ণ বাক্য গঠিত হবে। উক্ত বাক্যের শেষ বর্ণটি কি ?\nSincerity traits courtesy character of desirable and are.",
+       "answer": "(ক) R",
+       "options": {
+        "ক": "R",
+        "খ": "Y",
+        "গ": "S",
+        "ঘ": "E"
+       }
+      },
+      {
+       "no": 4,
+       "text": "নিম্নের সারিতে একটি সংখ্যা ভুলভাবে দেয়া আছে সেই সংখ্যাটি কত ?\n১ ৪ ২ ৫ ৩ ৬ ৪ ৭ ৫ ৯ ৬ ……….",
+       "answer": "(গ) ৯",
+       "options": {
+        "ক": "৫",
+        "খ": "৬",
+        "গ": "৯",
+        "ঘ": "কোনটিই নয়"
+       }
+      },
+      {
+       "no": 5,
+       "text": "খাবারের সাথে কোনটি সবসময় থাকবে ?",
+       "answer": "(ঘ) খাদ্যসামগ্রী",
+       "options": {
+        "ক": "টেবিল",
+        "খ": "থালাবাসন",
+        "গ": "ক্ষুধা",
+        "ঘ": "খাদ্যসামগ্রী"
+       }
+      },
+      {
+       "no": 6,
+       "text": "___এর সাথে কুষ্টিয়া যেমন সম্পর্ক, তেমনই___এর সাথে বরিশালে সম্পর্ক।",
+       "answer": "(ঘ) গড়াই-কীর্ত্তনখোলা",
+       "options": {
+        "ক": "পদ্মা-কুশিয়ারা",
+        "খ": "গড়াই-কপোতাক্ষ",
+        "গ": "গড়াই-সুরমা",
+        "ঘ": "গড়াই-কীর্ত্তনখোলা"
+       }
+      },
+      {
+       "no": 7,
+       "text": "নিচের কোন শব্দটি আয়নায় এবং সরাসরি দেখলে একই রকম দেখবে ?",
+       "answer": "(গ) OTTO",
+       "options": {
+        "ক": "MOTOR",
+        "খ": "OHIO",
+        "গ": "OTTO",
+        "ঘ": "NOON"
+       }
+      },
+      {
+       "no": 8,
+       "text": "‘বৃত্ত’ যদি ‘বর্গ’ -এর সাথে সম্পর্কিত হয়, তবে ‘ঘনক’ -এর সাথে কোনটি সম্পর্কিত ?",
+       "answer": "(খ) গোলক",
+       "options": {
+        "ক": "পরিধি",
+        "খ": "গোলক",
+        "গ": "কোণ",
+        "ঘ": "পুরুত্ব"
+       }
+      },
+      {
+       "no": 9,
+       "text": "নিচের চিত্রে কতটি ত্রিভুজ আছে ?",
+       "answer": "(গ) ৮টি",
+       "options": {
+        "ক": "৬টি",
+        "খ": "৭টি",
+        "গ": "৮টি",
+        "ঘ": "১০ টি"
+       }
+      },
+      {
+       "no": 10,
+       "text": "_____ এর সাথে যেমন রাজধানীর সম্পর্ক, তেমনি সৈয়দ নজরুল ইসলাম এর সাথে _____ সম্পর্ক।",
+       "answer": "(খ) মুজিবনগর—অস্থায়ী রাষ্ট্রপতি",
+       "options": {
+        "ক": "মুজিবনগর—মন্ত্রিসবা",
+        "খ": "মুজিবনগর—অস্থায়ী রাষ্ট্রপতি",
+        "গ": "ঢাকা—প্রধানমন্ত্রী",
+        "ঘ": "ঢাকা—অস্থায়ী রাষ্ট্রপতি"
+       }
+      },
+      {
+       "no": 11,
+       "text": "What letter in the word ‘SUPERFLUOUS’ is the same number in the word as it is in the alphabet?",
+       "answer": "(খ) F",
+       "options": {
+        "ক": "R",
+        "খ": "F",
+        "গ": "L",
+        "ঘ": "U"
+       }
+      },
+      {
+       "no": 12,
+       "text": "A mother is always _____ than her daughter.",
+       "answer": "(ঘ) older",
+       "options": {
+        "ক": "wiser",
+        "খ": "taller",
+        "গ": "stouter",
+        "ঘ": "older"
+       }
+      },
+      {
+       "no": 13,
+       "text": "The oppossite of hope is –",
+       "answer": "(ঘ) despair",
+       "options": {
+        "ক": "faith",
+        "খ": "misery",
+        "গ": "sorrow",
+        "ঘ": "despair"
+       }
+      },
+      {
+       "no": 14,
+       "text": "২৬ মার্চ বাংলাদেশ হলে ১৭ এপ্রিল কি ?",
+       "answer": "(ঘ) মন্ত্রিসভা",
+       "options": {
+        "ক": "জাতীয় শিশুদিবস",
+        "খ": "সংসদ",
+        "গ": "সংবিধান",
+        "ঘ": "মন্ত্রিসভা"
+       }
+      },
+      {
+       "no": 15,
+       "text": "_____ এর সাথে যেমন দূরত্বের সম্পর্ক, পাউন্ডের সাথে তেমনই _____ এর সম্পর্ক।",
+       "answer": "(ঘ) দণ্ড—ওজন",
+       "options": {
+        "ক": "দূরবর্তী—আউন্স",
+        "খ": "ভ্রমণ-আউন্স",
+        "গ": "ভ্রমণ-ওজন",
+        "ঘ": "দণ্ড—ওজন"
+       }
+      },
+      {
+       "no": 16,
+       "text": "জীববিজ্ঞানের কোন শাখায় বয়ঃপ্রাপ্তি সম্পর্কে আলোচনা করা হয় ?",
+       "answer": "(গ) বার্ধক্যবিদ্যা",
+       "options": {
+        "ক": "শারীরবিদ্যা",
+        "খ": "রোগতত্ত্ববিদ্যা",
+        "গ": "বার্ধক্যবিদ্যা",
+        "ঘ": "কোনটিই নয়"
+       }
+      },
+      {
+       "no": 17,
+       "text": "পরিষ্কার পরিচ্ছন্নতা ও স্বাস্থ্য রক্ষা জন্য — প্রয়োজন।",
+       "answer": "(ঘ) সচেতনতা",
+       "options": {
+        "ক": "সাবান",
+        "খ": "পানি",
+        "গ": "পরিকল্পনা",
+        "ঘ": "সচেতনতা"
+       }
+      },
+      {
+       "no": 18,
+       "text": "One does not know whether one will pass the examination until one has—",
+       "answer": "(গ) appeared",
+       "options": {
+        "ক": "studied",
+        "খ": "failed",
+        "গ": "appeared",
+        "ঘ": "prepared"
+       }
+      },
+      {
+       "no": 19,
+       "text": "প্রকৃত শিক্ষাই মানুষকে —অর্জনে সহায়তা করে।",
+       "answer": "(ঘ) মনুষ্যত্ব",
+       "options": {
+        "ক": "জ্ঞান",
+        "খ": "বাস্তবতা",
+        "গ": "কর্মদক্ষতা",
+        "ঘ": "মনুষ্যত্ব"
+       }
+      },
+      {
+       "no": 20,
+       "text": "Choose suitable word to fill in the blank space.\nBelief, concept and opinion may be—from individual to individual.",
+       "answer": "(খ) different",
+       "options": {
+        "ক": "combination",
+        "খ": "different",
+        "গ": "dissimilar",
+        "ঘ": "mixed"
+       }
+      },
+      {
+       "no": 21,
+       "text": "খ্যাতিঃ কীর্তিঃ মহত্বঃ ?",
+       "answer": null,
+       "options": {
+        "ক": "কর্তব্যনিষ্ঠা",
+        "খ": "বদান্যতা",
+        "গ": "সরলতা",
+        "ঘ": "দায়িত্বশীলতা"
+       }
+      },
+      {
+       "no": 22,
+       "text": "স্বাধীনঃনির্ভয়ঃ সংশয়ঃ ?",
+       "answer": "(খ) দ্বিধা",
+       "options": {
+        "ক": "প্রত্যয়",
+        "খ": "দ্বিধা",
+        "গ": "বিরক্তি",
+        "ঘ": "বিস্ময়"
+       }
+      },
+      {
+       "no": 23,
+       "text": "Religion : ritual : society ?",
+       "answer": "(গ) custom",
+       "options": {
+        "ক": "obligation",
+        "খ": "law",
+        "গ": "custom",
+        "ঘ": "tradition"
+       }
+      },
+      {
+       "no": 24,
+       "text": "Time : watch : pressure ?",
+       "answer": "(গ) barometer",
+       "options": {
+        "ক": "meter",
+        "খ": "hard",
+        "গ": "barometer",
+        "ঘ": "force"
+       }
+      },
+      {
+       "no": 25,
+       "text": "০.৯ / ০.৯ = ?",
+       "answer": "(ঘ) ১",
+       "options": {
+        "ক": "০.১",
+        "খ": "০.০০১",
+        "গ": ".৮১",
+        "ঘ": "১"
+       }
+      },
+      {
+       "no": 26,
+       "text": "?% of ১৭ = ৫১",
+       "answer": "(ক) ৩০০",
+       "options": {
+        "ক": "৩০০",
+        "খ": "০.৩৩",
+        "গ": "৩০",
+        "ঘ": "০.৩"
+       }
+      },
+      {
+       "no": 27,
+       "text": "Problem pattern–এর শূণ্যস্থানে Answer pattern এর কোন চিত্রটি বসবে ?\nProblem pattern",
+       "answer": "বর্গের ভেতর বর্গ (বৃত্ত → দ্বৈত বৃত্ত, ত্রিভুজ → দ্বৈত ত্রিভুজ, বর্গ → দ্বৈত বর্গ)"
+      },
+      {
+       "no": 28,
+       "text": "সর্বদা মনে রাখতে হবে যে, সংসারে কেউ একা নয়। সমস্যাস্কুল জীবনে পদে পদে নিজেকে প্রতিষ্ঠিত করতে হয়।\nউপরের বক্তব্য অনুসারে জীবন সবসময়-",
+       "answer": "(খ) প্রতিযোগিতাপূর্ণ",
+       "options": {
+        "ক": "অপ্রীতিকর",
+        "খ": "প্রতিযোগিতাপূর্ণ",
+        "গ": "কষ্টসাধ্য",
+        "ঘ": "জটিল"
+       }
+      },
+      {
+       "no": 29,
+       "text": "নিচের কোন উত্তরটি অন্যগুলোর সাথে সামঞ্জস্যপূণ্য নয় ?",
+       "answer": "(গ) মেজর আবু তাহের সিপাহী",
+       "options": {
+        "ক": "সিপাহী হামিদুর রহমান",
+        "খ": "ল্যান্স নায়েক নূর মোহাম্মদ",
+        "গ": "মেজর আবু তাহের সিপাহী",
+        "ঘ": "মোস্তফা কামাল"
+       }
+      },
+      {
+       "no": 30,
+       "text": "নিচের কোন উত্তরটি অন্যগুলোর সাথে সামঞ্জস্যপূণ্য ?",
+       "answer": "(ঘ) নৌকাডুবি",
+       "options": {
+        "ক": "চরিত্রহীন",
+        "খ": "দেনাপাওনা",
+        "গ": "পল্লীসমাজ",
+        "ঘ": "নৌকাডুবি"
+       }
+      },
+      {
+       "no": 31,
+       "text": "তানিয়া প্রথমে ১২ কিমি যার উত্তরে। পরে ১২ কিমি যায় পশ্চিমে। সেখান থেকে ৬ কিমি যায় দক্ষিণে। যাত্রাস্থান হতে ঐ স্থানের সোজাসুজি দূরত্ব কত ?",
+       "answer": "(খ) ১৩.৪২ কিমি",
+       "options": {
+        "ক": "৯ কিমি",
+        "খ": "১৩.৪২ কিমি",
+        "গ": "১১ কিমি",
+        "ঘ": "৬ কিমি"
+       }
+      },
+      {
+       "no": 32,
+       "text": "একটি দেয়াল ঘড়িতে যখন ৯ টা বাজে তখন ঘন্টার কাটা যদি পশ্চিম দিকে থাকে তবে মিনিটের কাটা কোন দিকে থাকবে ?",
+       "answer": "(ক) উত্তর",
+       "options": {
+        "ক": "উত্তর",
+        "খ": "পশ্চিম",
+        "গ": "দক্ষিণ",
+        "ঘ": "পূর্ব"
+       }
+      },
+      {
+       "no": 33,
+       "text": "Problem pattern-এর শূণ্যস্থানে Answer pattern এর কোন চিত্রটি বসবে ?\nProblem pattern",
+       "answer": null
+      },
+      {
+       "no": 34,
+       "text": "Give the serial order in which the following word will come in the dictionary?",
+       "answer": "(খ) Beautiful",
+       "options": {
+        "ক": "Beauty",
+        "খ": "Beautiful",
+        "গ": "Beat",
+        "ঘ": "Begin"
+       }
+      },
+      {
+       "no": 35,
+       "text": "নিচের শুন্যস্থানে কোন্টি বসবে ?\n৫,১৩,৭,১৫,৯,১৭,১১—",
+       "answer": "(গ) ২০",
+       "options": {
+        "ক": "১৩",
+        "খ": "১৯",
+        "গ": "২০",
+        "ঘ": "২১"
+       }
+      },
+      {
+       "no": 36,
+       "text": "১৯\n৪৯\n২১৩\n১৬৯",
+       "answer": null
+      },
+      {
+       "no": 37,
+       "text": "আগামী পরশু রাজ্জাকের জন্মদিন। পরের সপ্তাহের সেই দিনে একটি উৎসব। আজ রবিবার হলে পরের দিন কি বার হবে ?",
+       "answer": "(খ) মঙ্গলবার",
+       "options": {
+        "ক": "বুধবার",
+        "খ": "মঙ্গলবার",
+        "গ": "শুক্রবার",
+        "ঘ": "শনিবার"
+       }
+      },
+      {
+       "no": 38,
+       "text": "TRAIN=98726 হয় তবে TARIN = কত হবে ?",
+       "answer": "(ক) 97862",
+       "options": {
+        "ক": "97862",
+        "খ": "97826",
+        "গ": "97682",
+        "ঘ": "69782"
+       }
+      },
+      {
+       "no": 39,
+       "text": "যদি ৬ জন বালক ৬মিনিটে ৬ পৃষ্ঠঅ লিখতে পারে। তবে একজন বালকের একপৃষ্ঠা লিখতে কত সময় লাগবে ?",
+       "answer": null,
+       "options": {
+        "ক": "৬",
+        "খ": "৩",
+        "গ": "২",
+        "ঘ": "১"
+       }
+      },
+      {
+       "no": 40,
+       "text": "‘বিকাশ’ শব্দটির সমার্থক শব্দ কোনটি ?",
+       "answer": "(ক) অভিব্যক্তি",
+       "options": {
+        "ক": "অভিব্যক্তি",
+        "খ": "উন্নয়ন",
+        "গ": "উৎপত্তি",
+        "ঘ": "আবির্ভাব"
+       }
+      },
+      {
+       "no": 41,
+       "text": "‘নিকেতন’ শব্দের সমার্থক শব্দ কোনটি ?",
+       "answer": "(ক) আলয়",
+       "options": {
+        "ক": "আলয়",
+        "খ": "অট্টালিকা",
+        "গ": "বাতাস",
+        "ঘ": "নিকটবর্তী"
+       }
+      },
+      {
+       "no": 42,
+       "text": "আপনার কাকার একমাত্র বড় ভায়ের মেয়ের ছোট ভাই আপনার-",
+       "answer": "(গ) ভাই",
+       "options": {
+        "ক": "ভাগ্নে",
+        "খ": "ভাতিজা",
+        "গ": "ভাই",
+        "ঘ": "মামা"
+       }
+      },
+      {
+       "no": 43,
+       "text": "নিচের কোন শব্দটি ভিন্ন ধরনের ?",
+       "answer": "(খ) চাঁদ",
+       "options": {
+        "ক": "পৃথিবী",
+        "খ": "চাঁদ",
+        "গ": "মঙ্গল",
+        "ঘ": "প্লুটো"
+       }
+      },
+      {
+       "no": 44,
+       "text": "_____ ছাড়া উৎপাদন অসম্ভব।",
+       "answer": "(গ) কাঁচামাল",
+       "options": {
+        "ক": "কারখানা",
+        "খ": "গুদাম",
+        "গ": "কাঁচামাল",
+        "ঘ": "অবকাঠামো"
+       }
+      },
+      {
+       "no": 45,
+       "text": "It is impossible to learn-",
+       "answer": null,
+       "options": {
+        "ক": "without help",
+        "খ": "without reading",
+        "গ": "without teacher",
+        "ঘ": "without guidance"
+       }
+      },
+      {
+       "no": 46,
+       "text": "নিচের ছবিগুলোর কোনটি ভিন্ন ?",
+       "answer": null
+      },
+      {
+       "no": 47,
+       "text": "গাড়ির সাথে যেমন—এর সম্পর্ক , তেমনই খাবার এর সাথে —সম্পর্ক।",
+       "answer": null,
+       "options": {
+        "ক": "হেডলাইট—রান্না",
+        "খ": "রাস্তা—চাল",
+        "গ": "তেল—রান্না",
+        "ঘ": "রাস্তা —রান্না"
+       }
+      },
+      {
+       "no": 48,
+       "text": "একটি পার্টিতে একজন ব্যাক্তি ও তার স্ত্রী তাদের দুই পুত্র ও তাদের স্ত্রী এবং প্রত্যেক পুত্রের চারজন করে সন্তান ছিল। পার্টিতে মোট কতজন উপস্থিত ছিল ?",
+       "answer": "(গ) ১৪",
+       "options": {
+        "ক": "১০",
+        "খ": "১২",
+        "গ": "১৪",
+        "ঘ": "১৬"
+       }
+      },
+      {
+       "no": 49,
+       "text": "Press : Television: Radio means-",
+       "answer": "(খ) Mass media",
+       "options": {
+        "ক": "Entertainment",
+        "খ": "Mass media",
+        "গ": "Worldwide news",
+        "ঘ": "Public undertaking"
+       }
+      },
+      {
+       "no": 50,
+       "text": "একটি বর্গক্ষেত্রের পরিসীমা ১৬০ মিলিমিটার হলে এর একটি বাহুর দৈর্ঘ্য কত ?",
+       "answer": "(ক) ৪০ মিলিমিটার",
+       "options": {
+        "ক": "৪০ মিলিমিটার",
+        "খ": "৫০ মিলিমিটার",
+        "গ": "৪৫ মিলিমিটার",
+        "ঘ": "৩৫ মিলিমিটার"
+       }
+      }
+     ],
+     "source": "https://prosnobank.com/32th-bcs-written-manoshik-dokkhota/",
+     "scans": [
+      "images/32_mental_0.png",
+      "images/32_mental_1.png",
+      "images/32_mental_10.jpg",
+      "images/32_mental_11.jpg",
+      "images/32_mental_12.jpg",
+      "images/32_mental_13.jpg",
+      "images/32_mental_14.jpg",
+      "images/32_mental_15.jpg",
+      "images/32_mental_2.jpg",
+      "images/32_mental_3.png",
+      "images/32_mental_4.jpg",
+      "images/32_mental_5.png",
+      "images/32_mental_6.jpg",
+      "images/32_mental_7.jpg",
+      "images/32_mental_8.jpg",
+      "images/32_mental_9.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

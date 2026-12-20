@@ -37,6 +37,12 @@ return [
 
     'google' => [
         'client_id' => env('GOOGLE_CLIENT_ID'),
+        // Admin media kit: a service account key (path to the JSON file, or the JSON itself).
+        'service_account' => env('GOOGLE_SERVICE_ACCOUNT'),
+        // e.g. sc-domain:bd3schools.com or https://bd3schools.com/
+        'search_console_site' => env('GOOGLE_SEARCH_CONSOLE_SITE'),
+        // GA4 property ID (numbers only), from Admin → Property details.
+        'analytics_property' => env('GOOGLE_ANALYTICS_PROPERTY'),
     ],
 
     'gemini' => [

@@ -102,6 +102,7 @@ class GoogleInsights
     {
         foreach ([7, 28, 90] as $days) {
             Cache::forget("media-kit:gsc-v2:{$days}");
+            Cache::forget("media-kit:gsc-v2:{$days}:".md5('/study-abroad'));
             Cache::forget("media-kit:ga-v2:{$days}");
         }
         Cache::forget('media-kit:realtime');
@@ -112,13 +113,15 @@ class GoogleInsights
      *
      * @return array{totals?: array<string, float>, previous?: array<string, float>, daily?: list<array{date: string, clicks: float, impressions: float, ctr: float, position: float}>, queries?: list<array<string, mixed>>, pages?: list<array<string, mixed>>, countries?: list<array<string, mixed>>, devices?: list<array<string, mixed>>, error?: string}|null
      */
-    public static function searchConsole(int $days): ?array
+    public static function searchConsole(int $days, ?string $pageContains = null): ?array
     {
         if (! self::searchConsoleReady()) {
             return null;
         }
 
-        return self::remember("media-kit:gsc-v2:{$days}", function () use ($days): array {
+        $key = "media-kit:gsc-v2:{$days}".($pageContains ? ':'.md5($pageContains) : '');
+
+        return self::remember($key, function () use ($days, $pageContains): array {
             // Search Console data arrives about two days late.
             $end = now()->subDays(2);
             $start = $end->copy()->subDays($days - 1);
@@ -131,7 +134,7 @@ class GoogleInsights
                 'dimensions' => $dimensions,
                 'rowLimit' => $limit,
                 'dataState' => 'all',
-            ]);
+            ] + ($pageContains ? ['dimensionFilterGroups' => [['filters' => [['dimension' => 'page', 'operator' => 'contains', 'expression' => $pageContains]]]]] : []));
 
             $totals = fn (array $rows): array => [
                 'clicks' => (float) ($rows[0]['clicks'] ?? 0),

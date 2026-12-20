@@ -43,13 +43,7 @@ class QuestionSearchController extends Controller
         }
 
         if ($q !== '') {
-            $like = '%' . str_replace(['\\', '%', '_'], ['\\\\', '\\%', '\\_'], $q) . '%';
-            $query->where(function ($b) use ($like): void {
-                $b->where('body', 'like', $like)
-                    ->orWhere('topic', 'like', $like)
-                    ->orWhere('source', 'like', $like)
-                    ->orWhere('explanation', 'like', $like);
-            });
+            $query->matchingText($q);
         } elseif ($repeatedOnly || $q === '') {
             // Default showcase: surface repeated / high-value questions first
             $repeatedKeys = collect($repeatIndex)
@@ -73,6 +67,7 @@ class QuestionSearchController extends Controller
             $matchedIds = $candidateRows
                 ->filter(function (Question $row) use ($repeatIndex): bool {
                     $key = PastPapers::textKey($row->body);
+
                     return count($repeatIndex[$key] ?? []) > 1;
                 })
                 ->pluck('id')
@@ -103,7 +98,7 @@ class QuestionSearchController extends Controller
         // Also return up to 4 matching notices when a search keyword is entered
         $notices = [];
         if ($q !== '') {
-            $like = '%' . str_replace(['\\', '%', '_'], ['\\\\', '\\%', '\\_'], $q) . '%';
+            $like = '%'.str_replace(['\\', '%', '_'], ['\\\\', '\\%', '\\_'], $q).'%';
             $notices = Notice::query()
                 ->published()
                 ->where(function ($b) use ($like): void {

@@ -14,6 +14,7 @@ import { ABOUT } from "@/content/legal"
 import ShareButtons from "@/components/ShareButtons"
 import { PostCard } from "@/components/BlogCards"
 import PrepSignIn from "@/components/PrepSignIn"
+import BlogNextSteps from "@/components/BlogNextSteps"
 
 function fileSize(bytes) {
   if (!bytes) return ""
@@ -129,6 +130,8 @@ function Article({ slug }) {
   // Only between top-level blocks: a heading inside a box can't be split from it.
   const nested = (before.match(/<(div|section|article|aside|details|blockquote)[\s>]/gi) || []).length !== (before.match(/<\/(div|section|article|aside|details|blockquote)>/gi) || []).length
   const parts = nested ? [post.body, ""] : [before, post.body.slice(at)]
+  // The opening paragraph, when the article starts with one; the "next steps" box follows it.
+  const intro = parts[0].match(/^\s*<p[\s>][\s\S]*?<\/p>/i)?.[0] ?? ""
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 md:py-10">
@@ -174,7 +177,9 @@ function Article({ slug }) {
 
         {post.cover_image && <img src={post.cover_image} alt={post.title} className="mt-6 aspect-[1200/670] w-full rounded-2xl object-cover" />}
 
-        <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[0] }} />
+        {intro && <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: intro }} />}
+        <BlogNextSteps post={post} className={intro ? "my-6" : "mt-8 mb-6"} />
+        <div className={cn("article", !intro && "mt-2", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[0].slice(intro.length) }} />
         <AdSlot />
         <PrepSignIn topic={[post.title, ...(post.tags || [])].join(" ")} className="no-print my-8" />
         {parts[1] && <div className={cn("article", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[1] }} />}
@@ -219,6 +224,8 @@ function Article({ slug }) {
             ))}
           </div>
         )}
+
+        <BlogNextSteps post={post} end className="mt-10" />
 
         {/* Turn readers into practising students */}
         <div className="hero mt-10 flex flex-col gap-4 rounded-2xl p-6 sm:flex-row sm:items-center sm:justify-between">

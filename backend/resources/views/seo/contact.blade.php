@@ -1,6 +1,15 @@
 <div class="bn mx-auto max-w-2xl px-4 py-6 md:py-10" lang="bn">
     @include('seo.partials.crumbs')
     <h1 class="text-[1.5rem] leading-snug font-bold md:text-[2.1rem]">যোগাযোগ করুন <span class="block text-lg font-semibold text-muted-foreground md:text-xl">Contact us</span></h1>
+    {{-- Shown by page-actions.js when the visitor came from a question's "report" link: a way back, not a dead end. --}}
+    <div data-report-back hidden class="card mt-4 border-l-4 border-l-primary p-4 md:p-5">
+        <p class="font-bold">প্রশ্ন নম্বর <b data-report-back-id></b> নিয়ে লিখছেন <span class="block text-sm font-normal text-muted-foreground" lang="en">Reporting a question? Send it below, then keep practising.</span></p>
+        <div class="mt-3 grid gap-2 sm:grid-cols-3">
+            <a data-report-back-link href="/search" class="inline-flex min-h-12 items-center justify-center rounded-full bg-primary px-4 text-center font-semibold text-primary-foreground">← প্রশ্নে ফিরে যান</a>
+            <a href="/search" class="inline-flex min-h-12 items-center justify-center rounded-full border px-4 text-center font-semibold text-primary">আরও প্রশ্ন অনুশীলন করুন</a>
+            <a href="/daily" class="inline-flex min-h-12 items-center justify-center rounded-full border px-4 text-center font-semibold text-primary">আজকের কুইজ দিন</a>
+        </div>
+    </div>
     <p class="mt-4 rounded-xl bg-muted px-4 py-3 leading-relaxed">সাধারণ প্রশ্ন, পার্টনারশিপ বা মতামতের জন্য ইমেইল করুন: {!! \App\Services\PublicPage::emailLink($email ?: 'bd3schools@gmail.com', 'font-semibold text-primary') !!}<span class="mt-1 block text-sm text-muted-foreground" lang="en">General questions, partnerships or feedback: write to us at the email above.</span></p>
     <p class="mt-4 leading-relaxed">কোনো প্রশ্নের উত্তর, ব্যাখ্যা বা নোটিশে ভুল পেলে নিচের ফর্মে জানান। আমরা প্রতিটি বার্তা দেখি, যাচাই করি এবং ভুল থাকলে সেই পাতাতেই ঠিক করি। অন্য যেকোনো বিষয়েও এখানে লিখতে পারেন।</p>
     <p class="mt-2 text-sm leading-relaxed text-muted-foreground" lang="en">Found a mistake in an answer, an explanation or a notice? Tell us with the form below. We read every message, check it, and correct the page itself if something is wrong. You can also write to us about anything else.</p>

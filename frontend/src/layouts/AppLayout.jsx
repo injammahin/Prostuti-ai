@@ -69,7 +69,7 @@ const groups = [
       { to: "/app/flashcards", key: "flashcards", icon: faBolt },
       { to: "/app/viva", key: "viva", icon: faUserTie, comingSoon: true },
       { to: "/app/practice", key: "practice", icon: faListCheck },
-      { to: "/app/model-test", key: "tests", icon: faStopwatch },
+      { to: "/app/model-test", key: "tests", icon: faStopwatch, badge: ["20 tests", "২০টি"] },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
       { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true },
@@ -161,7 +161,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
         aria-label={`${label} (${L("Coming soon", "শীঘ্রই আসছে")})`}
         className="group relative flex h-11 w-full items-center gap-3 overflow-hidden rounded-xl px-3 text-left text-sm font-medium whitespace-nowrap text-muted-foreground/75 transition-colors hover:bg-muted/70"
       >
-        <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/50">
+        <span className="grid size-7 shrink-0 place-items-center rounded-lg md:size-8 bg-muted/50">
           <FontAwesomeIcon icon={item.icon} className="text-[0.9rem] opacity-60" />
         </span>
         <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>
@@ -196,9 +196,9 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
         to="/login"
         state={{ from: item.to }}
         aria-label={`${label} (log in to use)`}
-        className="group relative flex h-11 items-center gap-3 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-muted-foreground/70 transition-colors hover:bg-muted"
+        className="group relative flex h-10 items-center gap-3 md:h-11 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-muted-foreground/70 transition-colors hover:bg-muted"
       >
-        <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-muted/50">
+        <span className="grid size-7 shrink-0 place-items-center rounded-lg md:size-8 bg-muted/50">
           <FontAwesomeIcon icon={item.icon} className="text-[0.9rem] opacity-60" />
         </span>
         <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{label}</span>
@@ -224,7 +224,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
       aria-label={label}
       className={({ isActive }) =>
         cn(
-          "group relative flex h-11 items-center gap-3 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-foreground/80 transition-colors hover:bg-muted hover:text-foreground",
+          "group relative flex h-10 items-center gap-3 md:h-11 overflow-hidden rounded-xl px-3 text-sm font-medium whitespace-nowrap text-foreground/80 transition-colors hover:bg-muted hover:text-foreground",
           isActive && "active bg-secondary font-semibold text-primary hover:bg-secondary hover:text-primary",
           item.highlight && "nav-highlight my-1 font-semibold text-white hover:text-white"
         )
@@ -232,7 +232,7 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
     >
       <span
         className={cn(
-          "grid size-8 shrink-0 place-items-center rounded-lg transition-colors",
+          "grid size-7 shrink-0 place-items-center rounded-lg md:size-8 transition-colors",
           item.highlight ? "bg-white/20" : "bg-muted/70 group-[.active]:bg-primary group-[.active]:text-primary-foreground"
         )}
       >
@@ -242,6 +242,13 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
       {item.highlight && (
         <span className={cn("shrink-0 rounded-full bg-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-950 transition-opacity duration-200", collapsed && "opacity-0")}>{L("New", "নতুন")}</span>
       )}
+      {item.badge && (
+        <span className={cn("relative shrink-0 rounded-full bg-gradient-to-r from-rose-500 to-orange-500 px-2 py-0.5 text-[10px] font-bold text-white shadow-sm shadow-rose-500/40 transition-opacity duration-200", collapsed && "opacity-0")}>
+          <span className="absolute -top-0.5 -right-0.5 flex size-2"><span className="absolute inline-flex size-full animate-ping rounded-full bg-rose-400 opacity-75" /><span className="relative inline-flex size-2 rounded-full bg-rose-500" /></span>
+          {L(item.badge[0], item.badge[1])}
+        </span>
+      )}
+      {item.badge && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-rose-500 transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
       {item.soon && <Pill className={cn("text-[0.6rem] transition-opacity duration-200", collapsed && "opacity-0")}>{L("Soon", "শীঘ্রই")}</Pill>}
       {item.soon && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-warning transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
     </NavLink>
@@ -635,7 +642,7 @@ function AppFrame({ portal }) {
               </div>
             </SheetTitle>
           </SheetHeader>
-          <nav className="no-scrollbar flex-1 space-y-6 overflow-y-auto px-3 py-4">
+          <nav className="no-scrollbar flex-1 space-y-4 overflow-y-auto px-3 py-3 md:space-y-6 md:py-4">
             <NavGroups groups={groups} t={t} tooltip={false} onNavigate={(e) => e.target.closest("a") && setDrawer(false)} />
           </nav>
           <div className="pb-safe flex items-center gap-2 border-t px-4 py-3">

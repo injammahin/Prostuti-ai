@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Console\Commands\ImportBcsModelTests;
 use App\Models\AdmissionQuestionSet;
 use App\Models\AdmissionUnit;
 use App\Models\Question;
@@ -158,6 +159,10 @@ class QuestionPages
         $ids = $group->keys()->all();
         $at = array_search($id, $ids, true);
 
+        $sameExam = self::withAnswers($group->except($id)->sortBy(fn (array $page): string => md5($id.$page['path']))->take(self::SAME_EXAM)->sortBy('number'));
+        $related = self::withAnswers(self::closest($body, collect($index)->where('subject', $question->subject_id)->where('group', '!=', $index[$id]['group']), $id));
+        $faq = self::faq($question, $presented, $paper, $body, $answer, $explanation, $bcs !== null, $related->count() + $sameExam->count());
+
         return new PublicPage(
             path: $path,
             title: self::title($body, [$paper['short'], $paper['shortest']]),
@@ -170,14 +175,62 @@ class QuestionPages
                 'updated' => $question->updated_at,
                 'previous' => $at > 0 ? $index[$ids[$at - 1]] : null,
                 'next' => $at !== false && $at < count($ids) - 1 ? $index[$ids[$at + 1]] : null,
-                'sameExam' => self::withAnswers($group->except($id)->sortBy(fn (array $page): string => md5($id.$page['path']))->take(self::SAME_EXAM)->sortBy('number')),
-                'related' => self::withAnswers(self::closest($body, collect($index)->where('subject', $question->subject_id)->where('group', '!=', $index[$id]['group']), $id)),
+                'sameExam' => $sameExam,
+                'related' => $related,
+                'faq' => $faq,
             ],
             lang: $lang,
             type: 'article',
-            jsonLd: [PublicPage::article($path, $body, "{$paper['name_bn']}: সঠিক উত্তর {$answer}", $question->created_at?->toIso8601String(), $question->updated_at?->toIso8601String(), null, $lang)],
+            jsonLd: [
+                PublicPage::article($path, $body, "{$paper['name_bn']}: সঠিক উত্তর {$answer}", $question->created_at?->toIso8601String(), $question->updated_at?->toIso8601String(), null, $lang),
+                [
+                    '@context' => 'https://schema.org',
+                    '@type' => 'FAQPage',
+                    'mainEntity' => array_map(fn (array $item): array => ['@type' => 'Question', 'name' => $item['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item['a']]], $faq),
+                ],
+            ],
             crumbs: [...$paper['crumbs'], ($presented['number'] ? "প্রশ্ন {$presented['number']}" : 'প্রশ্ন') => $path],
         );
+    }
+
+    /**
+     * Common questions about this question, written from its own answer, exam and subject (6–7 per page).
+     *
+     * @param  array<string, mixed>  $presented
+     * @param  array<string, mixed>  $paper
+     * @return list<array{q: string, a: string}>
+     */
+    private static function faq(Question $question, array $presented, array $paper, string $body, string $answer, string $explanation, bool $isBcs, int $moreCount): array
+    {
+        $subject = (string) ($presented['subject']['name_bn'] ?? $question->subject?->name_bn ?? 'এই বিষয়');
+        $slug = (string) $question->subject?->slug;
+        $short = mb_strlen($body) > 90 ? mb_substr($body, 0, 88).'…' : $body;
+        $number = $presented['number'] ? ' (প্রশ্ন নম্বর '.Bangla::digits((string) $presented['number']).')' : '';
+        $marks = ImportBcsModelTests::SYLLABUS[$slug] ?? null;
+        $guide = config("bcs_subjects.{$slug}.bn");
+        $also = collect($presented['also'] ?? [])->pluck('name')->filter()->implode(', ');
+
+        $items = [
+            ['q' => "{$short} — এর সঠিক উত্তর কী?", 'a' => "সঠিক উত্তর: {$answer}।".($explanation !== '' ? ' '.PublicPage::fit($explanation, 320) : '')],
+            ['q' => 'প্রশ্নটি কোন পরীক্ষায় এসেছিল?', 'a' => "প্রশ্নটি {$paper['name_bn']}-এ এসেছিল{$number}। এটি {$subject} অংশের প্রশ্ন। পুরো প্রশ্নপত্রের সব প্রশ্ন উত্তর ও ব্যাখ্যাসহ bd3schools-এ দেওয়া আছে।"],
+        ];
+
+        if ($also !== '') {
+            $items[] = ['q' => 'প্রশ্নটি কি অন্য পরীক্ষাতেও এসেছে?', 'a' => "হ্যাঁ, একই প্রশ্ন {$also}-এও এসেছিল। একাধিক পরীক্ষায় আসা প্রশ্ন আবার আসার সম্ভাবনা বেশি, তাই এটি ভালো করে মনে রাখুন।"];
+        }
+
+        if ($isBcs && $marks) {
+            $items[] = ['q' => "বিসিএস প্রিলিমিনারিতে {$subject} অংশে কত নম্বর থাকে?", 'a' => "২০০ নম্বরের বিসিএস প্রিলিমিনারি পরীক্ষায় {$subject} অংশে ".Bangla::digits((string) $marks).' নম্বর থাকে। প্রতিটি ভুল উত্তরের জন্য ০.৫০ নম্বর কাটা যায়, তাই নিশ্চিত না হলে অনুমানে উত্তর না দেওয়াই ভালো।'];
+        }
+
+        if (is_string($guide) && $guide !== '') {
+            $items[] = ['q' => "{$subject} অংশের প্রস্তুতি কীভাবে নেব?", 'a' => $guide];
+        }
+
+        $items[] = ['q' => 'এই ধরনের আরও প্রশ্ন কোথায় অনুশীলন করব?', 'a' => ($moreCount > 0 ? 'এই পাতার নিচে একই ধরনের '.Bangla::digits((string) $moreCount).'টি প্রশ্ন উত্তরসহ দেওয়া আছে। ' : '')."{$subject}-এর বিগত সব প্রশ্ন বিষয়ভিত্তিক পাতায় পাবেন। ফ্রি মডেল টেস্ট ও প্রতিদিনের ১০ প্রশ্নের কুইজ দিয়ে নিজেকে যাচাই করতে পারেন।"];
+        $items[] = ['q' => 'উত্তর বা ব্যাখ্যায় ভুল পেলে কী করব?', 'a' => 'যোগাযোগ পাতা থেকে প্রশ্নটির লিংকসহ আমাদের জানান। আমরা নির্ভরযোগ্য সূত্র মিলিয়ে যাচাই করে দ্রুত সংশোধন করি।'];
+
+        return $items;
     }
 
     /**

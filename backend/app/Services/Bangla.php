@@ -16,6 +16,14 @@ class Bangla
     }
 
     /**
+     * "১২৩" → "123": the reverse of digits().
+     */
+    public static function englishDigits(string $value): string
+    {
+        return strtr($value, array_flip(self::DIGITS));
+    }
+
+    /**
      * 10 → "১০ম", 47 → "৪৭তম".
      */
     public static function ordinal(int $number): string

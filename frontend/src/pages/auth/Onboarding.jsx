@@ -368,7 +368,7 @@ export default function Onboarding() {
     },
     {
       title: "All set! Your preparation is ready",
-      sub: "We've customized your target exams, syllabus, and study plan. You're ready to start exploring your home dashboard.",
+      sub: "We've customized your target exams, syllabus, and study plan. Start with a quick 10-question practice — it takes about 5 minutes.",
       ok: true,
       body: (
         <div className="rounded-2xl border bg-card p-6 text-center">
@@ -389,7 +389,8 @@ export default function Onboarding() {
 
   const steps = [trackStep, ...(form.track === "university" ? uniSteps : jobSteps)]
   const s = steps[step]
-  const done = () => {
+  // First action after sign-up is a short practice, not an empty dashboard.
+  const done = (target) => {
     if (form.track === "university") {
       const admission = { group: form.group, hsc_year: form.hscYear, targets: form.uniTargets }
       set({ lang: form.lang, user: { ...user, track: "university", admission } })
@@ -415,8 +416,9 @@ export default function Onboarding() {
         JSON.stringify({ exam: mainExam, targetDate: form.date, dailyHours: hours, studyDays: [6, 0, 1, 2, 3, 4, 5], created: true })
       )
     } catch {}
-    // Always navigate directly to the Home page (/app)
-    nav(returnTo || "/app", { replace: true })
+    // Deep links (returnTo) win; otherwise start a 10-question warm-up or today's quiz.
+    const first = target === "daily" ? "/daily" : `/app/practice/session?mode=drill&exam=${mainExam}&n=10`
+    nav(returnTo || first, { replace: true })
   }
 
   return (
@@ -454,9 +456,20 @@ export default function Onboarding() {
       <footer className="pb-safe fixed inset-x-0 bottom-0 border-t bg-background/95 backdrop-blur">
         <div className="mx-auto flex max-w-lg gap-3 p-4">
           {step === steps.length - 1 ? (
-            <Button className="h-12 w-full rounded-full text-base font-bold shadow-md" onClick={done}>
-              Go to Home / হোমপেজে যান →
-            </Button>
+            form.track === "university" ? (
+              <Button className="h-12 w-full rounded-full text-base font-bold shadow-md" onClick={() => done()}>
+                Go to Home / হোমপেজে যান →
+              </Button>
+            ) : (
+              <div className="flex w-full flex-col gap-2">
+                <Button className="h-12 w-full rounded-full text-base font-bold shadow-md" onClick={() => done("practice")}>
+                  ১০টি প্রশ্নে প্রথম প্র্যাকটিস শুরু করুন →
+                </Button>
+                <button type="button" onClick={() => done("daily")} className="h-11 w-full rounded-full text-sm font-semibold text-primary hover:bg-primary/5">
+                  অথবা আজকের কুইজ দিন
+                </button>
+              </div>
+            )
           ) : (
             <Button className="h-12 w-full rounded-full text-base" disabled={!s.ok} onClick={() => goTo(step + 1)}>
               Continue

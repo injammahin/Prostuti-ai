@@ -33,9 +33,19 @@ function reportedQuestion() {
 /** "Report a wrong answer" brings the question's number along. */
 export function preparePage() {
   const id = reportedQuestion()
+  const isQuestion = /^\d+$/.test(id ?? "")
+  const back = document.querySelector("[data-report-back]")
+  if (back) {
+    // "/questions/12" leads to the question's own page, or to its paper when it has none.
+    back.hidden = !isQuestion
+    if (isQuestion) {
+      back.querySelector("[data-report-back-id]").textContent = id
+      back.querySelector("[data-report-back-link]").href = `/questions/${id}`
+    }
+  }
   const note = document.querySelector("[data-report-question]")
   if (!note) return
-  note.hidden = !/^\d+$/.test(id ?? "")
+  note.hidden = !isQuestion
   if (!note.hidden) note.querySelector("b").textContent = id
 }
 

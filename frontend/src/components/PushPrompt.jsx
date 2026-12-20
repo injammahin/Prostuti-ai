@@ -25,7 +25,7 @@ export function PushPrompt() {
   const [ready, setReady] = useState(false)
   const [open, setOpen] = useState(false)
   const [manual, setManual] = useState(false)
-  const [topics, setTopics] = useState(() => savedTopics() || ["bcs", "results"])
+  const [topics, setTopics] = useState(() => savedTopics() || ["bcs", "daily", "results"])
   const [state, setState] = useState("idle") // idle | busy | on | blocked
 
   useEffect(() => {
@@ -33,7 +33,7 @@ export function PushPrompt() {
     refreshSubscription()
     const show = () => {
       setManual(true)
-      setTopics(savedTopics() || ["bcs", "results"])
+      setTopics(savedTopics() || ["bcs", "daily", "results"])
       setState("idle")
       setOpen(true)
     }

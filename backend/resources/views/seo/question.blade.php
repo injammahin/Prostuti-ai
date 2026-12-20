@@ -36,6 +36,29 @@
         <h2 class="mt-8 text-lg font-bold">{{ $paper['name_bn'] }}-এর আরও প্রশ্ন ও উত্তর</h2>
         <ol class="mt-3 space-y-3">@foreach ($sameExam as $other)@include('seo.partials.question-link', ['other' => $other])@endforeach</ol>
     @endif
+    @if (! empty($faq))
+        <section class="mt-8">
+            <h2 class="text-lg font-bold">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+            <div class="mt-3 space-y-2">
+                @foreach ($faq as $item)
+                    <details class="card p-4" @if ($loop->first) open @endif>
+                        <summary class="cursor-pointer font-semibold">{{ $item['q'] }}</summary>
+                        <p class="mt-2 leading-relaxed text-[0.95rem]">{{ $item['a'] }}</p>
+                    </details>
+                @endforeach
+            </div>
+        </section>
+    @endif
+    <section class="mt-8 rounded-2xl border border-success/30 bg-success/5 p-5">
+        <h2 class="text-lg font-bold">ফ্রি অ্যাকাউন্ট খুলে প্রস্তুতি আরও গুছিয়ে নিন</h2>
+        <ul class="mt-3 grid gap-2 text-[0.95rem] sm:grid-cols-2">
+            <li>✓ ভুল করা প্রশ্নগুলো আলাদা করে সেভ ও রিভিশন</li>
+            <li>✓ প্রতিদিনের কুইজ, স্ট্রিক ও লিডারবোর্ড</li>
+            <li>✓ বিষয়ভিত্তিক দুর্বলতা ও অগ্রগতির রিপোর্ট</li>
+            <li>✓ নতুন চাকরির নোটিশ ও ফলাফলের নোটিফিকেশন</li>
+        </ul>
+        <a href="/signup" rel="nofollow" class="mt-4 inline-flex h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">বিনামূল্যে শুরু করুন →</a>
+    </section>
     <section class="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
         <h2 class="text-lg font-bold">এই ধরনের প্রশ্ন অনুশীলন করুন (Practise more)</h2>
         <ul class="mt-3 grid gap-2 text-[0.95rem] sm:grid-cols-2">

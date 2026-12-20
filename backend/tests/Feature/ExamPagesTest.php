@@ -168,6 +168,9 @@ class ExamPagesTest extends TestCase
         $this->assertStringContainsString('<title>বাংলাদেশের রাজধানী কোনটি – ৪১তম বিসিএস | bd3schools</title>', $html);
         $this->assertStringContainsString('বাংলাদেশের রাজধানী কোনটি — সঠিক উত্তর: তিন।', $html);
         $this->assertStringContainsString('/bcs/41st-bcs-question-solution#q4', $html);
+        $this->assertStringContainsString('সাধারণ জিজ্ঞাসা (FAQ)', $html);
+        $this->assertStringContainsString('"@type":"FAQPage"', $html);
+        $this->assertStringContainsString('প্রশ্নটি কোন পরীক্ষায় এসেছিল?', $html);
         $this->get('/bcs/41st-bcs-question-solution')->assertSee($found[1], false);
 
         $this->get("/questions/{$long->id}-another-text")->assertStatus(301)->assertRedirect($found[1]);

@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Services\Bangla;
 use App\Services\PastPapers;
 use Database\Factories\QuestionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -182,6 +183,52 @@ class Question extends Model
     public function scopeLive(Builder $query): void
     {
         $query->where('status', self::STATUS_LIVE);
+    }
+
+    /**
+     * Free-text search: every word must appear in one of the columns. Bangla and English digits match
+     * each other ("০.০০০১" finds "0.0001"), and a few maths words also match their symbols ("বর্গমূল" finds "√").
+     *
+     * @param  Builder<self>  $query
+     * @param  list<string>  $columns
+     */
+    public function scopeMatchingText(Builder $query, string $text, array $columns = ['body', 'topic', 'source', 'explanation']): void
+    {
+        foreach (self::searchTerms($text) as $variants) {
+            $query->where(function (Builder $query) use ($variants, $columns): void {
+                foreach ($variants as $variant) {
+                    $like = '%'.str_replace(['\\', '%', '_'], ['\\\\', '\\%', '\\_'], $variant).'%';
+                    foreach ($columns as $column) {
+                        $query->orWhere($column, 'like', $like);
+                    }
+                }
+            });
+        }
+    }
+
+    /** Filler words people type around a question ("… এর বর্গমূল কত?"). */
+    private const SEARCH_FILLERS = ['এর', 'কত', 'কি', 'কী', 'কোনটি', 'হলো', 'হল', 'ও', 'the', 'of', 'is', 'what', 'a', 'an'];
+
+    /** Maths words that are often written as symbols in the question. */
+    private const SEARCH_SYNONYMS = ['বর্গমূল' => ['√', 'sqrt'], 'ঘনমূল' => ['∛', 'cbrt'], 'পাই' => ['π']];
+
+    /**
+     * Each word of the query with the spellings that should also match it.
+     *
+     * @return list<list<string>>
+     */
+    public static function searchTerms(string $text): array
+    {
+        $words = preg_split('/[\s,;:?!।()"\']+/u', mb_strtolower(trim($text)), -1, PREG_SPLIT_NO_EMPTY) ?: [];
+        $kept = array_values(array_filter($words, fn (string $word): bool => ! in_array($word, self::SEARCH_FILLERS, true)));
+        $words = array_slice($kept ?: $words, 0, 6);
+
+        return array_map(fn (string $word): array => array_values(array_unique([
+            $word,
+            Bangla::englishDigits($word),
+            Bangla::digits($word),
+            ...(self::SEARCH_SYNONYMS[$word] ?? []),
+        ])), $words);
     }
 
     /**

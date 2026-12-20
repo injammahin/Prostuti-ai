@@ -100,6 +100,16 @@ export default function Landing() {
               </span>
               {L(" & Govt Job Exam Preparation in Bangladesh", " ও সরকারি চাকরির পরীক্ষার প্রস্তুতি")}
             </h1>
+            {/* The three things most visitors come for, above the fold on phones. */}
+            <div className="mt-5 flex flex-wrap gap-2">
+              <Link to="/daily" className="inline-flex min-h-11 items-center gap-1.5 rounded-full border-primary bg-primary text-primary-foreground px-3.5 text-sm font-semibold shadow-card">⚡ {L("Today's quiz", "আজকের কুইজ")}</Link>
+              <Link to="/bcs" className="inline-flex min-h-11 items-center gap-1.5 rounded-full border bg-card px-3.5 text-sm font-semibold shadow-card">{L("BCS questions", "বিসিএস প্রশ্ন")}</Link>
+              {readyPapers[0] && (
+                <Link to={bcsPath(readyPapers[0].number)} className="inline-flex min-h-11 items-center gap-1.5 rounded-full border bg-card px-3.5 text-sm font-semibold shadow-card">
+                  {L(`${readyPapers[0].name} solution`, `${num(readyPapers[0].number)}তম বিসিএস সমাধান`)}
+                </Link>
+              )}
+            </div>
             <p className="mt-4 max-w-lg text-lg font-semibold md:text-xl">{L("Prepare smarter for BCS & every govt job exam.", "বিসিএস ও সব সরকারি চাকরির প্রস্তুতি এখন আরও স্মার্ট।")}</p>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground md:text-lg">
               {L(

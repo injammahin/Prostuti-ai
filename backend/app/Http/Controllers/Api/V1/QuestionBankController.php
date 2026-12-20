@@ -127,12 +127,7 @@ class QuestionBankController extends Controller
         }
 
         if ($search !== '') {
-            $like = '%' . str_replace(['\\', '%', '_'], ['\\\\', '\\%', '\\_'], $search) . '%';
-            $query->where(function ($q) use ($like): void {
-                $q->where('body', 'like', $like)
-                    ->orWhere('topic', 'like', $like)
-                    ->orWhere('source', 'like', $like);
-            });
+            $query->matchingText($search, ['body', 'topic', 'source']);
         }
 
         $paginator = $query->orderBy('id')->paginate($perPage);

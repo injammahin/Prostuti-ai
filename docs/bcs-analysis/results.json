@@ -1,0 +1,752 @@
+{
+ "topic_match": {
+  "meaning": "share of questions whose topic the forecast got right, given the marks per subject",
+  "before_gap_correction": {
+   "31": 0.658,
+   "32": 0.641,
+   "33": 0.627,
+   "34": 0.622,
+   "35": 0.661,
+   "36": 0.703,
+   "37": 0.74,
+   "38": 0.753,
+   "39": 0.629,
+   "40": 0.72,
+   "41": 0.687,
+   "42": 0.636,
+   "43": 0.741,
+   "44": 0.762,
+   "45": 0.725,
+   "46": 0.726,
+   "47": 0.686,
+   "48": 0.708,
+   "49": 0.681,
+   "50": 0.714
+  },
+  "after_gap_correction": {
+   "31": 0.659,
+   "32": 0.662,
+   "33": 0.645,
+   "34": 0.633,
+   "35": 0.647,
+   "36": 0.69,
+   "37": 0.734,
+   "38": 0.76,
+   "39": 0.618,
+   "40": 0.717,
+   "41": 0.702,
+   "42": 0.621,
+   "43": 0.751,
+   "44": 0.777,
+   "45": 0.711,
+   "46": 0.724,
+   "47": 0.697,
+   "48": 0.703,
+   "49": 0.689,
+   "50": 0.704
+  },
+  "average_on_unseen_43_to_50": {
+   "equal_split": 0.617,
+   "copy_last_exam": 0.635,
+   "model_without_correction": 0.726,
+   "final_model": 0.727,
+   "practical_ceiling": 0.73
+  }
+ },
+ "near_repeat_share": {
+  "31": 0.165,
+  "32": 0.141,
+  "33": 0.118,
+  "34": 0.198,
+  "35": 0.034,
+  "36": 0.074,
+  "37": 0.079,
+  "38": 0.141,
+  "39": 0.093,
+  "40": 0.101,
+  "41": 0.032,
+  "42": 0.122,
+  "43": 0.174,
+  "44": 0.144,
+  "45": 0.153,
+  "46": 0.088,
+  "47": 0.082,
+  "48": 0.28,
+  "49": 0.102,
+  "50": 0.066
+ },
+ "entities": [
+  {
+   "name": "নজরুল",
+   "before_43": 23,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "জাতিসংঘ",
+   "before_43": 23,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "লগারিদম",
+   "before_43": 18,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "সংবিধান",
+   "before_43": 16,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "Antonym",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "বিশ্বব্যাংক ও IMF",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "Shakespeare",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "সুশাসন",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "রবীন্দ্রনাথ",
+   "before_43": 26,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "সমাস",
+   "before_43": 15,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "Synonym",
+   "before_43": 13,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "T. S. Eliot",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "জলবায়ু চুক্তি",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "সম্ভাবনা",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "বঙ্কিমচন্দ্র",
+   "before_43": 13,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "বিদ্যাসাগর",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "জসীমউদ্‌দীন",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "ইউক্রেন ও রাশিয়া",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "Wordsworth",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "Shelley",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "মূল্যবোধ",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "NATO",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "ঘূর্ণিঝড়",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "IP ও প্রোটোকল",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "বাইনারি ও সংখ্যা পদ্ধতি",
+   "before_43": 1,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "শুদ্ধাচার",
+   "before_43": 0,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "সদর দপ্তর",
+   "before_43": 18,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "সন্ধি",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "চর্যাপদ",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "Milton",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "মুজিবনগর",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "ভিটামিন",
+   "before_43": 4,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "জনশুমারি",
+   "before_43": 3,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "মধুসূদন",
+   "before_43": 14,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "আলাওল",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "সেক্টর",
+   "before_43": 9,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ক্ষুদ্র নৃগোষ্ঠী",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "Tennyson",
+   "before_43": 4,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ছয় দফা",
+   "before_43": 3,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "বাজেট ও রাজস্ব",
+   "before_43": 2,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ভাষা আন্দোলন",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 1
+  },
+  {
+   "name": "যুক্তফ্রন্ট",
+   "before_43": 1,
+   "before_43_of": 31,
+   "last_six": 1
+  },
+  {
+   "name": "Dickens",
+   "before_43": 8,
+   "before_43_of": 31,
+   "last_six": 0
+  }
+ ],
+ "topics_52": [
+  {
+   "topic": "english/writers-works",
+   "expected_questions": 10.1
+  },
+  {
+   "topic": "bangla/modern-writers",
+   "expected_questions": 9.4
+  },
+  {
+   "topic": "ethics/definitions",
+   "expected_questions": 6.9
+  },
+  {
+   "topic": "english/parts-clause",
+   "expected_questions": 5.9
+  },
+  {
+   "topic": "english/vocabulary",
+   "expected_questions": 5.3
+  },
+  {
+   "topic": "mental/verbal",
+   "expected_questions": 4.8
+  },
+  {
+   "topic": "intl-affairs/un",
+   "expected_questions": 4.7
+  },
+  {
+   "topic": "bd-affairs/economy",
+   "expected_questions": 4.5
+  },
+  {
+   "topic": "mental/problem-solving",
+   "expected_questions": 4.2
+  },
+  {
+   "topic": "intl-affairs/conflicts",
+   "expected_questions": 4.0
+  },
+  {
+   "topic": "bangla/medieval",
+   "expected_questions": 4.0
+  },
+  {
+   "topic": "intl-affairs/countries",
+   "expected_questions": 3.9
+  },
+  {
+   "topic": "intl-affairs/economic-bodies",
+   "expected_questions": 3.5
+  },
+  {
+   "topic": "ethics/establishing",
+   "expected_questions": 3.4
+  },
+  {
+   "topic": "science/chemistry",
+   "expected_questions": 3.2
+  },
+  {
+   "topic": "bd-affairs/constitution",
+   "expected_questions": 3.2
+  },
+  {
+   "topic": "math/algebra",
+   "expected_questions": 3.1
+  },
+  {
+   "topic": "science/atom-space",
+   "expected_questions": 2.9
+  },
+  {
+   "topic": "bd-affairs/government",
+   "expected_questions": 2.8
+  },
+  {
+   "topic": "geography/bd-land",
+   "expected_questions": 2.8
+  },
+  {
+   "topic": "intl-affairs/alliances",
+   "expected_questions": 2.7
+  },
+  {
+   "topic": "ict/hardware",
+   "expected_questions": 2.7
+  },
+  {
+   "topic": "math/permutation",
+   "expected_questions": 2.4
+  },
+  {
+   "topic": "bangla/spelling",
+   "expected_questions": 2.4
+  },
+  {
+   "topic": "ethics/importance",
+   "expected_questions": 2.3
+  },
+  {
+   "topic": "mental/numerical",
+   "expected_questions": 2.3
+  },
+  {
+   "topic": "intl-affairs/theory-history",
+   "expected_questions": 2.2
+  },
+  {
+   "topic": "science/diseases",
+   "expected_questions": 2.2
+  },
+  {
+   "topic": "mental/mechanical",
+   "expected_questions": 2.1
+  },
+  {
+   "topic": "bd-affairs/war-1971",
+   "expected_questions": 2.1
+  },
+  {
+   "topic": "bangla/phonetics",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "bd-affairs/culture",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "bd-affairs/1952-1970",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "math/log",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "math/geometry",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "geography/disaster",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "english/blanks",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "bd-affairs/foreign-recent",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "bd-affairs/agriculture",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "intl-affairs/climate-treaties",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "ict/network",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "math/percent",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "ict/cloud-ai",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "math/series",
+   "expected_questions": 1.7
+  },
+  {
+   "topic": "math/mensuration",
+   "expected_questions": 1.7
+  },
+  {
+   "topic": "ict/software",
+   "expected_questions": 1.6
+  },
+  {
+   "topic": "ethics/development",
+   "expected_questions": 1.6
+  },
+  {
+   "topic": "ict/number-system",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bangla/synonyms",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "ict/internet",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "english/preposition",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bangla/magazines-war",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bd-affairs/ancient",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "geography/world",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "geography/climate-change",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "math/sets",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "bd-affairs/population",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "math/numbers",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "science/cells",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "ict/mobile",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "mental/spelling-language",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "math/ratio",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "math/inequality",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "geography/weather",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "science/heat-force",
+   "expected_questions": 1.1
+  },
+  {
+   "topic": "ict/cyber",
+   "expected_questions": 1.1
+  },
+  {
+   "topic": "english/correction",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bd-affairs/british",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "science/food",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "english/number-gender",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/word-origin",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/parts-of-speech",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "science/body",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "english/voice",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/samas",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "geography/lat-long",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "ict/memory",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "science/light",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/lines-characters",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "science/electricity",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/prefix-case",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "english/spelling",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/sentence",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bd-affairs/industry-places",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "ethics/absence",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "intl-affairs/awards-days",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "bangla/terms-translation",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "intl-affairs/security",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "bangla/metre-voice",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "bangla/antonyms",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "intl-affairs/leaders",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "ict/database",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "bangla/suffix",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "english/ages",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "english/narration",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "bangla/sandhi",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "science/sound",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "geography/rocks",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "math/stats-trig",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "mental/space",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "bangla/idioms",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "english/literary-terms",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "ict/history",
+   "expected_questions": 0.2
+  }
+ ]
+}

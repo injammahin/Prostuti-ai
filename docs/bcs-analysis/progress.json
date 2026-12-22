@@ -1,0 +1,146 @@
+[
+ {
+  "exam": 31,
+  "topic_before": 0.658,
+  "topic_after": 0.659,
+  "old_questions": 0.306,
+  "with_notes": 0.51,
+  "with_old_options": 0.571,
+  "factual": 49
+ },
+ {
+  "exam": 32,
+  "topic_before": 0.641,
+  "topic_after": 0.662,
+  "old_questions": 0.245,
+  "with_notes": 0.51,
+  "with_old_options": 0.592,
+  "factual": 49
+ },
+ {
+  "exam": 33,
+  "topic_before": 0.627,
+  "topic_after": 0.645,
+  "old_questions": 0.273,
+  "with_notes": 0.545,
+  "with_old_options": 0.75,
+  "factual": 44
+ },
+ {
+  "exam": 34,
+  "topic_before": 0.622,
+  "topic_after": 0.633,
+  "old_questions": 0.339,
+  "with_notes": 0.536,
+  "with_old_options": 0.625,
+  "factual": 56
+ },
+ {
+  "exam": 35,
+  "topic_before": 0.661,
+  "topic_after": 0.647,
+  "old_questions": 0.069,
+  "with_notes": 0.293,
+  "with_old_options": 0.379,
+  "factual": 116
+ },
+ {
+  "exam": 36,
+  "topic_before": 0.703,
+  "topic_after": 0.69,
+  "old_questions": 0.179,
+  "with_notes": 0.5,
+  "with_old_options": 0.59,
+  "factual": 134
+ },
+ {
+  "exam": 37,
+  "topic_before": 0.74,
+  "topic_after": 0.734,
+  "old_questions": 0.109,
+  "with_notes": 0.414,
+  "with_old_options": 0.516,
+  "factual": 128
+ },
+ {
+  "exam": 38,
+  "topic_before": 0.753,
+  "topic_after": 0.76,
+  "old_questions": 0.248,
+  "with_notes": 0.376,
+  "with_old_options": 0.488,
+  "factual": 125
+ },
+ {
+  "exam": 40,
+  "topic_before": 0.72,
+  "topic_after": 0.717,
+  "old_questions": 0.19,
+  "with_notes": 0.463,
+  "with_old_options": 0.595,
+  "factual": 121
+ },
+ {
+  "exam": 41,
+  "topic_before": 0.687,
+  "topic_after": 0.702,
+  "old_questions": 0.118,
+  "with_notes": 0.449,
+  "with_old_options": 0.614,
+  "factual": 127
+ },
+ {
+  "exam": 43,
+  "topic_before": 0.741,
+  "topic_after": 0.751,
+  "old_questions": 0.242,
+  "with_notes": 0.53,
+  "with_old_options": 0.659,
+  "factual": 132
+ },
+ {
+  "exam": 44,
+  "topic_before": 0.762,
+  "topic_after": 0.777,
+  "old_questions": 0.28,
+  "with_notes": 0.53,
+  "with_old_options": 0.614,
+  "factual": 132
+ },
+ {
+  "exam": 45,
+  "topic_before": 0.725,
+  "topic_after": 0.711,
+  "old_questions": 0.302,
+  "with_notes": 0.532,
+  "with_old_options": 0.619,
+  "factual": 126
+ },
+ {
+  "exam": 46,
+  "topic_before": 0.726,
+  "topic_after": 0.724,
+  "old_questions": 0.292,
+  "with_notes": 0.485,
+  "with_old_options": 0.592,
+  "factual": 130
+ },
+ {
+  "exam": 47,
+  "topic_before": 0.686,
+  "topic_after": 0.697,
+  "old_questions": 0.31,
+  "with_notes": 0.512,
+  "with_old_options": 0.574,
+  "factual": 129
+ },
+ {
+  "exam": 50,
+  "topic_before": 0.714,
+  "topic_after": 0.704,
+  "old_questions": 0.215,
+  "with_notes": 0.308,
+  "with_old_options": 0.385,
+  "factual": 130
+ }
+]

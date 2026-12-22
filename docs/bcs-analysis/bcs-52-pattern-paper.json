@@ -1,0 +1,4189 @@
+{
+ "title": "52nd BCS pattern paper",
+ "notes": [
+  "Forecast, not leaked or guaranteed questions.",
+  "topic labels are automatic (about 70% correct).",
+  "type=new questions come from the site model tests bcs-52-standard-01..15.",
+  "The 51st BCS is not in the data."
+ ],
+ "topic_plan": [
+  {
+   "topic": "english/writers-works",
+   "expected_questions": 10.1
+  },
+  {
+   "topic": "bangla/modern-writers",
+   "expected_questions": 9.4
+  },
+  {
+   "topic": "ethics/definitions",
+   "expected_questions": 6.9
+  },
+  {
+   "topic": "english/parts-clause",
+   "expected_questions": 5.9
+  },
+  {
+   "topic": "english/vocabulary",
+   "expected_questions": 5.3
+  },
+  {
+   "topic": "mental/verbal",
+   "expected_questions": 4.8
+  },
+  {
+   "topic": "intl-affairs/un",
+   "expected_questions": 4.7
+  },
+  {
+   "topic": "bd-affairs/economy",
+   "expected_questions": 4.5
+  },
+  {
+   "topic": "mental/problem-solving",
+   "expected_questions": 4.2
+  },
+  {
+   "topic": "intl-affairs/conflicts",
+   "expected_questions": 4.0
+  },
+  {
+   "topic": "bangla/medieval",
+   "expected_questions": 4.0
+  },
+  {
+   "topic": "intl-affairs/countries",
+   "expected_questions": 3.9
+  },
+  {
+   "topic": "intl-affairs/economic-bodies",
+   "expected_questions": 3.5
+  },
+  {
+   "topic": "ethics/establishing",
+   "expected_questions": 3.4
+  },
+  {
+   "topic": "science/chemistry",
+   "expected_questions": 3.2
+  },
+  {
+   "topic": "bd-affairs/constitution",
+   "expected_questions": 3.2
+  },
+  {
+   "topic": "math/algebra",
+   "expected_questions": 3.1
+  },
+  {
+   "topic": "science/atom-space",
+   "expected_questions": 2.9
+  },
+  {
+   "topic": "bd-affairs/government",
+   "expected_questions": 2.8
+  },
+  {
+   "topic": "geography/bd-land",
+   "expected_questions": 2.8
+  },
+  {
+   "topic": "intl-affairs/alliances",
+   "expected_questions": 2.7
+  },
+  {
+   "topic": "ict/hardware",
+   "expected_questions": 2.7
+  },
+  {
+   "topic": "math/permutation",
+   "expected_questions": 2.4
+  },
+  {
+   "topic": "bangla/spelling",
+   "expected_questions": 2.4
+  },
+  {
+   "topic": "ethics/importance",
+   "expected_questions": 2.3
+  },
+  {
+   "topic": "mental/numerical",
+   "expected_questions": 2.3
+  },
+  {
+   "topic": "intl-affairs/theory-history",
+   "expected_questions": 2.2
+  },
+  {
+   "topic": "science/diseases",
+   "expected_questions": 2.2
+  },
+  {
+   "topic": "mental/mechanical",
+   "expected_questions": 2.1
+  },
+  {
+   "topic": "bd-affairs/war-1971",
+   "expected_questions": 2.1
+  },
+  {
+   "topic": "bangla/phonetics",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "bd-affairs/culture",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "bd-affairs/1952-1970",
+   "expected_questions": 2.0
+  },
+  {
+   "topic": "math/log",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "math/geometry",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "geography/disaster",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "english/blanks",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "bd-affairs/foreign-recent",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "bd-affairs/agriculture",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "intl-affairs/climate-treaties",
+   "expected_questions": 1.9
+  },
+  {
+   "topic": "ict/network",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "math/percent",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "ict/cloud-ai",
+   "expected_questions": 1.8
+  },
+  {
+   "topic": "math/series",
+   "expected_questions": 1.7
+  },
+  {
+   "topic": "math/mensuration",
+   "expected_questions": 1.7
+  },
+  {
+   "topic": "ict/software",
+   "expected_questions": 1.6
+  },
+  {
+   "topic": "ethics/development",
+   "expected_questions": 1.6
+  },
+  {
+   "topic": "ict/number-system",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bangla/synonyms",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "ict/internet",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "english/preposition",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bangla/magazines-war",
+   "expected_questions": 1.5
+  },
+  {
+   "topic": "bd-affairs/ancient",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "geography/world",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "geography/climate-change",
+   "expected_questions": 1.4
+  },
+  {
+   "topic": "math/sets",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "bd-affairs/population",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "math/numbers",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "science/cells",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "ict/mobile",
+   "expected_questions": 1.3
+  },
+  {
+   "topic": "mental/spelling-language",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "math/ratio",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "math/inequality",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "geography/weather",
+   "expected_questions": 1.2
+  },
+  {
+   "topic": "science/heat-force",
+   "expected_questions": 1.1
+  },
+  {
+   "topic": "ict/cyber",
+   "expected_questions": 1.1
+  },
+  {
+   "topic": "english/correction",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bd-affairs/british",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "science/food",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "english/number-gender",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/word-origin",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/parts-of-speech",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "science/body",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "english/voice",
+   "expected_questions": 1.0
+  },
+  {
+   "topic": "bangla/samas",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "geography/lat-long",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "ict/memory",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "science/light",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/lines-characters",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "science/electricity",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/prefix-case",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "english/spelling",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bangla/sentence",
+   "expected_questions": 0.9
+  },
+  {
+   "topic": "bd-affairs/industry-places",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "ethics/absence",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "intl-affairs/awards-days",
+   "expected_questions": 0.8
+  },
+  {
+   "topic": "bangla/terms-translation",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "intl-affairs/security",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "bangla/metre-voice",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "bangla/antonyms",
+   "expected_questions": 0.7
+  },
+  {
+   "topic": "intl-affairs/leaders",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "ict/database",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "bangla/suffix",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "english/ages",
+   "expected_questions": 0.6
+  },
+  {
+   "topic": "english/narration",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "bangla/sandhi",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "science/sound",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "geography/rocks",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "math/stats-trig",
+   "expected_questions": 0.5
+  },
+  {
+   "topic": "mental/space",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "bangla/idioms",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "english/literary-terms",
+   "expected_questions": 0.4
+  },
+  {
+   "topic": "ict/history",
+   "expected_questions": 0.2
+  }
+ ],
+ "entities": [
+  {
+   "name": "নজরুল",
+   "before_43": 23,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "জাতিসংঘ",
+   "before_43": 23,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "লগারিদম",
+   "before_43": 18,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "সংবিধান",
+   "before_43": 16,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "Antonym",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "বিশ্বব্যাংক ও IMF",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "Shakespeare",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "সুশাসন",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 6
+  },
+  {
+   "name": "রবীন্দ্রনাথ",
+   "before_43": 26,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "সমাস",
+   "before_43": 15,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "Synonym",
+   "before_43": 13,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "T. S. Eliot",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "জলবায়ু চুক্তি",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "সম্ভাবনা",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 5
+  },
+  {
+   "name": "বঙ্কিমচন্দ্র",
+   "before_43": 13,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "বিদ্যাসাগর",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "জসীমউদ্‌দীন",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "ইউক্রেন ও রাশিয়া",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "Wordsworth",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "Shelley",
+   "before_43": 7,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "মূল্যবোধ",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "NATO",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "ঘূর্ণিঝড়",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "IP ও প্রোটোকল",
+   "before_43": 5,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "বাইনারি ও সংখ্যা পদ্ধতি",
+   "before_43": 1,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "শুদ্ধাচার",
+   "before_43": 0,
+   "before_43_of": 31,
+   "last_six": 4
+  },
+  {
+   "name": "সদর দপ্তর",
+   "before_43": 18,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "সন্ধি",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "চর্যাপদ",
+   "before_43": 10,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "Milton",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "মুজিবনগর",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "ভিটামিন",
+   "before_43": 4,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "জনশুমারি",
+   "before_43": 3,
+   "before_43_of": 31,
+   "last_six": 3
+  },
+  {
+   "name": "মধুসূদন",
+   "before_43": 14,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "আলাওল",
+   "before_43": 11,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "সেক্টর",
+   "before_43": 9,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ক্ষুদ্র নৃগোষ্ঠী",
+   "before_43": 6,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "Tennyson",
+   "before_43": 4,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ছয় দফা",
+   "before_43": 3,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "বাজেট ও রাজস্ব",
+   "before_43": 2,
+   "before_43_of": 31,
+   "last_six": 2
+  },
+  {
+   "name": "ভাষা আন্দোলন",
+   "before_43": 12,
+   "before_43_of": 31,
+   "last_six": 1
+  },
+  {
+   "name": "যুক্তফ্রন্ট",
+   "before_43": 1,
+   "before_43_of": 31,
+   "last_six": 1
+  },
+  {
+   "name": "Dickens",
+   "before_43": 8,
+   "before_43_of": 31,
+   "last_six": 0
+  }
+ ],
+ "questions": [
+  {
+   "no": 1,
+   "subject": "bangla",
+   "topic": "bangla/antonyms",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'ঐহিক' শব্দের বিপরীত শব্দ কোনটি?",
+   "options": {
+    "A": "পার্থিব",
+    "B": "লৌকিক",
+    "C": "পারত্রিক",
+    "D": "জাগতিক"
+   },
+   "correct_option": "C",
+   "correct_answer": "পারত্রিক",
+   "explanation": "ঐহিক = ইহলোক সম্বন্ধীয়; পারত্রিক = পরলোক সম্বন্ধীয়।"
+  },
+  {
+   "no": 2,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'রাজবন্দীর জবানবন্দী' কার রচনা?",
+   "options": {
+    "A": "শরৎচন্দ্র চট্টোপাধ্যায়",
+    "B": "কাজী নজরুল ইসলাম",
+    "C": "সুকান্ত ভট্টাচার্য",
+    "D": "মুজফফর আহমদ"
+   },
+   "correct_option": "B",
+   "correct_answer": "কাজী নজরুল ইসলাম",
+   "explanation": "১৯২৩ সালে রাজদ্রোহ মামলায় আদালতে দেওয়া নজরুলের জবানবন্দি।"
+  },
+  {
+   "no": 3,
+   "subject": "bangla",
+   "topic": "bangla/magazines-war",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলা ভাষায় প্রকাশিত প্রথম সংবাদপত্র কোনটি?",
+   "options": {
+    "A": "সংবাদ প্রভাকর",
+    "B": "বেঙ্গল গেজেট",
+    "C": "সমাচার দর্পণ",
+    "D": "দিগদর্শন"
+   },
+   "correct_option": "C",
+   "correct_answer": "সমাচার দর্পণ",
+   "explanation": "১৮১৮ সালে শ্রীরামপুর মিশন থেকে প্রকাশিত।"
+  },
+  {
+   "no": 4,
+   "subject": "bangla",
+   "topic": "bangla/medieval",
+   "type": "repeat",
+   "asked_in_bcs": [
+    23,
+    44
+   ],
+   "question": "'আমার সন্তান যেন থাকে দুধেভাতে' এ প্রার্থনাটি করেছে -",
+   "options": {
+    "A": "ঈশ্বরী পাটনী",
+    "B": "চাঁদ সওদাগর",
+    "C": "নলকুবের",
+    "D": "ভাঁডুদত্ত"
+   },
+   "correct_option": "A",
+   "correct_answer": "ঈশ্বরী পাটনী",
+   "explanation": null
+  },
+  {
+   "no": 5,
+   "subject": "bangla",
+   "topic": "bangla/medieval",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "চর্যাপদের ভাষাকে 'সন্ধ্যাভাষা' বলেছেন কে?",
+   "options": {
+    "A": "সুকুমার সেন",
+    "B": "মুহম্মদ শহীদুল্লাহ",
+    "C": "প্রবোধচন্দ্র বাগচী",
+    "D": "হরপ্রসাদ শাস্ত্রী"
+   },
+   "correct_option": "D",
+   "correct_answer": "হরপ্রসাদ শাস্ত্রী",
+   "explanation": "এ ভাষার অর্থ সুস্পষ্ট নয় বলে এ নাম দেওয়া হয়।"
+  },
+  {
+   "no": 6,
+   "subject": "bangla",
+   "topic": "bangla/medieval",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ব্রজবুলি ভাষায় পদ রচনার জন্য খ্যাত মিথিলার কবি কে?",
+   "options": {
+    "A": "জ্ঞানদাস",
+    "B": "চণ্ডীদাস",
+    "C": "বিদ্যাপতি",
+    "D": "লোচনদাস"
+   },
+   "correct_option": "C",
+   "correct_answer": "বিদ্যাপতি",
+   "explanation": "তাঁকে 'মৈথিল কোকিল' বলা হয়।"
+  },
+  {
+   "no": 7,
+   "subject": "bangla",
+   "topic": "bangla/medieval",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'নবীবংশ' কাব্যের রচয়িতা কে?",
+   "options": {
+    "A": "আবদুল হাকিম",
+    "B": "মুহম্মদ খান",
+    "C": "দৌলত কাজী",
+    "D": "সৈয়দ সুলতান"
+   },
+   "correct_option": "D",
+   "correct_answer": "সৈয়দ সুলতান",
+   "explanation": "মধ্যযুগের মুসলিম কবির রচিত নবী-কাহিনিভিত্তিক কাব্য।"
+  },
+  {
+   "no": 8,
+   "subject": "bangla",
+   "topic": "bangla/metre-voice",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'মেঘনাদবধ কাব্য' কোন ছন্দে রচিত?",
+   "options": {
+    "A": "স্বরবৃত্ত ছন্দ",
+    "B": "মাত্রাবৃত্ত ছন্দ",
+    "C": "অমিত্রাক্ষর ছন্দ",
+    "D": "গৈরিশ ছন্দ"
+   },
+   "correct_option": "C",
+   "correct_answer": "অমিত্রাক্ষর ছন্দ",
+   "explanation": "মাইকেল মধুসূদন দত্ত বাংলা অমিত্রাক্ষর ছন্দের প্রবর্তক।"
+  },
+  {
+   "no": 9,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "repeat",
+   "asked_in_bcs": [
+    24,
+    26,
+    36,
+    49
+   ],
+   "question": "কোনটি কাজী নজরুল ইসলামের উপন্যাস?",
+   "options": {
+    "A": "কুহেলিকা",
+    "B": "সর্বহারা",
+    "C": "রিক্তের বেদন",
+    "D": "আলেয়া"
+   },
+   "correct_option": "A",
+   "correct_answer": "কুহেলিকা",
+   "explanation": null
+  },
+  {
+   "no": 10,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'একেই কি বলে সভ্যতা' প্রহসনের রচয়িতা কে?",
+   "options": {
+    "A": "রামনারায়ণ তর্করত্ন",
+    "B": "দীনবন্ধু মিত্র",
+    "C": "অমৃতলাল বসু",
+    "D": "মাইকেল মধুসূদন দত্ত"
+   },
+   "correct_option": "D",
+   "correct_answer": "মাইকেল মধুসূদন দত্ত",
+   "explanation": "প্রহসনটিতে ইয়ংবেঙ্গলদের ব্যঙ্গ করা হয়েছে।"
+  },
+  {
+   "no": 11,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'পায়ের আওয়াজ পাওয়া যায়' কাব্যনাট্যের রচয়িতা কে?",
+   "options": {
+    "A": "সেলিম আল দীন",
+    "B": "মুনীর চৌধুরী",
+    "C": "মমতাজউদদীন আহমদ",
+    "D": "সৈয়দ শামসুল হক"
+   },
+   "correct_option": "D",
+   "correct_answer": "সৈয়দ শামসুল হক",
+   "explanation": "এটি মুক্তিযুদ্ধভিত্তিক কাব্যনাটক।"
+  },
+  {
+   "no": 12,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'হাজার বছর ধরে' উপন্যাসের রচয়িতা কে?",
+   "options": {
+    "A": "শহীদুল্লা কায়সার",
+    "B": "জহির রায়হান",
+    "C": "সেলিনা হোসেন",
+    "D": "হুমায়ূন আহমেদ"
+   },
+   "correct_option": "B",
+   "correct_answer": "জহির রায়হান",
+   "explanation": "জহির রায়হান একজন চলচ্চিত্র নির্মাতাও ছিলেন।"
+  },
+  {
+   "no": 13,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'গণদেবতা' উপন্যাসের রচয়িতা কে?",
+   "options": {
+    "A": "সমরেশ বসু",
+    "B": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+    "C": "বনফুল",
+    "D": "বিভূতিভূষণ বন্দ্যোপাধ্যায়"
+   },
+   "correct_option": "B",
+   "correct_answer": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+   "explanation": "এ উপন্যাসের জন্য তিনি জ্ঞানপীঠ পুরস্কার পান।"
+  },
+  {
+   "no": 14,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'পাক সার জমিন সাদ বাদ' উপন্যাসের রচয়িতা কে?",
+   "options": {
+    "A": "আহমদ ছফা",
+    "B": "হুমায়ূন আহমেদ",
+    "C": "হুমায়ুন আজাদ",
+    "D": "ইমদাদুল হক মিলন"
+   },
+   "correct_option": "C",
+   "correct_answer": "হুমায়ুন আজাদ",
+   "explanation": "২০০৪ সালে প্রকাশিত।"
+  },
+  {
+   "no": 15,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'অবরোধবাসিনী' গ্রন্থের রচয়িতা কে?",
+   "options": {
+    "A": "বেগম রোকেয়া",
+    "B": "শামসুন্নাহার মাহমুদ",
+    "C": "নূরজাহান বেগম",
+    "D": "সুফিয়া কামাল"
+   },
+   "correct_option": "A",
+   "correct_answer": "বেগম রোকেয়া",
+   "explanation": "গ্রন্থটিতে পর্দাপ্রথার কুফল তুলে ধরা হয়েছে।"
+  },
+  {
+   "no": 16,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'জোছনা ও জননীর গল্প' উপন্যাসের প্রেক্ষাপট কী?",
+   "options": {
+    "A": "ভাষা আন্দোলন",
+    "B": "মুক্তিযুদ্ধ",
+    "C": "দেশভাগ",
+    "D": "ঊনসত্তরের গণঅভ্যুত্থান"
+   },
+   "correct_option": "B",
+   "correct_answer": "মুক্তিযুদ্ধ",
+   "explanation": "হুমায়ূন আহমেদ রচিত মুক্তিযুদ্ধভিত্তিক উপন্যাস।"
+  },
+  {
+   "no": 17,
+   "subject": "bangla",
+   "topic": "bangla/modern-writers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'সধবার একাদশী' প্রহসনের রচয়িতা কে?",
+   "options": {
+    "A": "গিরিশচন্দ্র ঘোষ",
+    "B": "অমৃতলাল বসু",
+    "C": "দীনবন্ধু মিত্র",
+    "D": "মাইকেল মধুসূদন দত্ত"
+   },
+   "correct_option": "C",
+   "correct_answer": "দীনবন্ধু মিত্র",
+   "explanation": "তৎকালীন নব্যশিক্ষিত সমাজের মদ্যপানকে ব্যঙ্গ করা হয়েছে।"
+  },
+  {
+   "no": 18,
+   "subject": "bangla",
+   "topic": "bangla/parts-of-speech",
+   "type": "repeat",
+   "asked_in_bcs": [
+    39,
+    45
+   ],
+   "question": "'তুমি তো ভারি সুন্দর ছবি আঁক।' বাক্যটিতে কোন প্রকারের অব্যয় পদ ব্যবহৃত হয়েছে?",
+   "options": {
+    "A": "পদান্বয়ী অব্যয়",
+    "B": "অনন্বয়ী অব্যয়",
+    "C": "অনুকার অব্যয়",
+    "D": "অনুসর্গ অব্যয়"
+   },
+   "correct_option": "B",
+   "correct_answer": "অনন্বয়ী অব্যয়",
+   "explanation": null
+  },
+  {
+   "no": 19,
+   "subject": "bangla",
+   "topic": "bangla/phonetics",
+   "type": "repeat",
+   "asked_in_bcs": [
+    35,
+    38
+   ],
+   "question": "বাংলা ভাষায় মৌলিক স্বরধ্বনির সংখ্যা কত?",
+   "options": {
+    "A": "১৩ টি",
+    "B": "৭ টি",
+    "C": "১১ টি",
+    "D": "৯টি"
+   },
+   "correct_option": "B",
+   "correct_answer": "৭ টি",
+   "explanation": null
+  },
+  {
+   "no": 20,
+   "subject": "bangla",
+   "topic": "bangla/phonetics",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'ক' থেকে 'ম' পর্যন্ত ২৫টি বর্ণকে কী বলা হয়?",
+   "options": {
+    "A": "নাসিক্য বর্ণ",
+    "B": "অন্তঃস্থ বর্ণ",
+    "C": "স্পর্শ বর্ণ",
+    "D": "উষ্ম বর্ণ"
+   },
+   "correct_option": "C",
+   "correct_answer": "স্পর্শ বর্ণ",
+   "explanation": "উচ্চারণে জিহ্বা বিভিন্ন স্থান স্পর্শ করে বলে এ নাম।"
+  },
+  {
+   "no": 21,
+   "subject": "bangla",
+   "topic": "bangla/prefix-case",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'জিজীবিষা' শব্দের অর্থ কী?",
+   "options": {
+    "A": "হত্যা করার ইচ্ছা",
+    "B": "বেঁচে থাকার ইচ্ছা",
+    "C": "জানার ইচ্ছা",
+    "D": "জয় করার ইচ্ছা"
+   },
+   "correct_option": "B",
+   "correct_answer": "বেঁচে থাকার ইচ্ছা",
+   "explanation": "জিগীষা = জয়ের ইচ্ছা, জিঘাংসা = হত্যার ইচ্ছা।"
+  },
+  {
+   "no": 22,
+   "subject": "bangla",
+   "topic": "bangla/samas",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'অহি-নকুল' কোন সমাস?",
+   "options": {
+    "A": "বহুব্রীহি",
+    "B": "কর্মধারয়",
+    "C": "দ্বন্দ্ব",
+    "D": "তৎপুরুষ"
+   },
+   "correct_option": "C",
+   "correct_answer": "দ্বন্দ্ব",
+   "explanation": "অহি ও নকুল = অহি-নকুল, অর্থাৎ সাপে-নেউলে সম্পর্ক।"
+  },
+  {
+   "no": 23,
+   "subject": "bangla",
+   "topic": "bangla/sentence",
+   "type": "repeat",
+   "asked_in_bcs": [
+    35,
+    38
+   ],
+   "question": "কোনটি বাক্যের বৈশিষ্ট্য নয়?",
+   "options": {
+    "A": "আসত্তি",
+    "B": "আকাঙ্ক্ষা",
+    "C": "আসক্তি",
+    "D": "যোগ্যতা"
+   },
+   "correct_option": "C",
+   "correct_answer": "আসক্তি",
+   "explanation": null
+  },
+  {
+   "no": 24,
+   "subject": "bangla",
+   "topic": "bangla/spelling",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন বাক্যটি শুদ্ধ?",
+   "options": {
+    "A": "আবশ্যকীয় হলে আমাকে ডাকবেন",
+    "B": "আবশ্যক হলে আমাকে ডাকবেন",
+    "C": "আবশ্যকীয়তা হলে আমাকে ডাকবেন",
+    "D": "আবশ্যকিয় হলে আমাকে ডাকবেন"
+   },
+   "correct_option": "B",
+   "correct_answer": "আবশ্যক হলে আমাকে ডাকবেন",
+   "explanation": "'আবশ্যকীয়' অশুদ্ধ শব্দ; শুদ্ধ রূপ 'আবশ্যক'।"
+  },
+  {
+   "no": 25,
+   "subject": "bangla",
+   "topic": "bangla/spelling",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন শব্দটি শুদ্ধ?",
+   "options": {
+    "A": "দারিদ্র্য",
+    "B": "দারিদ্রত",
+    "C": "দারিদ্রতা",
+    "D": "দারিদ্র্যতা"
+   },
+   "correct_option": "A",
+   "correct_answer": "দারিদ্র্য",
+   "explanation": "'দারিদ্র্য' নিজেই বিশেষ্য, তাই 'তা' প্রত্যয় যোগ অশুদ্ধ।"
+  },
+  {
+   "no": 26,
+   "subject": "bangla",
+   "topic": "bangla/suffix",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'ঢাকাই' শব্দের প্রকৃতি-প্রত্যয় কোনটি?",
+   "options": {
+    "A": "ঢাকাই + অ",
+    "B": "ঢাকা + ই",
+    "C": "ঢাকা + আই",
+    "D": "ঢাক + আই"
+   },
+   "correct_option": "C",
+   "correct_answer": "ঢাকা + আই",
+   "explanation": "এটি তদ্ধিত প্রত্যয়।"
+  },
+  {
+   "no": 27,
+   "subject": "bangla",
+   "topic": "bangla/synonyms",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোনটি 'সূর্য' শব্দের সমার্থক নয়?",
+   "options": {
+    "A": "ভানু",
+    "B": "মার্তণ্ড",
+    "C": "দিবাকর",
+    "D": "শশাঙ্ক"
+   },
+   "correct_option": "D",
+   "correct_answer": "শশাঙ্ক",
+   "explanation": "শশাঙ্ক অর্থ চাঁদ।"
+  },
+  {
+   "no": 28,
+   "subject": "bangla",
+   "topic": "bangla/synonyms",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোনটি 'পৃথিবী' শব্দের সমার্থক নয়?",
+   "options": {
+    "A": "বসুন্ধরা",
+    "B": "অম্বর",
+    "C": "মেদিনী",
+    "D": "ধরিত্রী"
+   },
+   "correct_option": "B",
+   "correct_answer": "অম্বর",
+   "explanation": "অম্বর অর্থ আকাশ।"
+  },
+  {
+   "no": 29,
+   "subject": "bangla",
+   "topic": "bangla/terms-translation",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'Ordinance' শব্দের পারিভাষিক রূপ কোনটি?",
+   "options": {
+    "A": "আইন",
+    "B": "বিধি",
+    "C": "অধ্যাদেশ",
+    "D": "প্রজ্ঞাপন"
+   },
+   "correct_option": "C",
+   "correct_answer": "অধ্যাদেশ",
+   "explanation": "Act = আইন, Rule = বিধি, Notification = প্রজ্ঞাপন।"
+  },
+  {
+   "no": 30,
+   "subject": "bangla",
+   "topic": "bangla/word-origin",
+   "type": "repeat",
+   "asked_in_bcs": [
+    14,
+    32,
+    37
+   ],
+   "question": "মৌলিক শব্দ কোনটি?",
+   "options": {
+    "A": "নেয়ে",
+    "B": "গৌরব",
+    "C": "গোলাপ",
+    "D": "শীতল"
+   },
+   "correct_option": "C",
+   "correct_answer": "গোলাপ",
+   "explanation": "যে শব্দকে আর বিশ্লেষণ করা যায় না, তাকে মৌলিক শব্দ বলে। যেমন- গোলাপ, নাক, লাল। যে শব্দকে বিশ্লেষণ করলে আলাদা অর্থবোধক শব্দ পাওয়া যায়, তাকে সাধিত শব্দ বলে। এখানে শীতল, নেয়ে, গৌরব সাধিত শব্দ।"
+  },
+  {
+   "no": 31,
+   "subject": "english",
+   "topic": "english/ages",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Everyman\" is a famous medieval —",
+   "options": {
+    "A": "comedy of manners",
+    "B": "mystery play",
+    "C": "romance",
+    "D": "morality play"
+   },
+   "correct_option": "D",
+   "correct_answer": "morality play",
+   "explanation": "It presents the summoning of Everyman by Death."
+  },
+  {
+   "no": 32,
+   "subject": "english",
+   "topic": "english/blanks",
+   "type": "repeat",
+   "asked_in_bcs": [
+    21,
+    26,
+    45
+   ],
+   "question": "No one can ____ that he is clever.",
+   "options": {
+    "A": "defy",
+    "B": "admire",
+    "C": "deny",
+    "D": "denounce"
+   },
+   "correct_option": "C",
+   "correct_answer": "deny",
+   "explanation": null
+  },
+  {
+   "no": 33,
+   "subject": "english",
+   "topic": "english/blanks",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "If he had worked hard, he ___ passed.",
+   "options": {
+    "A": "had",
+    "B": "will have",
+    "C": "would have",
+    "D": "would"
+   },
+   "correct_option": "C",
+   "correct_answer": "would have",
+   "explanation": "Third conditional: had + V3, would have + V3."
+  },
+  {
+   "no": 34,
+   "subject": "english",
+   "topic": "english/correction",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Which sentence is correct?",
+   "options": {
+    "A": "Neither he nor I is guilty.",
+    "B": "Neither he or I am guilty.",
+    "C": "Neither he nor I are guilty.",
+    "D": "Neither he nor I am guilty."
+   },
+   "correct_option": "D",
+   "correct_answer": "Neither he nor I am guilty.",
+   "explanation": "With \"neither...nor\" the verb agrees with the nearer subject."
+  },
+  {
+   "no": 35,
+   "subject": "english",
+   "topic": "english/narration",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Change into indirect speech: He said, \"I will go tomorrow.\"",
+   "options": {
+    "A": "He said that I will go tomorrow.",
+    "B": "He said that he would go the next day.",
+    "C": "He said that he would go tomorrow.",
+    "D": "He said that he will go the next day."
+   },
+   "correct_option": "B",
+   "correct_answer": "He said that he would go the next day.",
+   "explanation": "\"Will\" becomes \"would\" and \"tomorrow\" becomes \"the next day\"."
+  },
+  {
+   "no": 36,
+   "subject": "english",
+   "topic": "english/number-gender",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "The plural form of \"Phenomenon\" is —",
+   "options": {
+    "A": "phenomenon",
+    "B": "phenomena",
+    "C": "phenomenons",
+    "D": "phenomenas"
+   },
+   "correct_option": "B",
+   "correct_answer": "phenomena",
+   "explanation": "It is a Greek-origin noun."
+  },
+  {
+   "no": 37,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "repeat",
+   "asked_in_bcs": [
+    27,
+    45
+   ],
+   "question": "Identify the imperative sentence.",
+   "options": {
+    "A": "Matin is singing a song",
+    "B": "It has been raining since morning",
+    "C": "Stand up",
+    "D": "I shall go to college"
+   },
+   "correct_option": "C",
+   "correct_answer": "Stand up",
+   "explanation": null
+  },
+  {
+   "no": 38,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "What is the noun form of \"Deep\"?",
+   "options": {
+    "A": "Deepness",
+    "B": "Deeply",
+    "C": "Deepen",
+    "D": "Depth"
+   },
+   "correct_option": "D",
+   "correct_answer": "Depth",
+   "explanation": null
+  },
+  {
+   "no": 39,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Look before you leap\" is a/an —",
+   "options": {
+    "A": "imperative sentence",
+    "B": "exclamatory sentence",
+    "C": "interrogative sentence",
+    "D": "assertive sentence"
+   },
+   "correct_option": "A",
+   "correct_answer": "imperative sentence",
+   "explanation": "It gives advice, so it is imperative."
+  },
+  {
+   "no": 40,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "In \"Swimming is good exercise.\", the word \"Swimming\" is a —",
+   "options": {
+    "A": "gerund",
+    "B": "infinitive",
+    "C": "present participle",
+    "D": "finite verb"
+   },
+   "correct_option": "A",
+   "correct_answer": "gerund",
+   "explanation": "A verb + ing used as a noun is a gerund."
+  },
+  {
+   "no": 41,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "In \"To whom did you give the book?\", the word \"whom\" is a/an —",
+   "options": {
+    "A": "Conjunction",
+    "B": "Preposition",
+    "C": "Pronoun",
+    "D": "Adverb"
+   },
+   "correct_option": "C",
+   "correct_answer": "Pronoun",
+   "explanation": "It is an interrogative pronoun in the objective case."
+  },
+  {
+   "no": 42,
+   "subject": "english",
+   "topic": "english/parts-clause",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "In \"All but him were present\", the word \"but\" is a/an —",
+   "options": {
+    "A": "adverb",
+    "B": "preposition",
+    "C": "conjunction",
+    "D": "adjective"
+   },
+   "correct_option": "B",
+   "correct_answer": "preposition",
+   "explanation": "Here \"but\" means \"except\"."
+  },
+  {
+   "no": 43,
+   "subject": "english",
+   "topic": "english/preposition",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "He insisted ___ going there.",
+   "options": {
+    "A": "to",
+    "B": "for",
+    "C": "on",
+    "D": "at"
+   },
+   "correct_option": "C",
+   "correct_answer": "on",
+   "explanation": "\"Insist on\" is followed by a gerund."
+  },
+  {
+   "no": 44,
+   "subject": "english",
+   "topic": "english/spelling",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Mark the correctly spelt word.",
+   "options": {
+    "A": "Commitee",
+    "B": "Committee",
+    "C": "Comitee",
+    "D": "Comittee"
+   },
+   "correct_option": "B",
+   "correct_answer": "Committee",
+   "explanation": "Double \"m\", double \"t\", double \"e\"."
+  },
+  {
+   "no": 45,
+   "subject": "english",
+   "topic": "english/vocabulary",
+   "type": "repeat",
+   "asked_in_bcs": [
+    14,
+    38,
+    43
+   ],
+   "question": "A speech full of too many word is–",
+   "options": {
+    "A": "A verbose speech",
+    "B": "An unimportant speech",
+    "C": "A big speech",
+    "D": "Maiden speech"
+   },
+   "correct_option": "A",
+   "correct_answer": "A verbose speech",
+   "explanation": "যে বক্তব্যে অনেক বেশি শব্দ (words) বা বাগাড়ম্বর থাকে, সাহিত্যের ভাষায় তাকে বলে Verbose Speech ।"
+  },
+  {
+   "no": 46,
+   "subject": "english",
+   "topic": "english/vocabulary",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Achilles' heel\" means —",
+   "options": {
+    "A": "a weak point",
+    "B": "a strong defence",
+    "C": "a fast runner",
+    "D": "a painful injury"
+   },
+   "correct_option": "A",
+   "correct_answer": "a weak point",
+   "explanation": "It comes from the Greek hero Achilles."
+  },
+  {
+   "no": 47,
+   "subject": "english",
+   "topic": "english/vocabulary",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "The antonym of \"Ancient\" is —",
+   "options": {
+    "A": "archaic",
+    "B": "old",
+    "C": "antique",
+    "D": "modern"
+   },
+   "correct_option": "D",
+   "correct_answer": "modern",
+   "explanation": "Ancient means very old."
+  },
+  {
+   "no": 48,
+   "subject": "english",
+   "topic": "english/vocabulary",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Prima facie\" means —",
+   "options": {
+    "A": "by the way",
+    "B": "at first sight",
+    "C": "for the time being",
+    "D": "in the end"
+   },
+   "correct_option": "B",
+   "correct_answer": "at first sight",
+   "explanation": "A Latin legal phrase."
+  },
+  {
+   "no": 49,
+   "subject": "english",
+   "topic": "english/vocabulary",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Choose the synonym of \"Benign\".",
+   "options": {
+    "A": "Harmful",
+    "B": "Stern",
+    "C": "Angry",
+    "D": "Kind"
+   },
+   "correct_option": "D",
+   "correct_answer": "Kind",
+   "explanation": "Benign means gentle and not harmful."
+  },
+  {
+   "no": 50,
+   "subject": "english",
+   "topic": "english/voice",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Change the voice: \"Who taught you English?\"",
+   "options": {
+    "A": "Who was taught you English?",
+    "B": "By whom were you taught English?",
+    "C": "By whom you were taught English?",
+    "D": "Who were you taught English by him?"
+   },
+   "correct_option": "B",
+   "correct_answer": "By whom were you taught English?",
+   "explanation": "Interrogative \"who\" becomes \"by whom\" in the passive."
+  },
+  {
+   "no": 51,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "repeat",
+   "asked_in_bcs": [
+    29,
+    35,
+    39,
+    48
+   ],
+   "question": "To be or not to be, that is the ____.",
+   "options": {
+    "A": "Issue",
+    "B": "meaning",
+    "C": "answer",
+    "D": "question"
+   },
+   "correct_option": "D",
+   "correct_answer": "question",
+   "explanation": null
+  },
+  {
+   "no": 52,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Gulliver's Travels\" was written by —",
+   "options": {
+    "A": "Laurence Sterne",
+    "B": "Henry Fielding",
+    "C": "Daniel Defoe",
+    "D": "Jonathan Swift"
+   },
+   "correct_option": "D",
+   "correct_answer": "Jonathan Swift",
+   "explanation": "A satire on human nature published in 1726."
+  },
+  {
+   "no": 53,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Dover Beach\" was written by —",
+   "options": {
+    "A": "Robert Browning",
+    "B": "A. C. Swinburne",
+    "C": "Matthew Arnold",
+    "D": "Alfred Tennyson"
+   },
+   "correct_option": "C",
+   "correct_answer": "Matthew Arnold",
+   "explanation": "A Victorian poem on the loss of faith."
+  },
+  {
+   "no": 54,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Who wrote \"Macbeth\"?",
+   "options": {
+    "A": "John Webster",
+    "B": "Ben Jonson",
+    "C": "William Shakespeare",
+    "D": "Christopher Marlowe"
+   },
+   "correct_option": "C",
+   "correct_answer": "William Shakespeare",
+   "explanation": "Macbeth is one of Shakespeare's four great tragedies."
+  },
+  {
+   "no": 55,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Waiting for Godot\" was written by —",
+   "options": {
+    "A": "Bernard Shaw",
+    "B": "Samuel Beckett",
+    "C": "Harold Pinter",
+    "D": "John Osborne"
+   },
+   "correct_option": "B",
+   "correct_answer": "Samuel Beckett",
+   "explanation": "It is a famous play of the Theatre of the Absurd."
+  },
+  {
+   "no": 56,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Oliver Twist\" was written by —",
+   "options": {
+    "A": "Charles Dickens",
+    "B": "George Eliot",
+    "C": "W. M. Thackeray",
+    "D": "Thomas Hardy"
+   },
+   "correct_option": "A",
+   "correct_answer": "Charles Dickens",
+   "explanation": "The story of an orphan in London."
+  },
+  {
+   "no": 57,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Paradise Regained\" was written by —",
+   "options": {
+    "A": "Edmund Spenser",
+    "B": "John Donne",
+    "C": "John Milton",
+    "D": "John Dryden"
+   },
+   "correct_option": "C",
+   "correct_answer": "John Milton",
+   "explanation": "A sequel to \"Paradise Lost\"."
+  },
+  {
+   "no": 58,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Iago\" is a villain in Shakespeare's —",
+   "options": {
+    "A": "Romeo and Juliet",
+    "B": "Othello",
+    "C": "Julius Caesar",
+    "D": "Macbeth"
+   },
+   "correct_option": "B",
+   "correct_answer": "Othello",
+   "explanation": "Iago deceives Othello about Desdemona."
+  },
+  {
+   "no": 59,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "Who wrote \"Ode on a Grecian Urn\"?",
+   "options": {
+    "A": "John Keats",
+    "B": "P. B. Shelley",
+    "C": "William Blake",
+    "D": "Lord Byron"
+   },
+   "correct_option": "A",
+   "correct_answer": "John Keats",
+   "explanation": "It ends with \"Beauty is truth, truth beauty\"."
+  },
+  {
+   "no": 60,
+   "subject": "english",
+   "topic": "english/writers-works",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "\"Elegy Written in a Country Churchyard\" was written by —",
+   "options": {
+    "A": "William Cowper",
+    "B": "Thomas Gray",
+    "C": "William Collins",
+    "D": "Oliver Goldsmith"
+   },
+   "correct_option": "B",
+   "correct_answer": "Thomas Gray",
+   "explanation": "It was published in 1751."
+  },
+  {
+   "no": 61,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/1952-1970",
+   "type": "repeat",
+   "asked_in_bcs": [
+    37,
+    48
+   ],
+   "question": "১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের প্রতীক ছিল -",
+   "options": {
+    "A": "ধানের শীষ",
+    "B": "লাঙল",
+    "C": "নৌকা",
+    "D": "বাইসাইকেল"
+   },
+   "correct_option": "C",
+   "correct_answer": "নৌকা",
+   "explanation": null
+  },
+  {
+   "no": 62,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/1952-1970",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "১৯৫৪ সালের যুক্তফ্রন্ট সরকারের মুখ্যমন্ত্রী কে ছিলেন?",
+   "options": {
+    "A": "আতাউর রহমান খান",
+    "B": "এ কে ফজলুল হক",
+    "C": "আবু হোসেন সরকার",
+    "D": "নূরুল আমিন"
+   },
+   "correct_option": "B",
+   "correct_answer": "এ কে ফজলুল হক",
+   "explanation": "কেন্দ্রীয় সরকার ৯২-ক ধারা জারি করে এ সরকার ভেঙে দেয়।"
+  },
+  {
+   "no": 63,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/agriculture",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "পদ্মা ও মেঘনা নদীর মিলনস্থল কোথায়?",
+   "options": {
+    "A": "ভোলা",
+    "B": "চাঁদপুর",
+    "C": "গোয়ালন্দ",
+    "D": "মুন্সীগঞ্জ"
+   },
+   "correct_option": "B",
+   "correct_answer": "চাঁদপুর",
+   "explanation": "চাঁদপুরকে 'ইলিশের বাড়ি' বলা হয়।"
+  },
+  {
+   "no": 64,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/agriculture",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "লালমাই পাহাড় কোন জেলায় অবস্থিত?",
+   "options": {
+    "A": "হবিগঞ্জ",
+    "B": "সিলেট",
+    "C": "কুমিল্লা",
+    "D": "চট্টগ্রাম"
+   },
+   "correct_option": "C",
+   "correct_answer": "কুমিল্লা",
+   "explanation": "প্লাইস্টোসিন কালের সোপানের অংশ।"
+  },
+  {
+   "no": 65,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/ancient",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'আইন-ই-আকবরী' গ্রন্থের রচয়িতা কে?",
+   "options": {
+    "A": "মির্জা নাথান",
+    "B": "বদায়ুনী",
+    "C": "ফেরিশতা",
+    "D": "আবুল ফজল"
+   },
+   "correct_option": "D",
+   "correct_answer": "আবুল ফজল",
+   "explanation": "গ্রন্থটিতে সম্রাট আকবরের শাসনব্যবস্থার বিবরণ আছে।"
+  },
+  {
+   "no": 66,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/british",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলায় আগত প্রথম ইউরোপীয় বণিক জাতি কোনটি?",
+   "options": {
+    "A": "ইংরেজ",
+    "B": "পর্তুগিজ",
+    "C": "ওলন্দাজ",
+    "D": "ফরাসি"
+   },
+   "correct_option": "B",
+   "correct_answer": "পর্তুগিজ",
+   "explanation": "পর্তুগিজরা ষোড়শ শতকে চট্টগ্রাম ও সাতগাঁওয়ে বাণিজ্য শুরু করে।"
+  },
+  {
+   "no": 67,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/constitution",
+   "type": "repeat",
+   "asked_in_bcs": [
+    10,
+    20,
+    40,
+    48,
+    50
+   ],
+   "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-",
+   "options": {
+    "A": "১৬ ডিসেম্বর, ১৯৭২",
+    "B": "৭ মার্চ , ১৯৭২",
+    "C": "২৬ মার্চ, ১৯৭৩",
+    "D": "১৭ এপ্রিল , ১৯৭১"
+   },
+   "correct_option": "A",
+   "correct_answer": "১৬ ডিসেম্বর, ১৯৭২",
+   "explanation": null
+  },
+  {
+   "no": 68,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/constitution",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের সংবিধান অনুযায়ী প্রধানমন্ত্রী ও মন্ত্রিসভা যৌথভাবে কার কাছে দায়ী?",
+   "options": {
+    "A": "সুপ্রিম কোর্ট",
+    "B": "নির্বাচন কমিশন",
+    "C": "জাতীয় সংসদ",
+    "D": "রাষ্ট্রপতি"
+   },
+   "correct_option": "C",
+   "correct_answer": "জাতীয় সংসদ",
+   "explanation": "সংসদীয় সরকারব্যবস্থার মূল বৈশিষ্ট্য।"
+  },
+  {
+   "no": 69,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/constitution",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সংবিধানের কোন অনুচ্ছেদে সরকারি কর্ম কমিশন প্রতিষ্ঠার কথা বলা হয়েছে?",
+   "options": {
+    "A": "১৩৭",
+    "B": "১২৭",
+    "C": "১১৮",
+    "D": "১৫২"
+   },
+   "correct_option": "A",
+   "correct_answer": "১৩৭",
+   "explanation": "১১৮ অনুচ্ছেদ নির্বাচন কমিশন সংক্রান্ত।"
+  },
+  {
+   "no": 70,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/culture",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ড. মুহাম্মদ ইউনূস ও গ্রামীণ ব্যাংক যৌথভাবে নোবেল শান্তি পুরস্কার পান কোন সালে?",
+   "options": {
+    "A": "২০০৪",
+    "B": "২০০৫",
+    "C": "২০০৭",
+    "D": "২০০৬"
+   },
+   "correct_option": "D",
+   "correct_answer": "২০০৬",
+   "explanation": "ক্ষুদ্রঋণের মাধ্যমে দারিদ্র্য বিমোচনে অবদানের জন্য।"
+  },
+  {
+   "no": 71,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/culture",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের মূল সংবিধানের হস্তলিপিকার কে?",
+   "options": {
+    "A": "এ কে এম আবদুর রউফ",
+    "B": "হাশেম খান",
+    "C": "কামরুল হাসান",
+    "D": "মুর্তজা বশীর"
+   },
+   "correct_option": "A",
+   "correct_answer": "এ কে এম আবদুর রউফ",
+   "explanation": "হস্তলিখিত সংবিধানের অঙ্গসজ্জায় শিল্পী হাশেম খানসহ অন্যরা কাজ করেন।"
+  },
+  {
+   "no": 72,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/economy",
+   "type": "repeat",
+   "asked_in_bcs": [
+    24,
+    43,
+    46,
+    48
+   ],
+   "question": "কোন উৎস থেকে বাংলাদেশ সরকারের সর্বোচ্চ রাজস্ব আয় হয়?",
+   "options": {
+    "A": "মূল্য সংযোজন কর",
+    "B": "ভূমি রাজস্ব",
+    "C": "আমদানি ও রপ্তানি শুল্ক",
+    "D": "আয়কর"
+   },
+   "correct_option": "A",
+   "correct_answer": "মূল্য সংযোজন কর",
+   "explanation": null
+  },
+  {
+   "no": 73,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/economy",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের অর্থবছর শুরু হয় কবে?",
+   "options": {
+    "A": "১ এপ্রিল",
+    "B": "১ বৈশাখ",
+    "C": "১ জানুয়ারি",
+    "D": "১ জুলাই"
+   },
+   "correct_option": "D",
+   "correct_answer": "১ জুলাই",
+   "explanation": "অর্থবছর ১ জুলাই থেকে ৩০ জুন পর্যন্ত।"
+  },
+  {
+   "no": 74,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/economy",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের প্রধান রপ্তানি পণ্য কোনটি?",
+   "options": {
+    "A": "তৈরি পোশাক",
+    "B": "পাট",
+    "C": "চামড়া",
+    "D": "চা"
+   },
+   "correct_option": "A",
+   "correct_answer": "তৈরি পোশাক",
+   "explanation": "রপ্তানি আয়ের সিংহভাগ আসে তৈরি পোশাক খাত থেকে।"
+  },
+  {
+   "no": 75,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/constitution",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে নির্বাচন কমিশন প্রতিষ্ঠার বিধান আছে?",
+   "options": {
+    "A": "৬৫",
+    "B": "১৩৭",
+    "C": "১১৭",
+    "D": "১১৮"
+   },
+   "correct_option": "D",
+   "correct_answer": "১১৮",
+   "explanation": "নির্বাচন কমিশন একটি সাংবিধানিক প্রতিষ্ঠান।"
+  },
+  {
+   "no": 76,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/constitution",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয় কবে?",
+   "options": {
+    "A": "৪ নভেম্বর ১৯৭২",
+    "B": "১৬ ডিসেম্বর ১৯৭২",
+    "C": "১০ এপ্রিল ১৯৭২",
+    "D": "২৬ মার্চ ১৯৭৩"
+   },
+   "correct_option": "A",
+   "correct_answer": "৪ নভেম্বর ১৯৭২",
+   "explanation": "৪ নভেম্বর গৃহীত হয় এবং ১৬ ডিসেম্বর কার্যকর হয়।"
+  },
+  {
+   "no": 77,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/foreign-recent",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "মিয়ানমারের সাথে বাংলাদেশের সীমান্তবর্তী জেলা কয়টি?",
+   "options": {
+    "A": "৫টি",
+    "B": "২টি",
+    "C": "৩টি",
+    "D": "৪টি"
+   },
+   "correct_option": "C",
+   "correct_answer": "৩টি",
+   "explanation": "কক্সবাজার, বান্দরবান ও রাঙামাটি।"
+  },
+  {
+   "no": 78,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/foreign-recent",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশ-ভারত গঙ্গার পানিবণ্টন চুক্তি স্বাক্ষরিত হয় কোন সালে?",
+   "options": {
+    "A": "২০০১",
+    "B": "১৯৯৭",
+    "C": "১৯৭৭",
+    "D": "১৯৯৬"
+   },
+   "correct_option": "D",
+   "correct_answer": "১৯৯৬",
+   "explanation": "১২ ডিসেম্বর ১৯৯৬ সালে স্বাক্ষরিত ৩০ বছর মেয়াদি চুক্তি; পানি ভাগ হয় ফারাক্কা পয়েন্টে।"
+  },
+  {
+   "no": 79,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/government",
+   "type": "repeat",
+   "asked_in_bcs": [
+    29,
+    35,
+    41,
+    46
+   ],
+   "question": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে?",
+   "options": {
+    "A": "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+    "B": "তাজউদ্দীন আহমেদ",
+    "C": "বিচারপতি আবু সাঈদ চৌধুরী",
+    "D": "সৈয়দ নজরুল ইসলাম"
+   },
+   "correct_option": "A",
+   "correct_answer": "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+   "explanation": "◉ বাংলাদেশের প্রথম রাষ্ট্রপতি: বঙ্গবন্ধু শেখ মুজিবুর রহমান। যা কিছু বাংলাদেশে প্রথম:\n• প্রথম প্রধানমন্ত্রী - তাজউদ্দিন আহমদ।\n• প্রথম বাংলাদেশি হিসেবে বিশ্বের সর্বোচ্চ পর্বত শৃঙ্গ এভারেস্ট জয় করে - মুসা ইব্রাহিম (২০১০ সালের ২৩ মে)।\n• প্রথম নারী হিসেবে বিশ্বের সর্বোচ্চ পর্বতশৃঙ্গ এভারেস্টে আরোহণ করেছেন - নিশাত মজুমদার।\n• বাংলাদেশের প্রথম সমুদ্রবন্দর - চট্টগ্রাম সমুদ্রবন্দর।\n• প্রথম ইন্টারনেট ভিত্তিক - নিউজ এজেন্সি বিডিনিউজ।\n• প্রথম মোবাইল ব্যাংকিং চালু করে - ডাচ বাংলা ব্যাংক লি.।\n• প্রথম এটিএম কার্ড চালু করে - স্ট্যান্ডার্ড চার্টার্ড ব্যাংক।\n• বাংলাদেশের প্রথম আদম শুমারি অনুষ্ঠিত হয় - ১৯৭৪ সালে। 'মুজিব নগর সরকার' সম্পর্কিত কিছু তথ্য:\n• গঠিত হয়: ১৯৭১ সালের ১০ এপ্রিল।\n• শপথ গ্রহণ অনুষ্ঠিত হয় - ১৭ এপ্রিল, ১৯৭১।\n• সদরদপ্তর ছিলো - ৮নং থিয়েটার রোড, কলকাতা।\n• সরকারকে নীতি নির্ধারণী পরামর্শ ও সহযোগিতার জন্য ৮ সদস্যের একটি উপদেষ্টা কাউন্সিল গঠন করা হয়।\n• মন্ত্রণালয় ছিলো - ১২টি মন্ত্রণালয় ও ৩টি বিভাগ।\n• শপথ পাঠ করান - অধ্যাপক ইউসুফ আলী। 'মুজিব নগর সরকার' এর সাথে যুক্ত ব্যাক্তিবর্গ:\n• প্রথম রাষ্ট্রপতি ও মুক্তিযুদ্ধের সর্বাধিনায়ক ছিলেন - বঙ্গবন্ধু শেখ মুজিবুর রহমান।\n• উপ-রাষ্ট্রপতি এবং অস্থায়ী রাষ্ট্রপতি - সৈয়দ নজরুল ইসলাম।\n• প্রধানমন্ত্রী ও প্রতিরক্ষামন্ত্রী - তাজউদ্দিন আহমদ।\n• পররাষ্ট্র, আইন ও সংসদবিষয়ক মন্ত্রণালয়ের দায়িত্বে ছিলেন - খন্দকার মোশতাক আহমেদ।\n• অর্থ, বাণিজ্য ও শিল্প মন্ত্রণালয়ের দায়িত্বে ছিলেন - এম. মনসুর আলী।\n• স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন মন্ত্রনালয়ের দায়িত্বে ছিলেন - এ এইচ এম কামরুজ্জামান।\n• মুক্তিযুদ্ধের প্রধান সেনাপতি ছিলেন - এম.এ.জি ওসমানী।\n• চিফ অব স্টাফ ছিলেন - কর্নেল আবদুর রব।\nউৎস:\n১. বাংলাদেশ ও বিশ্ব পরিচয়, এসএসসি প্রোগ্রাম, বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়।\n২. ইতিহাস ১ম পত্র, এইচএসসি প্রোগ্রাম, বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়।"
+  },
+  {
+   "no": 80,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/government",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "স্বাধীন বাংলাদেশে প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় কবে?",
+   "options": {
+    "A": "৭ এপ্রিল ১৯৭৩",
+    "B": "৭ মার্চ ১৯৭৩",
+    "C": "১৮ ফেব্রুয়ারি ১৯৭৯",
+    "D": "১৬ ডিসেম্বর ১৯৭২"
+   },
+   "correct_option": "B",
+   "correct_answer": "৭ মার্চ ১৯৭৩",
+   "explanation": "স্বাধীনতার পর এটিই প্রথম সাধারণ নির্বাচন।"
+  },
+  {
+   "no": 81,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/government",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশে স্থানীয় সরকারের সর্বনিম্ন স্তর কোনটি?",
+   "options": {
+    "A": "ইউনিয়ন পরিষদ",
+    "B": "উপজেলা পরিষদ",
+    "C": "জেলা পরিষদ",
+    "D": "পৌরসভা"
+   },
+   "correct_option": "A",
+   "correct_answer": "ইউনিয়ন পরিষদ",
+   "explanation": "গ্রামীণ এলাকার স্থানীয় সরকার প্রতিষ্ঠান।"
+  },
+  {
+   "no": 82,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/industry-places",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সুরমা ও কুশিয়ারা নদী মিলিত হয়ে কোন নদীর সৃষ্টি করেছে?",
+   "options": {
+    "A": "তিস্তা",
+    "B": "মেঘনা",
+    "C": "যমুনা",
+    "D": "পদ্মা"
+   },
+   "correct_option": "B",
+   "correct_answer": "মেঘনা",
+   "explanation": "ভৈরব বাজারের কাছে মেঘনা নাম ধারণ করে।"
+  },
+  {
+   "no": 83,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/population",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের সবচেয়ে দক্ষিণের জেলা কোনটি?",
+   "options": {
+    "A": "বরগুনা",
+    "B": "পটুয়াখালী",
+    "C": "বান্দরবান",
+    "D": "কক্সবাজার"
+   },
+   "correct_option": "D",
+   "correct_answer": "কক্সবাজার",
+   "explanation": "কক্সবাজারের টেকনাফ দেশের দক্ষিণতম উপজেলা।"
+  },
+  {
+   "no": 84,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/war-1971",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "মুক্তিযুদ্ধভিত্তিক প্রামাণ্যচিত্র 'Stop Genocide'-এর নির্মাতা কে?",
+   "options": {
+    "A": "আলমগীর কবির",
+    "B": "তারেক মাসুদ",
+    "C": "জহির রায়হান",
+    "D": "খান আতাউর রহমান"
+   },
+   "correct_option": "C",
+   "correct_answer": "জহির রায়হান",
+   "explanation": "পাকিস্তানি বাহিনীর গণহত্যা বিশ্বের সামনে তুলে ধরে।"
+  },
+  {
+   "no": 85,
+   "subject": "bd-affairs",
+   "topic": "bd-affairs/war-1971",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কেন্দ্রীয় শহীদ মিনারের স্থপতি কে?",
+   "options": {
+    "A": "মৃণাল হক",
+    "B": "হামিদুর রহমান",
+    "C": "সৈয়দ মাইনুল হোসেন",
+    "D": "লুই আই কান"
+   },
+   "correct_option": "B",
+   "correct_answer": "হামিদুর রহমান",
+   "explanation": "সহযোগী ছিলেন ভাস্কর নভেরা আহমেদ।"
+  },
+  {
+   "no": 86,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/alliances",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন দেশটি আসিয়ানের প্রতিষ্ঠাতা সদস্য নয়?",
+   "options": {
+    "A": "ইন্দোনেশিয়া",
+    "B": "মালয়েশিয়া",
+    "C": "ভিয়েতনাম",
+    "D": "থাইল্যান্ড"
+   },
+   "correct_option": "C",
+   "correct_answer": "ভিয়েতনাম",
+   "explanation": "প্রতিষ্ঠাতা পাঁচ দেশ: ইন্দোনেশিয়া, মালয়েশিয়া, ফিলিপাইন, সিঙ্গাপুর ও থাইল্যান্ড।"
+  },
+  {
+   "no": 87,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/alliances",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কমনওয়েলথ সচিবালয় কোথায় অবস্থিত?",
+   "options": {
+    "A": "ক্যানবেরা",
+    "B": "নয়াদিল্লি",
+    "C": "অটোয়া",
+    "D": "লন্ডন"
+   },
+   "correct_option": "D",
+   "correct_answer": "লন্ডন",
+   "explanation": "সদস্য দেশগুলোর অধিকাংশ সাবেক ব্রিটিশ উপনিবেশ।"
+  },
+  {
+   "no": 88,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/alliances",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "আরব লীগের সদর দপ্তর কোথায়?",
+   "options": {
+    "A": "দোহা",
+    "B": "বাগদাদ",
+    "C": "রিয়াদ",
+    "D": "কায়রো"
+   },
+   "correct_option": "D",
+   "correct_answer": "কায়রো",
+   "explanation": "১৯৪৫ সালে প্রতিষ্ঠিত।"
+  },
+  {
+   "no": 89,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/awards-days",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "আধুনিক তুরস্ক প্রজাতন্ত্রের প্রতিষ্ঠাতা কে?",
+   "options": {
+    "A": "সুলতান দ্বিতীয় আবদুল হামিদ",
+    "B": "ইসমত ইনোনু",
+    "C": "আদনান মেন্দেরেস",
+    "D": "মোস্তফা কামাল আতাতুর্ক"
+   },
+   "correct_option": "D",
+   "correct_answer": "মোস্তফা কামাল আতাতুর্ক",
+   "explanation": "১৯২৩ সালে প্রজাতন্ত্র ঘোষিত হয়।"
+  },
+  {
+   "no": 90,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/climate-treaties",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "গ্রিনহাউস গ্যাস নিয়ন্ত্রণে জাতিসংঘ জলবায়ু পরিবর্তন কাঠামো সনদের (UNFCCC) সদস্যদের বার্ষিক সম্মেলনকে কী বলা হয়?",
+   "options": {
+    "A": "জি-২০",
+    "B": "ডাভোস ফোরাম",
+    "C": "কপ (COP)",
+    "D": "আর্থ আওয়ার"
+   },
+   "correct_option": "C",
+   "correct_answer": "কপ (COP)",
+   "explanation": "COP = Conference of the Parties।"
+  },
+  {
+   "no": 91,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/climate-treaties",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'রামসার কনভেনশন' কিসের সাথে সম্পর্কিত?",
+   "options": {
+    "A": "বন্যপ্রাণী বাণিজ্য",
+    "B": "সমুদ্র আইন",
+    "C": "জলাভূমি সংরক্ষণ",
+    "D": "মরুকরণ রোধ"
+   },
+   "correct_option": "C",
+   "correct_answer": "জলাভূমি সংরক্ষণ",
+   "explanation": "১৯৭১ সালে ইরানের রামসার শহরে স্বাক্ষরিত; বাংলাদেশের রামসার সাইট সুন্দরবন ও টাঙ্গুয়ার হাওর।"
+  },
+  {
+   "no": 92,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/conflicts",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "তাসখন্দ চুক্তি কোন দুটি দেশের মধ্যে স্বাক্ষরিত হয়?",
+   "options": {
+    "A": "চীন ও ভারত",
+    "B": "ইরান ও আফগানিস্তান",
+    "C": "রাশিয়া ও চীন",
+    "D": "ভারত ও পাকিস্তান"
+   },
+   "correct_option": "D",
+   "correct_answer": "ভারত ও পাকিস্তান",
+   "explanation": "১৯৬৫ সালের যুদ্ধের পর ১৯৬৬ সালে চুক্তিটি হয়।"
+  },
+  {
+   "no": 93,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/conflicts",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "গোলান মালভূমি মূলত কোন দেশের ভূখণ্ড?",
+   "options": {
+    "A": "জর্ডান",
+    "B": "লেবানন",
+    "C": "মিশর",
+    "D": "সিরিয়া"
+   },
+   "correct_option": "D",
+   "correct_answer": "সিরিয়া",
+   "explanation": "১৯৬৭ সালের যুদ্ধে ইসরায়েল দখল করে।"
+  },
+  {
+   "no": 94,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/conflicts",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাব-এল-মান্দেব প্রণালি কোন দুটি জলভাগকে যুক্ত করেছে?",
+   "options": {
+    "A": "লোহিত সাগর ও এডেন উপসাগর",
+    "B": "পারস্য উপসাগর ও ওমান উপসাগর",
+    "C": "ভূমধ্যসাগর ও আটলান্টিক",
+    "D": "আরব সাগর ও বঙ্গোপসাগর"
+   },
+   "correct_option": "A",
+   "correct_answer": "লোহিত সাগর ও এডেন উপসাগর",
+   "explanation": "প্রণালিটি ইয়েমেন ও জিবুতির মধ্যে অবস্থিত।"
+  },
+  {
+   "no": 95,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/conflicts",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ডুরান্ড লাইন কোন দুটি দেশের সীমানা নির্দেশ করে?",
+   "options": {
+    "A": "ভারত ও চীন",
+    "B": "ইরান ও আফগানিস্তান",
+    "C": "আফগানিস্তান ও পাকিস্তান",
+    "D": "ভারত ও পাকিস্তান"
+   },
+   "correct_option": "C",
+   "correct_answer": "আফগানিস্তান ও পাকিস্তান",
+   "explanation": "১৮৯৩ সালে এ সীমারেখা নির্ধারিত হয়।"
+  },
+  {
+   "no": 96,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/countries",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ম্যাকমোহন লাইন কোন দুটি দেশের সীমান্তরেখা?",
+   "options": {
+    "A": "ভারত ও চীন",
+    "B": "ভারত ও নেপাল",
+    "C": "ভারত ও পাকিস্তান",
+    "D": "চীন ও মিয়ানমার"
+   },
+   "correct_option": "A",
+   "correct_answer": "ভারত ও চীন",
+   "explanation": "চীন এ রেখা স্বীকার করে না।"
+  },
+  {
+   "no": 97,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/countries",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "নিচের কোনটি স্থলবেষ্টিত দেশ?",
+   "options": {
+    "A": "থাইল্যান্ড",
+    "B": "শ্রীলঙ্কা",
+    "C": "মিয়ানমার",
+    "D": "নেপাল"
+   },
+   "correct_option": "D",
+   "correct_answer": "নেপাল",
+   "explanation": "দক্ষিণ এশিয়ায় ভুটান ও আফগানিস্তানও স্থলবেষ্টিত।"
+  },
+  {
+   "no": 98,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/countries",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'গ্রেট ব্যারিয়ার রিফ' কোন দেশের উপকূলে অবস্থিত?",
+   "options": {
+    "A": "নিউজিল্যান্ড",
+    "B": "অস্ট্রেলিয়া",
+    "C": "ইন্দোনেশিয়া",
+    "D": "ফিলিপাইন"
+   },
+   "correct_option": "B",
+   "correct_answer": "অস্ট্রেলিয়া",
+   "explanation": "বিশ্বের বৃহত্তম প্রবাল প্রাচীর।"
+  },
+  {
+   "no": 99,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/countries",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'অ্যাঙ্কর ভাট' মন্দির কোন দেশে অবস্থিত?",
+   "options": {
+    "A": "লাওস",
+    "B": "কম্বোডিয়া",
+    "C": "ভিয়েতনাম",
+    "D": "থাইল্যান্ড"
+   },
+   "correct_option": "B",
+   "correct_answer": "কম্বোডিয়া",
+   "explanation": "বিশ্বের বৃহত্তম ধর্মীয় স্থাপনা হিসেবে পরিচিত।"
+  },
+  {
+   "no": 100,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/economic-bodies",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ওপেক (OPEC)-এর সদর দপ্তর কোথায়?",
+   "options": {
+    "A": "কুয়েত সিটি",
+    "B": "রিয়াদ",
+    "C": "জেনেভা",
+    "D": "ভিয়েনা"
+   },
+   "correct_option": "D",
+   "correct_answer": "ভিয়েনা",
+   "explanation": "প্রতিষ্ঠিত হয় ১৯৬০ সালে বাগদাদে।"
+  },
+  {
+   "no": 101,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/economic-bodies",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "মানব উন্নয়ন সূচক (HDI) প্রকাশ করে কোন সংস্থা?",
+   "options": {
+    "A": "WTO",
+    "B": "বিশ্বব্যাংক",
+    "C": "IMF",
+    "D": "UNDP"
+   },
+   "correct_option": "D",
+   "correct_answer": "UNDP",
+   "explanation": "১৯৯০ সাল থেকে মানব উন্নয়ন প্রতিবেদন প্রকাশিত হচ্ছে।"
+  },
+  {
+   "no": 102,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/economic-bodies",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "উন্নয়নশীল আট দেশের জোট ডি-৮ (D-8)-এর সচিবালয় কোথায়?",
+   "options": {
+    "A": "ইস্তাম্বুল",
+    "B": "জাকার্তা",
+    "C": "ঢাকা",
+    "D": "কায়রো"
+   },
+   "correct_option": "A",
+   "correct_answer": "ইস্তাম্বুল",
+   "explanation": "১৯৯৭ সালে গঠিত; বাংলাদেশ এর প্রতিষ্ঠাতা সদস্য।"
+  },
+  {
+   "no": 103,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/security",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "CTBT কিসের সাথে সম্পর্কিত?",
+   "options": {
+    "A": "রাসায়নিক অস্ত্র নিষিদ্ধকরণ",
+    "B": "পারমাণবিক পরীক্ষা নিষিদ্ধকরণ",
+    "C": "জলবায়ু পরিবর্তন",
+    "D": "সমুদ্রসীমা নির্ধারণ"
+   },
+   "correct_option": "B",
+   "correct_answer": "পারমাণবিক পরীক্ষা নিষিদ্ধকরণ",
+   "explanation": "Comprehensive Nuclear-Test-Ban Treaty, ১৯৯৬।"
+  },
+  {
+   "no": 104,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/theory-history",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "রাশিয়ায় বলশেভিক বিপ্লব সংঘটিত হয় কোন সালে?",
+   "options": {
+    "A": "১৯২২",
+    "B": "১৯০৫",
+    "C": "১৯১৪",
+    "D": "১৯১৭"
+   },
+   "correct_option": "D",
+   "correct_answer": "১৯১৭",
+   "explanation": "লেনিনের নেতৃত্বে বিপ্লবটি সংঘটিত হয়।"
+  },
+  {
+   "no": 105,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/theory-history",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "স্নায়ুযুদ্ধ (Cold War) মূলত কোন দুই পক্ষের মধ্যে ছিল?",
+   "options": {
+    "A": "যুক্তরাষ্ট্র ও সোভিয়েত ইউনিয়ন",
+    "B": "ফ্রান্স ও সোভিয়েত ইউনিয়ন",
+    "C": "যুক্তরাজ্য ও জার্মানি",
+    "D": "যুক্তরাষ্ট্র ও চীন"
+   },
+   "correct_option": "A",
+   "correct_answer": "যুক্তরাষ্ট্র ও সোভিয়েত ইউনিয়ন",
+   "explanation": "১৯৯১ সালে সোভিয়েত ইউনিয়নের পতনে স্নায়ুযুদ্ধের অবসান ঘটে।"
+  },
+  {
+   "no": 106,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/un",
+   "type": "repeat",
+   "asked_in_bcs": [
+    29,
+    32,
+    35,
+    38,
+    42
+   ],
+   "question": "WIPO এর সদর দপ্তর কোথায় অবস্থিত?",
+   "options": {
+    "A": "রোম",
+    "B": "জেনেভা",
+    "C": "নিউইয়র্ক",
+    "D": "ওয়াশিংটন ডিসি"
+   },
+   "correct_option": "B",
+   "correct_answer": "জেনেভা",
+   "explanation": null
+  },
+  {
+   "no": 107,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/un",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "জাতিসংঘের প্রাচীনতম বিশেষায়িত সংস্থা আন্তর্জাতিক টেলিযোগাযোগ ইউনিয়নের (ITU) সদর দপ্তর কোথায়?",
+   "options": {
+    "A": "বার্ন",
+    "B": "প্যারিস",
+    "C": "নিউইয়র্ক",
+    "D": "জেনেভা"
+   },
+   "correct_option": "D",
+   "correct_answer": "জেনেভা",
+   "explanation": "প্রতিষ্ঠিত হয় ১৮৬৫ সালে।"
+  },
+  {
+   "no": 108,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/un",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন দেশ জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য নয়?",
+   "options": {
+    "A": "জার্মানি",
+    "B": "চীন",
+    "C": "ফ্রান্স",
+    "D": "রাশিয়া"
+   },
+   "correct_option": "A",
+   "correct_answer": "জার্মানি",
+   "explanation": "স্থায়ী সদস্য: যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া ও চীন।"
+  },
+  {
+   "no": 109,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/un",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "জাতিসংঘ খাদ্য ও কৃষি সংস্থার (FAO) সদর দপ্তর কোথায়?",
+   "options": {
+    "A": "প্যারিস",
+    "B": "নাইরোবি",
+    "C": "জেনেভা",
+    "D": "রোম"
+   },
+   "correct_option": "D",
+   "correct_answer": "রোম",
+   "explanation": "FAO ১৯৪৫ সালে প্রতিষ্ঠিত।"
+  },
+  {
+   "no": 110,
+   "subject": "intl-affairs",
+   "topic": "intl-affairs/un",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "জাতিসংঘ পরিবেশ কর্মসূচির (UNEP) সদর দপ্তর কোথায়?",
+   "options": {
+    "A": "রোম",
+    "B": "ভিয়েনা",
+    "C": "নাইরোবি",
+    "D": "জেনেভা"
+   },
+   "correct_option": "C",
+   "correct_answer": "নাইরোবি",
+   "explanation": "UNEP ১৯৭২ সালে প্রতিষ্ঠিত হয়।"
+  },
+  {
+   "no": 111,
+   "subject": "geography",
+   "topic": "geography/bd-land",
+   "type": "repeat",
+   "asked_in_bcs": [
+    17,
+    35,
+    43
+   ],
+   "question": "'সোয়াচ অব নো গ্রাউন্ড' কোথায় অবস্থিত?",
+   "options": {
+    "A": "সন্দ্বীপ চ্যানেল",
+    "B": "যমুনা নদীতে",
+    "C": "বঙ্গোপসাগরে",
+    "D": "মেঘনার মোহনায়"
+   },
+   "correct_option": "C",
+   "correct_answer": "বঙ্গোপসাগরে",
+   "explanation": "সোয়াচ অব নো গ্রাউন্ড (Swatch of No Ground) খাদ আকৃতির সামুদ্রিক অববাহিকা বা গিরিখাত, যা বঙ্গোপসাগরের মহীসোপানকে কৌণিকভাবে অতিক্রম করেছে। এটি গঙ্গা-ব্রহ্মপুত্র বদ্বীপের পশ্চিমে অবস্থিত। গঙ্গা খাদ নামেও এটি পরিচিত।\nউৎসঃ বাংলাপিডিয়া।"
+  },
+  {
+   "no": 112,
+   "subject": "geography",
+   "topic": "geography/bd-land",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ভূত্বকের সবচেয়ে বেশি পরিমাণে বিদ্যমান মৌল কোনটি?",
+   "options": {
+    "A": "অ্যালুমিনিয়াম",
+    "B": "অক্সিজেন",
+    "C": "সিলিকন",
+    "D": "লোহা"
+   },
+   "correct_option": "B",
+   "correct_answer": "অক্সিজেন",
+   "explanation": "দ্বিতীয় স্থানে সিলিকন।"
+  },
+  {
+   "no": 113,
+   "subject": "geography",
+   "topic": "geography/bd-land",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "নদীর মোহনায় পলি জমে সৃষ্ট ত্রিকোণাকার ভূমিকে কী বলে?",
+   "options": {
+    "A": "ব-দ্বীপ",
+    "B": "প্লাবনভূমি",
+    "C": "চর",
+    "D": "উপত্যকা"
+   },
+   "correct_option": "A",
+   "correct_answer": "ব-দ্বীপ",
+   "explanation": "গ্রিক অক্ষর ডেল্টার মতো আকৃতি।"
+  },
+  {
+   "no": 114,
+   "subject": "geography",
+   "topic": "geography/climate-change",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোনটি গ্রিনহাউস গ্যাস নয়?",
+   "options": {
+    "A": "নাইট্রোজেন",
+    "B": "মিথেন",
+    "C": "নাইট্রাস অক্সাইড",
+    "D": "কার্বন ডাইঅক্সাইড"
+   },
+   "correct_option": "A",
+   "correct_answer": "নাইট্রোজেন",
+   "explanation": "নাইট্রোজেন তাপ আটকে রাখে না।"
+  },
+  {
+   "no": 115,
+   "subject": "geography",
+   "topic": "geography/disaster",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের কোন অঞ্চল সবচেয়ে বেশি খরাপ্রবণ?",
+   "options": {
+    "A": "উপকূলীয় অঞ্চল",
+    "B": "দক্ষিণ-পূর্বাঞ্চল",
+    "C": "উত্তর-পশ্চিমাঞ্চল",
+    "D": "হাওর অঞ্চল"
+   },
+   "correct_option": "C",
+   "correct_answer": "উত্তর-পশ্চিমাঞ্চল",
+   "explanation": "বরেন্দ্র অঞ্চলে বৃষ্টিপাত কম হওয়ায় খরা বেশি হয়।"
+  },
+  {
+   "no": 116,
+   "subject": "geography",
+   "topic": "geography/disaster",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশের কোন অঞ্চলে ভূমিধস বেশি ঘটে?",
+   "options": {
+    "A": "বরেন্দ্র অঞ্চল",
+    "B": "উপকূলীয় অঞ্চল",
+    "C": "হাওর অঞ্চল",
+    "D": "পার্বত্য চট্টগ্রাম"
+   },
+   "correct_option": "D",
+   "correct_answer": "পার্বত্য চট্টগ্রাম",
+   "explanation": "অতিবৃষ্টি ও পাহাড় কাটায় ভূমিধসের ঝুঁকি বাড়ে।"
+  },
+  {
+   "no": 117,
+   "subject": "geography",
+   "topic": "geography/lat-long",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "মেরুজ্যোতি বা অরোরা সাধারণত কোন অঞ্চলে দেখা যায়?",
+   "options": {
+    "A": "নিরক্ষীয় অঞ্চলে",
+    "B": "ক্রান্তীয় অঞ্চলে",
+    "C": "মরু অঞ্চলে",
+    "D": "মেরু অঞ্চলে"
+   },
+   "correct_option": "D",
+   "correct_answer": "মেরু অঞ্চলে",
+   "explanation": "সৌরঝড়ের কণা বায়ুমণ্ডলে আঘাত করে এ আলো সৃষ্টি করে।"
+  },
+  {
+   "no": 118,
+   "subject": "geography",
+   "topic": "geography/rocks",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন ধরনের শিলায় জীবাশ্ম পাওয়া যায়?",
+   "options": {
+    "A": "আগ্নেয় শিলা",
+    "B": "গ্রানাইট শিলা",
+    "C": "পাললিক শিলা",
+    "D": "রূপান্তরিত শিলা"
+   },
+   "correct_option": "C",
+   "correct_answer": "পাললিক শিলা",
+   "explanation": "পলি স্তরে স্তরে জমে পাললিক শিলা গঠিত হয়।"
+  },
+  {
+   "no": 119,
+   "subject": "geography",
+   "topic": "geography/weather",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "মেঘ, বৃষ্টি, ঝড় ইত্যাদি আবহাওয়াজনিত ঘটনা বায়ুমণ্ডলের কোন স্তরে ঘটে?",
+   "options": {
+    "A": "মেসোমণ্ডল",
+    "B": "তাপমণ্ডল",
+    "C": "ট্রপোমণ্ডল",
+    "D": "স্ট্র্যাটোমণ্ডল"
+   },
+   "correct_option": "C",
+   "correct_answer": "ট্রপোমণ্ডল",
+   "explanation": "ট্রপোমণ্ডল ভূপৃষ্ঠের নিকটতম স্তর।"
+  },
+  {
+   "no": 120,
+   "subject": "geography",
+   "topic": "geography/world",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'রিং অব ফায়ার' কোন মহাসাগরের সাথে সম্পর্কিত?",
+   "options": {
+    "A": "আটলান্টিক মহাসাগর",
+    "B": "ভারত মহাসাগর",
+    "C": "প্রশান্ত মহাসাগর",
+    "D": "উত্তর মহাসাগর"
+   },
+   "correct_option": "C",
+   "correct_answer": "প্রশান্ত মহাসাগর",
+   "explanation": "এ অঞ্চলে সক্রিয় আগ্নেয়গিরি ও ভূমিকম্প সবচেয়ে বেশি।"
+  },
+  {
+   "no": 121,
+   "subject": "science",
+   "topic": "science/atom-space",
+   "type": "repeat",
+   "asked_in_bcs": [
+    21,
+    22,
+    29
+   ],
+   "question": "যেসব নিউক্লিয়াসের নিউট্রন সংখ্যা সমান কিন্তু ভরসংখ্যা সমান নয় তাদের বলা হয়-",
+   "options": {
+    "A": "আইসোটোপ",
+    "B": "আইসোমার",
+    "C": "আইসোটোন",
+    "D": "আইসোবার"
+   },
+   "correct_option": "C",
+   "correct_answer": "আইসোটোন",
+   "explanation": null
+  },
+  {
+   "no": 122,
+   "subject": "science",
+   "topic": "science/atom-space",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "পরমাণুর নিউক্লিয়াসে কী থাকে?",
+   "options": {
+    "A": "প্রোটন ও নিউট্রন",
+    "B": "ইলেকট্রন ও নিউট্রন",
+    "C": "শুধু ইলেকট্রন",
+    "D": "ইলেকট্রন ও প্রোটন"
+   },
+   "correct_option": "A",
+   "correct_answer": "প্রোটন ও নিউট্রন",
+   "explanation": "ইলেকট্রন নিউক্লিয়াসের চারপাশে ঘোরে।"
+  },
+  {
+   "no": 123,
+   "subject": "science",
+   "topic": "science/atom-space",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন গ্রহকে 'লাল গ্রহ' বলা হয়?",
+   "options": {
+    "A": "শুক্র",
+    "B": "মঙ্গল",
+    "C": "বৃহস্পতি",
+    "D": "বুধ"
+   },
+   "correct_option": "B",
+   "correct_answer": "মঙ্গল",
+   "explanation": "মঙ্গলের মাটিতে আয়রন অক্সাইডের কারণে একে লাল দেখায়।"
+  },
+  {
+   "no": 124,
+   "subject": "science",
+   "topic": "science/body",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "রক্তের শ্বেতকণিকার প্রধান কাজ কী?",
+   "options": {
+    "A": "রোগ প্রতিরোধ করা",
+    "B": "অক্সিজেন পরিবহন",
+    "C": "রক্ত জমাট বাঁধানো",
+    "D": "খাদ্য হজম"
+   },
+   "correct_option": "A",
+   "correct_answer": "রোগ প্রতিরোধ করা",
+   "explanation": "শ্বেতকণিকা জীবাণু ধ্বংস করে।"
+  },
+  {
+   "no": 125,
+   "subject": "science",
+   "topic": "science/cells",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "উদ্ভিদকোষের কোন অঙ্গাণুতে সালোকসংশ্লেষণ ঘটে?",
+   "options": {
+    "A": "ক্লোরোপ্লাস্ট",
+    "B": "রাইবোসোম",
+    "C": "গলজি বস্তু",
+    "D": "মাইটোকন্ড্রিয়া"
+   },
+   "correct_option": "A",
+   "correct_answer": "ক্লোরোপ্লাস্ট",
+   "explanation": "ক্লোরোপ্লাস্টে ক্লোরোফিল থাকে।"
+  },
+  {
+   "no": 126,
+   "subject": "science",
+   "topic": "science/chemistry",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বায়োগ্যাসের প্রধান উপাদান কোনটি?",
+   "options": {
+    "A": "ইথেন",
+    "B": "বিউটেন",
+    "C": "প্রোপেন",
+    "D": "মিথেন"
+   },
+   "correct_option": "D",
+   "correct_answer": "মিথেন",
+   "explanation": "বায়োগ্যাসে প্রায় ৬০-৭০% মিথেন থাকে।"
+  },
+  {
+   "no": 127,
+   "subject": "science",
+   "topic": "science/chemistry",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'লাফিং গ্যাস' কোনটি?",
+   "options": {
+    "A": "নাইট্রাস অক্সাইড",
+    "B": "কার্বন মনোক্সাইড",
+    "C": "সালফার ডাইঅক্সাইড",
+    "D": "নাইট্রিক অক্সাইড"
+   },
+   "correct_option": "A",
+   "correct_answer": "নাইট্রাস অক্সাইড",
+   "explanation": "এর সংকেত N₂O, চেতনানাশক হিসেবে ব্যবহৃত হয়।"
+  },
+  {
+   "no": 128,
+   "subject": "science",
+   "topic": "science/chemistry",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সালোকসংশ্লেষণ প্রক্রিয়ায় কোন গ্যাস নির্গত হয়?",
+   "options": {
+    "A": "অক্সিজেন",
+    "B": "নাইট্রোজেন",
+    "C": "কার্বন ডাইঅক্সাইড",
+    "D": "হাইড্রোজেন"
+   },
+   "correct_option": "A",
+   "correct_answer": "অক্সিজেন",
+   "explanation": null
+  },
+  {
+   "no": 129,
+   "subject": "science",
+   "topic": "science/diseases",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোষের 'শক্তিঘর' বলা হয় কোন অঙ্গাণুকে?",
+   "options": {
+    "A": "লাইসোসোম",
+    "B": "মাইটোকন্ড্রিয়া",
+    "C": "নিউক্লিয়াস",
+    "D": "রাইবোসোম"
+   },
+   "correct_option": "B",
+   "correct_answer": "মাইটোকন্ড্রিয়া",
+   "explanation": "মাইটোকন্ড্রিয়ায় কোষীয় শ্বসনের মাধ্যমে শক্তি উৎপন্ন হয়।"
+  },
+  {
+   "no": 130,
+   "subject": "science",
+   "topic": "science/diseases",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ডায়াবেটিস রোগ কোন হরমোনের ঘাটতির সাথে সম্পর্কিত?",
+   "options": {
+    "A": "অ্যাড্রেনালিন",
+    "B": "ইনসুলিন",
+    "C": "গ্লুকাগন",
+    "D": "থাইরক্সিন"
+   },
+   "correct_option": "B",
+   "correct_answer": "ইনসুলিন",
+   "explanation": "অগ্ন্যাশয়ের আইলেটস অব ল্যাঙ্গারহ্যান্সের বিটা কোষ থেকে ইনসুলিন নিঃসৃত হয়।"
+  },
+  {
+   "no": 131,
+   "subject": "science",
+   "topic": "science/electricity",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বিদ্যুৎ শক্তির বাণিজ্যিক একক কী?",
+   "options": {
+    "A": "ভোল্ট",
+    "B": "অ্যাম্পিয়ার",
+    "C": "কিলোওয়াট-ঘণ্টা",
+    "D": "ওয়াট"
+   },
+   "correct_option": "C",
+   "correct_answer": "কিলোওয়াট-ঘণ্টা",
+   "explanation": "১ কিলোওয়াট-ঘণ্টাকে ১ ইউনিট বলা হয়।"
+  },
+  {
+   "no": 132,
+   "subject": "science",
+   "topic": "science/food",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "রাতকানা রোগ কোন ভিটামিনের অভাবে হয়?",
+   "options": {
+    "A": "ভিটামিন C",
+    "B": "ভিটামিন E",
+    "C": "ভিটামিন A",
+    "D": "ভিটামিন B₁"
+   },
+   "correct_option": "C",
+   "correct_answer": "ভিটামিন A",
+   "explanation": "গাজর ও সবুজ শাকসবজিতে ভিটামিন A পাওয়া যায়।"
+  },
+  {
+   "no": 133,
+   "subject": "science",
+   "topic": "science/heat-force",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "তাপের এসআই একক কী?",
+   "options": {
+    "A": "কেলভিন",
+    "B": "জুল",
+    "C": "ক্যালরি",
+    "D": "সেলসিয়াস"
+   },
+   "correct_option": "B",
+   "correct_answer": "জুল",
+   "explanation": "তাপ এক ধরনের শক্তি।"
+  },
+  {
+   "no": 134,
+   "subject": "science",
+   "topic": "science/light",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "দৃশ্যমান আলোর মধ্যে কোন রঙের তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি?",
+   "options": {
+    "A": "সবুজ",
+    "B": "বেগুনি",
+    "C": "লাল",
+    "D": "নীল"
+   },
+   "correct_option": "C",
+   "correct_answer": "লাল",
+   "explanation": "বেগুনি আলোর তরঙ্গদৈর্ঘ্য সবচেয়ে কম।"
+  },
+  {
+   "no": 135,
+   "subject": "science",
+   "topic": "science/sound",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "আলোকবর্ষ কিসের একক?",
+   "options": {
+    "A": "সময়ের",
+    "B": "আলোর তীব্রতার",
+    "C": "বেগের",
+    "D": "দূরত্বের"
+   },
+   "correct_option": "D",
+   "correct_answer": "দূরত্বের",
+   "explanation": "আলো এক বছরে যে দূরত্ব অতিক্রম করে তা এক আলোকবর্ষ।"
+  },
+  {
+   "no": 136,
+   "subject": "ict",
+   "topic": "ict/cloud-ai",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'Artificial Intelligence' শব্দবন্ধটি প্রথম ব্যবহার করেন কে?",
+   "options": {
+    "A": "জন ম্যাকার্থি",
+    "B": "চার্লস ব্যাবেজ",
+    "C": "অ্যালান টুরিং",
+    "D": "বিল গেটস"
+   },
+   "correct_option": "A",
+   "correct_answer": "জন ম্যাকার্থি",
+   "explanation": "১৯৫৬ সালের ডার্টমাউথ সম্মেলনে।"
+  },
+  {
+   "no": 137,
+   "subject": "ict",
+   "topic": "ict/cloud-ai",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ক্লাউড কম্পিউটিংয়ে SaaS-এর পূর্ণরূপ কী?",
+   "options": {
+    "A": "Software as a Service",
+    "B": "Security as a Service",
+    "C": "Storage as a Service",
+    "D": "System as a Service"
+   },
+   "correct_option": "A",
+   "correct_answer": "Software as a Service",
+   "explanation": "Gmail SaaS-এর একটি উদাহরণ।"
+  },
+  {
+   "no": 138,
+   "subject": "ict",
+   "topic": "ict/cyber",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "যে ক্ষতিকর প্রোগ্রাম নিজে নিজে কপি হয়ে নেটওয়ার্কে ছড়ায় তাকে কী বলে?",
+   "options": {
+    "A": "ওয়ার্ম",
+    "B": "কুকি",
+    "C": "স্পাইওয়্যার",
+    "D": "ট্রোজান হর্স"
+   },
+   "correct_option": "A",
+   "correct_answer": "ওয়ার্ম",
+   "explanation": "ট্রোজান নিজেকে উপকারী প্রোগ্রাম হিসেবে উপস্থাপন করে।"
+  },
+  {
+   "no": 139,
+   "subject": "ict",
+   "topic": "ict/database",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "HTML-এর পূর্ণরূপ কী?",
+   "options": {
+    "A": "High Text Machine Language",
+    "B": "Home Tool Markup Language",
+    "C": "HyperText Making Language",
+    "D": "HyperText Markup Language"
+   },
+   "correct_option": "D",
+   "correct_answer": "HyperText Markup Language",
+   "explanation": "ওয়েব পেজ তৈরির মূল ভাষা।"
+  },
+  {
+   "no": 140,
+   "subject": "ict",
+   "topic": "ict/hardware",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "IoT-এর পূর্ণরূপ কী?",
+   "options": {
+    "A": "Internet of Things",
+    "B": "Input Output Technology",
+    "C": "Integrated Online Tools",
+    "D": "Internet of Technology"
+   },
+   "correct_option": "A",
+   "correct_answer": "Internet of Things",
+   "explanation": "IoT-তে বিভিন্ন যন্ত্র ইন্টারনেটের মাধ্যমে পরস্পর যুক্ত থাকে।"
+  },
+  {
+   "no": 141,
+   "subject": "ict",
+   "topic": "ict/hardware",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "অপটিক্যাল ফাইবারে ডেটা কোন আকারে পরিবাহিত হয়?",
+   "options": {
+    "A": "শব্দতরঙ্গ",
+    "B": "আলোক সংকেত",
+    "C": "বৈদ্যুতিক সংকেত",
+    "D": "চৌম্বক সংকেত"
+   },
+   "correct_option": "B",
+   "correct_answer": "আলোক সংকেত",
+   "explanation": "পূর্ণ অভ্যন্তরীণ প্রতিফলনের মাধ্যমে আলো চলাচল করে।"
+  },
+  {
+   "no": 142,
+   "subject": "ict",
+   "topic": "ict/hardware",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "প্রসেসরের ক্লক স্পিড কোন এককে মাপা হয়?",
+   "options": {
+    "A": "হার্জ",
+    "B": "বিট",
+    "C": "বাইট",
+    "D": "পিক্সেল"
+   },
+   "correct_option": "A",
+   "correct_answer": "হার্জ",
+   "explanation": "বর্তমান প্রসেসরের গতি সাধারণত গিগাহার্জে প্রকাশ করা হয়।"
+  },
+  {
+   "no": 143,
+   "subject": "ict",
+   "topic": "ict/internet",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ইন্টারনেটে ফাইল আদান-প্রদানের জন্য কোন প্রোটোকল ব্যবহৃত হয়?",
+   "options": {
+    "A": "FTP",
+    "B": "SMTP",
+    "C": "SNMP",
+    "D": "POP3"
+   },
+   "correct_option": "A",
+   "correct_answer": "FTP",
+   "explanation": "FTP = File Transfer Protocol।"
+  },
+  {
+   "no": 144,
+   "subject": "ict",
+   "topic": "ict/memory",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কম্পিউটারের কোন মেমোরি সবচেয়ে দ্রুতগতির?",
+   "options": {
+    "A": "রেজিস্টার",
+    "B": "RAM",
+    "C": "হার্ডডিস্ক",
+    "D": "ROM"
+   },
+   "correct_option": "A",
+   "correct_answer": "রেজিস্টার",
+   "explanation": "রেজিস্টার CPU-এর ভেতরেই থাকে।"
+  },
+  {
+   "no": 145,
+   "subject": "ict",
+   "topic": "ict/mobile",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "GUI-এর পূর্ণরূপ কী?",
+   "options": {
+    "A": "Graphical Unified Internet",
+    "B": "Graphical User Interface",
+    "C": "Global User Interface",
+    "D": "General User Interface"
+   },
+   "correct_option": "B",
+   "correct_answer": "Graphical User Interface",
+   "explanation": "আইকন ও মেনুর মাধ্যমে কম্পিউটার ব্যবহারের পদ্ধতি।"
+  },
+  {
+   "no": 146,
+   "subject": "ict",
+   "topic": "ict/network",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোন প্রোটোকল ওয়েব ব্রাউজার ও সার্ভারের মধ্যে এনক্রিপ্টেড যোগাযোগ নিশ্চিত করে?",
+   "options": {
+    "A": "Telnet",
+    "B": "FTP",
+    "C": "HTTPS",
+    "D": "SMTP"
+   },
+   "correct_option": "C",
+   "correct_answer": "HTTPS",
+   "explanation": "HTTPS-এ TLS/SSL এনক্রিপশন ব্যবহৃত হয়।"
+  },
+  {
+   "no": 147,
+   "subject": "ict",
+   "topic": "ict/network",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "একটি শহরজুড়ে বিস্তৃত কম্পিউটার নেটওয়ার্ককে কী বলে?",
+   "options": {
+    "A": "LAN",
+    "B": "MAN",
+    "C": "PAN",
+    "D": "CAN"
+   },
+   "correct_option": "B",
+   "correct_answer": "MAN",
+   "explanation": "MAN = Metropolitan Area Network।"
+  },
+  {
+   "no": 148,
+   "subject": "ict",
+   "topic": "ict/number-system",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "১ বাইট সমান কত বিট?",
+   "options": {
+    "A": "১০ বিট",
+    "B": "১৬ বিট",
+    "C": "৪ বিট",
+    "D": "৮ বিট"
+   },
+   "correct_option": "D",
+   "correct_answer": "৮ বিট",
+   "explanation": "৪ বিটকে নিবল বলা হয়।"
+  },
+  {
+   "no": 149,
+   "subject": "ict",
+   "topic": "ict/software",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোনটি একটি প্রোগ্রামিং ভাষা?",
+   "options": {
+    "A": "Chrome",
+    "B": "Python",
+    "C": "Excel",
+    "D": "Windows"
+   },
+   "correct_option": "B",
+   "correct_answer": "Python",
+   "explanation": "Windows অপারেটিং সিস্টেম, Chrome ব্রাউজার, Excel স্প্রেডশিট।"
+  },
+  {
+   "no": 150,
+   "subject": "ict",
+   "topic": "ict/software",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কম্পাইলারের কাজ কী?",
+   "options": {
+    "A": "প্রোগ্রাম লাইন ধরে ধরে অনুবাদ করা",
+    "B": "অ্যাসেম্বলি ভাষাকে মেশিন ভাষায় রূপান্তর করা",
+    "C": "ডেটা মুছে ফেলা",
+    "D": "উচ্চস্তরের ভাষার পুরো প্রোগ্রাম একবারে মেশিন ভাষায় রূপান্তর করা"
+   },
+   "correct_option": "D",
+   "correct_answer": "উচ্চস্তরের ভাষার পুরো প্রোগ্রাম একবারে মেশিন ভাষায় রূপান্তর করা",
+   "explanation": "লাইন ধরে ধরে অনুবাদ করে ইন্টারপ্রেটার।"
+  },
+  {
+   "no": 151,
+   "subject": "math",
+   "topic": "math/algebra",
+   "type": "repeat",
+   "asked_in_bcs": [
+    10,
+    31,
+    33,
+    36,
+    47,
+    49,
+    50
+   ],
+   "question": "যদি Q/P = 1/4 হয় তবে (P+Q)/(P-Q) এর মান-",
+   "options": {
+    "A": "2/3",
+    "B": "3/5",
+    "C": "5/3",
+    "D": "5/7"
+   },
+   "correct_option": "C",
+   "correct_answer": "5/3",
+   "explanation": null
+  },
+  {
+   "no": 152,
+   "subject": "math",
+   "topic": "math/algebra",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "(x + 2)(x − 2) এর গুণফল কত?",
+   "options": {
+    "A": "x² − 4",
+    "B": "x² + 4x − 4",
+    "C": "x² − 4x + 4",
+    "D": "x² + 4"
+   },
+   "correct_option": "A",
+   "correct_answer": "x² − 4",
+   "explanation": "(a + b)(a − b) = a² − b²।"
+  },
+  {
+   "no": 153,
+   "subject": "math",
+   "topic": "math/algebra",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "2⁵ × 2³ ÷ 2⁶ = কত?",
+   "options": {
+    "A": "১৬",
+    "B": "৪",
+    "C": "৮",
+    "D": "২"
+   },
+   "correct_option": "B",
+   "correct_answer": "৪",
+   "explanation": "2^(5+3−6) = 2² = 4।"
+  },
+  {
+   "no": 154,
+   "subject": "math",
+   "topic": "math/geometry",
+   "type": "repeat",
+   "asked_in_bcs": [
+    27,
+    48
+   ],
+   "question": "একটি সমকোণী ত্রিভুজের ভূমি ৮ সেমি এবং উচ্চতা ৬ সেমি হলে, এর অতিভুজের দৈর্ঘ্য কত?",
+   "options": {
+    "A": "১০ সেমি",
+    "B": "১২ সেমি",
+    "C": "১৪ সেমি",
+    "D": "৯ সেমি"
+   },
+   "correct_option": "A",
+   "correct_answer": "১০ সেমি",
+   "explanation": "পিথাগোরাসের উপপাদ্য অনুযায়ী, অতিভুজ² = ভূমি² + লম্ব² = ৮² + ৬² = ৬৪ + ৩৬ = ১০০ অতএব, অতিভুজ = √১০০ = ১০ সেমি।"
+  },
+  {
+   "no": 155,
+   "subject": "math",
+   "topic": "math/geometry",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সমবাহু ত্রিভুজের প্রতিটি কোণের মান কত?",
+   "options": {
+    "A": "৪৫°",
+    "B": "৬০°",
+    "C": "৩০°",
+    "D": "৯০°"
+   },
+   "correct_option": "B",
+   "correct_answer": "৬০°",
+   "explanation": "১৮০° ÷ ৩ = ৬০°।"
+  },
+  {
+   "no": 156,
+   "subject": "math",
+   "topic": "math/inequality",
+   "type": "repeat",
+   "asked_in_bcs": [
+    37,
+    41,
+    43,
+    45
+   ],
+   "question": "x² - 5x+6 < 0 হলে-",
+   "options": {
+    "A": "x < 2",
+    "B": "2 < x < 3",
+    "C": "-3 < x < -2",
+    "D": "x < 3"
+   },
+   "correct_option": "B",
+   "correct_answer": "2 < x < 3",
+   "explanation": null
+  },
+  {
+   "no": 157,
+   "subject": "math",
+   "topic": "math/log",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "log₂ 32 এর মান কত?",
+   "options": {
+    "A": "১৬",
+    "B": "৬",
+    "C": "৫",
+    "D": "৪"
+   },
+   "correct_option": "C",
+   "correct_answer": "৫",
+   "explanation": "২⁵ = ৩২।"
+  },
+  {
+   "no": 158,
+   "subject": "math",
+   "topic": "math/log",
+   "type": "repeat",
+   "asked_in_bcs": [
+    37,
+    38
+   ],
+   "question": "logₓ(3/2) = -1/2 হলে, x এর মান-",
+   "options": {
+    "A": "4/9",
+    "B": "√(3/2)",
+    "C": "√(⅔)",
+    "D": "9/4"
+   },
+   "correct_option": "A",
+   "correct_answer": "4/9",
+   "explanation": null
+  },
+  {
+   "no": 159,
+   "subject": "math",
+   "topic": "math/mensuration",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "একটি বৃত্তের ক্ষেত্রফল ১৫৪ বর্গ সেমি হলে এর ব্যাসার্ধ কত? (π = ২২/৭)",
+   "options": {
+    "A": "৫ সেমি",
+    "B": "৯ সেমি",
+    "C": "৭ সেমি",
+    "D": "১৪ সেমি"
+   },
+   "correct_option": "C",
+   "correct_answer": "৭ সেমি",
+   "explanation": "(২২/৭) r² = ১৫৪ ⇒ r² = ৪৯ ⇒ r = ৭।"
+  },
+  {
+   "no": 160,
+   "subject": "math",
+   "topic": "math/mensuration",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "একটি বর্গের কর্ণের দৈর্ঘ্য ৮√২ সেমি হলে এর ক্ষেত্রফল কত?",
+   "options": {
+    "A": "৬৪ বর্গসেমি",
+    "B": "১৬ বর্গসেমি",
+    "C": "৩২ বর্গসেমি",
+    "D": "১২৮ বর্গসেমি"
+   },
+   "correct_option": "A",
+   "correct_answer": "৬৪ বর্গসেমি",
+   "explanation": "বাহু = কর্ণ/√২ = ৮ সেমি; ক্ষেত্রফল = ৬৪।"
+  },
+  {
+   "no": 161,
+   "subject": "math",
+   "topic": "math/numbers",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "১৮ ও ২৪-এর গ.সা.গু. কত?",
+   "options": {
+    "A": "৭২",
+    "B": "৩",
+    "C": "৬",
+    "D": "১২"
+   },
+   "correct_option": "C",
+   "correct_answer": "৬",
+   "explanation": "১৮ = ২×৩², ২৪ = ২³×৩; গ.সা.গু. = ২×৩ = ৬।"
+  },
+  {
+   "no": 162,
+   "subject": "math",
+   "topic": "math/percent",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বার্ষিক ১০% চক্রবৃদ্ধি হারে ১,০০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+   "options": {
+    "A": "১,১০০ টাকা",
+    "B": "১,২১০ টাকা",
+    "C": "১,২০০ টাকা",
+    "D": "১,২২০ টাকা"
+   },
+   "correct_option": "B",
+   "correct_answer": "১,২১০ টাকা",
+   "explanation": "১০০০ × (১.১)² = ১২১০ টাকা।"
+  },
+  {
+   "no": 163,
+   "subject": "math",
+   "topic": "math/percent",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বার্ষিক ১২% সরল সুদে কত টাকার ৪ বছরের সুদ ৯৬০ টাকা হবে?",
+   "options": {
+    "A": "১৮০০ টাকা",
+    "B": "১৬০০ টাকা",
+    "C": "২০০০ টাকা",
+    "D": "২৪০০ টাকা"
+   },
+   "correct_option": "C",
+   "correct_answer": "২০০০ টাকা",
+   "explanation": "আসল = ৯৬০ × ১০০ ÷ (১২ × ৪) = ২০০০।"
+  },
+  {
+   "no": 164,
+   "subject": "math",
+   "topic": "math/permutation",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "৬ জন সদস্যের মধ্য থেকে একজন সভাপতি ও একজন সম্পাদক কত উপায়ে নির্বাচন করা যায়?",
+   "options": {
+    "A": "১৫",
+    "B": "৩০",
+    "C": "১২",
+    "D": "৩৬"
+   },
+   "correct_option": "B",
+   "correct_answer": "৩০",
+   "explanation": "⁶P₂ = ৬ × ৫ = ৩০।"
+  },
+  {
+   "no": 165,
+   "subject": "math",
+   "topic": "math/permutation",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "একটি মুদ্রা দুবার নিক্ষেপ করলে দুবারই হেড আসার সম্ভাবনা কত?",
+   "options": {
+    "A": "১/৩",
+    "B": "৩/৪",
+    "C": "১/২",
+    "D": "১/৪"
+   },
+   "correct_option": "D",
+   "correct_answer": "১/৪",
+   "explanation": "সম্ভাব্য ফলাফল ৪টি: HH, HT, TH, TT; অনুকূল ১টি।"
+  },
+  {
+   "no": 166,
+   "subject": "math",
+   "topic": "math/ratio",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "A একটি কাজ ১০ দিনে এবং B ১৫ দিনে করতে পারে। দুজনে একত্রে কাজটি কত দিনে করবে?",
+   "options": {
+    "A": "১২.৫ দিনে",
+    "B": "৮ দিনে",
+    "C": "৫ দিনে",
+    "D": "৬ দিনে"
+   },
+   "correct_option": "D",
+   "correct_answer": "৬ দিনে",
+   "explanation": "১/১০ + ১/১৫ = ১/৬।"
+  },
+  {
+   "no": 167,
+   "subject": "math",
+   "topic": "math/series",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "২, ৫, ৮, ১১, ... ধারাটির ১০ম পদ কত?",
+   "options": {
+    "A": "৩২",
+    "B": "২৯",
+    "C": "৩০",
+    "D": "২৬"
+   },
+   "correct_option": "B",
+   "correct_answer": "২৯",
+   "explanation": "a + (n − 1)d = ২ + ৯ × ৩ = ২৯।"
+  },
+  {
+   "no": 168,
+   "subject": "math",
+   "topic": "math/series",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "√0.0081 = কত?",
+   "options": {
+    "A": "০.০৯",
+    "B": "০.০০৯",
+    "C": "০.৯",
+    "D": "০.৮১"
+   },
+   "correct_option": "A",
+   "correct_answer": "০.০৯",
+   "explanation": "0.09 × 0.09 = 0.0081।"
+  },
+  {
+   "no": 169,
+   "subject": "math",
+   "topic": "math/sets",
+   "type": "repeat",
+   "asked_in_bcs": [
+    32,
+    47
+   ],
+   "question": "A = {x ∈ IN : 2 < x ≤ 6} এবং B = {x ∈ IN : x জোড় সংখ্যা এবং x ≤ 8} হলে A ∩ B এর মান কত?",
+   "options": {
+    "A": "{3, 2}",
+    "B": "{5, 6}",
+    "C": "{4, 6}",
+    "D": "{4, 8}"
+   },
+   "correct_option": "C",
+   "correct_answer": "{4, 6}",
+   "explanation": "সমাধান: দেয়া আছে, A = {x ∈ N : 2 < x ≤ 6} এখানে, x এর মান 2 থেকে বড় এবং 6 এর ছোট বা সমান স্বাভাবিক সংখ্যা। ∴ A = {3, 4, 5, 6} আবার, B = {x ∈ N : x জোড় সংখ্যা এবং x ≤ 8} x স্বাভাবিক জোড় সংখ্যা যা 8 এর ছোট বা সমান। ∴ B = {2, 4, 6, 8} প্রদত্ত রাশি, A ∩ B = {3, 4, 5, 6} ∩ {2, 4, 6, 8} = {4, 6} ∴ A ∩ B = {4, 6}"
+  },
+  {
+   "no": 170,
+   "subject": "math",
+   "topic": "math/stats-trig",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "১০ জন ছাত্রের গড় বয়স ২০ বছর। শিক্ষকসহ গড় বয়স ২১ বছর হলে শিক্ষকের বয়স কত?",
+   "options": {
+    "A": "৩০ বছর",
+    "B": "২১ বছর",
+    "C": "৪১ বছর",
+    "D": "৩১ বছর"
+   },
+   "correct_option": "D",
+   "correct_answer": "৩১ বছর",
+   "explanation": "১১ × ২১ − ১০ × ২০ = ২৩১ − ২০০ = ৩১।"
+  },
+  {
+   "no": 171,
+   "subject": "mental",
+   "topic": "mental/mechanical",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "পানি, দুধ, তেল, লোহা — কোনটি বেমানান?",
+   "options": {
+    "A": "লোহা",
+    "B": "পানি",
+    "C": "দুধ",
+    "D": "তেল"
+   },
+   "correct_option": "A",
+   "correct_answer": "লোহা",
+   "explanation": "স্বাভাবিক তাপমাত্রায় বাকিগুলো তরল, লোহা কঠিন।"
+  },
+  {
+   "no": 172,
+   "subject": "mental",
+   "topic": "mental/mechanical",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "পাখি : আকাশ :: মাছ : ?",
+   "options": {
+    "A": "নৌকা",
+    "B": "আঁশ",
+    "C": "জাল",
+    "D": "পানি"
+   },
+   "correct_option": "D",
+   "correct_answer": "পানি",
+   "explanation": "প্রাণী ও তার বিচরণক্ষেত্রের সম্পর্ক।"
+  },
+  {
+   "no": 173,
+   "subject": "mental",
+   "topic": "mental/numerical",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "৩, ৭, ১৫, ৩১, ? — প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+   "options": {
+    "A": "৬৩",
+    "B": "৪৭",
+    "C": "৬২",
+    "D": "৬৪"
+   },
+   "correct_option": "A",
+   "correct_answer": "৬৩",
+   "explanation": "প্রতিটি সংখ্যাকে ২ দিয়ে গুণ করে ১ যোগ।"
+  },
+  {
+   "no": 174,
+   "subject": "mental",
+   "topic": "mental/numerical",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "২ + ৩ = ১০ এবং ৩ + ৪ = ১৪ হলে ৫ + ৬ = কত?",
+   "options": {
+    "A": "২০",
+    "B": "২২",
+    "C": "৩০",
+    "D": "১১"
+   },
+   "correct_option": "B",
+   "correct_answer": "২২",
+   "explanation": "যোগফলকে ২ দিয়ে গুণ করা হয়েছে: (৫ + ৬) × ২ = ২২।"
+  },
+  {
+   "no": 175,
+   "subject": "mental",
+   "topic": "mental/problem-solving",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ডাক্তার : হাসপাতাল :: শিক্ষক : ?",
+   "options": {
+    "A": "বই",
+    "B": "পরীক্ষা",
+    "C": "ছাত্র",
+    "D": "বিদ্যালয়"
+   },
+   "correct_option": "D",
+   "correct_answer": "বিদ্যালয়",
+   "explanation": "ডাক্তার হাসপাতালে আর শিক্ষক বিদ্যালয়ে কাজ করেন।"
+  },
+  {
+   "no": 176,
+   "subject": "mental",
+   "topic": "mental/problem-solving",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "A, B-এর পশ্চিমে এবং C, B-এর পূর্বে অবস্থিত। A, C-এর কোন দিকে?",
+   "options": {
+    "A": "উত্তরে",
+    "B": "পূর্বে",
+    "C": "দক্ষিণে",
+    "D": "পশ্চিমে"
+   },
+   "correct_option": "D",
+   "correct_answer": "পশ্চিমে",
+   "explanation": "ক্রম পশ্চিম থেকে পূর্বে: A, B, C।"
+  },
+  {
+   "no": 177,
+   "subject": "mental",
+   "topic": "mental/problem-solving",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "দক্ষিণ দিকে মুখ করে দাঁড়িয়ে ডান দিকে ঘুরলে মুখ কোন দিকে হবে?",
+   "options": {
+    "A": "পূর্ব",
+    "B": "দক্ষিণ",
+    "C": "উত্তর",
+    "D": "পশ্চিম"
+   },
+   "correct_option": "D",
+   "correct_answer": "পশ্চিম",
+   "explanation": "দক্ষিণমুখী অবস্থায় ডান হাত পশ্চিম দিকে থাকে।"
+  },
+  {
+   "no": 178,
+   "subject": "mental",
+   "topic": "mental/problem-solving",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সকালবেলা সূর্যের দিকে পিঠ দিয়ে দাঁড়ালে সামনে কোন দিক থাকবে?",
+   "options": {
+    "A": "উত্তর",
+    "B": "পূর্ব",
+    "C": "দক্ষিণ",
+    "D": "পশ্চিম"
+   },
+   "correct_option": "D",
+   "correct_answer": "পশ্চিম",
+   "explanation": "সকালে সূর্য পূর্ব দিকে থাকে।"
+  },
+  {
+   "no": 179,
+   "subject": "mental",
+   "topic": "mental/space",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "কোনটি অন্যগুলো থেকে ভিন্ন?",
+   "options": {
+    "A": "ত্রিভুজ",
+    "B": "আয়ত",
+    "C": "বর্গ",
+    "D": "বৃত্ত"
+   },
+   "correct_option": "D",
+   "correct_answer": "বৃত্ত",
+   "explanation": "বাকিগুলো সরলরেখা দ্বারা আবদ্ধ বহুভুজ।"
+  },
+  {
+   "no": 180,
+   "subject": "mental",
+   "topic": "mental/spelling-language",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "অভিধানের ক্রম অনুযায়ী কোন শব্দটি সবার আগে আসবে?",
+   "options": {
+    "A": "Apply",
+    "B": "Apple",
+    "C": "Appeal",
+    "D": "Appoint"
+   },
+   "correct_option": "C",
+   "correct_answer": "Appeal",
+   "explanation": "চতুর্থ বর্ণ e, l ও o-এর মধ্যে e সবার আগে।"
+  },
+  {
+   "no": 181,
+   "subject": "mental",
+   "topic": "mental/verbal",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "আমার মায়ের একমাত্র ভাইয়ের ছেলে আমার কী হয়?",
+   "options": {
+    "A": "খালাতো ভাই",
+    "B": "মামাতো ভাই",
+    "C": "ফুফাতো ভাই",
+    "D": "চাচাতো ভাই"
+   },
+   "correct_option": "B",
+   "correct_answer": "মামাতো ভাই",
+   "explanation": "মায়ের ভাই মামা, তাঁর ছেলে মামাতো ভাই।"
+  },
+  {
+   "no": 182,
+   "subject": "mental",
+   "topic": "mental/verbal",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "A, C, F, J, O, ? — পরবর্তী বর্ণ কোনটি?",
+   "options": {
+    "A": "S",
+    "B": "V",
+    "C": "U",
+    "D": "T"
+   },
+   "correct_option": "C",
+   "correct_answer": "U",
+   "explanation": "ব্যবধান ২, ৩, ৪, ৫, ৬; O (১৫) + ৬ = U (২১)।"
+  },
+  {
+   "no": 183,
+   "subject": "mental",
+   "topic": "mental/verbal",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "রিনার বাবার একমাত্র ছেলের মেয়ে রিনার কী হয়?",
+   "options": {
+    "A": "মেয়ে",
+    "B": "ভাতিজি",
+    "C": "ভাগ্নি",
+    "D": "বোন"
+   },
+   "correct_option": "B",
+   "correct_answer": "ভাতিজি",
+   "explanation": "বাবার একমাত্র ছেলে রিনার ভাই; ভাইয়ের মেয়ে ভাতিজি।"
+  },
+  {
+   "no": 184,
+   "subject": "mental",
+   "topic": "mental/verbal",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "ঘড়ি : সময় :: থার্মোমিটার : ?",
+   "options": {
+    "A": "বায়ুচাপ",
+    "B": "পারদ",
+    "C": "তাপমাত্রা",
+    "D": "জ্বর"
+   },
+   "correct_option": "C",
+   "correct_answer": "তাপমাত্রা",
+   "explanation": "যন্ত্র ও তার পরিমাপের সম্পর্ক।"
+  },
+  {
+   "no": 185,
+   "subject": "mental",
+   "topic": "mental/verbal",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "একজন পুরুষ একটি ছেলের ছবি দেখিয়ে বললেন, \"ওর মা আমার মায়ের একমাত্র মেয়ে।\" ছেলেটি ওই পুরুষের কী হয়?",
+   "options": {
+    "A": "ভাতিজা",
+    "B": "ছেলে",
+    "C": "ভাগ্নে",
+    "D": "ভাই"
+   },
+   "correct_option": "C",
+   "correct_answer": "ভাগ্নে",
+   "explanation": "মায়ের একমাত্র মেয়ে হলো তাঁর বোন; বোনের ছেলে ভাগ্নে।"
+  },
+  {
+   "no": 186,
+   "subject": "ethics",
+   "topic": "ethics/absence",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সমাজে মূল্যবোধের অবক্ষয়ের সম্ভাব্য ফল কোনটি?",
+   "options": {
+    "A": "সামাজিক সম্প্রীতি বৃদ্ধি",
+    "B": "আইনের শাসন সুদৃঢ় হওয়া",
+    "C": "সামাজিক অস্থিরতা ও অপরাধ বৃদ্ধি",
+    "D": "জবাবদিহিতা বৃদ্ধি"
+   },
+   "correct_option": "C",
+   "correct_answer": "সামাজিক অস্থিরতা ও অপরাধ বৃদ্ধি",
+   "explanation": "মূল্যবোধ সামাজিক শৃঙ্খলার ভিত্তি।"
+  },
+  {
+   "no": 187,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "repeat",
+   "asked_in_bcs": [
+    40,
+    46
+   ],
+   "question": "বাংলাদেশে 'নব-নৈতিকতা'র প্রবর্তক হলেন-",
+   "options": {
+    "A": "আরজ আলী মাতুব্বর",
+    "B": "জি.সি দেব",
+    "C": "মোহাম্মদ বরকতুল্লাহ",
+    "D": "আবদুল মতীন"
+   },
+   "correct_option": "A",
+   "correct_answer": "আরজ আলী মাতুব্বর",
+   "explanation": null
+  },
+  {
+   "no": 188,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'Utilitarianism' গ্রন্থের রচয়িতা কে?",
+   "options": {
+    "A": "জেরেমি বেন্থাম",
+    "B": "জন স্টুয়ার্ট মিল",
+    "C": "ডেভিড হিউম",
+    "D": "ইমানুয়েল কান্ট"
+   },
+   "correct_option": "B",
+   "correct_answer": "জন স্টুয়ার্ট মিল",
+   "explanation": "১৮৬৩ সালে প্রকাশিত।"
+  },
+  {
+   "no": 189,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'Critique of Pure Reason' গ্রন্থের রচয়িতা কে?",
+   "options": {
+    "A": "ডেকার্ট",
+    "B": "ডেভিড হিউম",
+    "C": "হেগেল",
+    "D": "ইমানুয়েল কান্ট"
+   },
+   "correct_option": "D",
+   "correct_answer": "ইমানুয়েল কান্ট",
+   "explanation": "১৭৮১ সালে প্রকাশিত।"
+  },
+  {
+   "no": 190,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'Categorical Imperative' বা নিঃশর্ত আদেশের ধারণা কার?",
+   "options": {
+    "A": "হেগেল",
+    "B": "ইমানুয়েল কান্ট",
+    "C": "জন স্টুয়ার্ট মিল",
+    "D": "ডেভিড হিউম"
+   },
+   "correct_option": "B",
+   "correct_answer": "ইমানুয়েল কান্ট",
+   "explanation": "কর্তব্যের জন্যই কর্তব্য পালন — কান্টের নীতিদর্শন।"
+  },
+  {
+   "no": 191,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'সুশাসন' (Good Governance) ধারণাটি প্রথম জোরালোভাবে প্রচার করে কোন সংস্থা?",
+   "options": {
+    "A": "বিশ্বব্যাংক",
+    "B": "এডিবি",
+    "C": "আইএমএফ",
+    "D": "জাতিসংঘ"
+   },
+   "correct_option": "A",
+   "correct_answer": "বিশ্বব্যাংক",
+   "explanation": "১৯৮৯ সালের আফ্রিকা বিষয়ক প্রতিবেদনে।"
+  },
+  {
+   "no": 192,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "প্রজ্ঞা, সাহস, আত্মসংযম ও ন্যায় — এই চারটি মৌলিক সদ্‌গুণের কথা বলেছেন কে?",
+   "options": {
+    "A": "জন লক",
+    "B": "কনফুসিয়াস",
+    "C": "প্লেটো",
+    "D": "কার্ল মার্ক্স"
+   },
+   "correct_option": "C",
+   "correct_answer": "প্লেটো",
+   "explanation": "এগুলো 'কার্ডিনাল ভার্চু' নামে পরিচিত।"
+  },
+  {
+   "no": 193,
+   "subject": "ethics",
+   "topic": "ethics/definitions",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'রাষ্ট্রবিজ্ঞানের জনক' বলা হয় কাকে?",
+   "options": {
+    "A": "প্লেটো",
+    "B": "ম্যাকিয়াভেলি",
+    "C": "অ্যারিস্টটল",
+    "D": "সক্রেটিস"
+   },
+   "correct_option": "C",
+   "correct_answer": "অ্যারিস্টটল",
+   "explanation": "তিনি ১৫৮টি সংবিধান পর্যালোচনা করেছিলেন বলে জানা যায়।"
+  },
+  {
+   "no": 194,
+   "subject": "ethics",
+   "topic": "ethics/development",
+   "type": "repeat",
+   "asked_in_bcs": [
+    35,
+    45
+   ],
+   "question": "সহস্রাব্দ উন্নয়ন লক্ষ্য (Millennium Development Goals) অর্জনে সুশাসনের কোন দিকটির উপর গুরুত্ব দেয়া হয়েছে?",
+   "options": {
+    "A": "সুশাসনের মূল্যবোধের দিক",
+    "B": "সুশাসনের অর্থনৈতিক দিক",
+    "C": "সুশাসনের সামাজিক দিক",
+    "D": "সুশাসনের গণতান্ত্রিক দিক"
+   },
+   "correct_option": "C",
+   "correct_answer": "সুশাসনের সামাজিক দিক",
+   "explanation": null
+  },
+  {
+   "no": 195,
+   "subject": "ethics",
+   "topic": "ethics/development",
+   "type": "repeat",
+   "asked_in_bcs": [
+    40,
+    44
+   ],
+   "question": "অর্থনৈতিক ক্ষেত্রে সুশাসন প্রতিষ্ঠিত হলে-",
+   "options": {
+    "A": "কোনোটিই নয়",
+    "B": "বিনিয়োগ বৃদ্ধি পায়",
+    "C": "আইনের শাসন প্রতিষ্ঠিত হয়",
+    "D": "দুর্নীতি দূর হয়"
+   },
+   "correct_option": "B",
+   "correct_answer": "বিনিয়োগ বৃদ্ধি পায়",
+   "explanation": null
+  },
+  {
+   "no": 196,
+   "subject": "ethics",
+   "topic": "ethics/establishing",
+   "type": "repeat",
+   "asked_in_bcs": [
+    43,
+    46
+   ],
+   "question": "বাংলাদেশে কত সালে জাতীয় শুদ্ধাচার কৌশল প্রণয়ন করা হয়?",
+   "options": {
+    "A": "২০১০",
+    "B": "২০১৩",
+    "C": "২০১২",
+    "D": "২০১১"
+   },
+   "correct_option": "C",
+   "correct_answer": "২০১২",
+   "explanation": "দুর্নীতি দমন ও সুশাসন প্রতিষ্ঠার লক্ষ্যে বাংলাদেশ সরকার ২০১২ সালে জাতীয় শুদ্ধাচার কৌশল প্রণয়ন করেছে।\n- এতে সুশাসন প্রতিষ্ঠায় রাষ্ট্রীয় ও অরাষ্ট্রীয় পর্যায়ের বিভিন্ন প্রতিষ্ঠান ও অংশীদারদের ভূমিকা সম্পর্কে বর্ণনা করা হয়েছে।\n- এই কৌশলে শুদ্ধাচার বলতে নৈতিকতা ও সততা দ্বারা প্রভাবিত আচরণগত উৎকর্ষতাকে নির্দেশ করা হয়েছে। (সূত্র: মন্ত্রিপরিষদ বিভাগ ওয়েবসাইট)"
+  },
+  {
+   "no": 197,
+   "subject": "ethics",
+   "topic": "ethics/establishing",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "'আইনের শাসন'-এর প্রধান বৈশিষ্ট্য কোনটি?",
+   "options": {
+    "A": "আইনের দৃষ্টিতে সবাই সমান",
+    "B": "কেবল নাগরিকদের ওপর আইন প্রযোজ্য",
+    "C": "বিচার বিভাগ নির্বাহী বিভাগের অধীন",
+    "D": "শাসকের ইচ্ছাই আইন"
+   },
+   "correct_option": "A",
+   "correct_answer": "আইনের দৃষ্টিতে সবাই সমান",
+   "explanation": "এ. ভি. ডাইসি আইনের শাসনের ধারণা ব্যাখ্যা করেন।"
+  },
+  {
+   "no": 198,
+   "subject": "ethics",
+   "topic": "ethics/establishing",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "বাংলাদেশে জাতীয় মানবাধিকার কমিশন আইন প্রণীত হয় কোন সালে?",
+   "options": {
+    "A": "২০০৭",
+    "B": "২০০৯",
+    "C": "২০১১",
+    "D": "২০০৪"
+   },
+   "correct_option": "B",
+   "correct_answer": "২০০৯",
+   "explanation": "এ আইনের অধীনে স্বাধীন মানবাধিকার কমিশন গঠিত হয়।"
+  },
+  {
+   "no": 199,
+   "subject": "ethics",
+   "topic": "ethics/importance",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সুশাসনের অন্যতম মৌলিক উপাদান কোনটি?",
+   "options": {
+    "A": "তথ্যের গোপনীয়তা",
+    "B": "জবাবদিহিতা",
+    "C": "দলীয়করণ",
+    "D": "ক্ষমতার কেন্দ্রীকরণ"
+   },
+   "correct_option": "B",
+   "correct_answer": "জবাবদিহিতা",
+   "explanation": "স্বচ্ছতা, জবাবদিহিতা, আইনের শাসন ও অংশগ্রহণ সুশাসনের মূল উপাদান।"
+  },
+  {
+   "no": 200,
+   "subject": "ethics",
+   "topic": "ethics/importance",
+   "type": "new",
+   "asked_in_bcs": [],
+   "question": "সরকারি দায়িত্বে নৈতিক আচরণের সাতটি নীতি (Nolan Principles) কোন দেশে প্রণীত হয়?",
+   "options": {
+    "A": "কানাডা",
+    "B": "যুক্তরাষ্ট্র",
+    "C": "অস্ট্রেলিয়া",
+    "D": "যুক্তরাজ্য"
+   },
+   "correct_option": "D",
+   "correct_answer": "যুক্তরাজ্য",
+   "explanation": "নিঃস্বার্থতা, সততা, বস্তুনিষ্ঠতা, জবাবদিহিতা, উন্মুক্ততা, সত্যবাদিতা ও নেতৃত্ব।"
+  }
+ ]
+}

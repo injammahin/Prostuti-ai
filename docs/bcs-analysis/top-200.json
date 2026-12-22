@@ -1,0 +1,2402 @@
+[
+ {
+  "theme": "Preposition",
+  "question": "To be or not to be, that is the ____.",
+  "options": [
+   "question",
+   "meaning",
+   "answer",
+   "Issue"
+  ],
+  "explanation": "",
+  "source": "29,35,39,48"
+ },
+ {
+  "theme": "Preposition",
+  "question": "He divided the money ____ the two children.",
+  "options": [
+   "between",
+   "among",
+   "in between",
+   "over"
+  ],
+  "explanation": "",
+  "source": "21,26,45"
+ },
+ {
+  "theme": "Preposition",
+  "question": "This could have worked if I ____ been more far-sighted.",
+  "options": [
+   "had",
+   "have",
+   "might",
+   "Would"
+  ],
+  "explanation": "",
+  "source": "35,36,45"
+ },
+ {
+  "theme": "Preposition",
+  "question": "Travellers ___ their reservations well in advance if they want to fly during the Eid holidays.",
+  "options": [
+   "had better get",
+   "had better to get",
+   "had to get better",
+   "had better got"
+  ],
+  "explanation": "Had better/would rather এরা modal auxiliary। এদের পরে bare infinitive বসে এবং এদের পরে verb এর base form বসে।",
+  "source": "18,32,38"
+ },
+ {
+  "theme": "Preposition",
+  "question": "Had he worked hard, he ___ passed.",
+  "options": [
+   "would have",
+   "will have",
+   "would",
+   "had"
+  ],
+  "explanation": "This is the third conditional with inversion.",
+  "source": "new"
+ },
+ {
+  "theme": "Preposition",
+  "question": "He is ___ M.A.",
+  "options": [
+   "an",
+   "a",
+   "the",
+   "no article"
+  ],
+  "explanation": "\"M\" is pronounced with a vowel sound (em).",
+  "source": "new"
+ },
+ {
+  "theme": "Preposition",
+  "question": "He was accused ___ theft.",
+  "options": [
+   "of",
+   "for",
+   "with",
+   "about"
+  ],
+  "explanation": "\"Accused of\" is the fixed usage.",
+  "source": "new"
+ },
+ {
+  "theme": "Preposition",
+  "question": "He insisted ___ going there alone.",
+  "options": [
+   "on",
+   "to",
+   "for",
+   "at"
+  ],
+  "explanation": "'Insist' takes the preposition 'on'.",
+  "source": "new"
+ },
+ {
+  "theme": "Preposition",
+  "question": "It is high time we ___ home.",
+  "options": [
+   "went",
+   "go",
+   "had gone",
+   "will go"
+  ],
+  "explanation": "\"It is high time\" is followed by the past form.",
+  "source": "new"
+ },
+ {
+  "theme": "Preposition",
+  "question": "She was angry ___ me.",
+  "options": [
+   "with",
+   "at",
+   "on",
+   "to"
+  ],
+  "explanation": "\"Angry with\" a person, \"angry at\" a thing.",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "What is the synonym of ‘Competent’?",
+  "options": [
+   "Capable",
+   "Circumspect",
+   "Discrete",
+   "Prudent"
+  ],
+  "explanation": "Competent– উপযুক্ত, সক্ষম, দক্ষ। Choice, (ক) Circumspect– সতর্ক। (খ) Discrete– পৃথক, আলাদা। (গ) Capable– সক্ষম, সমর্থ। (ঘ) Prudent– সতর্ক, দূরদর্শী, বিচক্ষণ।",
+  "source": "10,48"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The word 'omnivorous' means :",
+  "options": [
+   "eating all types of food",
+   "eating only fruits",
+   "eating only meat",
+   "eating grass and plants only"
+  ],
+  "explanation": "",
+  "source": "37,48"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The idiom ''put up with'' means-",
+  "options": [
+   "tolerate",
+   "stay together",
+   "keep trust",
+   "Protect"
+  ],
+  "explanation": "",
+  "source": "33,45"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The phrase 'Achilles' heel' means:",
+  "options": [
+   "A weak point",
+   "A strong point",
+   "A permanent solution",
+   "A serious idea"
+  ],
+  "explanation": "",
+  "source": "37,45"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "\"At the eleventh hour\" means —",
+  "options": [
+   "at the last moment",
+   "very early",
+   "at midnight",
+   "at a fixed time"
+  ],
+  "explanation": "It refers to the latest possible time.",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "\"Once in a blue moon\" means —",
+  "options": [
+   "very rarely",
+   "every month",
+   "at night",
+   "very often"
+  ],
+  "explanation": "",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The antonym of \"Generous\" is —",
+  "options": [
+   "mean",
+   "kind",
+   "liberal",
+   "noble"
+  ],
+  "explanation": "Mean here means unwilling to give.",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The antonym of \"Frugal\" is —",
+  "options": [
+   "extravagant",
+   "thrifty",
+   "economical",
+   "careful"
+  ],
+  "explanation": "Frugal means economical with money.",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The phrasal verb \"give up\" means —",
+  "options": [
+   "quit",
+   "give away",
+   "surrender to",
+   "collect"
+  ],
+  "explanation": "Example: He gave up smoking.",
+  "source": "new"
+ },
+ {
+  "theme": "Synonym/antonym/meaning",
+  "question": "The synonym of \"Cordial\" is —",
+  "options": [
+   "friendly",
+   "hostile",
+   "cold",
+   "formal"
+  ],
+  "explanation": "",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "বাংলাদেশে 'নব-নৈতিকতা'র প্রবর্তক হলেন-",
+  "options": [
+   "আরজ আলী মাতুব্বর",
+   "মোহাম্মদ বরকতুল্লাহ",
+   "জি.সি দেব",
+   "আবদুল মতীন"
+  ],
+  "explanation": "",
+  "source": "40,46"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "কোন শ্রেণির ক্রিয়া নীতিবিদ্যার আলোচ্য বিষয়ের অন্তভুর্ক্ত?",
+  "options": [
+   "ঐচ্ছিক ক্রিয়া",
+   "নৈতিকতা-নিরপেক্ষ ক্রিয়া",
+   "সামাজিক ক্রিয়া",
+   "ইচ্ছা-নিরপেক্ষ ক্রিয়া"
+  ],
+  "explanation": "◉ ঐচ্ছিক ক্রিয়া নীতিবিদ্যার আলোচ্য বিষয়ের অন্তর্ভুক্ত। ⇒ নীতিবিদ্যা: - মানুষের আচরণের নৈতিক মূল্য ও আদর্শ নির্ধারণ করা নীতিবিদ্যার কাজ। - নীতিবিদ্যায় মানুষের আচরণ বলতে মানুষের ঐচ্ছিক ক্রিয়াকে বুঝানো হয়। - নীতিবিদ্যা শুধু মানুষের ঐচ্ছিক ক্রিয়া বিচার করে। - ঐচ্ছিক ক্রিয়ার স্বরূপ, ঐচ্ছিক ক্রিয়ার সাথে অনৈচ্ছিক ক্রিয়ার পার্থক্য, ঐচ্ছিক ক্রিয়ার ধাপ, ঐচ্ছিক ক্রিয়ার উৎস, উদ্দেশ্য, অভিপ্রায় প্রভৃতি নীতিবিদ্যার অন্তর্ভুক্ত। ⇒ নীতিবিদ্যার মূল ধারা চারটি। যথা: ক) পরানীতিবিদ্যা খ) ব্যবহারিক নীতিবিদ্যা গ) বর্ণনামূলক নীতিবিদ্যা এবং ঘ) মানমূলক নীতিবিদ্যা। উৎস: নীতিবিদ্যা, এসএসএইচএল, বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়।",
+  "source": "35,46"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "'On Liberty' গ্রন্থের লেখক কে?",
+  "options": [
+   "জন স্টুয়ার্ট মিল",
+   "ইমানুয়েল কান্ট",
+   "টমাস হবস্",
+   "জেরেমি বেন্থাম"
+  ],
+  "explanation": "- On Liberty গ্রন্থটি ব্রিটিশ দার্শনিক জন স্টুয়ার্ট মিল রচিত। তার রচিত অন্যান্য বইয়ের মধ্যে রয়েছে: - A System of Logic - Utilitarianism - Three Essays on Religion: Nature, the Utility of religion, and Theism - The Subjection of Women - The Spirit of the Age প্রভৃতি। (তথ্যসূত্র: ব্রিটানিকা)",
+  "source": "43,45"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "জাতীয় শুদ্ধাচার কৌশল অনুসারে ‘শুদ্ধাচার’ হচ্ছে-",
+  "options": [
+   "সততা ও নৈতিকতা দ্বারা প্রভাবিত আচরণগত উৎকর্ষ",
+   "শুদ্ধভাবে কার্যসম্পাদনের কৌশল",
+   "সরকারী কর্মকর্তাদের আচরণের মানদণ্ড",
+   "দৈনন্দিন কার্যক্রমে অনুসৃতব্য মানদণ্ড"
+  ],
+  "explanation": "উৎকর্ষ - দুর্নীতি দমন ও সুশাসন প্রতিষ্ঠার লক্ষ্যে বাংলাদেশ সরকার ২০১২ সালে জাতীয় শুদ্ধাচার কৌশল প্রণয়ন করেছে। - এতে সুশাসন প্রতিষ্ঠায় রাষ্ট্রীয় ও অরাষ্ট্রীয় পর্যায়ের বিভিন্ন প্রতিষ্ঠান ও অংশীদারদের ভূমিকা সম্পর্কে বর্ণনা করা হয়েছে। - এই কৌশলে শুদ্ধাচার বলতে নৈতিকতা ও সততা দ্বারা প্রভাবিত আচরণগত উৎকর্ষতাকে নির্দেশ করা হয়েছে। তথ্যসূত্র:- জাতীয় শুদ্ধাচার কৌশল (National Integrity Strategy of Bangladesh) PDF Link - [Link]",
+  "source": "44,45"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "'The Republic' গ্রন্থের রচয়িতা কে?",
+  "options": [
+   "প্লেটো",
+   "অ্যারিস্টটল",
+   "সক্রেটিস",
+   "রুশো"
+  ],
+  "explanation": "এ গ্রন্থে প্লেটো আদর্শ রাষ্ট্রের ধারণা দেন।",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "'নিঃশর্ত আদেশ' (Categorical Imperative) ধারণাটি কোন দার্শনিকের?",
+  "options": [
+   "ইমানুয়েল কান্ট",
+   "জন স্টুয়ার্ট মিল",
+   "জেরেমি বেন্থাম",
+   "হেগেল"
+  ],
+  "explanation": "কান্টের মতে নৈতিক কর্তব্য শর্তহীনভাবে পালনীয়।",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "'Nicomachean Ethics' গ্রন্থের রচয়িতা কে?",
+  "options": [
+   "অ্যারিস্টটল",
+   "প্লেটো",
+   "সক্রেটিস",
+   "এপিকিউরাস"
+  ],
+  "explanation": "গ্রন্থটি অ্যারিস্টটলের পুত্র নিকোমাকাসের নামে।",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "\"মানুষ স্বভাবতই সামাজিক ও রাজনৈতিক জীব\" — উক্তিটি কার?",
+  "options": [
+   "অ্যারিস্টটল",
+   "প্লেটো",
+   "হবস",
+   "রুশো"
+  ],
+  "explanation": "তাঁর 'Politics' গ্রন্থে এ ধারণা দেন।",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "\"জ্ঞানই পুণ্য\" (Virtue is knowledge) — উক্তিটি কার?",
+  "options": [
+   "সক্রেটিস",
+   "প্লেটো",
+   "অ্যারিস্টটল",
+   "ইমানুয়েল কান্ট"
+  ],
+  "explanation": "",
+  "source": "new"
+ },
+ {
+  "theme": "নীতিশাস্ত্র ও দার্শনিক",
+  "question": "সততা কোন ধরনের মূল্যবোধ?",
+  "options": [
+   "নৈতিক মূল্যবোধ",
+   "রাজনৈতিক মূল্যবোধ",
+   "অর্থনৈতিক মূল্যবোধ",
+   "নান্দনিক মূল্যবোধ"
+  ],
+  "explanation": "ভালো-মন্দ বিচারের সাথে সম্পর্কিত।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-",
+  "options": [
+   "১৬ ডিসেম্বর, ১৯৭২",
+   "১৭ এপ্রিল , ১৯৭১",
+   "৭ মার্চ , ১৯৭২",
+   "২৬ মার্চ, ১৯৭৩"
+  ],
+  "explanation": "",
+  "source": "10,20,40,48,50"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "বাংলাদেশের সংবিধানের কত অনুচ্ছেদ অনুযায়ী বাংলাদেশ সরকারি কর্ম কমিশন গঠিত হয়?",
+  "options": [
+   "১৩৭",
+   "১৩৮",
+   "১৪৭",
+   "১৫০"
+  ],
+  "explanation": "",
+  "source": "22,31,37,40,42"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "কোন অনুচ্ছেদ বলে বাংলাদেশের সংবিধানের মৌলিক বিধানাবলী পরিবর্তনযোগ্য নয়?",
+  "options": [
+   "অনুচ্ছেদ ৭(খ)",
+   "অনুচ্ছেদ ৭",
+   "অনুচ্ছেল ৭(ক)",
+   "অনুচ্ছেদ ৮"
+  ],
+  "explanation": "",
+  "source": "41,47"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "বাংলাদেশ সংবিধানের কত নম্বর অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন?",
+  "options": [
+   "৯৫",
+   "৯৬",
+   "৯৭",
+   "৯৮"
+  ],
+  "explanation": "➝ বাংলাদেশ সংবিধানের ৯৫ নম্বর অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন। ➝ সংবিধানের ষষ্ঠভাগে বিচারবিভাগ ও ষষ্ঠভাগের প্রথম পরিচ্ছেদে সুপ্রিম কোর্ট সম্পর্কে বলা হয়েছে। ❐ সংবিধানের অনুচ্ছেদ ⎯ ৯৫: বিচারক-নিয়োগ ১. প্রধান বিচারপতি রাষ্ট্রপতি কর্তৃক নিযুক্ত হইবেন এবং প্রধান বিচারপতির সহিত পরামর্শ করিয়া রাষ্ট্রপতি অন্যান্য বিচারককে নিয়োগদান করিবেন। ২. কোন ব্যক্তি বাংলাদেশের নাগরিক না হইলে, এবং ক) সুপ্রীম কোর্টে অন্যূন দশ বৎসরকাল এ্যাডভোকেট না থাকিয়া থাকিলে; অথবা খ) বাংলাদেশের রাষ্ট্রীয় সীমানার মধ্যে অন্যূন দশ বৎসর কোন বিচার বিভাগীয় পদে অধিষ্ঠান না করিয়া থাকিলে; অথবা গ) সুপ্রীমকোর্টের বিচারক পদে নিয়োগলাভের জন্য আইনের দ্বারা নির্ধারিত যোগ্যতা না থাকিয়া থাকিলে; তিনি বিচারকপদে নিয়োগ লাভের যোগ্য হইবেন না। ৩. এই অনুচ্ছেদে ‘‘সুপ্রীম কোর্ট’’ বলিতে এই সংবিধান প্রবর্তনের পূর্বে যে কোন সময়ে বাংলাদেশের রাষ্ট্রীয় সীমানার মধ্যে যে আদালত হাইকোর্ট হিসাবে এখতিয়ার প্রয়োগ করিয়াছে, সেই আদালত অন্তভুর্ক্ত হইবে। • বিচার বিভাগ সম্পর্কিত কিছু গুরুত্বপূর্ণ অনুচ্ছেদ: ➝ অনুচ্ছেদ ⎯ ৯৪: সুপ্রীম কোর্ট প্রতিষ্ঠা। ➝ অনুচ্ছেদ ⎯ ৯৫: বিচারক-নিয়োগ। ➝ অনুচ্ছেদ ⎯ ৯৬: বিচারকদের পদের মেয়াদ। ➝ অনুচ্ছেদ ⎯ ৯৭: অস্থায়ী প্রধান বিচারপতি নিয়োগ। ➝ অনুচ্ছেদ ⎯ ৯৮: সুপ্রীম কোর্টের অতিরিক্ত বিচারকগণ। ➝ অনুচ্ছেদ ⎯ ৯৯: অবসর গ্রহণের পর বিচারকগণের অক্ষমতা। ➝ অনুচ্ছেদ ⎯ ১০০: সুপ্রীম কোর্টের আসন। ➝ অনুচ্ছেদ ⎯ ১০১: হাইকোর্ট বিভাগের এখতিয়ার। ➝ অনুচ্ছেদ ⎯ ১০২: কতিপয় আদেশ ও নির্দেশ প্রভৃতি দানের ক্ষেত্রে হাইকোর্ট বিভাগের ক্ষমতা। উৎস: বাংলাদেশের সংবিধান।",
+  "source": "39,46"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "মৌলিক অধিকার সংবিধানের কোন ভাগে বর্ণিত?",
+  "options": [
+   "তৃতীয় ভাগ",
+   "দ্বিতীয় ভাগ",
+   "চতুর্থ ভাগ",
+   "পঞ্চম ভাগ"
+  ],
+  "explanation": "অনুচ্ছেদ ২৬ থেকে ৪৭ক পর্যন্ত।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "পাকিস্তানের কোন সংবিধানে বাংলা অন্যতম রাষ্ট্রভাষা হিসেবে স্বীকৃতি পায়?",
+  "options": [
+   "১৯৫৬ সালের সংবিধানে",
+   "১৯৬২ সালের সংবিধানে",
+   "১৯৭৩ সালের সংবিধানে",
+   "১৯৪৭ সালের অন্তর্বর্তী সংবিধানে"
+  ],
+  "explanation": "উর্দুর পাশাপাশি বাংলাকে রাষ্ট্রভাষা করা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "সংবিধানের কোন অনুচ্ছেদে নারী-পুরুষের সমান অধিকারের কথা বলা হয়েছে?",
+  "options": [
+   "২৮(২)",
+   "২৭",
+   "২৯(১)",
+   "১৯"
+  ],
+  "explanation": "রাষ্ট্র ও গণজীবনের সর্বস্তরে নারী-পুরুষ সমান অধিকার লাভ করবেন।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "বাংলাদেশের সংবিধান প্রণয়ন কমিটির সভাপতি কে ছিলেন?",
+  "options": [
+   "ড. কামাল হোসেন",
+   "তাজউদ্দীন আহমদ",
+   "সৈয়দ নজরুল ইসলাম",
+   "এম মনসুর আলী"
+  ],
+  "explanation": "কমিটির সদস্য ছিলেন ৩৪ জন; একমাত্র নারী সদস্য রাজিয়া বানু।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "সংবিধান অনুযায়ী সংসদ সদস্য হওয়ার ন্যূনতম বয়স কত?",
+  "options": [
+   "২৫ বছর",
+   "২১ বছর",
+   "৩০ বছর",
+   "৩৫ বছর"
+  ],
+  "explanation": "সংবিধানের ৬৬ অনুচ্ছেদে বলা হয়েছে।",
+  "source": "new"
+ },
+ {
+  "theme": "সংবিধানের অনুচ্ছেদ/সংশোধনী",
+  "question": "সংবিধানের কোন অনুচ্ছেদে নাগরিকত্ব সম্পর্কে বলা হয়েছে?",
+  "options": [
+   "৬",
+   "৪",
+   "৯",
+   "১২"
+  ],
+  "explanation": "বাংলাদেশের জনগণ জাতি হিসেবে বাঙালি এবং নাগরিকগণ বাংলাদেশী বলে পরিচিত হবেন।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "“সুশাসন চারটি স্তম্ভের ওপর নির্ভরশীল”। - এই অভিমত কোন সংস্থা প্রকাশ করে?",
+  "options": [
+   "বিশ্বব্যাংক",
+   "জাতিসংঘ",
+   "জাতিসংঘ উন্নয়ন কর্মসূচি",
+   "এশিয়া উন্নয়ন ব্যাংক"
+  ],
+  "explanation": "",
+  "source": "41,46"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "সহস্রাব্দ উন্নয়ন লক্ষ্য (Millennium Development Goals) অর্জনে সুশাসনের কোন দিকটির উপর গুরুত্ব দেয়া হয়েছে?",
+  "options": [
+   "সুশাসনের সামাজিক দিক",
+   "সুশাসনের অর্থনৈতিক দিক",
+   "সুশাসনের মূল্যবোধের দিক",
+   "সুশাসনের গণতান্ত্রিক দিক"
+  ],
+  "explanation": "",
+  "source": "35,45"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "সুশাসনের মূল ভিত্তি কী?",
+  "options": [
+   "আইনের শাসন",
+   "মূল্যবোধ",
+   "গণতন্ত্র",
+   "আমলাতন্ত্র"
+  ],
+  "explanation": "- সুশাসন ধারণাটি গণতান্ত্রিক ব্যবস্থার সাথে সঙ্গতিপূর্ণ। - সুশাসনের মূল ভিত্তি - আইনের শাসন। - সুশাসনের অন্যতম মূল বিষয় হলো কার্যকর অংশগ্রহণ। - আর শাসন প্রক্রিয়ায় জনগণের অংশগ্রহণ একমাত্র গণতান্ত্রিক ব্যবস্থায় সম্ভব। - তাছাড়া স্বচ্চতা, জবাবদিহিতা প্রভৃতি মূল্যবোধসমূহ গণতান্ত্রিক ব্যবস্থার সাথে সংশ্লিষ্ট। (সূত্র: উচ্চ মাধ্যমিক পৌরনীতি ও সুশাসন : প্রথমপত্র – প্রফেসর মো. মোজাম্মেল হক)",
+  "source": "43,45"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "অর্থনৈতিক ক্ষেত্রে সুশাসন প্রতিষ্ঠিত হলে-",
+  "options": [
+   "বিনিয়োগ বৃদ্ধি পায়",
+   "দুর্নীতি দূর হয়",
+   "আইনের শাসন প্রতিষ্ঠিত হয়",
+   "কোনোটিই নয়"
+  ],
+  "explanation": "",
+  "source": "40,44"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "১৯৮৯ সালের প্রতিবেদনে 'সুশাসন' (Good Governance) ধারণাটি প্রথম জনপ্রিয় করে কোন সংস্থা?",
+  "options": [
+   "বিশ্বব্যাংক",
+   "জাতিসংঘ উন্নয়ন কর্মসূচি",
+   "আন্তর্জাতিক মুদ্রা তহবিল",
+   "এশীয় উন্নয়ন ব্যাংক"
+  ],
+  "explanation": "সাব-সাহারান আফ্রিকা বিষয়ক প্রতিবেদনে ধারণাটি আসে।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "কোনটি সুশাসনের উপাদান নয়?",
+  "options": [
+   "স্বজনপ্রীতি",
+   "অংশগ্রহণ",
+   "স্বচ্ছতা",
+   "আইনের শাসন"
+  ],
+  "explanation": "স্বজনপ্রীতি সুশাসনের অন্তরায়।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "সুশাসনের মৌলিক বৈশিষ্ট্য কোনটি?",
+  "options": [
+   "জবাবদিহিতা ও স্বচ্ছতা",
+   "গোপনীয়তা ও কেন্দ্রীকরণ",
+   "স্বেচ্ছাচারিতা",
+   "দলীয়করণ"
+  ],
+  "explanation": "আইনের শাসন, অংশগ্রহণ ও জবাবদিহিতা সুশাসনের স্তম্ভ।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "সুশাসন প্রতিষ্ঠার পথে প্রধান অন্তরায় কোনটি?",
+  "options": [
+   "দুর্নীতি",
+   "জবাবদিহিতা",
+   "স্বচ্ছতা",
+   "আইনের শাসন"
+  ],
+  "explanation": "দুর্নীতি সম্পদের অপচয় ও জনআস্থা নষ্ট করে।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "সুশাসন প্রতিষ্ঠায় কোনটি অপরিহার্য?",
+  "options": [
+   "স্বাধীন বিচার বিভাগ",
+   "ক্ষমতার কেন্দ্রীকরণ",
+   "তথ্যের গোপনীয়তা",
+   "দলীয় প্রশাসন"
+  ],
+  "explanation": "স্বাধীন বিচার বিভাগ আইনের শাসন নিশ্চিত করে।",
+  "source": "new"
+ },
+ {
+  "theme": "সুশাসন–বিশ্বব্যাংক/UNDP/উপাদান",
+  "question": "জাতিসংঘের UNESCAP সুশাসনের কয়টি মৌলিক বৈশিষ্ট্য উল্লেখ করেছে?",
+  "options": [
+   "৮টি",
+   "৫টি",
+   "৬টি",
+   "১০টি"
+  ],
+  "explanation": "অংশগ্রহণ, আইনের শাসন, স্বচ্ছতা, জবাবদিহিতা প্রভৃতি।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "ই-মেইল পাঠানোর জন্য কোন প্রোটোকল ব্যবহৃত হয়?",
+  "options": [
+   "SMTP",
+   "FTP",
+   "HTTP",
+   "DHCP"
+  ],
+  "explanation": "ই-মেইল গ্রহণে POP3 বা IMAP ব্যবহৃত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "LAN-এর পূর্ণরূপ কী?",
+  "options": [
+   "Local Area Network",
+   "Large Area Network",
+   "Long Access Network",
+   "Line Area Network"
+  ],
+  "explanation": "একটি ভবন বা ক্যাম্পাসের মধ্যে সীমিত নেটওয়ার্ক।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "যে নেটওয়ার্কে সব কম্পিউটার একটি কেন্দ্রীয় হাব বা সুইচের সাথে যুক্ত থাকে তাকে কী বলে?",
+  "options": [
+   "স্টার টপোলজি",
+   "বাস টপোলজি",
+   "রিং টপোলজি",
+   "মেশ টপোলজি"
+  ],
+  "explanation": "কেন্দ্রীয় হাব নষ্ট হলে পুরো নেটওয়ার্ক অচল হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "Wi-Fi কোন মানদণ্ডের ওপর ভিত্তি করে কাজ করে?",
+  "options": [
+   "IEEE 802.11",
+   "IEEE 802.3",
+   "IEEE 802.15",
+   "IEEE 802.16"
+  ],
+  "explanation": "IEEE 802.3 হলো ইথারনেট মানদণ্ড।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "VPN-এর পূর্ণরূপ কী?",
+  "options": [
+   "Virtual Private Network",
+   "Very Personal Network",
+   "Virtual Public Node",
+   "Visual Private Network"
+  ],
+  "explanation": "VPN ইন্টারনেটে নিরাপদ সংযোগ তৈরি করে।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "নেটওয়ার্কে ফায়ারওয়াল-এর প্রধান কাজ কী?",
+  "options": [
+   "অননুমোদিত প্রবেশ প্রতিরোধ করা",
+   "ইন্টারনেটের গতি বাড়ানো",
+   "ফাইল সংকুচিত করা",
+   "ডেটা মুদ্রণ করা"
+  ],
+  "explanation": "ফায়ারওয়াল নিরাপত্তা নিয়ম অনুযায়ী ট্রাফিক নিয়ন্ত্রণ করে।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "ই-মেইল সার্ভার থেকে বার্তা গ্রহণে ব্যবহৃত প্রোটোকল কোনটি?",
+  "options": [
+   "POP3",
+   "SMTP",
+   "FTP",
+   "HTTP"
+  ],
+  "explanation": "SMTP ই-মেইল পাঠাতে ব্যবহৃত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "ইন্টারনেটের পূর্বসূরি নেটওয়ার্ক কোনটি?",
+  "options": [
+   "ARPANET",
+   "ETHERNET",
+   "BITNET",
+   "USENET"
+  ],
+  "explanation": "১৯৬৯ সালে মার্কিন প্রতিরক্ষা বিভাগ ARPANET চালু করে।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "নেটওয়ার্কে রাউটারের কাজ কী?",
+  "options": [
+   "ডেটা প্যাকেটকে গন্তব্যে পৌঁছানোর পথ নির্ধারণ",
+   "বিদ্যুৎ সরবরাহ",
+   "ডেটা মুদ্রণ",
+   "ফাইল সংকোচন"
+  ],
+  "explanation": "রাউটার বিভিন্ন নেটওয়ার্ককে যুক্ত করে।",
+  "source": "new"
+ },
+ {
+  "theme": "নেটওয়ার্ক/প্রটোকল/IP",
+  "question": "ইন্টারনেটে ফাইল আদান-প্রদানের জন্য কোন প্রোটোকল ব্যবহৃত হয়?",
+  "options": [
+   "FTP",
+   "SMTP",
+   "POP3",
+   "SNMP"
+  ],
+  "explanation": "FTP = File Transfer Protocol।",
+  "source": "new"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "|x - 5| < 2, x ∈ IN অসমতাটির সমাধান সেট কোনটি?",
+  "options": [
+   "{4, 5, 6}",
+   "(3, 7)",
+   "[3, 7]",
+   "{3, 4, 5, 6, 7}"
+  ],
+  "explanation": "সমাধান: দেওয়া আছে, |x - 5| < 2 এবং x ∈ N ⇒ - 2 < x - 5 < 2 ⇒ - 2 + 5 < x - 5 + 5 < 2 + 5 ⇒ 3 < x < 7 এখন, x ∈ N এর অর্থ হলো x স্বাভাবিক সংখ্যা যা 3 থেকে বড় এবং 7 থেকে ছোট। সুতরাং, 3 < x < 7 সীমার মধ্যে স্বাভাবিক সংখ্যা গুলো হলো 4, 5, 6 সুতরাং, সমাধান সেট = {4, 5, 6}",
+  "source": "47,49,50"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "x² − 5x + 6 < 0 হলে কোনটি সঠিক?",
+  "options": [
+   "2 < x < 3",
+   "−3 < x < −2",
+   "x < 2",
+   "x > 3"
+  ],
+  "explanation": "(x − 2)(x − 3) < 0, তাই x দুই মূলের মাঝে।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "3x − 2 > 2x − 1 এর সমাধান কোনটি?",
+  "options": [
+   "x > 1",
+   "x < 1",
+   "x > −1",
+   "x > 3"
+  ],
+  "explanation": "3x − 2x > −1 + 2, অর্থাৎ x > 1।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "|2x − 1| < 3 হলে কোনটি সঠিক?",
+  "options": [
+   "−1 < x < 2",
+   "−2 < x < 1",
+   "1 < x < 2",
+   "−1 < x < 1"
+  ],
+  "explanation": "−3 < 2x − 1 < 3, বা −2 < 2x < 4।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "|x − 2| ≤ 4 শর্তে x-এর পূর্ণসংখ্যা মান কয়টি?",
+  "options": [
+   "৯টি",
+   "৮টি",
+   "৭টি",
+   "৪টি"
+  ],
+  "explanation": "−2 ≤ x ≤ 6; −2 থেকে 6 পর্যন্ত ৯টি পূর্ণসংখ্যা।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "−3x > 12 হলে কোনটি সঠিক?",
+  "options": [
+   "x < −4",
+   "x > −4",
+   "x < 4",
+   "x > 4"
+  ],
+  "explanation": "ঋণাত্মক সংখ্যা দিয়ে ভাগ করলে অসমতার চিহ্ন উল্টে যায়।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "x² − 9 > 0 এর সমাধান কোনটি?",
+  "options": [
+   "x < −3 অথবা x > 3",
+   "−3 < x < 3",
+   "x > 3",
+   "x < −3"
+  ],
+  "explanation": "(x − 3)(x + 3) > 0 হলে x দুই মূলের বাইরে।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "−2 < x < 4 কে পরম মান চিহ্নে প্রকাশ করলে কোনটি হয়?",
+  "options": [
+   "|x − 1| < 3",
+   "|x + 1| < 3",
+   "|x − 3| < 1",
+   "|x − 2| < 4"
+  ],
+  "explanation": "মধ্যবিন্দু (−2 + 4)/2 = 1, দূরত্ব 3।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "x(x − 4) ≤ 0 এর সমাধান কোনটি?",
+  "options": [
+   "0 ≤ x ≤ 4",
+   "x ≤ 0",
+   "x ≥ 4",
+   "−4 ≤ x ≤ 0"
+  ],
+  "explanation": "মূল 0 ও 4; গুণফল ঋণাত্মক বা শূন্য হয় এদের মাঝে।",
+  "source": "hand"
+ },
+ {
+  "theme": "অসমতা/পরম মান",
+  "question": "2x + 3 ≤ 11 শর্তে x-এর ধনাত্মক পূর্ণসংখ্যা মান কয়টি?",
+  "options": [
+   "৪টি",
+   "৩টি",
+   "৫টি",
+   "৮টি"
+  ],
+  "explanation": "x ≤ 4; মান ১, ২, ৩, ৪।",
+  "source": "hand"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Identify the word which is spelt incorrectly :",
+  "options": [
+   "consciencious",
+   "perseverance",
+   "convalescence",
+   "maintenance"
+  ],
+  "explanation": "",
+  "source": "40,43,49"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Choose the correctly spelt word:-",
+  "options": [
+   "Leisure",
+   "Liesure",
+   "Leasure",
+   "Lesiure"
+  ],
+  "explanation": "",
+  "source": "30,31"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "The correct spelling is-",
+  "options": [
+   "Humorous",
+   "Humourous",
+   "Humourious",
+   "Humorious"
+  ],
+  "explanation": "Humorous- কৌতুকপূর্ণ।",
+  "source": "17,26"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Point out the correct spelling.",
+  "options": [
+   "Pronunciation",
+   "Pronounciation",
+   "Pronunsiation",
+   "Pronuntiation"
+  ],
+  "explanation": "The verb is \"pronounce\", but the noun drops the \"o\".",
+  "source": "new"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Which one is correctly spelt?",
+  "options": [
+   "Questionnaire",
+   "Questionaire",
+   "Questionnair",
+   "Quesionnaire"
+  ],
+  "explanation": "Double \"n\".",
+  "source": "new"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Choose the right spelling.",
+  "options": [
+   "Rhythm",
+   "Rythm",
+   "Rhythem",
+   "Rhytm"
+  ],
+  "explanation": "",
+  "source": "new"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Which one is the correct spelling?",
+  "options": [
+   "Accommodation",
+   "Accomodation",
+   "Acommodation",
+   "Accommodasion"
+  ],
+  "explanation": "Double c এবং double m।",
+  "source": "hand"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Find the correctly spelt word.",
+  "options": [
+   "Millennium",
+   "Millenium",
+   "Milennium",
+   "Millenneum"
+  ],
+  "explanation": "Double l এবং double n।",
+  "source": "hand"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Choose the correct spelling.",
+  "options": [
+   "Embarrassment",
+   "Embarassment",
+   "Embarrasment",
+   "Embarasment"
+  ],
+  "explanation": "Double r এবং double s।",
+  "source": "hand"
+ },
+ {
+  "theme": "Correct spelling/sentence",
+  "question": "Which word is correctly spelt?",
+  "options": [
+   "Lieutenant",
+   "Leiutenant",
+   "Lieutenent",
+   "Leutenant"
+  ],
+  "explanation": "মনে রাখুন: lieu + tenant।",
+  "source": "hand"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "বার্ষিক ১০% মুনাফায় ৮০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+  "options": [
+   "৯৬৮ টাকা",
+   "৯৪০ টাকা",
+   "৯৬০ টাকা",
+   "৯৮০ টাকা"
+  ],
+  "explanation": "",
+  "source": "41,46"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "একটি দ্রব্য ৩৮০ টাকায় বিক্রয় করায় ২০ টাকা ক্ষতি হলো। ক্ষতির শতকরা হার কত?",
+  "options": [
+   "৫%",
+   "৪%",
+   "৬%",
+   "৭%"
+  ],
+  "explanation": "",
+  "source": "22,39"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "যদি তেলের মূল্য ২৫% বৃদ্ধি পায় তবে তেলের ব্যবহার শতকরা কত কমালে, তেল বাবদ খরচ বৃদ্ধি পাবে না?",
+  "options": [
+   "২০%",
+   "১৬%",
+   "১১%",
+   "৯%"
+  ],
+  "explanation": "",
+  "source": "23,36"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "কোনো পরীক্ষার্থীর ৮০% গণিতে এবং ৭০% বাংলায় পাস করলো। উভয় বিষয়ে পাস করলো ৬০%, উভয় বিষয়ে শতকরা কত জন ফেল করলো?",
+  "options": [
+   "১০%",
+   "১৫%",
+   "১২%",
+   "১১%"
+  ],
+  "explanation": "",
+  "source": "22,23"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "বার্ষিক ১০% সরল সুদে ৫,০০০ টাকার ৩ বছরের সুদ কত?",
+  "options": [
+   "১,৫০০ টাকা",
+   "১,০০০ টাকা",
+   "১,৬৫৫ টাকা",
+   "৫০০ টাকা"
+  ],
+  "explanation": "সুদ = ৫০০০ × ১০ × ৩/১০০ = ১৫০০।",
+  "source": "new"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "সরল মুনাফায় কোনো আসল ৮ বছরে দ্বিগুণ হলে মুনাফার হার কত?",
+  "options": [
+   "১২.৫%",
+   "১০%",
+   "৮%",
+   "১৫%"
+  ],
+  "explanation": "মুনাফা = আসল; হার = ১০০/৮ = ১২.৫%।",
+  "source": "new"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "১০টি কলমের ক্রয়মূল্য ৮টি কলমের বিক্রয়মূল্যের সমান হলে শতকরা লাভ কত?",
+  "options": [
+   "২৫%",
+   "২০%",
+   "১৫%",
+   "৩০%"
+  ],
+  "explanation": "প্রতিটির ক্রয়মূল্য ১ হলে বিক্রয়মূল্য ১০/৮ = ১.২৫।",
+  "source": "new"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "একটি জিনিস ২০% ক্ষতিতে ৪০০ টাকায় বিক্রি হলে এর ক্রয়মূল্য কত?",
+  "options": [
+   "৫০০ টাকা",
+   "৪৮০ টাকা",
+   "৩২০ টাকা",
+   "৪৫০ টাকা"
+  ],
+  "explanation": "ক্রয়মূল্য = ৪০০ × ১০০/৮০ = ৫০০।",
+  "source": "new"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "৮০-এর ২৫% এবং ৫০-এর ২০%-এর যোগফল কত?",
+  "options": [
+   "৩০",
+   "২৫",
+   "৩৫",
+   "৪৫"
+  ],
+  "explanation": "২০ + ১০ = ৩০।",
+  "source": "new"
+ },
+ {
+  "theme": "শতকরা/লাভ-ক্ষতি/সুদ",
+  "question": "৩০০ টাকায় কেনা একটি জিনিস ১০% লাভে বিক্রি করলে বিক্রয়মূল্য কত?",
+  "options": [
+   "৩৩০ টাকা",
+   "৩১০ টাকা",
+   "৩০০ টাকা",
+   "৩৬০ টাকা"
+  ],
+  "explanation": "৩০০ + ৩০ = ৩৩০।",
+  "source": "new"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "শুদ্ধ বানান কোনটি?",
+  "options": [
+   "মুমূর্ষু",
+   "মূমুর্ষু",
+   "মূমূর্ষ",
+   "মুমূর্ষ"
+  ],
+  "explanation": "শুদ্ধ 'মুমূর্ষু' (B) — মুমূর্ষু < মৃ + সন্ + উ।",
+  "source": "10,21,44"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "নিচের কোন বানানটি শুদ্ধ?",
+  "options": [
+   "ভৌগোলিক",
+   "ভৌগলিক",
+   "ভৌগোলীক",
+   "ভোগোলিক"
+  ],
+  "explanation": "ভূগোল + ইক = ভৌগোলিক।",
+  "source": "new"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "শুদ্ধ বানানটি চিহ্নিত করুন।",
+  "options": [
+   "শ্মশান",
+   "শ্বশান",
+   "স্মশান",
+   "শ্মষান"
+  ],
+  "explanation": "শ-এর সাথে ম-ফলা।",
+  "source": "new"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "সঠিক বানান কোনটি?",
+  "options": [
+   "স্বায়ত্তশাসন",
+   "স্বায়ত্বশাসন",
+   "সায়ত্তশাসন",
+   "স্বায়ত্তসাশন"
+  ],
+  "explanation": "স্ব + আয়ত্ত + শাসন।",
+  "source": "new"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "শুদ্ধ বানান নির্দেশ করুন।",
+  "options": [
+   "দুরূহ",
+   "দুরুহ",
+   "দূরুহ",
+   "দুরুহু"
+  ],
+  "explanation": "দুঃ + ঊহ = দুরূহ।",
+  "source": "new"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "কোন বানানটি শুদ্ধ?",
+  "options": [
+   "পিপীলিকা",
+   "পিপিলিকা",
+   "পীপিলিকা",
+   "পিপিলীকা"
+  ],
+  "explanation": "দ্বিতীয় প-এ দীর্ঘ ঈ-কার।",
+  "source": "hand"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "শুদ্ধ বানান চিহ্নিত করুন।",
+  "options": [
+   "মনীষী",
+   "মনিষী",
+   "মনীষি",
+   "মণীষী"
+  ],
+  "explanation": "দন্ত্য ন এবং দুটিই দীর্ঘ ঈ-কার।",
+  "source": "hand"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "কোনটি শুদ্ধ বানান?",
+  "options": [
+   "উচ্ছ্বাস",
+   "উচ্ছাস",
+   "উচ্ছ্বাশ",
+   "উৎশ্বাস"
+  ],
+  "explanation": "উৎ + শ্বাস = উচ্ছ্বাস।",
+  "source": "hand"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "নিচের কোনটি শুদ্ধ?",
+  "options": [
+   "আকাঙ্ক্ষা",
+   "আকাংখা",
+   "আকাঙ্খা",
+   "আকাংক্ষা"
+  ],
+  "explanation": "ঙ + ক্ষ।",
+  "source": "hand"
+ },
+ {
+  "theme": "বাংলা বানান",
+  "question": "কোন বানানটি সঠিক?",
+  "options": [
+   "প্রতিযোগিতা",
+   "প্রতিযোগীতা",
+   "প্রতীযোগিতা",
+   "প্রতিযগিতা"
+  ],
+  "explanation": "প্রতিযোগী শব্দে '-তা' যুক্ত হলে ঈ-কার ই-কার হয়।",
+  "source": "hand"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"Shall I compare thee to a summer's day?\" was written by —",
+  "options": [
+   "William Shakespeare",
+   "Edmund Spenser",
+   "Philip Sidney",
+   "John Donne"
+  ],
+  "explanation": "Opening line of Sonnet 18.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "The line \"Et tu, Brute?\" occurs in —",
+  "options": [
+   "Julius Caesar",
+   "Antony and Cleopatra",
+   "Coriolanus",
+   "Hamlet"
+  ],
+  "explanation": "Caesar speaks it when Brutus stabs him.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"Shylock\" is a character in —",
+  "options": [
+   "The Merchant of Venice",
+   "Othello",
+   "King Lear",
+   "As You Like It"
+  ],
+  "explanation": "Shylock is a Jewish moneylender in Shakespeare's comedy.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "Who wrote \"Macbeth\"?",
+  "options": [
+   "William Shakespeare",
+   "Christopher Marlowe",
+   "Ben Jonson",
+   "John Webster"
+  ],
+  "explanation": "Macbeth is one of Shakespeare's four great tragedies.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"Iago\" is a villain in Shakespeare's —",
+  "options": [
+   "Othello",
+   "Macbeth",
+   "Julius Caesar",
+   "Romeo and Juliet"
+  ],
+  "explanation": "Iago deceives Othello about Desdemona.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "Which of the following is a comedy by Shakespeare?",
+  "options": [
+   "As You Like It",
+   "King Lear",
+   "Othello",
+   "Macbeth"
+  ],
+  "explanation": "The other three are tragedies.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "Which is generally regarded as Shakespeare's last complete play written alone?",
+  "options": [
+   "The Tempest",
+   "Hamlet",
+   "King Lear",
+   "Twelfth Night"
+  ],
+  "explanation": "It features Prospero and his daughter Miranda.",
+  "source": "new"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"Fair is foul, and foul is fair\" occurs in —",
+  "options": [
+   "Macbeth",
+   "Hamlet",
+   "King Lear",
+   "Othello"
+  ],
+  "explanation": "প্রথম দৃশ্যে তিন ডাইনির উক্তি।",
+  "source": "hand"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"All the world's a stage\" is taken from —",
+  "options": [
+   "As You Like It",
+   "Twelfth Night",
+   "The Tempest",
+   "Hamlet"
+  ],
+  "explanation": "Jaques-এর উক্তি।",
+  "source": "hand"
+ },
+ {
+  "theme": "Shakespeare",
+  "question": "\"Frailty, thy name is woman\" is said by —",
+  "options": [
+   "Hamlet",
+   "Macbeth",
+   "Othello",
+   "Romeo"
+  ],
+  "explanation": "মা Gertrude-এর দ্রুত বিয়ে দেখে Hamlet বলে।",
+  "source": "hand"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "Who is known as 'the poet of nature' in English literature?",
+  "options": [
+   "William Wordsworth",
+   "Lord Tennyson",
+   "John Milton",
+   "John Keats"
+  ],
+  "explanation": "",
+  "source": "36,43,48"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "Who is the poet of the poem “Ozymandias”?",
+  "options": [
+   "P. B. Shelley",
+   "William Wordsworth",
+   "S. T. Coleridge",
+   "John Keats"
+  ],
+  "explanation": "Ozymandias, a sonnet by Percy Bysshe Shelley, was published in 1818. One of Shelley’s most famous short works, the poem offers an ironic commentary on the fleeting nature of power. Percy Bysshe Shelley, an English Romantic poet whose passionate search for personal love and social justice was gradually channeled from overt actions into poems that rank with the greatest in the English language. Major Works: - Prometheus Unbound, - The Cenci - Queen Mab, - Hymn to Intellectual Beauty - Adonais, - To a Skylark, - Ode to the West Wind - Mont Blanc, - Ozymandias Source: Britannica.com",
+  "source": "43,45"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "Who of the following was both a poet and painter?",
+  "options": [
+   "Blake",
+   "Keats",
+   "Donne",
+   "Spenser"
+  ],
+  "explanation": "",
+  "source": "15,43"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "'If winter comes, can spring be far behind?' These lines were written by-",
+  "options": [
+   "Shelley",
+   "Keats",
+   "Frost",
+   "Eliot"
+  ],
+  "explanation": "",
+  "source": "28,43"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "\"The Solitary Reaper\" was written by —",
+  "options": [
+   "William Wordsworth",
+   "Robert Burns",
+   "Walter Scott",
+   "Thomas Gray"
+  ],
+  "explanation": "The poem describes a Highland girl singing in a field.",
+  "source": "new"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "\"Adonais\" is an elegy written by Shelley on the death of —",
+  "options": [
+   "John Keats",
+   "Lord Byron",
+   "William Wordsworth",
+   "Walter Scott"
+  ],
+  "explanation": "Published in 1821.",
+  "source": "new"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "\"Ode to a Nightingale\" was written by —",
+  "options": [
+   "John Keats",
+   "P. B. Shelley",
+   "William Wordsworth",
+   "Lord Byron"
+  ],
+  "explanation": "One of Keats's great odes of 1819.",
+  "source": "new"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "\"Childe Harold's Pilgrimage\" is a poem by —",
+  "options": [
+   "Lord Byron",
+   "P. B. Shelley",
+   "John Keats",
+   "Walter Scott"
+  ],
+  "explanation": "It made Byron famous overnight.",
+  "source": "new"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "Which poem was written by S. T. Coleridge?",
+  "options": [
+   "Kubla Khan",
+   "The Prelude",
+   "Endymion",
+   "Prometheus Unbound"
+  ],
+  "explanation": "It was composed after an opium-influenced dream.",
+  "source": "new"
+ },
+ {
+  "theme": "Romantic poets",
+  "question": "\"Lyrical Ballads\" (1798) was jointly published by —",
+  "options": [
+   "Wordsworth and Coleridge",
+   "Keats and Shelley",
+   "Byron and Shelley",
+   "Tennyson and Browning"
+  ],
+  "explanation": "Its publication marks the beginning of the Romantic Age.",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "ডায়াবেটিস রোগ সম্পর্কে যে তথ্যটি সত্য নয় তা হলো-",
+  "options": [
+   "চিনি জাতীয় খাবার বেশি খেলে এ রোগ হয়।",
+   "এ রোগ মানবদেহের কিডনী নষ্ট করে।",
+   "এ রোগ হলে রক্তে গ্লুকোজের মাত্রা বৃদ্ধি পায়।",
+   "ইনসুলিনের অভাবে এ রোগ হয়।"
+  ],
+  "explanation": "রোগ হয়।",
+  "source": "21,30,34"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "চা পাতায় কোন ভিটামিন থাকে?",
+  "options": [
+   "ভিটামিন-বি কমপ্লেক্স",
+   "ভিটামিন-ই",
+   "ভিটামিন-কে",
+   "ভিটামিন-এ"
+  ],
+  "explanation": "",
+  "source": "28,37"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "ডেঙ্গু জ্বরের বাহক-",
+  "options": [
+   "এডিস",
+   "অ্যানোফিলিস",
+   "কিউলেক্স",
+   "সকল ধরনের মশা"
+  ],
+  "explanation": "",
+  "source": "22,30"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "রক্ত জমাট বাঁধতে কোন ভিটামিন সাহায্য করে?",
+  "options": [
+   "ভিটামিন K",
+   "ভিটামিন A",
+   "ভিটামিন C",
+   "ভিটামিন D"
+  ],
+  "explanation": "ভিটামিন K প্রোথ্রম্বিন তৈরিতে সহায়তা করে।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "রিকেটস রোগ কোন ভিটামিনের অভাবে হয়?",
+  "options": [
+   "ভিটামিন D",
+   "ভিটামিন A",
+   "ভিটামিন B₁",
+   "ভিটামিন K"
+  ],
+  "explanation": "শিশুদের হাড় নরম ও বাঁকা হয়ে যায়।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "সূর্যালোকের সাহায্যে ত্বকে কোন ভিটামিন তৈরি হয়?",
+  "options": [
+   "ভিটামিন D",
+   "ভিটামিন A",
+   "ভিটামিন C",
+   "ভিটামিন E"
+  ],
+  "explanation": "এর অভাবে শিশুদের রিকেটস হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "টাইফয়েড রোগের জীবাণু কী ধরনের?",
+  "options": [
+   "ব্যাকটেরিয়া",
+   "ভাইরাস",
+   "ছত্রাক",
+   "প্রোটোজোয়া"
+  ],
+  "explanation": "সালমোনেলা টাইফি ব্যাকটেরিয়া এ রোগের কারণ।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "নিউমোনিয়া রোগে দেহের কোন অঙ্গ আক্রান্ত হয়?",
+  "options": [
+   "ফুসফুস",
+   "যকৃৎ",
+   "বৃক্ক",
+   "হৃৎপিণ্ড"
+  ],
+  "explanation": "ফুসফুসে প্রদাহ হয়ে শ্বাসকষ্ট দেখা দেয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "জন্ডিস প্রধানত কোন অঙ্গের রোগ?",
+  "options": [
+   "যকৃৎ",
+   "বৃক্ক",
+   "ফুসফুস",
+   "হৃৎপিণ্ড"
+  ],
+  "explanation": "রক্তে বিলিরুবিন বেড়ে গেলে ত্বক ও চোখ হলুদ হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ভিটামিন/পুষ্টি/রোগ",
+  "question": "মানবদেহে রোগ প্রতিরোধে প্রধান ভূমিকা রাখে কোন রক্তকণিকা?",
+  "options": [
+   "শ্বেত রক্তকণিকা",
+   "লোহিত রক্তকণিকা",
+   "অণুচক্রিকা",
+   "প্লাজমা"
+  ],
+  "explanation": "লোহিত কণিকা অক্সিজেন পরিবহন এবং অণুচক্রিকা রক্ত জমাট বাঁধায়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "'সুনামি' শব্দটি কোন ভাষা থেকে এসেছে?",
+  "options": [
+   "জাপানি",
+   "চীনা",
+   "গ্রিক",
+   "ল্যাটিন"
+  ],
+  "explanation": "অর্থ 'পোতাশ্রয়ের ঢেউ'।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "ভূমিকম্পের কেন্দ্রের ঠিক উপরে ভূপৃষ্ঠের বিন্দুকে কী বলে?",
+  "options": [
+   "উপকেন্দ্র",
+   "কেন্দ্র",
+   "ফাটল রেখা",
+   "জ্বালামুখ"
+  ],
+  "explanation": "উপকেন্দ্রে কম্পন সবচেয়ে তীব্র অনুভূত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "ভূমিকম্পের কম্পন রেকর্ড করার যন্ত্রের নাম কী?",
+  "options": [
+   "সিসমোগ্রাফ",
+   "ব্যারোমিটার",
+   "হাইগ্রোমিটার",
+   "অ্যানিমোমিটার"
+  ],
+  "explanation": "ব্যারোমিটারে বায়ুচাপ, হাইগ্রোমিটারে আর্দ্রতা, অ্যানিমোমিটারে বায়ুর গতি মাপা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "বাংলাদেশে সমুদ্রবন্দরের জন্য ঘূর্ণিঝড় সতর্কসংকেত কয়টি?",
+  "options": [
+   "১১টি",
+   "১০টি",
+   "৮টি",
+   "৪টি"
+  ],
+  "explanation": "নদীবন্দরের জন্য সংকেত ৪টি।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "প্রশান্ত মহাসাগরের চারপাশের সক্রিয় আগ্নেয়গিরি ও ভূমিকম্পপ্রবণ বলয়কে কী বলে?",
+  "options": [
+   "রিং অব ফায়ার",
+   "গ্রেট রিফ্ট ভ্যালি",
+   "মধ্য আটলান্টিক শৈলশিরা",
+   "হিমালয় বলয়"
+  ],
+  "explanation": "পৃথিবীর অধিকাংশ সক্রিয় আগ্নেয়গিরি এ বলয়ে।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "উপকূলীয় সবুজ বেষ্টনী সৃষ্টির প্রধান উদ্দেশ্য কী?",
+  "options": [
+   "ঘূর্ণিঝড় ও জলোচ্ছ্বাস থেকে রক্ষা",
+   "কৃষিজমি বৃদ্ধি",
+   "মৎস্য উৎপাদন",
+   "শিল্পায়ন"
+  ],
+  "explanation": "উপকূলের গাছপালা ঝড়ের তীব্রতা কমায়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "চীন সাগর ও পশ্চিম প্রশান্ত মহাসাগরে সৃষ্ট ঘূর্ণিঝড়কে কী বলা হয়?",
+  "options": [
+   "টাইফুন",
+   "হারিকেন",
+   "টর্নেডো",
+   "উইলি উইলি"
+  ],
+  "explanation": "আটলান্টিকে হারিকেন এবং অস্ট্রেলিয়ায় উইলি উইলি বলা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "ঘূর্ণিঝড়ের কেন্দ্রের শান্ত অংশকে কী বলা হয়?",
+  "options": [
+   "চোখ (Eye)",
+   "লেজ",
+   "বলয়",
+   "প্রাচীর"
+  ],
+  "explanation": "এর চারপাশের অংশে বাতাসের গতি সর্বাধিক।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "ভূমিকম্পের মাত্রা পরিমাপে বহুল ব্যবহৃত স্কেল কোনটি?",
+  "options": [
+   "রিখটার স্কেল",
+   "বিউফোর্ট স্কেল",
+   "কেলভিন স্কেল",
+   "মোহস স্কেল"
+  ],
+  "explanation": "বিউফোর্ট স্কেলে বায়ুর গতিবেগ মাপা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ঘূর্ণিঝড়/দুর্যোগ ব্যবস্থাপনা",
+  "question": "বাংলাদেশে আকস্মিক বন্যা (Flash flood) বেশি দেখা যায় কোন অঞ্চলে?",
+  "options": [
+   "উত্তর-পূর্বাঞ্চলের হাওর এলাকায়",
+   "দক্ষিণ-পশ্চিম উপকূলে",
+   "বরেন্দ্র অঞ্চলে",
+   "মধুপুর গড়ে"
+  ],
+  "explanation": "পাহাড়ি ঢলে হাওরাঞ্চলে হঠাৎ বন্যা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "'কার্টাগেনা' প্রটোকল হচ্ছে?",
+  "options": [
+   "জাতিসংঘের জৈব নিরাপত্তা বিষয়ক চুক্তি",
+   "ইরাক পুনর্গঠন চুক্তি",
+   "যুক্তরাষ্ট্র-মেক্সিকো বৈধ চুক্তি",
+   "শিশু অধিকার চুক্তি"
+  ],
+  "explanation": "চুক্তি",
+  "source": "25,35,46"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘের প্রথম মহাসচিব ছিলেন–",
+  "options": [
+   "ট্রিগভেলি",
+   "উ থান্ট",
+   "দ্যাগ হ্যামারশোল্ড",
+   "কুট ওয়াল্ডহেইম"
+  ],
+  "explanation": "জাতিসংঘের নির্বাচিত প্রথম মহাসচিব হলেন ট্রিগভেলি। তিনি নরওয়ের অধিবাসী। দ্যাগ হ্যামারশোল্ড, উ থান্ট ও কুট ওয়াল্ডহেইম যথাক্রমে দ্বিতীয়, তৃতীয় ও চতুর্থ মহাসচিব ছিলেন। উল্লেখ্য, জাতিসংঘের বর্তমান মহাসচিব পর্তুগালের সাবেক প্রধানমন্ত্রী অ্যান্টেনিও গুতেরেস ।",
+  "source": "10,48"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘ কোন বছর প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯৪৫ সালে",
+   "১৯৪১ সালে",
+   "১৯৪৮ সালে",
+   "১৯৪৯ সালে"
+  ],
+  "explanation": "",
+  "source": "21,36"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘের সদর দপ্তর কোথায়?",
+  "options": [
+   "নিউইয়র্ক",
+   "জেনেভা",
+   "ভিয়েনা",
+   "প্যারিস"
+  ],
+  "explanation": "",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "বিশ্ব স্বাস্থ্য সংস্থার (WHO) সদর দপ্তর কোথায়?",
+  "options": [
+   "জেনেভা",
+   "নিউইয়র্ক",
+   "প্যারিস",
+   "রোম"
+  ],
+  "explanation": "WHO প্রতিষ্ঠিত হয় ৭ এপ্রিল ১৯৪৮, যা বিশ্ব স্বাস্থ্য দিবস।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘ শরণার্থী বিষয়ক হাইকমিশনের (UNHCR) সদর দপ্তর কোথায়?",
+  "options": [
+   "জেনেভা",
+   "নিউইয়র্ক",
+   "ভিয়েনা",
+   "রোম"
+  ],
+  "explanation": "১৯৫০ সালে প্রতিষ্ঠিত।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘ নিরাপত্তা পরিষদের অস্থায়ী সদস্য কয়টি?",
+  "options": [
+   "১০টি",
+   "৫টি",
+   "১৫টি",
+   "৬টি"
+  ],
+  "explanation": "অস্থায়ী সদস্যরা দুই বছরের জন্য নির্বাচিত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘের দাপ্তরিক ভাষা কয়টি?",
+  "options": [
+   "৬টি",
+   "৫টি",
+   "৭টি",
+   "৪টি"
+  ],
+  "explanation": "ইংরেজি, ফরাসি, রুশ, চীনা, স্প্যানিশ ও আরবি।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "আন্তর্জাতিক শ্রম সংস্থা (ILO) প্রতিষ্ঠিত হয় কোন সালে?",
+  "options": [
+   "১৯১৯",
+   "১৯৪৫",
+   "১৯৪৬",
+   "১৯২৯"
+  ],
+  "explanation": "এটি জাতিসংঘের চেয়েও পুরোনো সংস্থা।",
+  "source": "new"
+ },
+ {
+  "theme": "জাতিসংঘ ও অঙ্গসংস্থা",
+  "question": "জাতিসংঘের মহাসচিব কীভাবে নিযুক্ত হন?",
+  "options": [
+   "নিরাপত্তা পরিষদের সুপারিশে সাধারণ পরিষদ কর্তৃক",
+   "সাধারণ পরিষদের সুপারিশে নিরাপত্তা পরিষদ কর্তৃক",
+   "আন্তর্জাতিক আদালত কর্তৃক",
+   "স্থায়ী সদস্যদের ভোটে"
+  ],
+  "explanation": "মেয়াদ ৫ বছর।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "মাইক্রোসফট কোম্পানির সহপ্রতিষ্ঠাতা কে?",
+  "options": [
+   "বিল গেটস",
+   "স্টিভ জবস",
+   "মার্ক জাকারবার্গ",
+   "ল্যারি পেজ"
+  ],
+  "explanation": "বিল গেটস ও পল অ্যালেন ১৯৭৫ সালে মাইক্রোসফট প্রতিষ্ঠা করেন।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "সামাজিক যোগাযোগমাধ্যম ফেসবুকের প্রতিষ্ঠাতা কে?",
+  "options": [
+   "মার্ক জাকারবার্গ",
+   "ল্যারি পেজ",
+   "জ্যাক ডরসি",
+   "ইলন মাস্ক"
+  ],
+  "explanation": "২০০৪ সালে প্রতিষ্ঠিত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "কোনটি স্প্রেডশিট সফটওয়্যারের উদাহরণ?",
+  "options": [
+   "Microsoft Excel",
+   "Microsoft Word",
+   "Adobe Photoshop",
+   "Mozilla Firefox"
+  ],
+  "explanation": "সারি ও কলামে হিসাব-নিকাশের কাজে ব্যবহৃত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "অ্যান্ড্রয়েড অপারেটিং সিস্টেম কোন প্রতিষ্ঠানের নিয়ন্ত্রণে বিকশিত হয়?",
+  "options": [
+   "গুগল",
+   "অ্যাপল",
+   "মাইক্রোসফট",
+   "স্যামসাং"
+  ],
+  "explanation": "অ্যান্ড্রয়েড লিনাক্স কার্নেলভিত্তিক।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "কোনটি ক্লাউড স্টোরেজ সেবার উদাহরণ?",
+  "options": [
+   "Google Drive",
+   "MS Paint",
+   "Notepad",
+   "Calculator"
+  ],
+  "explanation": "ইন্টারনেটের মাধ্যমে দূরবর্তী সার্ভারে ফাইল সংরক্ষণ করা হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "ক্লাউড কম্পিউটিংয়ে SaaS-এর পূর্ণরূপ কী?",
+  "options": [
+   "Software as a Service",
+   "System as a Service",
+   "Storage as a Service",
+   "Security as a Service"
+  ],
+  "explanation": "Gmail SaaS-এর একটি উদাহরণ।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "কোন ক্লাউড সেবা মডেলে ব্যবহারকারী ভার্চুয়াল সার্ভার, স্টোরেজ ও নেটওয়ার্ক ভাড়া নেয়?",
+  "options": [
+   "IaaS",
+   "SaaS",
+   "PaaS",
+   "DaaS"
+  ],
+  "explanation": "IaaS = Infrastructure as a Service।",
+  "source": "new"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "AWS কোন প্রতিষ্ঠানের ক্লাউড সেবা?",
+  "options": [
+   "Amazon",
+   "Google",
+   "Microsoft",
+   "IBM"
+  ],
+  "explanation": "Amazon Web Services; Microsoft-এর ক্লাউড Azure।",
+  "source": "hand"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "Google App Engine কোন ধরনের ক্লাউড সেবা?",
+  "options": [
+   "PaaS",
+   "SaaS",
+   "IaaS",
+   "DaaS"
+  ],
+  "explanation": "Platform as a Service: অ্যাপ তৈরি ও চালানোর পরিবেশ দেয়।",
+  "source": "hand"
+ },
+ {
+  "theme": "ক্লাউড/সামাজিক মাধ্যম/কোম্পানি",
+  "question": "WhatsApp কোন কোম্পানির মালিকানাধীন?",
+  "options": [
+   "Meta",
+   "Google",
+   "Microsoft",
+   "Apple"
+  ],
+  "explanation": "২০১৪ সালে Facebook (এখন Meta) কিনে নেয়।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "The phrase 'dog days' means-",
+  "options": [
+   "hot weather",
+   "cold shower",
+   "rain-soaked streets",
+   "ice storm"
+  ],
+  "explanation": "Dog days (PLURAL NOUN): Meaning: The hottest period of the year (reckoned in antiquity from the heliacal rising of Sirius, the Dog Star) = hot weather. বাংলা অর্থ - বছরের উষ্ণতম সময় (জুলাই - আগস্ট মাস) সুতরাং সঠিক উত্তর - ক) hot weather. Source: Oxford and Bangla Academy (English-Bangla) Dictionary.",
+  "source": "14,43"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "The idiom ''A stitch in time saves nine'' - refers to the importance of-",
+  "options": [
+   "timely action",
+   "saving lives",
+   "saving time",
+   "time tailoring"
+  ],
+  "explanation": "",
+  "source": "35,36"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"A white elephant\" means —",
+  "options": [
+   "a costly but useless possession",
+   "a rare animal",
+   "a great success",
+   "a powerful leader"
+  ],
+  "explanation": "রাখতে খরচ বেশি, কাজে লাগে না এমন জিনিস।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"A bolt from the blue\" means —",
+  "options": [
+   "a sudden and unexpected event",
+   "a heavy storm",
+   "a piece of good luck",
+   "a loud noise"
+  ],
+  "explanation": "বিনা মেঘে বজ্রপাত।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"To burn the midnight oil\" means —",
+  "options": [
+   "to work or study late at night",
+   "to waste money",
+   "to set a fire",
+   "to wake up early"
+  ],
+  "explanation": "গভীর রাত পর্যন্ত পড়া বা কাজ করা।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"To call a spade a spade\" means —",
+  "options": [
+   "to speak plainly",
+   "to insult someone",
+   "to work hard",
+   "to tell a lie"
+  ],
+  "explanation": "স্পষ্ট কথা বলা।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"To bury the hatchet\" means —",
+  "options": [
+   "to make peace",
+   "to hide a weapon",
+   "to start a quarrel",
+   "to dig a grave"
+  ],
+  "explanation": "ঝগড়া মিটিয়ে ফেলা।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"By fits and starts\" means —",
+  "options": [
+   "irregularly",
+   "quickly",
+   "regularly",
+   "carefully"
+  ],
+  "explanation": "থেমে থেমে, অনিয়মিতভাবে।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"An apple of discord\" means —",
+  "options": [
+   "a cause of quarrel",
+   "a sweet fruit",
+   "a precious gift",
+   "a sign of peace"
+  ],
+  "explanation": "বিবাদের কারণ।",
+  "source": "hand"
+ },
+ {
+  "theme": "Phrase & idiom",
+  "question": "\"To break the ice\" means —",
+  "options": [
+   "to start a conversation in a tense situation",
+   "to break a promise",
+   "to solve a crime",
+   "to feel very cold"
+  ],
+  "explanation": "নীরবতা ভেঙে আলাপ শুরু করা।",
+  "source": "hand"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "জসীমউদ্ দীনের 'কবর' কবিতা কোন পত্রিকায় প্রথম প্রকাশিত হয়?",
+  "options": [
+   "কল্লোল",
+   "তত্ত্ববোধিনী পত্রিকা",
+   "ধূমকেতু",
+   "কালি ও কলম"
+  ],
+  "explanation": "",
+  "source": "25,50"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকাটির সম্পাদক কে?",
+  "options": [
+   "কৃষ্ণচন্দ্র মজুমদার",
+   "রামানন্দ চট্রোপাধ্যায়",
+   "শামসুর রাহমান",
+   "সিকান্দার আবু জাফর"
+  ],
+  "explanation": "",
+  "source": "40,47"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'একুশে ফেব্রুয়ারি' প্রথম সংকলনের সম্পাদক কে?",
+  "options": [
+   "হাসান হাফিজুর রহমান",
+   "শওকত ওসমান",
+   "জহির রায়হান",
+   "আব্দুল গণি হাজারী"
+  ],
+  "explanation": "",
+  "source": "16,20,37"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'পূর্বাশা' পত্রিকার সম্পাদক ছিলেন -",
+  "options": [
+   "সঞ্জয় ভট্টাচার্য",
+   "মুন্সী মেহেরুল্লাহ",
+   "কামিনী রায়",
+   "মোজাম্মেল হক"
+  ],
+  "explanation": "",
+  "source": "30,38"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'সবুজপত্র' পত্রিকার সম্পাদক কে ছিলেন?",
+  "options": [
+   "প্রমথ চৌধুরী",
+   "রবীন্দ্রনাথ ঠাকুর",
+   "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "মোহাম্মদ নাসির উদ্দীন"
+  ],
+  "explanation": "এ পত্রিকার মাধ্যমে চলিত গদ্যরীতি প্রতিষ্ঠা পায়।",
+  "source": "new"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'বঙ্গদর্শন' পত্রিকার প্রথম সম্পাদক কে?",
+  "options": [
+   "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "রবীন্দ্রনাথ ঠাকুর",
+   "ঈশ্বরচন্দ্র গুপ্ত",
+   "প্রমথ চৌধুরী"
+  ],
+  "explanation": "১৮৭২ সালে প্রকাশিত হয়; পরে রবীন্দ্রনাথ নবপর্যায়ে সম্পাদনা করেন।",
+  "source": "new"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "কাজী নজরুল ইসলাম সম্পাদিত অর্ধসাপ্তাহিক পত্রিকা কোনটি?",
+  "options": [
+   "ধূমকেতু",
+   "লাঙল",
+   "নবযুগ",
+   "সওগাত"
+  ],
+  "explanation": "'ধূমকেতু' ১৯২২ সালে প্রকাশিত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "'সংবাদ প্রভাকর' পত্রিকার সম্পাদক কে ছিলেন?",
+  "options": [
+   "ঈশ্বরচন্দ্র গুপ্ত",
+   "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "রাজা রামমোহন রায়",
+   "অক্ষয়কুমার দত্ত"
+  ],
+  "explanation": "১৮৩১ সালে প্রকাশিত; পরে দৈনিক পত্রিকায় রূপ নেয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "কাজী নজরুল ইসলামের 'বিদ্রোহী' কবিতাটি প্রথম কোন পত্রিকায় প্রকাশিত হয়?",
+  "options": [
+   "সাপ্তাহিক বিজলী",
+   "ধূমকেতু",
+   "মোসলেম ভারত",
+   "লাঙল"
+  ],
+  "explanation": "১৯২২ সালের জানুয়ারিতে প্রকাশিত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "ফোর্ট উইলিয়াম/সাময়িকপত্র",
+  "question": "ফোর্ট উইলিয়াম কলেজ কোন সালে প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৮০০",
+   "১৮৫৭",
+   "১৭৭৮",
+   "১৮১৭"
+  ],
+  "explanation": "লর্ড ওয়েলেসলি ইংরেজ কর্মচারীদের দেশীয় ভাষা শেখাতে কলকাতায় প্রতিষ্ঠা করেন।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "কোনটি কাজী নজরুল ইসলামের উপন্যাস?",
+  "options": [
+   "কুহেলিকা",
+   "রিক্তের বেদন",
+   "সর্বহারা",
+   "আলেয়া"
+  ],
+  "explanation": "",
+  "source": "24,26,36,49"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "'অগ্নিবীণা' কাব্যের প্রথম কবিতা কোনটি?",
+  "options": [
+   "প্রলয়োল্লাস",
+   "ধূমকেতু",
+   "বিদ্রোহী",
+   "অগ্রপথিক"
+  ],
+  "explanation": "",
+  "source": "29,31,48"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "কাজী নজরুল ইসলাম রচিত গল্প কোনটি?",
+  "options": [
+   "পদ্মগোখরা",
+   "পদ্মরাগ",
+   "পদ্মাপুরাণ",
+   "পদ্মাবতী"
+  ],
+  "explanation": "",
+  "source": "32,48"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "কোন কবিতা রচনার কারণে নজরুল ইসলামের কারাদণ্ড হয়েছিল?",
+  "options": [
+   "আনন্দময়ীর আগমনে",
+   "বিদ্রোহী",
+   "কাণ্ডারী হুশিয়ার",
+   "অগ্রপথিক"
+  ],
+  "explanation": "",
+  "source": "22,26"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "'সাম্যবাদী' কাব্যগ্রন্থের কবি কে?",
+  "options": [
+   "কাজী নজরুল ইসলাম",
+   "সুকান্ত ভট্টাচার্য",
+   "সুভাষ মুখোপাধ্যায়",
+   "ফররুখ আহমদ"
+  ],
+  "explanation": "এতে মানবতা ও সাম্যের জয়গান রয়েছে।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "কাজী নজরুল ইসলামের প্রথম প্রকাশিত গ্রন্থ কোনটি?",
+  "options": [
+   "ব্যথার দান",
+   "অগ্নিবীণা",
+   "বাঁধনহারা",
+   "যুগবাণী"
+  ],
+  "explanation": "১৯২২ সালে প্রকাশিত গল্পগ্রন্থ।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "'বিদ্রোহী' কবিতাটি কোন কাব্যগ্রন্থের অন্তর্গত?",
+  "options": [
+   "অগ্নিবীণা",
+   "বিষের বাঁশী",
+   "ভাঙার গান",
+   "দোলনচাঁপা"
+  ],
+  "explanation": "অগ্নিবীণা (১৯২২) কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থ।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "কাজী নজরুল ইসলাম তাঁর 'সঞ্চিতা' কাব্যসংকলন কাকে উৎসর্গ করেন?",
+  "options": [
+   "রবীন্দ্রনাথ ঠাকুর",
+   "প্রমীলা দেবী",
+   "মুজফফর আহমদ",
+   "বারীন্দ্রকুমার ঘোষ"
+  ],
+  "explanation": "'বিশ্বকবি সম্রাট শ্রীরবীন্দ্রনাথ ঠাকুরের শ্রীশ্রীচরণারবিন্দেষু' লিখে উৎসর্গ করেন।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "'ঝিঙেফুল' কাজী নজরুল ইসলামের কোন ধরনের রচনা?",
+  "options": [
+   "শিশুতোষ কাব্য",
+   "উপন্যাস",
+   "নাটক",
+   "প্রবন্ধ"
+  ],
+  "explanation": "'খুকী ও কাঠবিড়ালী' কবিতা এতে আছে।",
+  "source": "new"
+ },
+ {
+  "theme": "নজরুল",
+  "question": "'রাজবন্দীর জবানবন্দী' কার রচনা?",
+  "options": [
+   "কাজী নজরুল ইসলাম",
+   "সুকান্ত ভট্টাচার্য",
+   "মুজফফর আহমদ",
+   "শরৎচন্দ্র চট্টোপাধ্যায়"
+  ],
+  "explanation": "১৯২৩ সালে রাজদ্রোহ মামলায় আদালতে দেওয়া নজরুলের জবানবন্দি।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "নর্থ আটলান্টিক ট্রিটি অর্গানাইজেশন (NATO) কোন বছর প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯৪৯ সালে",
+   "১৯৪৫ সালে",
+   "১৯৪৮ সালে",
+   "১৯৫১ সালে"
+  ],
+  "explanation": "",
+  "source": "21,41,49"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "সার্ক কোন সালে কোথায় প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯৮৫ সালে ঢাকায়",
+   "১৯৮৩ সালে দিল্লীতে",
+   "১৯৮৪ সালে কলম্বোতে",
+   "১৯৮৬ সালে মালেতে"
+  ],
+  "explanation": "",
+  "source": "20,22,36"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "আসিয়ান রিজিওনাল ফোরাম (ARF) এর সদস্য সংখ্যা কত?",
+  "options": [
+   "২৭",
+   "২১",
+   "২২",
+   "২৩"
+  ],
+  "explanation": "",
+  "source": "27,43"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "সার্কের সচিবালয় কোথায় অবস্থিত?",
+  "options": [
+   "কাঠমান্ডু",
+   "দিল্লী",
+   "ইসলামাবাদ",
+   "ঢাকা"
+  ],
+  "explanation": "",
+  "source": "29,38"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "ওপেকের (OPEC) সদর দপ্তর কোথায়?",
+  "options": [
+   "ভিয়েনা",
+   "রিয়াদ",
+   "তেহরান",
+   "বাগদাদ"
+  ],
+  "explanation": "ওপেক ১৯৬০ সালে বাগদাদে প্রতিষ্ঠিত হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "ভারত ও পাকিস্তানের মধ্যে সিন্ধু পানি চুক্তি (১৯৬০) কার মধ্যস্থতায় স্বাক্ষরিত হয়?",
+  "options": [
+   "বিশ্বব্যাংক",
+   "জাতিসংঘ",
+   "যুক্তরাষ্ট্র",
+   "সোভিয়েত ইউনিয়ন"
+  ],
+  "explanation": "চুক্তিটি সিন্ধু অববাহিকার ছয়টি নদীর পানিবণ্টন নির্ধারণ করে।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "ইউরোপীয় ইউনিয়ন ত্যাগকারী প্রথম সদস্য রাষ্ট্র কোনটি?",
+  "options": [
+   "যুক্তরাজ্য",
+   "গ্রিস",
+   "ডেনমার্ক",
+   "সুইডেন"
+  ],
+  "explanation": "২০১৬ সালের গণভোটের পর ৩১ জানুয়ারি ২০২০ সালে ইইউ ত্যাগ করে (ব্রেক্সিট)।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "আসিয়ানের সচিবালয় কোথায়?",
+  "options": [
+   "জাকার্তা",
+   "ব্যাংকক",
+   "কুয়ালালামপুর",
+   "ম্যানিলা"
+  ],
+  "explanation": "আসিয়ান প্রতিষ্ঠিত হয় ১৯৬৭ সালে ব্যাংকক ঘোষণার মাধ্যমে।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "ইউরোপীয় ইউনিয়নের একক মুদ্রা ইউরো প্রথম চালু হয় কোন সালে?",
+  "options": [
+   "১৯৯৯",
+   "২০০২",
+   "১৯৯২",
+   "১৯৯৫"
+  ],
+  "explanation": "১৯৯৯ সালে হিসাবের মুদ্রা হিসেবে এবং ২০০২ সালে নোট ও মুদ্রা হিসেবে চালু হয়।",
+  "source": "new"
+ },
+ {
+  "theme": "আন্তর্জাতিক জোট/অর্থ সংস্থা",
+  "question": "আসিয়ান (ASEAN) প্রতিষ্ঠিত হয় কোন সালে?",
+  "options": [
+   "১৯৬৭",
+   "১৯৭৫",
+   "১৯৮৫",
+   "১৯৫৫"
+  ],
+  "explanation": "ব্যাংকক ঘোষণার মাধ্যমে পাঁচটি দেশ নিয়ে যাত্রা শুরু।",
+  "source": "new"
+ }
+]

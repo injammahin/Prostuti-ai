@@ -177,7 +177,8 @@ export default function PublicLayout() {
 
       {/* A full screen high from the start, so parts that load later never push a visible footer down. */}
       <main className="min-h-dvh flex-1">
-        <AdSlot key={`${pathname}-top`} className="mt-4" />
+        {/* The home hero pulls itself up under the header; z-10 keeps this slot on top of it, so the banner is never covered. */}
+        <AdSlot key={`${pathname}-top`} className={pathname === "/" ? "z-10 mt-4" : "mt-4"} />
         <div key={pathname} className={pageAddress({ pathname, search }) === serverPage.path ? undefined : "rise"}>
           <Suspense fallback={<FirstPage />}>
             <Outlet />

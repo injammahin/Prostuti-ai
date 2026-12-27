@@ -46,7 +46,7 @@ function HouseAd() {
         </div>
         <div className="min-w-0 flex-1 text-center sm:text-left">
           <p className="text-base font-bold leading-snug sm:text-xl">
-            প্রফেশনাল ওয়েবসাইট, সফটওয়্যার ও SEO সেবা — <span className="text-emerald-300">৩০% ছাড়</span>
+            প্রফেশনাল ওয়েবসাইট, সফটওয়্যার ও SEO সেবা — <span className="whitespace-nowrap text-emerald-300">৩০% ছাড়</span>
           </p>
           <p className="mt-1 text-sm text-white/75">
             Custom websites, software and SEO that grow your business. Built by the team behind bd3schools.com.
@@ -96,31 +96,10 @@ export default function AdSlot({ className = "my-8" }) {
     }
   }, [enabled, pathname])
 
-  // Google sets a fixed height on the slot's boxes while it looks for an ad, which leaves a gap or crops our banner.
-  // Until its ad is really there, any height it sets on them is taken off again.
-  const box = useRef(null)
-  useEffect(() => {
-    const el = box.current
-    if (!el || state === "filled") return
-    const targets = [el, el.lastElementChild].filter(Boolean)
-    const clear = () => {
-      for (const node of targets) {
-        for (const prop of ["height", "min-height", "max-height"]) {
-          if (node.style.getPropertyValue(prop) && !(node === el.lastElementChild && prop === "height")) node.style.removeProperty(prop)
-        }
-        if (node === el && node.style.overflow) node.style.removeProperty("overflow")
-      }
-    }
-    clear()
-    const watcher = new MutationObserver(clear)
-    for (const node of targets) watcher.observe(node, { attributes: true, attributeFilter: ["style"] })
-    return () => watcher.disconnect()
-  }, [state, pathname])
-
   if (!enabled || !SLOT) return null
 
   return (
-    <div ref={box} className={`no-print relative mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Sponsored">
+    <div className={`no-print relative mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Sponsored">
       {state === "filled" && <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Advertisement · বিজ্ঞাপন</p>}
       {state !== "filled" && <HouseAd />}
       {/* Until Google fills it, the unit sits invisibly over the banner, so the space Google reserves never pushes the page or crops the banner. */}

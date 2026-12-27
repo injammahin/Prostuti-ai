@@ -45,7 +45,8 @@ return new class extends Migration
 
         // All on the same day in Bangladesh: run late in the day, the gaps between them become shorter.
         $left = $now->diffInMinutes(Carbon::now('Asia/Dhaka')->setTime(23, 50), false);
-        $scale = max(0, min(1, $left / max(self::GOES_LIVE_AFTER)));
+        $longest = max(self::GOES_LIVE_AFTER);
+        $scale = $longest > 0 ? max(0, min(1, $left / $longest)) : 0;
 
         foreach (self::GOES_LIVE_AFTER as $slug => $minutes) {
             if (in_array($slug, $existing, true)) {

@@ -41,7 +41,7 @@ function HouseAd() {
       <span className="absolute right-2 top-1.5 text-[10px] uppercase tracking-wider text-white/50">Sponsored</span>
       <div className="relative flex flex-col items-center gap-4 px-5 py-5 sm:flex-row sm:gap-6 sm:px-7">
         <div className="shrink-0 bg-white px-3 py-2">
-          <img src="/ads/nexolio-logo.png" alt="Nexolio IT" width="150" height="45" loading="lazy" className="h-10 w-auto sm:h-12" />
+          <img src="/brand-nexolio-it.png" alt="Nexolio IT" width="150" height="45" loading="lazy" className="h-10 w-auto sm:h-12" />
         </div>
         <div className="min-w-0 flex-1 text-center sm:text-left">
           <p className="text-base font-bold leading-snug sm:text-xl">
@@ -98,7 +98,7 @@ export default function AdSlot({ className = "my-8" }) {
   if (!enabled || !SLOT) return null
 
   return (
-    <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Advertisement">
+    <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Sponsored">
       {state === "filled" && <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Advertisement · বিজ্ঞাপন</p>}
       {state !== "filled" && <HouseAd />}
       <ins

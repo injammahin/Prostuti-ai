@@ -40,6 +40,7 @@ class SitemapController extends Controller
     {
         return $this->xml($section, fn (): string => view('seo.sitemap', [
             'alternates' => $section === 'study-abroad' ? $this->languages($this->urls($section)->keys()) : [],
+            'pictures' => $section === 'blog' ? $this->covers() : [],
             'urls' => $this->urls($section)->mapWithKeys(fn (?Carbon $changed, string $path): array => [PublicPage::absolute($path) => $changed]),
         ])->render());
     }
@@ -161,6 +162,18 @@ class SitemapController extends Controller
         return Post::query()->published()->orderByDesc('published_at')->get(['slug', 'updated_at'])->toBase()
             ->filter(fn (Post $post): bool => $post->path() === "/blog/{$post->slug}")
             ->mapWithKeys(fn (Post $post): array => [$post->path() => $post->updated_at]);
+    }
+
+    /**
+     * Each blog post's cover, so it can show in image search.
+     *
+     * @return array<string, array<int, string>> address => picture paths
+     */
+    private function covers(): array
+    {
+        return Post::query()->published()->whereNotNull('cover_image')->where('cover_image', '!=', '')->get(['slug', 'cover_image'])
+            ->mapWithKeys(fn (Post $post): array => [PublicPage::absolute($post->path()) => [$post->cover_image]])
+            ->all();
     }
 
     /**

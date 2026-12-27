@@ -150,6 +150,17 @@ class CurrentAffairPages
             view: 'seo.current-affairs-hub',
             viewData: ['weeks' => $weeks, 'latest' => $latest, 'items' => $latest ? self::itemsOf($latest['week']) : collect(), 'updated' => $latest['updated'] ?? null],
             lang: 'bn',
+            image: self::COVER,
+            jsonLd: $weeks->isEmpty() ? [] : [[
+                '@type' => 'ItemList',
+                'name' => 'সাপ্তাহিক সাম্প্রতিক বিষয়াবলি',
+                'itemListElement' => $weeks->values()->take(52)->map(fn (array $week, int $index): array => [
+                    '@type' => 'ListItem',
+                    'position' => $index + 1,
+                    'name' => "সাম্প্রতিক বিষয়াবলি: {$week['label']}",
+                    'url' => PublicPage::absolute($week['path']),
+                ])->all(),
+            ]],
             crumbs: ['Home' => '/', self::HUB_NAME => self::HUB],
         );
     }
@@ -176,7 +187,18 @@ class CurrentAffairPages
             viewData: ['label' => $label, 'items' => $items, 'updated' => $updated, 'weeks' => self::weeks(), 'week' => $week],
             lang: 'bn',
             type: 'article',
-            jsonLd: [PublicPage::article($path, "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: {$label}", "{$label} সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর।", $all->min('created_at')?->toIso8601String(), $updated?->toIso8601String(), null, 'bn')],
+            image: self::COVER,
+            jsonLd: [
+                PublicPage::article($path, "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি: {$label}", "{$label} সপ্তাহের জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর।", $all->min('created_at')?->toIso8601String(), $updated?->toIso8601String(), self::COVER, 'bn'),
+                [
+                    '@type' => 'FAQPage',
+                    'mainEntity' => $all->take(30)->map(fn (CurrentAffair $item): array => [
+                        '@type' => 'Question',
+                        'name' => $item->question,
+                        'acceptedAnswer' => ['@type' => 'Answer', 'text' => $item->answer],
+                    ])->values()->all(),
+                ],
+            ],
             crumbs: ['Home' => '/', self::HUB_NAME => self::HUB, $label => $path],
         );
     }

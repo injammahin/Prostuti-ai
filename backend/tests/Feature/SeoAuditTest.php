@@ -28,8 +28,6 @@ class SeoAuditTest extends TestCase
     public static function movedPages(): array
     {
         return [
-            'practice address of a paper' => ['/bcs-papers/33', '/bcs/33rd-bcs-question-solution'],
-            'list of papers' => ['/bcs-papers', '/bcs'],
             'NTRCA syllabus' => ['/exams/ntrca', '/ntrca'],
             'primary syllabus' => ['/exams/primary-teacher', '/primary-teacher'],
             'bank syllabus' => ['/exams/combined-bank', '/bank-jobs'],
@@ -43,6 +41,13 @@ class SeoAuditTest extends TestCase
     public function test_duplicate_and_old_addresses_move_for_good(string $from, string $to): void
     {
         $this->get($from)->assertStatus(301)->assertRedirect($to);
+    }
+
+    public function test_the_paper_practice_app_stays_out_of_search_results(): void
+    {
+        foreach (['/bcs-papers', '/bcs-papers/33'] as $path) {
+            $this->get($path)->assertOk()->assertHeader('X-Robots-Tag', 'noindex');
+        }
     }
 
     public function test_a_replaced_post_wins_over_its_redirect_when_it_is_published_again(): void

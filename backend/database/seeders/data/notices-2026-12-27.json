@@ -68,7 +68,7 @@
       "meta_description": "50th BCS final result 2026: 1,434 recommended for cadre posts. Check the PDF on bpsc.gov.bd, full timeline and next steps."
     },
     {
-      "publish": false,
+      "publish": true,
       "slug": "ciid-job-circular-2026-108-posts",
       "type": "circular",
       "category": "govt",
@@ -144,7 +144,7 @@
       "meta_description": "CIID job circular 2026: 108 posts in 9 categories, 70 Sepoys (SSC). Age 18-32. Apply at ciid.teletalk.com.bd by 19 January 2027, 5 pm."
     },
     {
-      "publish": false,
+      "publish": true,
       "slug": "forest-department-job-circular-2026-345-posts",
       "type": "circular",
       "category": "govt",
@@ -195,7 +195,7 @@
       "meta_description": "Forest Department job circular 2026: 345 posts in 5 categories (grades 14-20). Apply at ccffd.teletalk.com.bd by 14 January 2027, 5 pm."
     },
     {
-      "publish": false,
+      "publish": true,
       "slug": "dga-job-circular-2026-66-posts",
       "type": "circular",
       "category": "govt",

@@ -15,6 +15,9 @@ class CurrentAffairPages
 {
     public const HUB = '/current-affairs';
 
+    /** Cover image shared by every weekly current-affairs blog post. */
+    public const COVER = '/covers/blog/current-affairs-weekly.jpg';
+
     private const FULL_WORDS = 25;
 
     private const HUB_NAME = 'সাম্প্রতিক বিষয়াবলি';
@@ -124,6 +127,7 @@ class CurrentAffairPages
             'excerpt' => "{$label} সপ্তাহের জাতীয় ({$items['national']->count()}টি) ও আন্তর্জাতিক ({$items['international']->count()}টি) সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর।",
             'body' => $body,
             'author' => $post->author ?: 'bd3schools',
+            'cover_image' => $post->cover_image ?: self::COVER,
             'tags' => ['সাম্প্রতিক বিষয়াবলি', 'current affairs', 'জাতীয়', 'আন্তর্জাতিক', 'বিসিএস', 'চাকরির পরীক্ষা'],
             'meta_title' => PublicPage::searchTitle($title),
             'meta_description' => Str::limit("{$label}: জাতীয় ও আন্তর্জাতিক সাম্প্রতিক বিষয়াবলি প্রশ্নোত্তর। যেমন: {$first->question} উত্তর: {$first->answer}", 158),

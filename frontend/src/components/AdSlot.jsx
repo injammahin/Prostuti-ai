@@ -21,11 +21,52 @@ function loadScript() {
   document.head.appendChild(script)
 }
 
+const HOUSE_URL = "https://nexolioit.com/?utm_source=bd3schools&utm_medium=banner&utm_campaign=house_ad"
+
+// Our own banner for Nexolio IT. It fills the slot until Google serves an ad there, then hides itself.
+function HouseAd() {
+  return (
+    <a
+      href={HOUSE_URL}
+      target="_blank"
+      rel="sponsored noopener"
+      className="group relative block overflow-hidden text-left text-white"
+      style={{
+        borderRadius: 0,
+        background:
+          "radial-gradient(ellipse 45% 120% at 62% 110%, rgba(34,120,80,.55), transparent 70%), radial-gradient(ellipse 30% 90% at 88% 0%, rgba(110,70,200,.45), transparent 70%), linear-gradient(100deg, #0d0618 0%, #150a26 55%, #1d0d35 100%)",
+      }}
+    >
+      <span aria-hidden className="pointer-events-none absolute -top-10 right-[14%] h-[180%] w-24 rotate-12 bg-gradient-to-b from-cyan-200/0 via-cyan-200/20 to-cyan-200/0 blur-md" />
+      <span className="absolute right-2 top-1.5 text-[10px] uppercase tracking-wider text-white/50">Sponsored</span>
+      <div className="relative flex flex-col items-center gap-4 px-5 py-5 sm:flex-row sm:gap-6 sm:px-7">
+        <div className="shrink-0 bg-white px-3 py-2">
+          <img src="/ads/nexolio-logo.png" alt="Nexolio IT" width="150" height="45" loading="lazy" className="h-10 w-auto sm:h-12" />
+        </div>
+        <div className="min-w-0 flex-1 text-center sm:text-left">
+          <p className="text-base font-bold leading-snug sm:text-xl">
+            ওয়েবসাইট, সফটওয়্যার ও SEO — এখন <span className="text-emerald-300">৩০% ছাড়ে</span>
+          </p>
+          <p className="mt-1 text-sm text-white/75">
+            Website & software development, SEO. bd3schools.com তৈরি করেছে Nexolio IT।
+          </p>
+          <p className="mt-1.5 text-xs text-white/60">
+            +880 1978-675507 · nexolioit@gmail.com
+          </p>
+        </div>
+        <span className="shrink-0 bg-emerald-400 px-5 py-2.5 text-sm font-bold text-[#0d0618] transition group-hover:bg-emerald-300">
+          30% OFF · Get a quote →
+        </span>
+      </div>
+    </a>
+  )
+}
+
 export default function AdSlot({ className = "my-8" }) {
   const { pathname } = useLocation()
   const unit = useRef(null)
   const enabled = showsAds(pathname)
-  // pending → filled (Google's ad) or unfilled (Google has none). Nothing shows until Google fills the slot.
+  // pending → filled (Google's ad) or unfilled (Google has none). Our house banner shows until Google fills the slot (and stays if Google never does).
   const [state, setState] = useState("pending")
 
   useEffect(() => {
@@ -59,6 +100,7 @@ export default function AdSlot({ className = "my-8" }) {
   return (
     <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Advertisement">
       {state === "filled" && <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Advertisement · বিজ্ঞাপন</p>}
+      {state !== "filled" && <HouseAd />}
       <ins
         key={pathname}
         ref={unit}

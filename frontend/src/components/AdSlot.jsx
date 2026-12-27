@@ -46,10 +46,10 @@ function HouseAd() {
         </div>
         <div className="min-w-0 flex-1 text-center sm:text-left">
           <p className="text-base font-bold leading-snug sm:text-xl">
-            ওয়েবসাইট, সফটওয়্যার ও SEO — এখন <span className="text-emerald-300">৩০% ছাড়ে</span>
+            প্রফেশনাল ওয়েবসাইট, সফটওয়্যার ও SEO সেবা — <span className="text-emerald-300">৩০% ছাড়</span>
           </p>
           <p className="mt-1 text-sm text-white/75">
-            Website & software development, SEO. bd3schools.com তৈরি করেছে Nexolio IT।
+            Custom websites, software and SEO that grow your business. Built by the team behind bd3schools.com.
           </p>
           <p className="mt-1.5 text-xs text-white/60">
             +880 1978-675507 · nexolioit@gmail.com

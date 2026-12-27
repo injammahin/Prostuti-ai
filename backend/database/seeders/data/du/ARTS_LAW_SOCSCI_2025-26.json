@@ -402,7 +402,7 @@
       "options": {
         "a": "সাধারণ",
         "b": "সাধারোন",
-        "c": "শাধারণ",
+        "c": "সাধারণ",
         "d": "শাধারোন্"
       },
       "correct_answer": "d",
@@ -1393,7 +1393,7 @@
         "a": "আন্তর্জাতিক বাণিজ্য (International trade)",
         "b": "জাতীয় আয় (National income)",
         "c": "ব্যক্তিগত আচরণ (Individual behavior)",
-        "d": "সরকারী বাজেট (Government budget)"
+        "d": "সরকারি বাজেট (Government budget)"
       },
       "correct_answer": "c",
       "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'ব্যক্তিগত আচরণ (Individual behavior)'।",

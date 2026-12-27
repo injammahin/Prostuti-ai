@@ -2380,7 +2380,7 @@ export const bcs47thQuestions = [
     "difficulty": "medium",
     "source": "47th BCS",
     "lang": "bn",
-    "body": "বাংলাত্রেত্রশ সমাি কতিার জরুবর অসবা জারী করা হয়েছে?",
+    "body": "বাংলাত্রেত্রশ সমাি কতিার জরুবর অসবা জারি করা হয়েছে?",
     "options": [
       "৫ িার",
       "৩ িার",

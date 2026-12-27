@@ -1,0 +1,6502 @@
+[
+ {
+  "ref": "bcs50_q77",
+  "exam": 50,
+  "q": "যদি x + (1/x) = 0 হয়, তবে √x + (1/√x) এর মান কত?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "√2"
+  ],
+  "answer": 3,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs48_q30",
+  "exam": 48,
+  "q": "'To be, or not to be, that is the question'—is a famous soliloquy from:",
+  "options": [
+   "Macbeth",
+   "Othello",
+   "Hamlet",
+   "King Lear"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q129",
+  "exam": 50,
+  "q": "বাংলাদেশের সংবিধান কার্যকর হয়-",
+  "options": [
+   "১৬ ডিসেম্বর, ১৯৭১",
+   "১৬ ডিসেম্বর, ১৯৭২",
+   "২৬ মার্চ, ১৯৭২",
+   "২৬ মার্চ, ১৯৭৩"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs49_q88",
+  "exam": 49,
+  "q": "যদি M = {a, b, 1, 2} এবং N = {1, 2} হয়, তবে N - M এর মান কত?",
+  "options": [
+   "{ }",
+   "{a, b}",
+   "{ 0 }",
+   "{- a, - b}"
+  ],
+  "answer": 0,
+  "topic": "math/sets"
+ },
+ {
+  "ref": "bcs48_q32",
+  "exam": 48,
+  "q": "Who is known as the 'Poet of Nature' in English literature?",
+  "options": [
+   "John Keats",
+   "William Wordsworth",
+   "P. B. Shelley",
+   "Lord Byron"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q147",
+  "exam": 50,
+  "q": "বাংলাদেশ সরকার এবং পিসিজেএসএস (PCJSS)-এর মধ্যে পার্বত্য চট্টগ্রাম শান্তিচুক্তি কবে স্বাক্ষরিত হয়েছিল?",
+  "options": [
+   "০৪ ডিসেম্বর ১৯৯৫",
+   "০৬ নভেম্বর ১৯৯৮",
+   "০২ ডিসেম্বর ১৯৯৭",
+   "০৭ ডিসেম্বর ১৯৯৮"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs47_q56",
+  "exam": 47,
+  "q": "'For God's sake hold your tongue, and let me love.' This line is taken from the poem ______.",
+  "options": [
+   "To His Coy Mistress",
+   "The Canonization",
+   "The Definition of Love",
+   "The Sun Rising"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q64",
+  "exam": 50,
+  "q": "যদি logx324 = 4 হয়, তবে X এর মান হবে:",
+  "options": [
+   "4",
+   "2√3",
+   "3√3",
+   "3√2"
+  ],
+  "answer": 3,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs46_q158",
+  "exam": 46,
+  "q": "Who of the following complied an English Dictionary?",
+  "options": [
+   "Samuel Johnson",
+   "T.S. Eliot",
+   "John Dryden",
+   "William Congreve"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs46_q162",
+  "exam": 46,
+  "q": "The author of A Farewell to Arms is -",
+  "options": [
+   "Somerset Maugham",
+   "Ernest Hemingway",
+   "D. H. Lawrence",
+   "Jane Austen"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs46_q163",
+  "exam": 46,
+  "q": "Who is the most famous satirist in English literature?",
+  "options": [
+   "Alexander Pope",
+   "Jonathan Swift",
+   "John Dryden",
+   "William Wordsworth"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs40_q29",
+  "exam": 40,
+  "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়-",
+  "options": [
+   "১৭ এপ্রিল , ১৯৭১",
+   "১৬ ডিসেম্বর, ১৯৭২",
+   "৭ মার্চ , ১৯৭২",
+   "২৬ মার্চ, ১৯৭৩"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs44_q51",
+  "exam": 44,
+  "q": "'Caesar and Cleopatra' is—",
+  "options": [
+   "a tragedy by William Shakespeare",
+   "a poem by Lord Byron",
+   "a play by Bernard Shaw",
+   "a novel by S. T. Coleridge"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q60",
+  "exam": 43,
+  "q": "The most famous romantic poet of English literature is -",
+  "options": [
+   "John Dryden",
+   "Alexander Pope",
+   "William Wordsworth",
+   "T. S. Eliot"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs42_q20",
+  "exam": 42,
+  "q": "For God’s sake, hold your tongue and let me love” occurs in a novel by-",
+  "options": [
+   "Jane Austin",
+   "Syed Waliullah",
+   "Somerset Maugham",
+   "Rabindranath Tagore"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q70",
+  "exam": 50,
+  "q": "Ι3x - 1Ι < 2 এর সমাধান সেট হবে:",
+  "options": [
+   "(- 1/3, 0)",
+   "(- 1/3, ∞)",
+   "(- 1/3, 1)",
+   "(∞, 1/3)"
+  ],
+  "answer": 2,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs42_q45",
+  "exam": 42,
+  "q": "বাংলাদেশ সরকারী কর্ম কমিশন সংবিধানের কত অনুচ্ছেদ অনুযায়ী গঠিত?",
+  "options": [
+   "১৩৯",
+   "১৩৭",
+   "১৩৮",
+   "১৪০"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs48_q81",
+  "exam": 48,
+  "q": "যদি x + y = 7 এবং xy = 10 হয়, তবে (x - y)² এর মান কত?",
+  "options": [
+   "9",
+   "16",
+   "25",
+   "49"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs29_q26",
+  "exam": 29,
+  "q": "To be or not to be, that is the ____.",
+  "options": [
+   "meaning",
+   "question",
+   "answer",
+   "Issue"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs38_q49",
+  "exam": 38,
+  "q": "For God's sake hold your tongue, and let me love. This line is written by ----",
+  "options": [
+   "Emily Dickinson",
+   "T.S Eliot",
+   "Mathew Arnold",
+   "John Donne"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs48_q24",
+  "exam": 48,
+  "q": "Who wrote 'A Tale of Two Cities'?",
+  "options": [
+   "William Shakespeare",
+   "Charles Dickens",
+   "George Eliot",
+   "Thomas Hardy"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs37_q68",
+  "exam": 37,
+  "q": "সংবিধানের কোন অনুচ্ছেদে সরকারি কর্ম কমিশন গঠনের উল্লেখ আছে-",
+  "options": [
+   "১৩০",
+   "১৩১",
+   "১৩৭",
+   "১৪০"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs47_q57",
+  "exam": 47,
+  "q": "The one-act play 'Riders to the Sea' was written by ______.",
+  "options": [
+   "G. B. Shaw",
+   "Oscar Wilde",
+   "J. M. Synge",
+   "John Galsworthy"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs48_q6",
+  "exam": 48,
+  "q": "কাজী নজরুল ইসলামের 'অগ্নিবীণা' কাব্যের প্রথম কবিতা কোনটি?",
+  "options": [
+   "ধূমকেতু",
+   "প্রলয়োল্লাস",
+   "বিদ্রোহী",
+   "রক্তাম্বর-ধারিণী মা"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs46_q24",
+  "exam": 46,
+  "q": "বাংলাদেশের প্রথম রাষ্ট্রপতি কে?",
+  "options": [
+   "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+   "সৈয়দ নজরুল ইসলাম",
+   "তাজউদ্দীন আহমেদ",
+   "বিচারপতি আবু সাঈদ চৌধুরী"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs50_q66",
+  "exam": 50,
+  "q": "যদি (a/b) = (b/c) = (2/3) হয়, তবে a : c এর মান কত হবে?",
+  "options": [
+   "2 : 3",
+   "3 : 4",
+   "4 : 9",
+   "9 : 4"
+  ],
+  "answer": 2,
+  "topic": "math/ratio"
+ },
+ {
+  "ref": "bcs38_q139",
+  "exam": 38,
+  "q": "পার্বত্য চট্টগ্রাম শান্তিচুক্তি কত সালে স্বাক্ষরিত হয়?",
+  "options": [
+   "১৯৯৩",
+   "১৯৯৭",
+   "১৯৯৯",
+   "২০০১"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs45_q55",
+  "exam": 45,
+  "q": "Who wrote the poem 'Ozymandias'?",
+  "options": [
+   "Thomas Hardy",
+   "Robert Frost",
+   "P.B. Shelley",
+   "Edmund Spenser"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q84",
+  "exam": 44,
+  "q": "বাস্তব সংখ্যায় | 3x+2 | < 7 অসমতাটির সমাধান:",
+  "options": [
+   "-3 < x < 3",
+   "-5/3 < x < 5/3",
+   "-3 < x < 5/3",
+   "5/3 < x < -5/3"
+  ],
+  "answer": 2,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs49_q53",
+  "exam": 49,
+  "q": "বাংলাদেশের সর্বোচ্চ সংখ্যক চা বাগান রয়েছে কোন জেলায়?",
+  "options": [
+   "সিলেট",
+   "চট্টগ্রাম",
+   "মৌলভীবাজার",
+   "পঞ্চগড়"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs44_q60",
+  "exam": 44,
+  "q": "'Paradise Lost' attempted to—",
+  "options": [
+   "justify the ways of man to God",
+   "show that Satan and God have equal power",
+   "justify the ways of God to man",
+   "explain why both good and evil are necessary"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs38_q14",
+  "exam": 38,
+  "q": "‘বীরবল’ কোন লেখকের ছদ্মনাম?",
+  "options": [
+   "আবু ইসহাক",
+   "সুনীল গঙ্গোপাধ্যায়",
+   "প্রমথনাথ বিশী",
+   "প্রমথ চৌধুরী"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs48_q78",
+  "exam": 48,
+  "q": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা (IAEA)-এর সদর দপ্তর কোথায়?",
+  "options": [
+   "জেনেভা",
+   "ভিয়েনা",
+   "প্যারিস",
+   "রোম"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs43_q53",
+  "exam": 43,
+  "q": "'If Winter comes, can Spring be far behind?' - Who wrote this?",
+  "options": [
+   "William Blake",
+   "S. T. Coleridge",
+   "Lord Byron",
+   "P. B. Shelley"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q66",
+  "exam": 43,
+  "q": "___ was both a poet and a painter.",
+  "options": [
+   "John Keats",
+   "Spenser",
+   "William Blake",
+   "John Donne"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs28_q34",
+  "exam": 28,
+  "q": "Who did write first English dictionary?",
+  "options": [
+   "Boswell",
+   "Ben Jonson",
+   "Samuel Johnson",
+   "Milton"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs36_q31",
+  "exam": 36,
+  "q": "কোনটি কাজী নজরুল ইসলামের উপন্যাস?",
+  "options": [
+   "রিক্তের বেদন",
+   "সর্বহারা",
+   "আলেয়া",
+   "কুহেলিকা"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs42_q7",
+  "exam": 42,
+  "q": "“A Passage to India” is written by-",
+  "options": [
+   "E M Forster",
+   "Nirad C Chauhuri",
+   "Rudyard Kipling",
+   "Walt Whitman"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs42_q52",
+  "exam": 42,
+  "q": "WIPO এর সদর দপ্তর কোথায় অবস্থিত?",
+  "options": [
+   "জেনেভা",
+   "রোম",
+   "নিউইয়র্ক",
+   "ওয়াশিংটন ডিসি"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs43_q79",
+  "exam": 43,
+  "q": "4ˣ + 4¹⁻ˣ = 4 হলে, x = কত?",
+  "options": [
+   "¼",
+   "1/3",
+   "½",
+   "1"
+  ],
+  "answer": 2,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs44_q155",
+  "exam": 44,
+  "q": "বাংলাদেশে প্রথম আদমশুমারি (জনগণনা) কবে অনুষ্ঠিত হয়?",
+  "options": [
+   "১৯৭২ সালে",
+   "১৯৭৩ সালে",
+   "১৯৭৪ সালে",
+   "১৯৭৫ সালে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/population"
+ },
+ {
+  "ref": "bcs47_q197",
+  "exam": 47,
+  "q": "সুশাসন বিষয়ক ধারণাটি প্রথম কোন খ্রিষ্টাব্দে একটি আন্তর্জাতিক সংস্থা তাদের রিপোর্টে বিস্তারিতভাবে তুলে ধরে-",
+  "options": [
+   "১৯৯০ খ্রিষ্টাব্দে",
+   "২০০৫ খ্রিষ্টাব্দে",
+   "১৯৯২ খ্রিষ্টাব্দে",
+   "২০০২ খ্রিষ্টাব্দে"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs47_q198",
+  "exam": 47,
+  "q": "সুশাসন বিষয়ক ধারণাটি কোন আন্তর্জাতিক সংস্থা প্রথম তাদের প্রতিবেদনে বিস্তারিতভাবে তুলে ধরে-",
+  "options": [
+   "ইউএনডিপি",
+   "বিশ্বব্যাংক",
+   "ইসলামি উন্নয়ন ব্যাংক",
+   "ট্রান্সপারেন্সি ইন্টারন্যাশনাল"
+  ],
+  "answer": 1,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs47_q165",
+  "exam": 47,
+  "q": "|x - 5| < 2, x ∈ IN অসমতাটির সমাধান সেট কোনটি?",
+  "options": [
+   "(3, 7)",
+   "[3, 7]",
+   "{4, 5, 6}",
+   "{3, 4, 5, 6, 7}"
+  ],
+  "answer": 2,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs49_q61",
+  "exam": 49,
+  "q": "নর্থ আটলান্টিক ট্রিটি অর্গানাইজেশন বা সামরিক জোট কত সালে স্বাক্ষরিত হয়?",
+  "options": [
+   "১৯৩৯",
+   "১৯৪৩",
+   "১৯৪৯",
+   "১৯৬০"
+  ],
+  "answer": 2,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs46_q7",
+  "exam": 46,
+  "q": "বাংলাদেশ সরকার কোন উৎস থেকে সর্বোচ্চ রাজস্ব আয় করে?",
+  "options": [
+   "ভূমি রাজস্ব",
+   "মূল্য সংযোজন কর",
+   "আয়কর",
+   "আমদানি শুল্ক"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/economy"
+ },
+ {
+  "ref": "bcs41_q136",
+  "exam": 41,
+  "q": "বাংলাদেশে প্রথম সাধারণ নির্বাচন কখন অনুষ্ঠিত হয়?",
+  "options": [
+   "৭ মার্চ ১৯৭৩",
+   "১৭ মার্চ ১৯৭৩",
+   "২৭ মার্চ ১৯৭৩",
+   "৭ মার্চ ১৯৭৪"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs45_q52",
+  "exam": 45,
+  "q": "Identify the imperative sentence:",
+  "options": [
+   "Shut up!",
+   "Shahin is playing football.",
+   "I shall cook dinner now.",
+   "What is your name?"
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs45_q63",
+  "exam": 45,
+  "q": "'Walk fast lest you should miss the train'. This is a—",
+  "options": [
+   "Simple sentence",
+   "Compound sentence",
+   "Complex sentence",
+   "Interrogative sentence"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs46_q62",
+  "exam": 46,
+  "q": "কোন শ্রেণির ক্রিয়া নীতিবিদ্যার আলোচ্য বিষয়ের অন্তভুর্ক্ত?",
+  "options": [
+   "নৈতিকতা-নিরপেক্ষ ক্রিয়া",
+   "সামাজিক ক্রিয়া",
+   "ঐচ্ছিক ক্রিয়া",
+   "ইচ্ছা-নিরপেক্ষ ক্রিয়া"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs46_q63",
+  "exam": 46,
+  "q": "বাংলাদেশের 'নব্য-নৈতিকতার' প্রবর্তক হলেন-",
+  "options": [
+   "মোহাম্মদ বরকতুল্লাহ",
+   "জি. সি. দেব",
+   "আরজ আলী মাতুব্বর",
+   "আব্দুল মতীন"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs46_q68",
+  "exam": 46,
+  "q": "'সুশাসন চারটি স্তম্ভের উপর নির্ভরশীল' -এই অভিমত কোন সংস্থা প্রকাশ করে?",
+  "options": [
+   "জাতিসংঘ",
+   "জাতিসংঘের উন্নয়ন কর্মসূচি",
+   "বিশ্বব্যাংক",
+   "এশিয়া উন্নয়ন ব্যাংক"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs39_q55",
+  "exam": 39,
+  "q": "|1-2x| < 1 এর সমাধান-",
+  "options": [
+   "-2 < x < 1",
+   "-1 < x < 0",
+   "0 < x < 1",
+   "-1 < x < 1"
+  ],
+  "answer": 2,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs40_q15",
+  "exam": 40,
+  "q": "বাংলাদেশ প্রথম জাতীয় সংসদের নির্বাচন হয়-",
+  "options": [
+   "৭ ফেব্রুয়ারি , ১৯৭৩",
+   "৭ জানুয়ারি, ১৯৭৩",
+   "৭ মার্চ, ১৯৭৩",
+   "৭ এপ্রিল , ১৯৭৩"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs47_q89",
+  "exam": 47,
+  "q": "কোন অনুচ্ছেদ মূলে বাংলাদেশের সংবিধানের মৌলিক বিধানাবলি পরিবর্তনযোগ্য নয়?",
+  "options": [
+   "অনুচ্ছেদ ৭",
+   "অনুচ্ছেদ ৮",
+   "অনুচ্ছেদ ৭(ক)",
+   "অনুচ্ছেদ ৭(খ)"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs50_q176",
+  "exam": 50,
+  "q": "বস্তুর ওজন পৃথিবীর কোন্ স্থানে সবচেয়ে বেশি?",
+  "options": [
+   "মেরু অঞ্চল",
+   "নিরক্ষীয় অঞ্চল",
+   "একটি পাহাড়ের চূড়ায়",
+   "পৃথিবীর কেন্দ্রে"
+  ],
+  "answer": 0,
+  "topic": "geography/lat-long"
+ },
+ {
+  "ref": "bcs44_q39",
+  "exam": 44,
+  "q": "What is the verb form of the word 'ability’?",
+  "options": [
+   "capable",
+   "inability",
+   "enable",
+   "unable"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs44_q50",
+  "exam": 44,
+  "q": "What kind of noun is 'river'?",
+  "options": [
+   "Material",
+   "Collective",
+   "Proper",
+   "Common"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q9",
+  "exam": 50,
+  "q": "'ঢাকা মুসলিম সাহিত্য সমাজ' কত সালে প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯২০ সালে",
+   "১৯২৬ সালে",
+   "১৯২৫ সালে",
+   "১৯৩০ সালে"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs45_q193",
+  "exam": 45,
+  "q": "'Utilitarianism'-গ্রন্থের লেখক কে?",
+  "options": [
+   "জন স্টুয়ার্ট মিল",
+   "ইমানূয়েল কান্ট",
+   "বার্ট্রান্ড রাসেল",
+   "জেরেমি বেন্থাম"
+  ],
+  "answer": 0,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs45_q198",
+  "exam": 45,
+  "q": "মূল্যবোধের উৎস কোনটি?",
+  "options": [
+   "ধর্ম",
+   "সমাজ",
+   "নৈতিক চেতনা",
+   "রাষ্ট্র"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs47_q114",
+  "exam": 47,
+  "q": "বিশ্ব পরিবেশ দিবস কোনটি?",
+  "options": [
+   "৫ জুন",
+   "২২ এপ্রিল",
+   "৬ জুলাই",
+   "৫ জুলাই"
+  ],
+  "answer": 0,
+  "topic": "geography/climate-change"
+ },
+ {
+  "ref": "bcs37_q195",
+  "exam": 37,
+  "q": "x2 - 5x+6 < 0 হলে-",
+  "options": [
+   "2 < x < 3",
+   "-3 < x < -2",
+   "x < 2",
+   "x < 3"
+  ],
+  "answer": 0,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs46_q26",
+  "exam": 46,
+  "q": "বাংলাদেশ সংবিধানের কত নম্বর অনুচ্ছেদ অনুযায়ী রাষ্ট্রপতি প্রধান বিচারপতি নিয়োগ দেন?",
+  "options": [
+   "৯৫",
+   "৯৬",
+   "৯৭",
+   "৯৮"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs43_q90",
+  "exam": 43,
+  "q": "প্রাকৃতিক গ্যাসের প্রধান উপাদান হলো-",
+  "options": [
+   "হাইড্রোজেন",
+   "নাইট্রোজেন",
+   "মিথেন",
+   "ইথেন"
+  ],
+  "answer": 2,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs43_q140",
+  "exam": 43,
+  "q": "বাংলাদেশ কত সালে OIC-এর সদস্যপদ লাভ করে?",
+  "options": [
+   "১৯৭৩",
+   "১৯৭৪",
+   "১৯৭৫",
+   "১৯৭৬"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs49_q83",
+  "exam": 49,
+  "q": "log_x(4) = -2 হলে x = কত?",
+  "options": [
+   "1/2",
+   "-1/2",
+   "2",
+   "-2"
+  ],
+  "answer": 0,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs20_q52",
+  "exam": 20,
+  "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান কার্যকর হয় কোন তারিখ থেকে?",
+  "options": [
+   "জানুয়ারি ১০, ১৯৭৩",
+   "ডিসেম্বর ১৬, ১৯৭২",
+   "নভেম্বর ৪, ১৯৭২",
+   "অক্টোবর ১১, ১৯৭২"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs40_q20",
+  "exam": 40,
+  "q": "বাংলাদেশ প্রথম আদমশুমারি অনুষ্ঠিত হয়?",
+  "options": [
+   "১৯৭২ সালে",
+   "১৯৭৩ সালে",
+   "১৯৭৪ সালে",
+   "১৯৭৫ সালে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/population"
+ },
+ {
+  "ref": "bcs49_q8",
+  "exam": 49,
+  "q": "কাজী নজরুল ইসলামের কোন উপন্যাসের কেন্দ্রীয় চরিত্র জাহাঙ্গীর-",
+  "options": [
+   "বাঁধন-হারা",
+   "মৃত্যুক্ষুধা",
+   "কুহেলিকা",
+   "শিউলিমালা"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs46_q116",
+  "exam": 46,
+  "q": "জৈব নিরাপত্তা বিষয়ক (Biosafety to the Convention on Biological Diversity) হচ্ছে-",
+  "options": [
+   "কার্টাগেনা প্রটোকল",
+   "মন্ট্রিল প্রটোকল",
+   "কিয়াটো প্রটোকল",
+   "প্যারিস চুক্তি"
+  ],
+  "answer": 0,
+  "topic": "geography/climate-change"
+ },
+ {
+  "ref": "bcs37_q114",
+  "exam": 37,
+  "q": "Who has written the poem ''Elegy Written in a Country Churchyard''?",
+  "options": [
+   "Thomas Gray",
+   "P. B Shelley",
+   "Robert Frost",
+   "Y. B Yeats"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q137",
+  "exam": 45,
+  "q": "ঐতিহাসিক ৭ মার্চের ভাষণ সংবিধানের কোন্ তফসিলে আছে?",
+  "options": [
+   "চতুর্থ তফসিল",
+   "পঞ্চম তফসিল",
+   "ষষ্ঠ তফসিল",
+   "সপ্তম তফসিল"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs33_q14",
+  "exam": 33,
+  "q": "সংকর ধাতু পিতলের(Brass) উপাদান-",
+  "options": [
+   "তামা ও টিন",
+   "তামা ও দস্তা",
+   "তামা ও সীসা",
+   "তামা ও নিকেল"
+  ],
+  "answer": 1,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs28_q16",
+  "exam": 28,
+  "q": "'সাত সাগরের মাঝি' কাব্যগ্রন্থের রচয়িতা কে?",
+  "options": [
+   "কাজী নজরুল ইসলাম",
+   "ফররুখ আহমদ",
+   "আব্দুল কাদির",
+   "বন্দে আলী মিয়া"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs43_q192",
+  "exam": 43,
+  "q": "'On Liberty' গ্রন্থের লেখক কে?",
+  "options": [
+   "ইমানুয়েল কান্ট",
+   "টমাস হবস্",
+   "জন স্টুয়ার্ট মিল",
+   "জেরেমি বেন্থাম"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs43_q194",
+  "exam": 43,
+  "q": "‘কর্তব্যের জন্য কর্তব্য’-ধারণাটির প্রবর্তক কে?",
+  "options": [
+   "ইমানুয়েল কান্ট",
+   "হার্বার্ট স্পেন্সার",
+   "বার্ট্রান্ড রাসেল",
+   "অ্যারিস্টটল"
+  ],
+  "answer": 0,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs46_q66",
+  "exam": 46,
+  "q": "জাতীয় শুদ্ধাচার কৌশল নীতিমালা কত সালে পাশ হয়?",
+  "options": [
+   "২০১০",
+   "২০১১",
+   "২০১২",
+   "২০১৮"
+  ],
+  "answer": 2,
+  "topic": "ethics/establishing"
+ },
+ {
+  "ref": "bcs48_q84",
+  "exam": 48,
+  "q": "log₂ 32 এর মান কত?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs32_q12",
+  "exam": 32,
+  "q": "পিতলের উপাদান হলো-",
+  "options": [
+   "তামা ও টিন",
+   "তামা ও নিকেল",
+   "তামা ও সিসা",
+   "তামা ও দস্তা"
+  ],
+  "answer": 3,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs15_q12",
+  "exam": 15,
+  "q": "The first English dictionary was completed by-",
+  "options": [
+   "Iazak Walton",
+   "Samuel Johnson",
+   "Samuel Butler",
+   "Sir Thomas Browne"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q73",
+  "exam": 50,
+  "q": "x2 - (p + q)x + pq = 0 এর সমাধান সেট হবে:",
+  "options": [
+   "{p, q}",
+   "{p, - q}",
+   "{- p, q}",
+   "{- p, - q}"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs48_q7",
+  "exam": 48,
+  "q": "বাংলা ভাষার প্রথম ব্যাকরণ গ্রন্থ কে রচনা করেন?",
+  "options": [
+   "ম্যানুয়েল দ্য আসসুম্পসাঁও",
+   "নাথানিয়েল ব্রাসি হ্যালহেড",
+   "উইলিয়াম কেরি",
+   "রাজা রামমোহন রায়"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs48_q11",
+  "exam": 48,
+  "q": "মুনীর চৌধুরীর 'কবর' নাটকটির পটভূমি কী?",
+  "options": [
+   "মুক্তিযুদ্ধ",
+   "ভাষা আন্দোলন",
+   "গণঅভ্যুত্থান",
+   "দেশভাগ"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs48_q13",
+  "exam": 48,
+  "q": "'পদ্মগোখরো' গল্পটির রচয়িতা কে?",
+  "options": [
+   "রবীন্দ্রনাথ ঠাকুর",
+   "কাজী নজরুল ইসলাম",
+   "শরৎচন্দ্র চট্টোপাধ্যায়",
+   "তারাশঙ্কর বন্দ্যোপাধ্যায়"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs35_q149",
+  "exam": 35,
+  "q": "The play Arms and the man is by-",
+  "options": [
+   "James Joyce",
+   "Arthur Miller",
+   "Samuel Beckett",
+   "George Bernard Shaw"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs35_q174",
+  "exam": 35,
+  "q": "Find the odd-man-out-",
+  "options": [
+   "George Eliot",
+   "Thomas Hardy",
+   "Joseph Conrad",
+   "James Joyce"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs35_q175",
+  "exam": 35,
+  "q": "Find the odd-man-out-",
+  "options": [
+   "The Bluest Eye",
+   "Sula",
+   "As I Lay Dying",
+   "A Mercy"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs48_q48",
+  "exam": 48,
+  "q": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচনে যুক্তফ্রন্টের নির্বাচনী প্রতীক কী ছিল?",
+  "options": [
+   "লাঙ্গল",
+   "নৌকা",
+   "ধানের শিষ",
+   "পালতোলা নাও"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs26_q37",
+  "exam": 26,
+  "q": "‘ভানুসিংহ ঠাকুরের পদাবলী’- এর রচয়িতা কে?",
+  "options": [
+   "ভানু বন্দ্যোপাধ্যায়",
+   "চণ্ডীদাস",
+   "রবীন্দ্রনাথ ঠাকুর",
+   "ভারতচন্দ্র চট্টোপাধ্যায়"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs42_q99",
+  "exam": 42,
+  "q": "x2 - 3x - 10 > 0 অসমতাটির সমাধান কোনটি?",
+  "options": [
+   "(-∞, -1) U (4, +∞)",
+   "(-∞, -2) U (5, +∞)",
+   "(∞, 2) U (5, +∞)",
+   "(-5, -∞) U (∞, 2)"
+  ],
+  "answer": 1,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs45_q192",
+  "exam": 45,
+  "q": "সুশাসনের পূর্বশর্ত কী?",
+  "options": [
+   "নিরপেক্ষ আইন ব্যবস্থা",
+   "নিরপেক্ষ বিচার ব্যবস্থা",
+   "প্রশাসনের নিরপেক্ষতা",
+   "মত প্রকাশের স্বাধীনতা"
+  ],
+  "answer": 3,
+  "topic": "ethics/establishing"
+ },
+ {
+  "ref": "bcs45_q197",
+  "exam": 45,
+  "q": "নৈতিকতা ও সততা দ্বারা প্রভাবিত আচরণগত উৎকর্ষকে কী বলে?",
+  "options": [
+   "শুদ্ধাচার",
+   "মূল্যবোধ",
+   "মানবিকতা",
+   "সফলতা"
+  ],
+  "answer": 0,
+  "topic": "ethics/establishing"
+ },
+ {
+  "ref": "bcs36_q32",
+  "exam": 36,
+  "q": "কোনটি মাইকেল মধুসূদন দত্তের পত্রকাব্য?",
+  "options": [
+   "ব্রজাঙ্গনা",
+   "বিলাতের পত্র",
+   "বীরাঙ্গনা",
+   "হিমালয়"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs10_q83",
+  "exam": 10,
+  "q": "যদি (x-5) (a+x) = x²-25 তবে a এর মান কত?",
+  "options": [
+   "-5",
+   "5",
+   "25",
+   "-25"
+  ],
+  "answer": 1,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs44_q3",
+  "exam": 44,
+  "q": "নিচের কোনটি 'অগ্নি'র সমার্থক শব্দ নয়?",
+  "options": [
+   "বহ্নি",
+   "আবীর",
+   "বায়ুসখা",
+   "বৈশ্বানর"
+  ],
+  "answer": 1,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs43_q119",
+  "exam": 43,
+  "q": "'A' 'B'-এর চেয়ে দ্বিগুণ কাজ করতে পারে; তারা দুজন একত্রে একটি কাজ ১৪ দিনে শেষ করতে পারে। 'A' একা কাজটি কতদিনে করতে পারবে?",
+  "options": [
+   "১২ দিনে",
+   "২৪ দিনে",
+   "২১ দিনে",
+   "১৫ দিনে"
+  ],
+  "answer": 2,
+  "topic": "mental/numerical"
+ },
+ {
+  "ref": "bcs41_q198",
+  "exam": 41,
+  "q": "কে ‘কর্তব্যের নৈতিকতা’র ধারণা প্রবর্তন কর্নে?",
+  "options": [
+   "হ্যারল্ড উইলসন",
+   "এডওয়ার্ড ওসবর্ন উইলসন",
+   "জন স্টুয়ার্ট মিল",
+   "ইমানুয়েল কান্ট"
+  ],
+  "answer": 3,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs47_q6",
+  "exam": 47,
+  "q": "'সকলের তরে সকলে আমরা/প্রত্যেকে আমরা পরের তরে।'- কোন কবিতার অংশ?",
+  "options": [
+   "পরার্থে",
+   "পাছে লোকে কিছু বলে",
+   "বড় কে",
+   "সুখ"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs47_q35",
+  "exam": 47,
+  "q": "'তুমি অধম তাই বলিয়া আমি উত্তম না হইব কেন?' কোন উপন্যাসে আছে?",
+  "options": [
+   "বঙ্কিমচন্দ্রের 'কপালকুণ্ডলা'",
+   "রবীন্দ্রনাথের 'গোরা'",
+   "শরৎচন্দ্রের 'চরিত্রহীন'",
+   "বিভূতিভূষণের 'আরণ্যক'"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs20_q64",
+  "exam": 20,
+  "q": "পার্বত্য চট্টগ্রাম শান্তিচুক্তি কবে সম্পাদিত হয়?",
+  "options": [
+   "নভেম্বর ১২, ১৯৯৭",
+   "ডিসেম্বর ২, ১৯৯৭",
+   "ডিসেম্বর ১৬, ১৯৯৭",
+   "ডিসেম্বর ২৫, ১৯৯৭"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs49_q27",
+  "exam": 49,
+  "q": "Identify the word that can be used as both singular and plural:",
+  "options": [
+   "light",
+   "shot",
+   "criterion",
+   "cannon"
+  ],
+  "answer": 3,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs44_q191",
+  "exam": 44,
+  "q": "জাতীয় শুদ্ধাচার কৌশল অনুসারে ‘শুদ্ধাচার’ হচ্ছে-",
+  "options": [
+   "শুদ্ধভাবে কার্যসম্পাদনের কৌশল",
+   "সরকারী কর্মকর্তাদের আচরণের মানদণ্ড",
+   "সততা ও নৈতিকতা দ্বারা প্রভাবিত আচরণগত উৎকর্ষ",
+   "দৈনন্দিন কার্যক্রমে অনুসৃতব্য মানদণ্ড"
+  ],
+  "answer": 2,
+  "topic": "ethics/establishing"
+ },
+ {
+  "ref": "bcs43_q50",
+  "exam": 43,
+  "q": "A speech full of too many words is-",
+  "options": [
+   "a big speech",
+   "maiden speech",
+   "a verbose speech",
+   "an unimportant speech"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs36_q130",
+  "exam": 36,
+  "q": "বাংলাদেশে প্রথম আদমশুমারি অনুষ্ঠিত হয় কবে?",
+  "options": [
+   "১৯৭২ সাল",
+   "১৯৭৩ সাল",
+   "১৯৭৪ সাল",
+   "১৯৭৭ সাল"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/population"
+ },
+ {
+  "ref": "bcs19_q4",
+  "exam": 19,
+  "q": "বাংলাদেশের পার্বত্য শান্তিচুক্তি স্বাক্ষরিত হয়-",
+  "options": [
+   "২ ডিসেম্বর, ১৯৯৭",
+   "৩ ডিসেম্বর, ১৯৯৭",
+   "২২ ডিসেম্বর, ১৯৯৭",
+   "৩ জানুয়ারি, ১৯৯৮"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs50_q80",
+  "exam": 50,
+  "q": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য 8 মিটার হলে এর ক্ষেত্রফল হবে:",
+  "options": [
+   "8√3",
+   "8√5",
+   "16√3",
+   "16√5"
+  ],
+  "answer": 2,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs42_q42",
+  "exam": 42,
+  "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের খসড়া সর্বপ্রথম গণপরিষদে ১৯৭২ সালের কোন তারিখে উত্থাপিত হয়?",
+  "options": [
+   "১১ নভেম্বর",
+   "১২ অক্টোবর",
+   "১৬ ডিসেম্বর",
+   "৩ মার্চ"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs40_q83",
+  "exam": 40,
+  "q": "মূল্যবোধ হলো -",
+  "options": [
+   "মানুষের সঙ্গে মানুষের পারস্পরিক সম্পর্ক নির্ধারণ",
+   "মানুষের আচরণ পরিচালনাকারী নীতি ও মানদণ্ড",
+   "সমাজ জীবনে মানুষের সুখী হওয়ার প্রয়োজনীয় উপাদান",
+   "মানুষের প্রাতিষ্ঠানিক কার্যাবলীর দিক নির্দেশনা"
+  ],
+  "answer": 1,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs46_q37",
+  "exam": 46,
+  "q": "(1/2) × 2ˣ⁻³ + 1 = 5 হলে x এর মান কত?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs34_q93",
+  "exam": 34,
+  "q": "'ভানুসিংহ ঠাকুর' কার ছদ্মনাম?",
+  "options": [
+   "দীনবন্ধু মিত্র",
+   "রবীন্দ্রনাথ ঠাকুর",
+   "প্রমথ চৌধুরী",
+   "জীবনানন্দ দাসল"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs46_q168",
+  "exam": 46,
+  "q": "'ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব' গ্রন্থের রচয়িতা -",
+  "options": [
+   "মুহম্মদ আবদুল হাই",
+   "মুহম্মদ শহীদুল্লাহ্",
+   "মুনীর চৌধুরী",
+   "মুহম্মদ এনামুল হক"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs46_q191",
+  "exam": 46,
+  "q": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকের ইংরেজি অনুবাদক -",
+  "options": [
+   "জশুয়া মার্শম্যান",
+   "ডেভিড হেয়ার",
+   "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "মাইকেল মধুসূদন দত্ত"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs45_q195",
+  "exam": 45,
+  "q": "সহস্রাব্দ উন্নয়ন লক্ষ্য অর্জনে সুশাসনের কোন দিকটির উপর গুরুত্ব দেওয়া হয়েছে?",
+  "options": [
+   "সামাজিক দিক",
+   "অর্থনৈতিক দিক",
+   "মূল্যবোধের দিক",
+   "গণতান্ত্রিক দিক"
+  ],
+  "answer": 1,
+  "topic": "ethics/development"
+ },
+ {
+  "ref": "bcs43_q199",
+  "exam": 43,
+  "q": "বাংলাদেশে কত সালে জাতীয় শুদ্ধাচার কৌশল প্রণয়ন করা হয়?",
+  "options": [
+   "২০১০",
+   "২০১১",
+   "২০১২",
+   "২০১৩"
+  ],
+  "answer": 2,
+  "topic": "ethics/establishing"
+ },
+ {
+  "ref": "bcs45_q58",
+  "exam": 45,
+  "q": "He divided the money ______ the two children.",
+  "options": [
+   "between",
+   "over",
+   "among",
+   "in between"
+  ],
+  "answer": 0,
+  "topic": "english/preposition"
+ },
+ {
+  "ref": "bcs49_q86",
+  "exam": 49,
+  "q": "x² + 6x - 27 < 0 অসমতাটির সমাধান সেট নিচের কোনটি?",
+  "options": [
+   "[-9, 3]",
+   "[3, ∞)",
+   "(-9, 3)",
+   "(∞, -9)"
+  ],
+  "answer": 2,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs38_q158",
+  "exam": 38,
+  "q": "UNHCR-এর সদর দপ্তর কোথায়?",
+  "options": [
+   "নিউইয়র্ক",
+   "রোম",
+   "জেনেভা",
+   "লন্ডন"
+  ],
+  "answer": 2,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs37_q131",
+  "exam": 37,
+  "q": "A rolling stone gathers no moss. The complex form of the sentence is ----",
+  "options": [
+   "Since a stone is rolling, it gathers no moss.",
+   "Though a stone rolls, it gathers no moss.",
+   "A stone what rolls gathers no moss.",
+   "A stone that rolls, gathers no moss."
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs45_q77",
+  "exam": 45,
+  "q": "যদি log(a/b) + log(b/a) = log(a + b) হয়, তবে-",
+  "options": [
+   "a + b = 1",
+   "a - b = 1",
+   "a = b",
+   "a2 - b2 = 1"
+  ],
+  "answer": 0,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs45_q78",
+  "exam": 45,
+  "q": "2x + 7 = 4x + 2 হলে x এর মান কত?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 1,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs45_q125",
+  "exam": 45,
+  "q": "যদি চ × G = ৪২ হয় তবে J × ট = ?",
+  "options": [
+   "১২০",
+   "৯২",
+   "১১৫",
+   "১১০"
+  ],
+  "answer": 3,
+  "topic": "mental/verbal"
+ },
+ {
+  "ref": "bcs25_q93",
+  "exam": 25,
+  "q": "X+Y = 6 এবং XY=8 হলে (X-Y)2-এর মান কত?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "12"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs32_q92",
+  "exam": 32,
+  "q": "'বীরবল' ছদ্মনামে কে লিখতেন?",
+  "options": [
+   "রবীন্দ্রনাথ ঠাকুর",
+   "মুনীর চৌধুরী",
+   "সমরেশ বসু",
+   "প্রমথ চৌধুরী"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs45_q6",
+  "exam": 45,
+  "q": "সর্বপ্রথম বাংলা ভাষার ব্যাকরণ রচনা করেন কে?",
+  "options": [
+   "মানোএল দ্য আসসুম্পসাঁও",
+   "রাজা রামমোহন রায়",
+   "রামেন্দ্র সুন্দর ত্রিবেদী",
+   "নাথানিয়েল ব্রাসি হ্যালহেড"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs45_q22",
+  "exam": 45,
+  "q": "প্রথম সাহিত্যিক গদ্যের স্রষ্টা কে?",
+  "options": [
+   "রাজা রামমোহন রায়",
+   "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+   "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs44_q193",
+  "exam": 44,
+  "q": "অর্থনৈতিক ক্ষেত্রে সুশাসন প্রতিষ্ঠিত হলে-",
+  "options": [
+   "বিনিয়োগ বৃদ্ধি পায়",
+   "দুর্নীতি দূর হয়",
+   "প্রতিষ্ঠানের সুনাম হয়",
+   "যোগাযোগ বৃদ্ধি পায়"
+  ],
+  "answer": 0,
+  "topic": "ethics/development"
+ },
+ {
+  "ref": "bcs38_q200",
+  "exam": 38,
+  "q": "মূল্যবোধ পরীক্ষা করে--",
+  "options": [
+   "ভাল ও মন্দ",
+   "ন্যায় ও অন্যায়",
+   "নৈতিকতা ও অনৈতিকতা",
+   "উপরের সবগুলো"
+  ],
+  "answer": 3,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs31_q44",
+  "exam": 31,
+  "q": "ঢাকা বিশ্ববিদ্যালয় কবে প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯২১",
+   "১৯২৫",
+   "১৯২৯",
+   "১৯৩৩"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs40_q17",
+  "exam": 40,
+  "q": "বঙ্গবন্ধুর ঐতিহাসিক ৭ই মার্চের ভাষণ সংবিধানের কোন তফসিলে অন্তভুর্্ক্ত করা হয়েছে?",
+  "options": [
+   "চতুর্থ তফসিলে",
+   "পঞ্চম তফসিলে",
+   "ষষ্ঠ তফসিলে",
+   "সপ্তম তফসিলে"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs45_q132",
+  "exam": 45,
+  "q": "'সর্বদলীয় রাষ্ট্রভাষা সংগ্রাম কমিটি' গঠিত হয়—",
+  "options": [
+   "১৯৪৮ সালে",
+   "১৯৫০ সালে",
+   "১৯৫২ সালে",
+   "১৯৫৪ সালে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs29_q28",
+  "exam": 29,
+  "q": "Who wrote the two famous novels, 'David Copperfield' and 'The Tale of two Cities'?",
+  "options": [
+   "Thomas Hardy",
+   "Jane Austen",
+   "George Eliot",
+   "Charles Dickens"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs48_q56",
+  "exam": 48,
+  "q": "বাংলাদেশের সরকারের রাজস্ব আয়ের প্রধান উৎস কোনটি?",
+  "options": [
+   "আয়কর",
+   "মূল্য সংযোজন কর (মূসক বা ভ্যাট)",
+   "শুল্ক",
+   "ভূমি রাজস্ব"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/economy"
+ },
+ {
+  "ref": "bcs47_q44",
+  "exam": 47,
+  "q": "Which gender is the word 'sibling\"?",
+  "options": [
+   "Masculine",
+   "Feminine",
+   "Neuter",
+   "Common"
+  ],
+  "answer": 3,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs50_q185",
+  "exam": 50,
+  "q": "ঘূর্ণিঝড়, 'সিডর' ও 'আইলা' বাংলাদেশে আঘাত হানে _____ এবং _____ সালে।",
+  "options": [
+   "২০০৭, ২০০৮",
+   "২০০৮, ২০০৯",
+   "২০০৭, ২০০৯",
+   "২০০৭, ২০০৬"
+  ],
+  "answer": 2,
+  "topic": "geography/disaster"
+ },
+ {
+  "ref": "bcs32_q69",
+  "exam": 32,
+  "q": "রেডক্রসের সদর দপ্তর কোথায় অবস্থিত?",
+  "options": [
+   "প্যারিস",
+   "লন্ডন",
+   "নিউইয়র্ক",
+   "জেনেভা"
+  ],
+  "answer": 3,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs41_q169",
+  "exam": 41,
+  "q": "নর্থ আটলান্টিক ট্রিটি অর্গানাইজেশন কোন বছর প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯৪৫ সালে",
+   "১৯৪৯ সালে",
+   "১৯৪৮ সালে",
+   "১৯৫১ সালে"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs43_q99",
+  "exam": 43,
+  "q": "নিচের কোনটি anti-virus সফটওয়্যার নয়?",
+  "options": [
+   "Oracle",
+   "McAfee",
+   "Norton",
+   "Kaspersky"
+  ],
+  "answer": 0,
+  "topic": "ict/cyber"
+ },
+ {
+  "ref": "bcs29_q46",
+  "exam": 29,
+  "q": "মুক্তিযুদ্ধের সময় বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়েছিল?",
+  "options": [
+   "৪ টি",
+   "৭ টি",
+   "১১ টি",
+   "১৪ টি"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs44_q1",
+  "exam": 44,
+  "q": "'আনোয়ারা' উপন্যাসের রচয়িতার নাম-",
+  "options": [
+   "সৈয়দ মুজতবা আলী",
+   "কাজী আবদুল ওদুদ",
+   "নজিবর রহমান",
+   "রোকেয়া সাখাওয়াৎ হোসেন"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs44_q24",
+  "exam": 44,
+  "q": "'সকলের তরে সকলে আমরা/প্রত্যেকে আমরা পরের তরে।' - কার রচিত পংক্তি?",
+  "options": [
+   "রজনীকান্ত সেন",
+   "ইসমাইল হােসেন সিরাজী",
+   "কামিনী রায়",
+   "দ্বিজেন্দ্রলাল রায়"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs44_q29",
+  "exam": 44,
+  "q": "নিচের কোনটি উপন্যাস নয়?",
+  "options": [
+   "দিবারাত্রির কাব্য",
+   "শেষের কবিতা",
+   "পল্লী-সমাজ",
+   "কবিতার কথা"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs44_q145",
+  "exam": 44,
+  "q": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি, আমি কি ভুলিতে পারি' গানটি কে রচনা করেন?",
+  "options": [
+   "মুনীর চৌধুরী",
+   "জহির রায়হান",
+   "আবদুল গাফফার চৌধুরী",
+   "কাজী নজরুল ইসলাম"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs28_q70",
+  "exam": 28,
+  "q": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন কবে হয়?",
+  "options": [
+   "৭ মার্চ ১৯৭৩",
+   "৫ মার্চ ১৯৭৩",
+   "৬ এপ্রিল ১৯৭৩",
+   "১১ এপ্রিল ১৯৭৩"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs44_q131",
+  "exam": 44,
+  "q": "UNESCO কত তারিখে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসেবে স্বীকৃতি দেয়?",
+  "options": [
+   "১৮ নভেম্বর ১৯৯৯",
+   "১৭ নভেম্বর ১৯৯৯",
+   "১৯ নভেম্বর ২০০১",
+   "২০ নভেম্বর ২০০১"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs48_q93",
+  "exam": 48,
+  "q": "একটি বৃত্তের ব্যাসার্ধ দ্বিগুণ করা হলে এর ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+  "options": [
+   "২ গুণ",
+   "৩ গুণ",
+   "৪ গুণ",
+   "৮ গুণ"
+  ],
+  "answer": 2,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs50_q121",
+  "exam": 50,
+  "q": "কোন্ বাঙালি বিজ্ঞানী কৃষ্ণগহ্বর নিয়ে গবেষনা করেছেন?",
+  "options": [
+   "ড. কুদরত-ই-খুদা",
+   "কাজী মোতাহার হোসেন",
+   "জামাল নজরুল ইসলাম",
+   "অতীশ দীপংকর"
+  ],
+  "answer": 2,
+  "topic": "science/atom-space"
+ },
+ {
+  "ref": "bcs29_q85",
+  "exam": 29,
+  "q": "ফররুখ আহমদের শ্রেষ্ঠ কাব্যগ্রন্থের নাম কি?",
+  "options": [
+   "সাত সাগরের মাঝি",
+   "পাখির বাসা",
+   "হাতেমতাই",
+   "নৌফেল ও হাতেম"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs43_q71",
+  "exam": 43,
+  "q": "2 log2 3 + log2 5 এর মান কত?",
+  "options": [
+   "8",
+   "2",
+   "15",
+   "10"
+  ],
+  "answer": 2,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs50_q177",
+  "exam": 50,
+  "q": "বাংলাদেশের দীর্ঘতম নদী কোনটি?",
+  "options": [
+   "পদ্মা",
+   "মেঘনা",
+   "যমুনা",
+   "ব্রহ্মপুত্র"
+  ],
+  "answer": 0,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs43_q32",
+  "exam": 43,
+  "q": "'মুসলিম সাহিত্য সমাজ' প্রতিষ্ঠিত হয়",
+  "options": [
+   "১৯ ফেব্রুয়ারি ১৯২৬",
+   "১৯ জানুয়ারি ১৯২৬",
+   "১৯ মার্চ ১৯২৬",
+   "২৬ মার্চ ১৯২৭"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs43_q33",
+  "exam": 43,
+  "q": "‘আমার দেখা রাজনীতির পঞ্চাশ বছর’ কার লেখা?",
+  "options": [
+   "এস. ওয়াজেদ আলী",
+   "আবুল হাসেম",
+   "আবুল মনসুর আহমদ",
+   "আবুল হুসেন"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs35_q94",
+  "exam": 35,
+  "q": "মানুষের কোন ক্রিয়া নীতিবিদ্যার আলোচ্য বিষয়?",
+  "options": [
+   "ঐচ্ছিক ক্রিয়া",
+   "অনৈচ্ছিক ক্রিয়া",
+   "ইচ্ছা নিরপেক্ষ ক্রিয়া",
+   "ক ও গ নামক ক্রিয়া"
+  ],
+  "answer": 0,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs35_q96",
+  "exam": 35,
+  "q": "সামাজিক মূল্যবোধের ভিত্তি কী?",
+  "options": [
+   "আইনের শাসন",
+   "নৈতিকতা",
+   "সাম্য",
+   "উপরের সবগুলো"
+  ],
+  "answer": 3,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs48_q53",
+  "exam": 48,
+  "q": "সাভারে অবস্থিত জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+  "options": [
+   "হামিদুর রহমান",
+   "সৈয়দ মাইনুল হোসেন",
+   "মাজহারুল ইসলাম",
+   "নিতুন কুণ্ডু"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs48_q90",
+  "exam": 48,
+  "q": "ধারাটির পরবর্তী সংখ্যাটি কত? ৩, ৭, ১৫, ৩১, ৬৩, .....?",
+  "options": [
+   "৯৫",
+   "১০৮",
+   "১২৭",
+   "১৩৫"
+  ],
+  "answer": 2,
+  "topic": "mental/numerical"
+ },
+ {
+  "ref": "bcs40_q126",
+  "exam": 40,
+  "q": "Identify the word which is spelt incorrectly :",
+  "options": [
+   "consciencious",
+   "perseverance",
+   "convalescence",
+   "maintenance"
+  ],
+  "answer": 0,
+  "topic": "english/spelling"
+ },
+ {
+  "ref": "bcs47_q181",
+  "exam": 47,
+  "q": "একজন ব্যক্তি ৪ মাইল উত্তরে, ১২ মাইল পূর্বে এবং তারপরে ১২ মাইল উত্তরে ভ্রমণ করেন। তিনি শুরুর বিন্দু থেকে কত দূরে আছেন?",
+  "options": [
+   "২৮ মাইল",
+   "২৪ মাইল",
+   "২১ মাইল",
+   "২০ মাইল"
+  ],
+  "answer": 3,
+  "topic": "mental/problem-solving"
+ },
+ {
+  "ref": "bcs45_q71",
+  "exam": 45,
+  "q": "x2y + xy2 এবং x2 + xy রাশিদ্বয়ের ল.সা.গু এবং গ.সা.গু এর গুণফল কত?",
+  "options": [
+   "x2y2(x + y)",
+   "xy(x2 + y2)",
+   "x2y(x + y)2",
+   "xy2(x2 + y)"
+  ],
+  "answer": 2,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs38_q24",
+  "exam": 38,
+  "q": "“সূর্য” শব্দের সমার্থক শব্দ কোনটি ?",
+  "options": [
+   "অর্ণব",
+   "অর্ক",
+   "প্রসূন",
+   "পল্লব"
+  ],
+  "answer": 1,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs48_q22",
+  "exam": 48,
+  "q": "The word 'Omnivorous' means:",
+  "options": [
+   "Eating all types of food",
+   "Eating only meat",
+   "Eating only grass and plants",
+   "Eating only insects"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs48_q38",
+  "exam": 48,
+  "q": "The synonym of 'Competent' is:",
+  "options": [
+   "Capable",
+   "Clumsy",
+   "Careless",
+   "Complacent"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs31_q86",
+  "exam": 31,
+  "q": "যদি a + b = 2, ab = 1 হয়, তবে a এবং b এর মান যথাক্রমে-",
+  "options": [
+   "0, 2",
+   "1, 1",
+   "-1, 3",
+   "-3, -4"
+  ],
+  "answer": 1,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs49_q21",
+  "exam": 49,
+  "q": "Pick the correctly spelt word:",
+  "options": [
+   "Conscintious",
+   "Consientious",
+   "Concientious",
+   "Conscientious"
+  ],
+  "answer": 3,
+  "topic": "english/spelling"
+ },
+ {
+  "ref": "bcs26_q34",
+  "exam": 26,
+  "q": "কাজী নজরুল ইসলামের উপন্যাস কোনটি?",
+  "options": [
+   "মৃত্যুক্ষুধা",
+   "আলেয়া",
+   "ঝিলিমিলি",
+   "মধুমালা"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs48_q19",
+  "exam": 48,
+  "q": "'সূর্য' শব্দের সমার্থক শব্দ কোনটি?",
+  "options": [
+   "সুধাকর",
+   "শশাঙ্ক",
+   "মিহির",
+   "বিধু"
+  ],
+  "answer": 2,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs47_q125",
+  "exam": 47,
+  "q": "বায়ুমণ্ডলের কোন স্তরে ওজোন গ্যাসের স্তর অবস্থান করে?",
+  "options": [
+   "ট্রপোমণ্ডল",
+   "থার্মোমণ্ডল",
+   "স্ট্র্যাটোমণ্ডল",
+   "মেসোমণ্ডল"
+  ],
+  "answer": 2,
+  "topic": "geography/weather"
+ },
+ {
+  "ref": "bcs49_q43",
+  "exam": 49,
+  "q": "নিম্নোক্ত কোন ভারতীয় রাজ্যের বাংলাদেশের সাথে কোন ভূমি সীমানা নাই?",
+  "options": [
+   "নাগাল্যান্ড",
+   "মিজোরাম",
+   "মেঘালয়",
+   "আসাম"
+  ],
+  "answer": 0,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs37_q173",
+  "exam": 37,
+  "q": "কোনটি 'অগ্নি'র সমার্থক শব্দ নয়?",
+  "options": [
+   "পাবক",
+   "বহ্নি",
+   "হুতাশন",
+   "প্রজ্বলিত"
+  ],
+  "answer": 3,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs41_q81",
+  "exam": 41,
+  "q": "5x + 8.5x + 16.5x = 1 হলে, x এর মান কত?",
+  "options": [
+   "-3",
+   "-2",
+   "-1",
+   "-(1/2)"
+  ],
+  "answer": 1,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs32_q67",
+  "exam": 32,
+  "q": "কোন জেলায় চা বাগান বেশি?",
+  "options": [
+   "সিলেট",
+   "হবিগঞ্জ",
+   "মৌলভীবাজার",
+   "বান্দরবান"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs48_q71",
+  "exam": 48,
+  "q": "মানবাধিকার সংস্থা অ্যামনেস্টি ইন্টারন্যাশনাল (Amnesty International)-এর সদর দপ্তর কোথায়?",
+  "options": [
+   "লন্ডন",
+   "প্যারিস",
+   "জেনেভা",
+   "নিউইয়র্ক"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs30_q83",
+  "exam": 30,
+  "q": "গ্রিন হাউজ ইফেক্টের পরিণতিতে বাংলাদেশের সবচেয়ে গুরুতর ক্ষতি কী হবে?",
+  "options": [
+   "বৃষ্টিপাত কমে যাবে",
+   "নিম্নভূমি নিমজ্জিত হবে",
+   "উত্তাপ অনেক বেড়ে যাবে",
+   "সাইক্লোনের প্রবণতা বাড়বে"
+  ],
+  "answer": 1,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs47_q174",
+  "exam": 47,
+  "q": "A = {x ∈ IN : 2 < x ≤ 6} এবং B = {x ∈ IN : x জোড় সংখ্যা এবং x ≤ 8} হলে A ∩ B এর মান কত?",
+  "options": [
+   "{3, 2}",
+   "{4, 6}",
+   "{5, 6}",
+   "{4, 8}"
+  ],
+  "answer": 1,
+  "topic": "math/sets"
+ },
+ {
+  "ref": "bcs40_q194",
+  "exam": 40,
+  "q": "যদি চ × G = ৮২ হয়, তবে J × ট = ?",
+  "options": [
+   "১২০",
+   "৯২",
+   "১১৫",
+   "১১০"
+  ],
+  "answer": 3,
+  "topic": "mental/verbal"
+ },
+ {
+  "ref": "bcs47_q15",
+  "exam": 47,
+  "q": "'গড্ডলিকা প্রবাহ' বাগ্ ধারার 'গড্ডল' শব্দের অর্থ কী?",
+  "options": [
+   "নদী",
+   "স্রোত",
+   "ভেড়া",
+   "মশা"
+  ],
+  "answer": 2,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs44_q13",
+  "exam": 44,
+  "q": "শুদ্ধ বানান কোনটি?",
+  "options": [
+   "মুমুর্ষু",
+   "মূমুর্ষূ",
+   "মুমূর্ষু",
+   "মূমূর্ষ"
+  ],
+  "answer": 2,
+  "topic": "bangla/spelling"
+ },
+ {
+  "ref": "bcs43_q72",
+  "exam": 43,
+  "q": "(x - 2)/(x - 1) + 1/(x - 1) - 2 = 0 এর সমাধান কোনটি?",
+  "options": [
+   "{∅}",
+   "{1}",
+   "{-1}",
+   "{2}"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs40_q58",
+  "exam": 40,
+  "q": "দীনবন্ধু মিত্রের 'নীলদর্পণ' নাটকটি ইংরেজিতে অনুবাদ করেন কে?",
+  "options": [
+   "প্যারীচাঁদ মিত্র",
+   "মাইকেল মধুসূদন দত্ত",
+   "প্রমথ চৌধুরী",
+   "দ্বিজেন্দ্রলাল রায়"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs40_q59",
+  "exam": 40,
+  "q": "সকালে উঠিয়া আমি মনে মনে বলি, সারাদিন আমি যেন ভালো হয়ে চলি -চরণ দুটির রচয়িতা কে?",
+  "options": [
+   "চণ্ডীচরণ মুনশী",
+   "কাজী নজরুল ইসলাম",
+   "রবীন্দ্রনাথ ঠাকুর",
+   "মদনমোহন তর্কালঙ্কার"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs40_q73",
+  "exam": 40,
+  "q": "'একুশে ফেব্রুয়ারি' বিখ্যাত গানটির সুরকার কে?",
+  "options": [
+   "সুবীর সাহা",
+   "সুধীর দাস",
+   "আলতাফ মাহমুদ",
+   "আলতাফ মামুন"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs44_q107",
+  "exam": 44,
+  "q": "নিচের কোন ডিভাইসটি ইনপুট ও আউটপুট ডিভাইস হিসাবে কাজ করে?",
+  "options": [
+   "Scanner",
+   "Mouse",
+   "Touch Screen",
+   "Projector"
+  ],
+  "answer": 2,
+  "topic": "ict/hardware"
+ },
+ {
+  "ref": "bcs36_q160",
+  "exam": 36,
+  "q": "সার্ক প্রতিষ্ঠিত হয় -",
+  "options": [
+   "১৯৮২",
+   "১৯৮৫",
+   "১৯৮৪",
+   "১৯৮৩"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs48_q4",
+  "exam": 48,
+  "q": "নিচের কোনটি করণ কারকে শূন্য বিভক্তি?",
+  "options": [
+   "ডাক্তার ডাকো",
+   "ঘোড়াকে চাবুক মারো",
+   "তিনি চোখে দেখেন না",
+   "আকাশ মেঘে ঢাকা"
+  ],
+  "answer": 1,
+  "topic": "bangla/prefix-case"
+ },
+ {
+  "ref": "bcs43_q39",
+  "exam": 43,
+  "q": "Which gender is the word 'orphan'?",
+  "options": [
+   "neuter",
+   "feminine",
+   "common",
+   "masculine"
+  ],
+  "answer": 2,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs43_q87",
+  "exam": 43,
+  "q": "জারণ প্রক্রিয়া সম্পন্ন হয়-",
+  "options": [
+   "অ্যানোডে",
+   "ক্যাথোডে",
+   "অ্যানোড এবং ক্যাথোড উভয়টিতে",
+   "বর্ণিত কোনটিতেই নয়"
+  ],
+  "answer": 0,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs44_q152",
+  "exam": 44,
+  "q": "বাংলাদেশে জুম চাষ কোথায় হয়?",
+  "options": [
+   "বান্দরবান",
+   "ময়মনসিংহ",
+   "রাজশাহী",
+   "দিনাজপুর"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs40_q31",
+  "exam": 40,
+  "q": "আওয়ামী লীগের ৬-দফা পেশ করা হয়েছিলো",
+  "options": [
+   "১৯৬৬ সালে",
+   "১৯৬৭ সালে",
+   "১৯৬৮ সালে",
+   "১৯৬৯ সালে"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs37_q34",
+  "exam": 37,
+  "q": "বাংলাদেশের দীর্ঘতম নদী কোনটি?",
+  "options": [
+   "মেঘনা",
+   "যমুনা",
+   "পদ্মা",
+   "কর্ণফুলী"
+  ],
+  "answer": 0,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs34_q56",
+  "exam": 34,
+  "q": "Maiden speech means-",
+  "options": [
+   "First speech",
+   "Middle speech",
+   "Maid servant's speech",
+   "Final speech"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs28_q48",
+  "exam": 28,
+  "q": "The verb of the word 'short' is-",
+  "options": [
+   "enshort",
+   "shorten",
+   "shorted",
+   "shorting"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs29_q36",
+  "exam": 29,
+  "q": "আইএলও-র সদর দপ্তর কোথায় অবস্থিত?",
+  "options": [
+   "লন্ডন",
+   "জেনেভা",
+   "নিউইয়র্ক",
+   "দিল্লী"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs44_q133",
+  "exam": 44,
+  "q": "বাংলার সর্বপ্রাচীন জনপদের নাম কী?",
+  "options": [
+   "পুণ্ড্রু",
+   "তাম্রলিপ্ত",
+   "গৌড়",
+   "হরিকেল"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/ancient"
+ },
+ {
+  "ref": "bcs45_q143",
+  "exam": 45,
+  "q": "বাংলাদেশ সরকারী কর্ম কমিশন কবে গঠিত হয়?",
+  "options": [
+   "৬ এপ্রিল ১৯৭২",
+   "৭ এপ্রিল ১৯৭২",
+   "৮ এপ্রিল ১৯৭২",
+   "৯ এপ্রিল ১৯৭২"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs39_q5",
+  "exam": 39,
+  "q": "মুক্তিযুদ্ধভিত্তিক উপন্যাস 'আগুনের পরশমণি' কার রচনা?",
+  "options": [
+   "আমজাদ হোসেন",
+   "হুমায়ূন আহমেদ",
+   "শওকত ওসমান",
+   "সৈয়দ শামসুল হক"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs39_q6",
+  "exam": 39,
+  "q": "'জীবন থেকে নেয়া' চলচ্চিত্রটির পরিচালক কে?",
+  "options": [
+   "আমজাদ হোসেন",
+   "আলমগীর",
+   "জহির রায়হান",
+   "সুভাষ দত্ত"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs37_q75",
+  "exam": 37,
+  "q": "চীনের জিনজিয়াং প্রদেশে বসবাসকারী প্রধান মুসলিম সম্প্রদায়ের নাম কি?",
+  "options": [
+   "তুর্কমেন",
+   "উইঘুর",
+   "তাজিক",
+   "কাজাখ"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs48_q17",
+  "exam": 48,
+  "q": "'অর্ধচন্দ্র' বাগধারাটির অর্থ কী?",
+  "options": [
+   "অমাবস্যা",
+   "গলাধাক্কা দেওয়া",
+   "চিরতরে বিদায়",
+   "একাদশী"
+  ],
+  "answer": 1,
+  "topic": "bangla/idioms"
+ },
+ {
+  "ref": "bcs35_q45",
+  "exam": 35,
+  "q": "কার্টাগেনা প্রটোকল হচ্ছে ----",
+  "options": [
+   "জাতিসংঘের যুদ্ধ মোকাবেলা সংক্রান্ত চুক্তি",
+   "জাতিসংঘের শিশু অধিকার বিষয়ক চুক্তি",
+   "জাতিসংঘের নারী অধিকার বিষয়ক প্রটোকল",
+   "জাতিসংঘের জৈব নিরাপত্তা বিষয়ক চুক্তি"
+  ],
+  "answer": 3,
+  "topic": "intl-affairs/climate-treaties"
+ },
+ {
+  "ref": "bcs27_q21",
+  "exam": 27,
+  "q": "Which is the noun form of the word 'beautiful'?",
+  "options": [
+   "Beauty",
+   "Beautify",
+   "Beauteous",
+   "Beautifully"
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs27_q23",
+  "exam": 27,
+  "q": "Identify the imperative sentence.",
+  "options": [
+   "I shall go to college",
+   "Matin is singing a song",
+   "Stand up",
+   "It has been raining since morning"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs42_q2",
+  "exam": 42,
+  "q": "Identify the word that remains the same in plural form.",
+  "options": [
+   "deer",
+   "horse",
+   "elephant",
+   "tiger"
+  ],
+  "answer": 0,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs27_q68",
+  "exam": 27,
+  "q": "বাংলাদেশ কত সালে ইসলামী সম্মেলন সংস্থার সদস্যপদ লাভ করে?",
+  "options": [
+   "১৯৭২ সালে",
+   "১৯৭৩ সালে",
+   "১৯৭৪ সালে",
+   "১৯৭৫ সালে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs50_q12",
+  "exam": 50,
+  "q": "জসীমউদ্দিনের 'কবর' কবিতাটি কোন্ পত্রিকায় প্রথম প্রকাশিত হয়?",
+  "options": [
+   "তত্ত্ব-বোধিনী",
+   "ধূমকেতু",
+   "কালি ও কলম",
+   "কল্লোল"
+  ],
+  "answer": 3,
+  "topic": "bangla/magazines-war"
+ },
+ {
+  "ref": "bcs45_q141",
+  "exam": 45,
+  "q": "মহান মুক্তিযুদ্ধের সময় ঢাকা শহর কোন্ সেক্টরের অন্তভুর্ক্ত ছিল?",
+  "options": [
+   "২ (দুই) নম্বর",
+   "৩ (তিন) নম্বর",
+   "৪ (চার) নম্বর",
+   "৫ (পাঁচ) নম্বর"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs38_q87",
+  "exam": 38,
+  "q": "logx(1/8)= -2 হলে, x = কত?",
+  "options": [
+   "2",
+   "√2",
+   "2√2",
+   "4"
+  ],
+  "answer": 2,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs43_q136",
+  "exam": 43,
+  "q": "বাংলার প্রাচীন জনপদ কোনটি?",
+  "options": [
+   "পুণ্ড্র",
+   "তাম্রলিপ্ত",
+   "গৌড়",
+   "হরিকেল"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/ancient"
+ },
+ {
+  "ref": "bcs38_q4",
+  "exam": 38,
+  "q": "'নদী ও নারী' উপন্যাসের রচয়িতা কে?",
+  "options": [
+   "কাজী আবদুল ওদুদ",
+   "আবুল ফজদ",
+   "রশীদ করিম",
+   "হুমায়ুন কবির"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs38_q7",
+  "exam": 38,
+  "q": "কাজী নজরুল ইসলামের ‘অগ্নি-বীণা’ কাব্যের প্রথম কবিতা কোনটি?",
+  "options": [
+   "আগমনী",
+   "কোরবানী",
+   "প্রলয়োল্লাস",
+   "বিদ্রোহী"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs38_q35",
+  "exam": 38,
+  "q": "কোনটি বিদ্যাসাগরের আত্মজীবনীমূলক লেখা?",
+  "options": [
+   "আত্মচরিত",
+   "আত্মকথা",
+   "আত্মজিজ্ঞাসা",
+   "আমার কথা"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs35_q1",
+  "exam": 35,
+  "q": "'সোয়াচ অব নো গ্রাউন্ড' কোথায় অবস্থিত?",
+  "options": [
+   "যমুনা নদীতে",
+   "মেঘনার মোহনায়",
+   "বঙ্গোপসাগরে",
+   "সন্দ্বীপ চ্যানেল"
+  ],
+  "answer": 2,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs31_q42",
+  "exam": 31,
+  "q": "বাংলাদেশের লোকশিল্প জাদুঘর কোথায় অবস্থিত?",
+  "options": [
+   "ময়নামতি",
+   "সোনারগাঁ",
+   "ঢাকা",
+   "পাহাড়পুর"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/culture"
+ },
+ {
+  "ref": "bcs45_q37",
+  "exam": 45,
+  "q": "The phrase 'Achilles heel' means–",
+  "options": [
+   "a strong point",
+   "a strong solution",
+   "a weak point",
+   "a permanent solution"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs45_q45",
+  "exam": 45,
+  "q": "I can't put up with him anymore. Here, \"put up with\" means:",
+  "options": [
+   "To protect",
+   "To terminate",
+   "To tolerate",
+   "To prevent"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs45_q50",
+  "exam": 45,
+  "q": "What may be considered courteous in one culture may be arrogant in another. Here the underlined word, ''arrogant'' means—",
+  "options": [
+   "rude",
+   "gracious",
+   "coarse",
+   "pretentious"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs41_q83",
+  "exam": 41,
+  "q": "a + b = 7 এবং ab = 12 হলে, 1/a2 + 1/b2 এর মান কত?",
+  "options": [
+   "3/25",
+   "25/144",
+   "31/144",
+   "11/49"
+  ],
+  "answer": 1,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs48_q70",
+  "exam": 48,
+  "q": "জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?",
+  "options": [
+   "উ থান্ট",
+   "দগ হ্যামারশোল্ড",
+   "ট্রিগভে লি",
+   "কুর্ট ওয়াল্ডহেইম"
+  ],
+  "answer": 2,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs41_q91",
+  "exam": 41,
+  "q": "কোনটি পানিতে দ্রবীভূত হয় না?",
+  "options": [
+   "গ্লিসারিন",
+   "ফিটকিরি",
+   "সোডিয়াম ক্লোরাইড",
+   "ক্যালসিয়াম কার্বোনেট"
+  ],
+  "answer": 3,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs37_q28",
+  "exam": 37,
+  "q": "বস্তুর ওজন কোথায় সবচেয়ে বেশি?",
+  "options": [
+   "মেরু অঞ্চলে",
+   "বিষুব অঞ্চলে",
+   "পাহাড়ের ওপর",
+   "পৃথিবীর কেন্দ্রে"
+  ],
+  "answer": 0,
+  "topic": "geography/lat-long"
+ },
+ {
+  "ref": "bcs42_q67",
+  "exam": 42,
+  "q": "বাংলাদেশে প্রধান বীজ উৎপাদনকারী সরকারি প্রতিষ্ঠান -",
+  "options": [
+   "BARI",
+   "BRRI",
+   "BADC",
+   "BINA"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs45_q8",
+  "exam": 45,
+  "q": "'তাম্বুলিক' শব্দের সমার্থক নয় কোনটি?",
+  "options": [
+   "পান-ব্যবসায়ী",
+   "পর্ণকার",
+   "তামসিক",
+   "বারুই"
+  ],
+  "answer": 2,
+  "topic": "bangla/synonyms"
+ },
+ {
+  "ref": "bcs44_q136",
+  "exam": 44,
+  "q": "মুজিবনগর সরকারের ত্রাণ ও পুনর্বাসন মন্ত্রী কে ছিলেন?",
+  "options": [
+   "তাজউদ্দিন আহমেদ",
+   "এ এইচ এম কামরুজ্জামান",
+   "সৈয়দ নজরুল ইসলাম",
+   "এম মনসুর আলী"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs44_q176",
+  "exam": 44,
+  "q": "মহান মুক্তিযুদ্ধ চলাকালীন 'কনসার্ট ফর বাংলাদেশ’ (Concert for Bangladesh) কোথায় অনুষ্ঠিত হয়েছিল?",
+  "options": [
+   "নিউইয়র্ক",
+   "বোস্টন",
+   "লন্ডন",
+   "ক্যানবেরা"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs44_q125",
+  "exam": 44,
+  "q": "প্রশ্ন-চিহ্নিত স্থানে কোন সংখ্যা বসবে?",
+  "options": [
+   "৬৪",
+   "৬৬",
+   "৬৮",
+   "৭২"
+  ],
+  "answer": 2,
+  "topic": "mental/numerical"
+ },
+ {
+  "ref": "bcs45_q185",
+  "exam": 45,
+  "q": "বাংলাদেশে সিডর কখন আঘাত হানে?",
+  "options": [
+   "১৫ নভেম্বর ২০০৭",
+   "১৬ নভেম্বর ২০০৭",
+   "১৭ নভেম্বর ২০০৭",
+   "১৮ নভেম্বর ২০০৭"
+  ],
+  "answer": 0,
+  "topic": "geography/disaster"
+ },
+ {
+  "ref": "bcs37_q172",
+  "exam": 37,
+  "q": "মুহাম্মদ আবদুল হাই রচিত ধ্বনিবিজ্ঞান বিষয়ক গ্রন্থের নাম কী?",
+  "options": [
+   "বাংলা ধ্বনিবিজ্ঞান",
+   "আধুনিক বাংলা ধ্বনিবিজ্ঞান",
+   "ধ্বনিবিজ্ঞানের কথা",
+   "ধ্বনিবিজ্ঞান ও বাংলা ধ্বনিতত্ত্ব"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs14_q93",
+  "exam": 14,
+  "q": "What is the full name of the great American short story writer O’Henry?",
+  "options": [
+   "Walt Whitman",
+   "William Sydney Porter",
+   "Marjorie Kinnan Rawlings",
+   "Mark Twain"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q138",
+  "exam": 44,
+  "q": "বাংলার প্রথম স্বাধীন নবাব কে ছিলেন?",
+  "options": [
+   "শশাঙ্ক",
+   "মুর্শিদ কু লি খান",
+   "সিরাজউদ্দৌলা",
+   "আব্বাস আলী মীর্জা"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs44_q143",
+  "exam": 44,
+  "q": "বঙ্গভঙ্গের কারণে কোন নতুন প্রদেশ সৃষ্টি হয়েছিল?",
+  "options": [
+   "পূর্ববঙ্গ ও বিহার",
+   "পূর্ববঙ্গ ও আসাম",
+   "পূর্ববঙ্গ ও উড়িষ্যা",
+   "পূর্ববঙ্গ ও পশ্চিমবঙ্গ"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs37_q44",
+  "exam": 37,
+  "q": "১৯৫৪ সালে পূর্ব পাকিস্তান প্রাদেশিক পরিষদ নির্বাচনে যুক্তফ্রন্টের প্রতীক ছিল -",
+  "options": [
+   "ধানের শীষ",
+   "নৌকা",
+   "লাঙল",
+   "বাইসাইকেল"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs35_q98",
+  "exam": 35,
+  "q": "সহস্রাব্দ উন্নয়ন লক্ষ্য (Millennium Development Goals) অর্জনে সুশাসনের কোন দিকটির উপর গুরুত্ব দেয়া হয়েছে?",
+  "options": [
+   "সুশাসনের সামাজিক দিক",
+   "সুশাসনের অর্থনৈতিক দিক",
+   "সুশাসনের মূল্যবোধের দিক",
+   "সুশাসনের গণতান্ত্রিক দিক"
+  ],
+  "answer": 0,
+  "topic": "ethics/development"
+ },
+ {
+  "ref": "bcs45_q200",
+  "exam": 45,
+  "q": "সুশাসনের মূলভিত্তি-",
+  "options": [
+   "গণতন্ত্র",
+   "আমলাতন্ত্র",
+   "আইনের শাসন",
+   "মূল্যবোধ"
+  ],
+  "answer": 2,
+  "topic": "ethics/importance"
+ },
+ {
+  "ref": "bcs40_q129",
+  "exam": 40,
+  "q": "Identify the word which remains the same in its plural form :",
+  "options": [
+   "aircraft",
+   "intention",
+   "mouse",
+   "thesis"
+  ],
+  "answer": 0,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs49_q42",
+  "exam": 49,
+  "q": "বাংলাদেশের জাতীয় দিবস কোনটি?",
+  "options": [
+   "২৬ মার্চ",
+   "২১ ফেব্রুয়ারি",
+   "১৬ ডিসেম্বর",
+   "৫ আগস্ট"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/culture"
+ },
+ {
+  "ref": "bcs44_q40",
+  "exam": 44,
+  "q": "The word 'equivocation' refers to -",
+  "options": [
+   "stating like an author",
+   "two contradictory things in the same statement",
+   "free expression of opinions",
+   "a true statement"
+  ],
+  "answer": 1,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs44_q64",
+  "exam": 44,
+  "q": "'To get along with' means—",
+  "options": [
+   "to adjust",
+   "to interest",
+   "to accompany",
+   "to walk"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs40_q117",
+  "exam": 40,
+  "q": "অ্যানোডে কোন বিক্রিয়া সম্পন্ন হয়?",
+  "options": [
+   "জারণ",
+   "বিজারণ",
+   "প্রশমন",
+   "পানি যোজন"
+  ],
+  "answer": 0,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs36_q34",
+  "exam": 36,
+  "q": "'আমি কিংবদন্তীর কথা বলছি' ----কবিতাটি কার লেখা?",
+  "options": [
+   "শামসুর রাহমান",
+   "আল মাহমুদ",
+   "আবুল ফজল",
+   "আবু জাফর ওবায়দুল্লাহ"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs42_q79",
+  "exam": 42,
+  "q": "বৃত্তের ব্যাস চারগুণ বৃদ্ধি করলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+  "options": [
+   "৪",
+   "৮",
+   "১২",
+   "১৬"
+  ],
+  "answer": 3,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs29_q34",
+  "exam": 29,
+  "q": "বঙ্গভঙ্গের সময় ভারতের গভর্নর জেনারেল কে ছিলেন?",
+  "options": [
+   "লর্ড কার্জন",
+   "লর্ড ওয়েলেসলি",
+   "লর্ড ডালহৌসি",
+   "লর্ড মাউন্টব্যাটেন"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs40_q14",
+  "exam": 40,
+  "q": "বাংলাদেশ জাতিসংঘের -",
+  "options": [
+   "১৪৬ তম সদস্য",
+   "১৩৬ তম সদস্য",
+   "১২৬ তম সদস্য",
+   "১১৬ তম সদস্য"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs22_q46",
+  "exam": 22,
+  "q": "x+y = 12 এবং x-y = 2 হলে xy - এর মান কত?",
+  "options": [
+   "35",
+   "140",
+   "70",
+   "144"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs46_q104",
+  "exam": 46,
+  "q": "আলেপ্পো শহরটি কোন দেশে অবস্থিত?",
+  "options": [
+   "ইরান",
+   "ইরাক",
+   "জর্ডান",
+   "সিরিয়া"
+  ],
+  "answer": 3,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs36_q119",
+  "exam": 36,
+  "q": "সর্বদলীয় কেন্দ্রীয় রাষ্ট্রভাষা সংগ্রাম পরিষদ গঠিত হয়?",
+  "options": [
+   "৩১ জানুয়ারি ১৯৫২",
+   "২ফেব্রুয়ারি ১৯৫২",
+   "১৮ফেব্রুয়ারি ১৯৫২",
+   "২০ জানুয়ারি ১৯৫২"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs36_q120",
+  "exam": 36,
+  "q": "৬ দফা দাবি পেশ করা হয় :",
+  "options": [
+   "১৯৭০ সালে",
+   "১৯৬৬ সালে",
+   "১৯৬৫ সালে",
+   "১৯৬৯ সালে"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs43_q123",
+  "exam": 43,
+  "q": "প্রশ্নবোধক চিহ্নিত স্থানে কোন সংখ্যা বসবে?",
+  "options": [
+   "20",
+   "26",
+   "30",
+   "25"
+  ],
+  "answer": 1,
+  "topic": "mental/numerical"
+ },
+ {
+  "ref": "bcs41_q147",
+  "exam": 41,
+  "q": "বাংলার সর্বপ্রাচীন জনপদের নাম কী?",
+  "options": [
+   "পুন্ড্রু",
+   "তাম্রলিপ্তি",
+   "গৌড়",
+   "হরিকেল"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/ancient"
+ },
+ {
+  "ref": "bcs40_q170",
+  "exam": 40,
+  "q": "নিচের কোনটি একই সাথে ইনপুট ও আউটপুট হিসেবে কাজ করে?",
+  "options": [
+   "Mouse",
+   "Microphone",
+   "Touch Screen",
+   "Printer"
+  ],
+  "answer": 2,
+  "topic": "ict/hardware"
+ },
+ {
+  "ref": "bcs43_q73",
+  "exam": 43,
+  "q": "A = {x ∈ IN | 2 < x ≤ 8} B = {x ∈ IN | x বিজোড় এবং x ≤ 9} হলে, A ∩ B = কত?",
+  "options": [
+   "{3, 5, 8}",
+   "{4, 5, 7}",
+   "{3, 4, 5}",
+   "{3, 5, 7}"
+  ],
+  "answer": 3,
+  "topic": "math/sets"
+ },
+ {
+  "ref": "bcs43_q38",
+  "exam": 43,
+  "q": "The phrase 'dog days' means-",
+  "options": [
+   "hot weather",
+   "cold shower",
+   "rain-soaked streets",
+   "ice storm"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs43_q61",
+  "exam": 43,
+  "q": "Identify the correct synonym for the word 'magnanimous'.",
+  "options": [
+   "unkind",
+   "generous",
+   "revengeful",
+   "friendly"
+  ],
+  "answer": 1,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs50_q33",
+  "exam": 50,
+  "q": "In which of these poems did Matthew Arnold express a pessimistic worldview, reflecting on a world full of conflicts and lacking in joy, evincing an implicit criticism of Victorian era's aggressive spirit?",
+  "options": [
+   "Scholar Gipsy",
+   "Dover Beach",
+   "Rugby Chapel",
+   "Immortality"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q35",
+  "exam": 50,
+  "q": "The killing of albatross in The Rime of the Ancient Mariner was indicative of -",
+  "options": [
+   "a trigger-happy Mariner",
+   "the essential irrationality of man",
+   "a superstitious Mariner",
+   "the Mariner as a skillful fowler"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q36",
+  "exam": 50,
+  "q": "Which novel chronicles intense, destructive love fueling multigenerational cruelty & obsession?",
+  "options": [
+   "Jane Eyre",
+   "Emma",
+   "Wuthering Heights",
+   "Persuasion"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q38",
+  "exam": 50,
+  "q": "In William Shakespeare's play As You Like It, the Seven Ages of Man speech was delivered by-",
+  "options": [
+   "Oliver",
+   "Orlando",
+   "Jaques",
+   "Rosalind"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q43",
+  "exam": 50,
+  "q": "Themes like racial prejudice, oppressive power dynamics, unbridgeable gulf between Eastern & Western cultures, etc. are best exemplified in-",
+  "options": [
+   "Shadow of the Moon by MM Kaye",
+   "Bhowani Junction by John Masters",
+   "Kim by Rudyard Kipling",
+   "A Passage to India by EM Forster"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q47",
+  "exam": 50,
+  "q": "'Let me not to the marriage of true minds/Admit impediments; love is not love/Which alters when it alteration finds'. Lines taken from a sonnet by _____.",
+  "options": [
+   "Spencer",
+   "Petrarch",
+   "Shakespeare",
+   "Donne"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q50",
+  "exam": 50,
+  "q": "In Gulliver's Travels, which of these traits Swift does not show in his depiction of the land of the Lilliput?",
+  "options": [
+   "pride",
+   "lies",
+   "peace & wisdom",
+   "silly rules"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q52",
+  "exam": 50,
+  "q": "The lines 'A Book of Verses underneath the Bough,/A Jug of Wine, a Loaf of Bread -and Thou/ Beside me singing in the Wilderness... 'are taken from a famous translation work by-",
+  "options": [
+   "Scott Fitzgerald",
+   "Edward Fitzgerald",
+   "William Fitzgerald",
+   "Gerald Fitzgerald"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q54",
+  "exam": 50,
+  "q": "Which play is filled with nonsensical conversations, meaningless dialogues, and characters who often become forgetful?",
+  "options": [
+   "Pygmalion",
+   "The Skin Game",
+   "Waiting for Godot",
+   "Candida"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q56",
+  "exam": 50,
+  "q": "'Poetry is the spontaneous overflow of powerful feeling: it takes its origin from emotion recollected in tranquillity' is a statement ascribed to-",
+  "options": [
+   "Coleridge",
+   "William Wordsworth",
+   "TS Eliot",
+   "IA Richards"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs50_q57",
+  "exam": 50,
+  "q": "Which of these works contains a defence of the right of freedom of speech and expression?",
+  "options": [
+   "Holy Living and Holy Dying",
+   "Areopagitica",
+   "Religio Medici",
+   "A Free Man's Worship"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs40_q19",
+  "exam": 40,
+  "q": "বাংলাদেশের কোন বনভূমি শালবৃক্ষের জন্য বিখ্যাত?",
+  "options": [
+   "সিলেটের বনভূমি",
+   "পার্বত্য চট্রগ্রামের বনভূমি",
+   "ভাওয়াল ও মধুপুরের বনভূমি",
+   "খুলনা, বরিশাল ও পটুয়াখালীর বনভূমি"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs40_q38",
+  "exam": 40,
+  "q": "বাংলাদেশে সবচেয়ে বেশি পাট উৎপন্ন হয় কোন জেলায়?",
+  "options": [
+   "ফরিদপুর",
+   "রংপুর",
+   "জামালপুর",
+   "শেরপুর"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs45_q49",
+  "exam": 45,
+  "q": "This could have worked if I _______ been more far-sighted.",
+  "options": [
+   "have",
+   "had",
+   "might",
+   "would"
+  ],
+  "answer": 1,
+  "topic": "english/blanks"
+ },
+ {
+  "ref": "bcs45_q59",
+  "exam": 45,
+  "q": "No one can______ that he is clever.",
+  "options": [
+   "defy",
+   "deny",
+   "admire",
+   "denounce"
+  ],
+  "answer": 1,
+  "topic": "english/blanks"
+ },
+ {
+  "ref": "bcs32_q23",
+  "exam": 32,
+  "q": "বৃত্তের ব্যাস তিনগুণ বৃদ্ধি পেলে ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে?",
+  "options": [
+   "৩ গুণ",
+   "৯ গুণ",
+   "১২ গুণ",
+   "১৬ গুণ"
+  ],
+  "answer": 1,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs44_q25",
+  "exam": 44,
+  "q": "'আমার সন্তান যেন থাকে দুধেভাতে।'—এই মনোবাঞ্ছাটি কার?",
+  "options": [
+   "ভবানন্দের",
+   "ভাঁড়ুদত্তের",
+   "ঈশ্বরী পাটুনীর",
+   "ফুল্লরার"
+  ],
+  "answer": 2,
+  "topic": "bangla/medieval"
+ },
+ {
+  "ref": "bcs31_q32",
+  "exam": 31,
+  "q": "Choose the correct spelt word :",
+  "options": [
+   "Accilerate",
+   "Accelerate",
+   "Accelerrate",
+   "Accilarate"
+  ],
+  "answer": 1,
+  "topic": "english/spelling"
+ },
+ {
+  "ref": "bcs31_q33",
+  "exam": 31,
+  "q": "Choose the correct spelt word :",
+  "options": [
+   "Tsunami",
+   "Sunami",
+   "suname",
+   "Sunamee"
+  ],
+  "answer": 0,
+  "topic": "english/spelling"
+ },
+ {
+  "ref": "bcs48_q86",
+  "exam": 48,
+  "q": "ক একটি কাজ ১০ দিনে এবং খ তা ১৫ দিনে করতে পারে। তারা একত্রে কাজটি কত দিনে শেষ করতে পারবে?",
+  "options": [
+   "৫ দিন",
+   "৬ দিন",
+   "৭ দিন",
+   "৮ দিন"
+  ],
+  "answer": 1,
+  "topic": "math/ratio"
+ },
+ {
+  "ref": "bcs30_q99",
+  "exam": 30,
+  "q": "স্টিফেন হকিন্স বিশ্বের একজন অতিশয় বিখ্যাত-",
+  "options": [
+   "দার্শনিক",
+   "পদার্থবিদ",
+   "কবি",
+   "রসায়নবিদ"
+  ],
+  "answer": 1,
+  "topic": "science/atom-space"
+ },
+ {
+  "ref": "bcs45_q96",
+  "exam": 45,
+  "q": "উড়োজাহাজের গতি নির্ণায়ক যন্ত্রের নাম কী?",
+  "options": [
+   "ট্যাকোমিটার",
+   "অ্যালটিমিটার",
+   "ওডোমিটার",
+   "অডিওমিটার"
+  ],
+  "answer": 0,
+  "topic": "science/heat-force"
+ },
+ {
+  "ref": "bcs42_q61",
+  "exam": 42,
+  "q": "‘সাবাস বাংলাদেশ’ ভাস্কর্যটির স্থপতি কে?",
+  "options": [
+   "হামিদুজ্জামান খান",
+   "রবিউল হুসাইন",
+   "আব্দুর রাজ্জাক",
+   "নিতুন কুণ্ডু"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs42_q72",
+  "exam": 42,
+  "q": "১৯৭১ সালে ‘The Concert for Bangladesh’ কোথায় অনুষ্ঠিত হয়?",
+  "options": [
+   "চট্টগ্রাম",
+   "কলকাতা",
+   "লন্ডন",
+   "নিউইয়র্ক"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs45_q14",
+  "exam": 45,
+  "q": "'সরল' শব্দের বিপরীতার্থক নয় নিচের কোনটি?",
+  "options": [
+   "কুটিল",
+   "জটিল",
+   "বক্র",
+   "গরল"
+  ],
+  "answer": 3,
+  "topic": "bangla/antonyms"
+ },
+ {
+  "ref": "bcs45_q178",
+  "exam": 45,
+  "q": "কোনটি প্রাচীন সভ্যতা?",
+  "options": [
+   "গ্রিস",
+   "মেসোপটেমিয়া",
+   "রোম",
+   "সিন্ধু"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs37_q72",
+  "exam": 37,
+  "q": "ক্রিকেটে বাংলাদেশ টেস্ট মর্যাদা পায়-",
+  "options": [
+   "১৯৯৭ সালে",
+   "১৯৯৯ সালে",
+   "২০০১ সালে",
+   "২০০০ সালে"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/culture"
+ },
+ {
+  "ref": "bcs38_q110",
+  "exam": 38,
+  "q": "Which one of the following words is in singular form?",
+  "options": [
+   "agenda",
+   "oases",
+   "radius",
+   "formulae"
+  ],
+  "answer": 2,
+  "topic": "english/number-gender"
+ },
+ {
+  "ref": "bcs34_q23",
+  "exam": 34,
+  "q": "সুষম খাদ্যের উপাদান কয়টি?",
+  "options": [
+   "৪ টি",
+   "৬ টি",
+   "৫ টি",
+   "৮ টি"
+  ],
+  "answer": 1,
+  "topic": "science/food"
+ },
+ {
+  "ref": "bcs34_q89",
+  "exam": 34,
+  "q": "'ঘরে বাইরে' উপন্যাসটি কার লেখা?",
+  "options": [
+   "আলাওল",
+   "কাজী দীন মহম্মদ",
+   "কাজী মোতাহের হোসেন",
+   "রবীন্দ্রনাথ ঠাকুর"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs34_q98",
+  "exam": 34,
+  "q": "'আমার ভাইয়ের রক্তে রাঙানো একুশে ফেব্রুয়ারি আমি কি ভুলিতে পারি।' এ গানের প্রথম সুরকার কে?",
+  "options": [
+   "আবদুল গাফফার চৌধুরী",
+   "আসাদ চৌধুরী",
+   "আলতাফ মাহমুদ",
+   "আবদুল লতিফ"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs12_q8",
+  "exam": 12,
+  "q": "মধুসূদন দত্ত রচিত ‘বীরাঙ্গনা’-",
+  "options": [
+   "মহাকাব্য",
+   "পত্রকাব্য",
+   "গীতিকাব্য",
+   "আখ্যানকাব্য"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs34_q70",
+  "exam": 34,
+  "q": "নিচের কোন সংস্থাটি ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস হিসাবে স্বীকৃতি দিয়েছে?",
+  "options": [
+   "UNDP",
+   "UNESCO",
+   "UNICEF",
+   "UNCTAD"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs41_q160",
+  "exam": 41,
+  "q": "বাংলাদেশ জাতীয় সংসদের প্রথম সংসদ নেতা কে?",
+  "options": [
+   "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+   "মােহাম্মদউল্লাহ",
+   "তাজউদ্দিন আহমদ",
+   "ক্যাপ্টেন এম মনসুর আলী"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs43_q151",
+  "exam": 43,
+  "q": "নিপোর্ট (NIPORT) কী ধরনের গবেষণা প্রতিষ্ঠান?",
+  "options": [
+   "জনসংখ্যা গবেষণা",
+   "নদী গবেষণা",
+   "মিঠাপানি গবেষণা",
+   "বন্দর গবেষণা"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/population"
+ },
+ {
+  "ref": "bcs41_q95",
+  "exam": 41,
+  "q": "ওজোন স্তর বায়ুমণ্ডলের কোন স্তরে অবস্থিত?",
+  "options": [
+   "স্ট্রাটোমণ্ডল",
+   "ট্রপােমণ্ডল",
+   "মেসোমণ্ডল",
+   "তাপমণ্ডল"
+  ],
+  "answer": 0,
+  "topic": "geography/weather"
+ },
+ {
+  "ref": "bcs40_q200",
+  "exam": 40,
+  "q": "একজন ব্যক্তি ভ্রমণে ৪ মাইল উত্তরে, ১২ মাইল পূর্বে , তারপর আবার ১২ মাইল উত্তরে যায় । সে শুরুর স্থান থেকে কত মাইল দূরে?",
+  "options": [
+   "১৭",
+   "২৮",
+   "২১",
+   "২০"
+  ],
+  "answer": 3,
+  "topic": "mental/problem-solving"
+ },
+ {
+  "ref": "bcs43_q197",
+  "exam": 43,
+  "q": "সুশাসনের মূল ভিত্তি কী?",
+  "options": [
+   "মূল্যবোধ",
+   "আইনের শাসন",
+   "গণতন্ত্র",
+   "আমলাতন্ত্র"
+  ],
+  "answer": 1,
+  "topic": "ethics/importance"
+ },
+ {
+  "ref": "bcs31_q52",
+  "exam": 31,
+  "q": "হাজার হ্রদের দেশ কোনটি?",
+  "options": [
+   "নরওয়ে",
+   "ফিনল্যান্ড",
+   "ইন্দোনেশিয়া",
+   "জাপান"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs39_q50",
+  "exam": 39,
+  "q": "2x²+5x+3 < 0 এর সমাধান কোনটি?",
+  "options": [
+   "-(3/2) < x < -1",
+   "-(3/2) < x < 1",
+   "-(3/2) ≤ x ≤ 1",
+   "-(3/2) < x ≤ 1"
+  ],
+  "answer": 0,
+  "topic": "math/inequality"
+ },
+ {
+  "ref": "bcs37_q139",
+  "exam": 37,
+  "q": "কোনটি মৌলিক শব্দ?",
+  "options": [
+   "মানব",
+   "গোলাপ",
+   "একাঙ্ক",
+   "ধাতব"
+  ],
+  "answer": 1,
+  "topic": "bangla/word-origin"
+ },
+ {
+  "ref": "bcs49_q23",
+  "exam": 49,
+  "q": "The novel 'Wuthering Heights' was penned by the author under the penname-",
+  "options": [
+   "Ellise Bellet",
+   "Ellis Belle",
+   "Ellis Bell",
+   "Una Elis"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs49_q30",
+  "exam": 49,
+  "q": "The play \"Englishmen for My Money\" was written by-",
+  "options": [
+   "Christopher Marlowe",
+   "Thomas Kyd",
+   "William Haughton",
+   "Ben Jonson"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs49_q31",
+  "exam": 49,
+  "q": "\"... I cannot but conclude the Bulk of your Natives, to be the most pernicious race of little odious vermin that Nature ever suffered to crawl upon the surface of the Earth\". the statement occurs in",
+  "options": [
+   "Robinson Crusoe",
+   "A Doll's House",
+   "Vanity Fair",
+   "Gulliver's Travels"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs49_q37",
+  "exam": 49,
+  "q": "\"Rubiyat of Khayyam\" is attributed to",
+  "options": [
+   "Edward FitzGerald",
+   "Scott Fitzgerald",
+   "Thomas Fitzgerald",
+   "William Fitzgerald"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs49_q39",
+  "exam": 49,
+  "q": "Who wrote \"A Vindication of the Rights of Women\"?",
+  "options": [
+   "Claire Clairmont",
+   "Marry Wollstonecraft",
+   "Mary Wollstonecraft Godwin",
+   "Mary Shelley"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q76",
+  "exam": 47,
+  "q": "'ঢাকা প্রকাশ' সাপ্তাহিক পত্রিকাটির প্রথম সম্পাদক কে?",
+  "options": [
+   "কৃষ্ণচন্দ্র মজুমদার",
+   "সিকান্দর আবু জাফর",
+   "শামসুর রাহমান",
+   "রামানন্দ চট্টোপাধ্যায়"
+  ],
+  "answer": 0,
+  "topic": "bangla/magazines-war"
+ },
+ {
+  "ref": "bcs10_q4",
+  "exam": 10,
+  "q": "‘কবর’ নাটকটির লেখক-",
+  "options": [
+   "জসীমউদ্দীন",
+   "নজরুল ইসলাম",
+   "মুনীর চৌধুরী",
+   "দ্বিজেন্দ্রলাল রায়"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs48_q25",
+  "exam": 48,
+  "q": "Change the voice: 'Who taught you French?'",
+  "options": [
+   "By whom were you taught French?",
+   "By whom was French taught to you?",
+   "Who was French taught by you?",
+   "Whom was taught French by you?"
+  ],
+  "answer": 0,
+  "topic": "english/voice"
+ },
+ {
+  "ref": "bcs47_q98",
+  "exam": 47,
+  "q": "টেস্ট ক্রিকেটে প্রথম বাংলাদেশি হিসেবে ডাবল সেঞ্চুরি করেন-",
+  "options": [
+   "সাকিব-আল-হাসান",
+   "মমিনুল হক",
+   "নাজমুল হোসেন শান্ত",
+   "মুশফিকুর রহিম"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/culture"
+ },
+ {
+  "ref": "bcs38_q119",
+  "exam": 38,
+  "q": "জুম চাষ হয়---",
+  "options": [
+   "বরিশালে",
+   "ময়মনসিংহে",
+   "খাগড়াছড়িতে",
+   "দিনাজপুরে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/agriculture"
+ },
+ {
+  "ref": "bcs43_q64",
+  "exam": 43,
+  "q": "Identify the word which is spelt incorrectly:",
+  "options": [
+   "fluctuation",
+   "remission",
+   "ocassion",
+   "decision"
+  ],
+  "answer": 2,
+  "topic": "english/spelling"
+ },
+ {
+  "ref": "bcs43_q100",
+  "exam": 43,
+  "q": "কোন চিহ্নটি ই-মেইল ঠিকানায় অবশ্যই থাকবে?",
+  "options": [
+   "$",
+   "#",
+   "&",
+   "@"
+  ],
+  "answer": 3,
+  "topic": "ict/internet"
+ },
+ {
+  "ref": "bcs43_q23",
+  "exam": 43,
+  "q": "‘জিজীবিষা' শব্দটির অর্থ কী?",
+  "options": [
+   "জীবননাশের ইচ্ছা",
+   "বেঁচে থাকার ইচ্ছা",
+   "জীবনকে জানার ইচ্ছা",
+   "জীবন-জীবিকার পথ"
+  ],
+  "answer": 1,
+  "topic": "bangla/prefix-case"
+ },
+ {
+  "ref": "bcs43_q189",
+  "exam": 43,
+  "q": "'সোয়াচ অব নো গ্রাউন্ড' কী?",
+  "options": [
+   "একটি দেশের নাম",
+   "ম্যানগ্রোভ বন",
+   "একটি দ্বীপ",
+   "সাবমেরিন ক্যানিয়ন"
+  ],
+  "answer": 3,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs32_q90",
+  "exam": 32,
+  "q": "কাজী নজরুল ইসলাম রচিত গল্প কোনটি?",
+  "options": [
+   "পদ্মরাগ",
+   "পদ্মগোখরা",
+   "পদ্মাপুরাণ",
+   "পদ্মাবতী"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs32_q91",
+  "exam": 32,
+  "q": "'আনোয়ারা' গ্রন্থটি কার রচনা?",
+  "options": [
+   "কাজী এমদাদুল হক",
+   "মীর মশাররফ হোসেন",
+   "মোহাম্মদ নজিবর রহমান",
+   "ইসমাইল হোসেন সিরাজী"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs32_q98",
+  "exam": 32,
+  "q": "'তুমি অধম, তাই বলে আমি উত্তম হব না কেন?' এই প্রবাদটির রচয়িতা কে?",
+  "options": [
+   "মীর মশাররফ হোসেন",
+   "কাজী নজরুল ইসলাম",
+   "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "রবীন্দ্রনাথ ঠাকুর"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs32_q99",
+  "exam": 32,
+  "q": "ভাষা আন্দোলন বিষয়ক উপন্যাস কোনটি?",
+  "options": [
+   "আরেক ফাল্গন",
+   "জীবন ঘষে আগুন",
+   "নন্দিত নরকে",
+   "পিঙ্গল আকাশ"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs32_q74",
+  "exam": 32,
+  "q": "আটলান্টিক ও প্রশান্ত মহাসাগরকে যুক্ত করেছে কোনটি?",
+  "options": [
+   "সুয়েজ খাল",
+   "মিসিসিপি",
+   "ভলগা",
+   "পানামা খাল"
+  ],
+  "answer": 3,
+  "topic": "geography/world"
+ },
+ {
+  "ref": "bcs31_q93",
+  "exam": 31,
+  "q": "log2(1/32) এর মান-",
+  "options": [
+   "125",
+   "- 5",
+   "15",
+   "- 15"
+  ],
+  "answer": 1,
+  "topic": "math/log"
+ },
+ {
+  "ref": "bcs44_q36",
+  "exam": 44,
+  "q": "Select the appropriate preposition: ‘Are you doing’ anything special ___ the weekend?’",
+  "options": [
+   "at",
+   "with",
+   "on",
+   "for"
+  ],
+  "answer": 0,
+  "topic": "english/preposition"
+ },
+ {
+  "ref": "bcs23_q56",
+  "exam": 23,
+  "q": "মুক্তিযুদ্ধকালে বাংলাদেশকে কয়টি সেক্টরে ভাগ করা হয়?",
+  "options": [
+   "আট",
+   "দশ",
+   "এগার",
+   "পনের"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs15_q29",
+  "exam": 15,
+  "q": "a=1,b=-1,c=2,d=-2 হলে, a-(-b)-(-c)-(-d) এর মান কত?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs15_q76",
+  "exam": 15,
+  "q": "(2+x)+3=3(x+2) হলে x এর মান কত?",
+  "options": [
+   "-1/2",
+   "1/2",
+   "1/3",
+   "2/3"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs40_q18",
+  "exam": 40,
+  "q": "'বঙ্গভঙ্গ' কালে ভারতের ভাইসরয় কে ছিলেন?",
+  "options": [
+   "লর্ড কার্জন",
+   "লর্ড ওয়াভেল",
+   "লর্ড মাউন্ট ব্যাটেন",
+   "লর্ড লিনলিথগো"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs43_q26",
+  "exam": 43,
+  "q": "'Attested' শব্দের বাংলা পরিভাষা কী?",
+  "options": [
+   "প্রত্যায়িত",
+   "সত্যায়িত",
+   "প্রত্যয়িত",
+   "সত্যয়িত"
+  ],
+  "answer": 1,
+  "topic": "bangla/terms-translation"
+ },
+ {
+  "ref": "bcs31_q1",
+  "exam": 31,
+  "q": "বাংলা গদ্যের জনক কে?",
+  "options": [
+   "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+   "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+   "উইলিয়াম কেরী",
+   "রবীন্দ্রনাথ ঠাকুর"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs31_q3",
+  "exam": 31,
+  "q": "'বিদ্রোহী' কবিতা কোন কাব্যের অন্তর্গত?",
+  "options": [
+   "দোলনচাঁপা",
+   "বিষের বাঁশী",
+   "সাম্যবাদী",
+   "অগ্নিবীণা"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs39_q82",
+  "exam": 39,
+  "q": "বাংলাদেশের প্রধান বিচারপতি নিয়োগ দেন কে?",
+  "options": [
+   "রাষ্ট্রপতি",
+   "জাতীয় সংসদ",
+   "প্রধানমন্ত্রী",
+   "স্পীকার"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs43_q175",
+  "exam": 43,
+  "q": "চীনের জিনজিয়াং (Xinjiang) প্রদেশের মুসলিম গোষ্ঠীর নাম-",
+  "options": [
+   "তুর্কমেন",
+   "উইঘুর",
+   "তাজিক",
+   "কাজাখ"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs38_q77",
+  "exam": 38,
+  "q": "১৯৯৪ সালের ১ ডিসেম্বর বৃহস্পতিবার হলে ১৯৯৫ সালের একই তারিখ কি বার হবে?",
+  "options": [
+   "বৃহস্পতিবার",
+   "শুক্রবার",
+   "বুধবার",
+   "শনিবার"
+  ],
+  "answer": 1,
+  "topic": "mental/problem-solving"
+ },
+ {
+  "ref": "bcs22_q70",
+  "exam": 22,
+  "q": "বাংলাদেশ সরকারি কর্মকমিশন সংবিধানের কত নং অনুচ্ছেদ অনুযায়ী গঠিত?",
+  "options": [
+   "১৩৬",
+   "১৩৭",
+   "১৩৮",
+   "১৪০ (২)"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs48_q36",
+  "exam": 48,
+  "q": "'Pride and Prejudice' is a famous romantic novel written by:",
+  "options": [
+   "Emily Brontë",
+   "Charlotte Brontë",
+   "Jane Austen",
+   "Virginia Woolf"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs39_q63",
+  "exam": 39,
+  "q": "মুজিবনগর সরকার কখন গঠিত হয়?",
+  "options": [
+   "১২ ই এপ্রিল , ১৯৭১",
+   "১০ ই এপ্রিল, ১৯৭১",
+   "১৪ ই এপ্রিল , ১৯৭১",
+   "১৭ ই এপ্রিল, ১৯৭১"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs48_q85",
+  "exam": 48,
+  "q": "একটি সমকোণী ত্রিভুজের ভূমি ৮ সেমি এবং উচ্চতা ৬ সেমি হলে, এর অতিভুজের দৈর্ঘ্য কত?",
+  "options": [
+   "৯ সেমি",
+   "১০ সেমি",
+   "১২ সেমি",
+   "১৪ সেমি"
+  ],
+  "answer": 1,
+  "topic": "math/geometry"
+ },
+ {
+  "ref": "bcs40_q3",
+  "exam": 40,
+  "q": "সার্ক দুর্যোগ ব্যবস্থাপনা কেন্দ্র কোথায় অবস্থিত?",
+  "options": [
+   "নয়াদিল্লি",
+   "কলম্বো",
+   "ঢাকা",
+   "কাঠমাণ্ডু"
+  ],
+  "answer": 0,
+  "topic": "geography/disaster"
+ },
+ {
+  "ref": "bcs34_q32",
+  "exam": 34,
+  "q": "প্রাকৃতিক কোন উৎস হতে সবচেয়ে বেশি মৃদু পানি পাওয়া যায়?",
+  "options": [
+   "নদী",
+   "সাগর",
+   "হ্রদ",
+   "বৃষ্টিপাত"
+  ],
+  "answer": 3,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs43_q168",
+  "exam": 43,
+  "q": "World Development Report কোন সংস্থার বার্ষিক প্রকাশনা?",
+  "options": [
+   "UNDP",
+   "World Bank",
+   "IMF",
+   "BRICS"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/economic-bodies"
+ },
+ {
+  "ref": "bcs29_q52",
+  "exam": 29,
+  "q": "'আবদুল্লাহ' উপন্যাসের রচয়িতা কে?",
+  "options": [
+   "মোহাম্মদ নজীবর রহমান",
+   "কাজী ইমদাদুল হক",
+   "শেখ ফজলুল করিম",
+   "মমতাজ উদ্দিন আহম্মেদ"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs29_q84",
+  "exam": 29,
+  "q": "বাংলা ভাষায় প্রথম ব্যাকরণ রচনা করেন কে?",
+  "options": [
+   "অক্ষয় দত্ত",
+   "মার্শম্যান",
+   "ব্রাশি হ্যালহেড",
+   "রাজা রামমোহন"
+  ],
+  "answer": 3,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs29_q87",
+  "exam": 29,
+  "q": "'চাচা কাহিনী'র লেখক কে?",
+  "options": [
+   "সৈয়দ শামসুল হক",
+   "শওকত ওসমান",
+   "সৈয়দ মুজতবা আলী",
+   "ফররুখ আহমদ"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs29_q92",
+  "exam": 29,
+  "q": "'অনল-প্রবাহ' রচনা করেন-",
+  "options": [
+   "সৈয়দ ইসমাইল হোসেন সিরাজি",
+   "মোজাম্মেল হক",
+   "এয়াকুব আলী চৌধুরী",
+   "মুনিরুজ্জামান ইসলামাবাদী"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs29_q99",
+  "exam": 29,
+  "q": "সনেট কবিতার প্রবর্তক কে?",
+  "options": [
+   "দ্বিজেন্দ্র লাল রায়",
+   "রজনীকান্ত সেন",
+   "মাইকেল মধুসূদন দত্ত",
+   "অতুলপ্রসাদ সেন"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs43_q166",
+  "exam": 43,
+  "q": "নিম্নের কোনটি জাতিসংঘের সংস্থা নয়?",
+  "options": [
+   "আসিয়ান আঞ্চলিক ফোরাম (ARF)",
+   "আঞ্চলিক শ্রম সংস্থা (ILO)",
+   "আন্তর্জাতিক কৃষি উন্নয়ন তহবিল (IFAD)",
+   "খাদ্য ও কৃষি সংস্থা (FAO)"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/un"
+ },
+ {
+  "ref": "bcs38_q116",
+  "exam": 38,
+  "q": "মুজিবনগর সরকারের ত্রাণ ও পুনবার্সন মন্ত্রী কে ছিলেন?",
+  "options": [
+   "ক্যাপ্টেন এম মনসুর আলী",
+   "তাজউদ্দীন আহমদ",
+   "এ. এইচ. এম কামারুজ্জামান",
+   "খন্দকার মোশতাক আহমদ"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs12_q21",
+  "exam": 12,
+  "q": "What is the verb of the word ‘Shortly’?",
+  "options": [
+   "Short",
+   "Shorter",
+   "Shorten",
+   "Shortness"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs33_q32",
+  "exam": 33,
+  "q": "x/y এর সাথে কত যোগ করলে যোগফল y/x?",
+  "options": [
+   "(x³-2y²)/xy",
+   "(y²-x²)/xy",
+   "(x²-y)/xy",
+   "(2x²-y²)/xy"
+  ],
+  "answer": 1,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs33_q38",
+  "exam": 33,
+  "q": "(x - y, 3) = (0, x + 2y) হলে (x,y) = কত?",
+  "options": [
+   "(1,1)",
+   "(1,3)",
+   "(-1,-1)",
+   "(-3,1)"
+  ],
+  "answer": 0,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs40_q107",
+  "exam": 40,
+  "q": "বিদ্যুৎ শক্তিকে শব্দ শক্তিতে রূপান্তরিত করা হয় কোন যন্ত্রের মাধ্যমে -",
+  "options": [
+   "লাউড স্পিকার",
+   "অ্যামপ্লিফায়ার",
+   "জেনারেটর",
+   "মাল্টিমিটার"
+  ],
+  "answer": 0,
+  "topic": "science/electricity"
+ },
+ {
+  "ref": "bcs43_q178",
+  "exam": 43,
+  "q": "আকাবা একটি-",
+  "options": [
+   "সমুদ্র বন্দর",
+   "বিমান বন্দর",
+   "স্থল বন্দর",
+   "নদী বন্দর"
+  ],
+  "answer": 0,
+  "topic": "geography/world"
+ },
+ {
+  "ref": "bcs37_q67",
+  "exam": 37,
+  "q": "বাংলাদেশ সিভিল সার্ভিসের ক্যাডার সংখ্যা-",
+  "options": [
+   "২৬",
+   "২৭",
+   "২৮",
+   "৩১"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/government"
+ },
+ {
+  "ref": "bcs33_q12",
+  "exam": 33,
+  "q": "ভারী পানির রাসায়নিক সংকেত-",
+  "options": [
+   "2H2O2",
+   "H2O",
+   "D2O",
+   "HD2O2"
+  ],
+  "answer": 2,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs47_q58",
+  "exam": 47,
+  "q": "'Neither a borrower nor a lender be, For loan oft loses both itself and friend.' This extract is taken from Shakespeare's play _______ .",
+  "options": [
+   "Macbeth",
+   "King Lear",
+   "Measure for Measure",
+   "Hamlet"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q59",
+  "exam": 47,
+  "q": "Who composed the elegiac poem 'Thyrsis'?",
+  "options": [
+   "Thomas Gray",
+   "Matthew Arnold",
+   "John Milton",
+   "P. B. Shelley"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q60",
+  "exam": 47,
+  "q": "Who is the writer of the famous essay 'Tradition and the Individual Talent'?",
+  "options": [
+   "George Orwell",
+   "Aldous Leonard Huxley",
+   "T. S. Eliot",
+   "Francis Bacon"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q61",
+  "exam": 47,
+  "q": "'Our sweetest songs are those that tell of saddest thought.' -This oft-quoted line occurs in Shelley's notable poem _____ .",
+  "options": [
+   "To a Skylark",
+   "Ode to the West Wind",
+   "Adonais",
+   "The Cloud"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q62",
+  "exam": 47,
+  "q": "Who authored the futuristic novel 'Brave New World'?",
+  "options": [
+   "E. M. Forster",
+   "Virginia Woolf",
+   "Aldous Leonard Huxley",
+   "Graham Greene"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q63",
+  "exam": 47,
+  "q": "'Good fences make good neighbors'. -The line was written by _______ .",
+  "options": [
+   "Robert Graves",
+   "Robert Frost",
+   "Ezra Pound",
+   "Carl Sandburg"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q64",
+  "exam": 47,
+  "q": "'Cowards die many times before their deaths: The valiant never taste of death but once'. In which play of Shakespeare do you find this quote?",
+  "options": [
+   "Julius Caesar",
+   "Romeo and Juliet",
+   "The Tempest",
+   "Twelfth Night"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q65",
+  "exam": 47,
+  "q": "'Knowledge comes, but wisdom lingers.' This quote is extracted from Tennyson's poem titled ______ .",
+  "options": [
+   "Morte d' Arthur",
+   "The Lotos-Eaters",
+   "Tithonus",
+   "Locksley Hall"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q66",
+  "exam": 47,
+  "q": "The tragedy 'Samson Agonistes' was penned by ______.",
+  "options": [
+   "Christopher Marlowe",
+   "Henrick Ibsen",
+   "John Milton",
+   "Arthur Miller"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q67",
+  "exam": 47,
+  "q": "Who is the playwright of the absurd drama 'Waiting for Godot'?",
+  "options": [
+   "Jean Genet",
+   "Samuel Beckett",
+   "Harold Pinter",
+   "Tom Stoppard"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q68",
+  "exam": 47,
+  "q": "'It's strange - but true; for truth is always strange; Stranger than fiction. This quote is taken from a poem of _____. [Correct: Tis strange,- but true.....]",
+  "options": [
+   "Mark Twain",
+   "Robert Herrick",
+   "Lord Byron",
+   "Franz Kafka"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q69",
+  "exam": 47,
+  "q": "Who wrote the novella 'Heart of Darkness'?",
+  "options": [
+   "Joseph Conrad",
+   "Doris Lessing",
+   "John Osborne",
+   "Thomas Hardy"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs47_q70",
+  "exam": 47,
+  "q": "Who was the writer of the autobiographical as well as political essay 'Shooting and Elephant'? [Correct: Shooting an Elephant]",
+  "options": [
+   "Francis Bacon",
+   "George Orwell",
+   "Joseph Addison",
+   "Charles Lamb"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs22_q67",
+  "exam": 22,
+  "q": "সার্ক কোন সালে কোথায় প্রতিষ্ঠিত হয়?",
+  "options": [
+   "১৯৮৫ সালে ঢাকায়",
+   "১৯৮৩ সালে দিল্লীতে",
+   "১৯৮৪ সালে কলম্বোতে",
+   "১৯৮৬ সালে মালেতে"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs11_q26",
+  "exam": 11,
+  "q": "A rolling stone gathers no moss. What ‘rolling’ is?",
+  "options": [
+   "Gerund",
+   "Verbal noun",
+   "Participle",
+   "Adjective"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs46_q164",
+  "exam": 46,
+  "q": "Which period is known as \"The Golden Age of English Literature\"?",
+  "options": [
+   "The Victorian Age",
+   "The Elizabethan Age",
+   "The Eighteen century",
+   "The Restoration period"
+  ],
+  "answer": 1,
+  "topic": "english/ages"
+ },
+ {
+  "ref": "bcs38_q38",
+  "exam": 38,
+  "q": "Which word is closest in meaning to ''Franchise''?",
+  "options": [
+   "ttility",
+   "frankness",
+   "privilege",
+   "superficial"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs41_q173",
+  "exam": 41,
+  "q": "ইনকা সভ্যতা কোন অঞ্চলে বিরাজমান ছিল?",
+  "options": [
+   "দক্ষিণ আমেরিকা",
+   "আফ্রিকা",
+   "মধ্যপ্রাচ্য",
+   "ইউরােপ"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs28_q64",
+  "exam": 28,
+  "q": "ঐতিহাসিক ২১-দফা দাবীর প্রথম দাবীটি কি ছিল?",
+  "options": [
+   "বাংলাকে অন্যতম রাষ্ট্রভাষা",
+   "প্রাদেশিক স্বায়ত্তশাসন",
+   "পূর্ববাংলার অর্থনৈতিক বৈষম্য দূরীকরণ",
+   "বিনা ক্ষতিপূরণে জমিদারী উচ্ছেদ"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs47_q172",
+  "exam": 47,
+  "q": "(0, 0) এবং (3, 3) বিন্দুগামী সরলরেখার সমীকরণ কোনটি?",
+  "options": [
+   "y = x",
+   "y = 3x",
+   "y = x + 3",
+   "y = 3x + 3"
+  ],
+  "answer": 0,
+  "topic": "math/geometry"
+ },
+ {
+  "ref": "bcs34_q66",
+  "exam": 34,
+  "q": "বাংলাদেশ উন্নয়ন ফোরামের সমন্বয়কারী কোন সংস্থা?",
+  "options": [
+   "এ, ডি, বি",
+   "বিশ্বব্যাংক",
+   "জাইকা",
+   "আই, এম, এফ"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/economy"
+ },
+ {
+  "ref": "bcs22_q92",
+  "exam": 22,
+  "q": "যেসব নিউক্লিয়াসের নিউট্রন সংখ্যা সমান কিন্তু ভরসংখ্যা সমান নয় তাদের বলা হয়-",
+  "options": [
+   "আইসোটোপ",
+   "আইসোমার",
+   "আইসোটোন",
+   "আইসোবার"
+  ],
+  "answer": 2,
+  "topic": "science/atom-space"
+ },
+ {
+  "ref": "bcs10_q33",
+  "exam": 10,
+  "q": "What kind of noun is ‘Girl’?",
+  "options": [
+   "Proper",
+   "Common",
+   "Collective",
+   "Material"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q32",
+  "exam": 50,
+  "q": "'It is no good falling in love at first sight'. Here the word \"falling\" is a/an -",
+  "options": [
+   "participle",
+   "infinitive",
+   "gerund",
+   "verbal noun"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q39",
+  "exam": 50,
+  "q": "The book that she recommended turned out to be very helpful. Here the underlined clause is a-",
+  "options": [
+   "relative clause",
+   "noun clause",
+   "adverbial clause",
+   "independent clause"
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q41",
+  "exam": 50,
+  "q": "Identify the sentence where 'up' functions as a noun-",
+  "options": [
+   "He turned the volume up.",
+   "Business confidence is on the up.",
+   "We live just up the road.",
+   "Our system should be up by afternoon."
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q42",
+  "exam": 50,
+  "q": "Which one is a coordinating conjunction?",
+  "options": [
+   "since",
+   "lest",
+   "as",
+   "so"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q45",
+  "exam": 50,
+  "q": "'You will need a variety of skills, including leadership, endurance etc.' In this sentence the word 'including' is a –",
+  "options": [
+   "conjunction",
+   "gerund",
+   "participle",
+   "preposition"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q55",
+  "exam": 50,
+  "q": "An element required in a paragraph for smooth flow of ideas is called a-",
+  "options": [
+   "transition sentence",
+   "topic sentence",
+   "supporting sentence",
+   "concluding sentence"
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs50_q60",
+  "exam": 50,
+  "q": "Which functions both as a transitive and an intransitive verb?",
+  "options": [
+   "sleep",
+   "arrive",
+   "break",
+   "die"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs32_q28",
+  "exam": 32,
+  "q": "x²-8x-8y+16+y² এর সাথে কত যোগ করলে যোগফল একটি পূর্ণ বর্গ হবে?",
+  "options": [
+   "4xy",
+   "2xy",
+   "6xy",
+   "8xy"
+  ],
+  "answer": 1,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs32_q32",
+  "exam": 32,
+  "q": "x²-y²+2y-1 এর একটি উৎপাদক-",
+  "options": [
+   "x + y + 1",
+   "x - y",
+   "x + y – 1",
+   "x - y -1"
+  ],
+  "answer": 2,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs32_q34",
+  "exam": 32,
+  "q": "x3+x2y, x2y +xy2 এর ল. সা.গু কোনটি?",
+  "options": [
+   "xy",
+   "x + y",
+   "xy (x + y)",
+   "x2y (x +y)"
+  ],
+  "answer": 3,
+  "topic": "math/algebra"
+ },
+ {
+  "ref": "bcs37_q188",
+  "exam": 37,
+  "q": "০.৪ X ০.০২ X ০.০৮ =?",
+  "options": [
+   "০.৬৪",
+   "০.০৬৪",
+   "০.০০০৬৪",
+   "৬.৪০"
+  ],
+  "answer": 2,
+  "topic": "mental/numerical"
+ },
+ {
+  "ref": "bcs40_q48",
+  "exam": 40,
+  "q": "'জিজীবিষা' শব্দটি দিয়ে বোঝায়-",
+  "options": [
+   "জয়ের ইচ্ছা",
+   "হত্যার ইচ্ছা",
+   "বেঁচে থাকার ইচ্ছা",
+   "শোনার ইচ্ছা"
+  ],
+  "answer": 2,
+  "topic": "bangla/prefix-case"
+ },
+ {
+  "ref": "bcs37_q43",
+  "exam": 37,
+  "q": "পূর্ববঙ্গ ও আসাম প্রদেশ গঠনকালে ব্রিটিশ ভারতের গভর্নর জেনারেল ও ভাইসরয় ছিলেন ---",
+  "options": [
+   "লর্ড রিপন",
+   "লর্ড কার্জন",
+   "লর্ড মিন্টো",
+   "লর্ড হার্ডিঞ্জ"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs37_q46",
+  "exam": 37,
+  "q": "বাংলাদেশের প্রথম স্বাধীন নবাব কে?",
+  "options": [
+   "নবাব সিরাজউদ্দৌলা",
+   "মুর্শিদ কু লী খান",
+   "ইলিয়াস শাহ",
+   "আলাউদ্দিন হুসেন শাহ"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/british"
+ },
+ {
+  "ref": "bcs27_q82",
+  "exam": 27,
+  "q": "রাজা রামমোহন রচিত বাংলা ব্যাকরণের নাম কি?",
+  "options": [
+   "মাগধীয় ব্যাকরণ",
+   "গৌড়ীয় ব্যাকরণ",
+   "মাতৃভাষা ব্যাকরণ",
+   "ভাষা ও ব্যাকরণ"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs32_q88",
+  "exam": 32,
+  "q": "কোনটি সাধিত শব্দ নয়?",
+  "options": [
+   "পানসা",
+   "ফুলেল",
+   "গোলাপ",
+   "হাতল"
+  ],
+  "answer": 2,
+  "topic": "bangla/word-origin"
+ },
+ {
+  "ref": "bcs24_q81",
+  "exam": 24,
+  "q": "বিশ্বের সবচেয়ে প্রাচীন সভ্যতা কোথায় গড়ে উঠেছিল?",
+  "options": [
+   "গ্রিসে",
+   "মেসোপটেমিয়ায়",
+   "রোমে",
+   "ভারতে"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs26_q40",
+  "exam": 26,
+  "q": "কাজী নজরুল ইসলাম কোন কবিতা রচনার জন্য কারাবরণ করেন?",
+  "options": [
+   "বিদ্রোহী",
+   "প্রলয়োল্লাস",
+   "আনন্দময়ীর আগমনে",
+   "নারী"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs38_q155",
+  "exam": 38,
+  "q": "সার্কের সদর দপ্তর কোথায়?",
+  "options": [
+   "ঢাকা",
+   "নয়াদিল্লী",
+   "কলম্বো",
+   "কাঠমান্ডু"
+  ],
+  "answer": 3,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs46_q156",
+  "exam": 46,
+  "q": "The two cities in A Tale of Two Cities are -",
+  "options": [
+   "London and Manchester",
+   "London and Paris",
+   "Paris and New York",
+   "Paris and Geneva"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs46_q157",
+  "exam": 46,
+  "q": "The line 'Frailty, thou name is woman' occurs in Shakespeare's play -",
+  "options": [
+   "Hamlet",
+   "Macbeth",
+   "Othello",
+   "King Lear"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs46_q160",
+  "exam": 46,
+  "q": "'I am a man more sinned against than sinning'. This is uttered by___",
+  "options": [
+   "Horatio",
+   "Hamlet",
+   "King Lear",
+   "Macbeth"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs46_q165",
+  "exam": 46,
+  "q": "Which novel is written by an Indian novelist?",
+  "options": [
+   "The Ministry of Utmost Happiness",
+   "The Return of the Native",
+   "Things Fall Apart",
+   "Heart of Darkness"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs31_q64",
+  "exam": 31,
+  "q": "ভারী পানি (Heavy water) এর সংকেত হচ্ছে -",
+  "options": [
+   "2H2O2",
+   "H2O",
+   "D2O",
+   "HD2O2"
+  ],
+  "answer": 2,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs31_q65",
+  "exam": 31,
+  "q": "জারণ বিক্রিয়ায় ঘটে-",
+  "options": [
+   "ইলেক্ষ্মন বর্জন",
+   "ইলেক্ষ্মন গ্রহণ",
+   "ইলেক্ষ্মন আদান-প্রদান",
+   "তড়িৎ ধনাত্মক মৌলের বা মূলকের অপসারণ"
+  ],
+  "answer": 0,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs37_q40",
+  "exam": 37,
+  "q": "সার্ক দুর্যোগ ব্যবস্থাপনা কেন্দ্র কোথায় অবস্থিত ছিলো?",
+  "options": [
+   "নতুন দিল্লি",
+   "কলম্বো",
+   "ঢাকা",
+   "কাঠমান্ডু"
+  ],
+  "answer": 0,
+  "topic": "geography/disaster"
+ },
+ {
+  "ref": "bcs31_q50",
+  "exam": 31,
+  "q": "নিম্নলিখিত কোন দেশ থেকে বাংলাদেশ বর্তমানে সবচেয়ে বেশি সাহায্য পায়?",
+  "options": [
+   "মার্কিন যুক্তরাষ্ট্র",
+   "জাপান",
+   "দক্ষিণ কোরিয়া",
+   "জার্মানি"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/foreign-recent"
+ },
+ {
+  "ref": "bcs50_q187",
+  "exam": 50,
+  "q": "মূল্যবোধ ও শাসনের মধ্যে সম্পর্ক হলো-",
+  "options": [
+   "নৈতিক নীতি, নিয়ম ও রাজনৈতিক নির্দেশ মানা",
+   "নৈতিক নীতি, স্বচ্ছতা ও সামাজিক দায়বদ্ধতা",
+   "স্তরবিন্যাস, স্বচ্ছতা ও ঐতিহ্য",
+   "নৈতিকতা ছাড়া প্রশাসনিক দক্ষতা"
+  ],
+  "answer": 1,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs50_q189",
+  "exam": 50,
+  "q": "জীবনের তিনটি শ্রেষ্ঠ মূল্যবোধ কী কী?",
+  "options": [
+   "সম্পদ, ক্ষমতা ও সদগূন",
+   "সত্য, আনন্দ ও সদগূন",
+   "সত্য, সুন্দর ও সদগুন",
+   "আনন্দ, বিবেক ও সাহস"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs50_q190",
+  "exam": 50,
+  "q": "সাংস্কৃতিক মূল্যবোধগুলো বেশি উদ্ভূত হয় 'সামাজিক ______' থেকে।",
+  "options": [
+   "আচরন",
+   "বৈষম্য",
+   "প্রথা",
+   "নীতি"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs50_q195",
+  "exam": 50,
+  "q": "কোনটি সুশাসনের আদর্শকে সবচেয়ে ভালোভাবে প্রকাশ করে?",
+  "options": [
+   "এটি শুধুমাত্র পরিমাপযোগ্য ফলাফলের উপর নির্ভরশীল",
+   "এটি মূল্যবোধ-নিরপেক্ষ",
+   "এটি নৈতিক মানদন্ড ও জনস্বার্থ দ্বারা পরিচালিত",
+   "এটি কেবল অর্থনৈতিক প্রবৃদ্ধিকে অগ্রাধিকার দেয়"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs50_q200",
+  "exam": 50,
+  "q": "কোনটি মূল্যবোধের সারসত্তাকে প্রতিফলিত করে?",
+  "options": [
+   "কর্তৃপক্ষ কর্তৃক আরোপিত নিয়ম",
+   "নৈতিক নির্দেশ ছাড়া প্রথা ও ঐতিহ্য",
+   "নৈতিক আচরন নির্দেশক বিশ্বাস ও নীতি",
+   "সামাজিক শৃংখলার আইনি বাধ্যবাধকতা"
+  ],
+  "answer": 2,
+  "topic": "ethics/definitions"
+ },
+ {
+  "ref": "bcs25_q1",
+  "exam": 25,
+  "q": "বাংলা সাহিত্যের প্রথম ইতিহাস গ্রন্থ কে রচনা করেন?",
+  "options": [
+   "সুকুমার সেন",
+   "দীনেশচন্দ্র সেন",
+   "মুহম্মদ শহীদুল্লাহ",
+   "অসিতকুমার বন্দ্যোপাধ্যায়"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs36_q47",
+  "exam": 36,
+  "q": "The idiom 'A stitch in time saves nine' - refers to the importance of-----",
+  "options": [
+   "saving lives",
+   "timely action",
+   "saving time",
+   "time tailoring"
+  ],
+  "answer": 1,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs36_q51",
+  "exam": 36,
+  "q": "What would be the right antonym for 'initiative'?",
+  "options": [
+   "apathy",
+   "indolence",
+   "enterprise",
+   "activity"
+  ],
+  "answer": 0,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs30_q82",
+  "exam": 30,
+  "q": "রাসায়নিক অগ্নি নির্বাপক কাজ করে অগ্নিতে -",
+  "options": [
+   "হাইড্রোজেন সরবরাহ করে",
+   "নাইট্রোজেন সরবরাহ করে",
+   "অক্সিজেন সরবরাহ করে",
+   "অক্সিজেন সরবরাহে প্রতিবন্ধকতা সৃষ্টি করে"
+  ],
+  "answer": 3,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs30_q89",
+  "exam": 30,
+  "q": "অ্যালুমিনিয়াম সালফেটকে চলতি বাংলায় কী বলে?",
+  "options": [
+   "ফিটকিরি",
+   "চুন",
+   "সেভিং সোপ",
+   "কস্টিক সোডা"
+  ],
+  "answer": 0,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs35_q18",
+  "exam": 35,
+  "q": "বাংলাদেশের মুক্তিযুদ্ধের সর্বাধিনায়ক কে ছিলেন?",
+  "options": [
+   "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+   "কর্নেল শফিউল্লাহ",
+   "জেনারেল এম. এ. জি ওসমানী",
+   "মেজর জিয়াউর রহমান"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs49_q22",
+  "exam": 49,
+  "q": "'They talked about going on a vacation'. Here 'going' is a/an-",
+  "options": [
+   "participle",
+   "infinitive",
+   "verbal noun",
+   "gerund"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs49_q25",
+  "exam": 49,
+  "q": "'Someone sneezed loudly at the back of the hall'. In this sentence the verb 'sneezed' is-",
+  "options": [
+   "causative",
+   "intransitive",
+   "transitive",
+   "factitive"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs49_q29",
+  "exam": 49,
+  "q": "'After lunch we went for a leisurely stroll'. Here 'leisurely' is a/an-",
+  "options": [
+   "adverb",
+   "adjective",
+   "noun",
+   "conjunction"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs49_q32",
+  "exam": 49,
+  "q": "'We know that the earth is a planet'. The underlined part is a/an-",
+  "options": [
+   "noun clause",
+   "adverbial clause",
+   "adjective clause",
+   "principal clause"
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs49_q33",
+  "exam": 49,
+  "q": "Select the sentence in which 'better' is an adverb.",
+  "options": [
+   "We're helping for better weather tomorrow.",
+   "Sound travels better in water than in air.",
+   "It's hard to decide which one is better.",
+   "He joined the gym to better his health."
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs49_q38",
+  "exam": 49,
+  "q": "'We work every day except Friday'. In this sentence 'except' is a/an",
+  "options": [
+   "adjective",
+   "noun",
+   "preposition",
+   "pronoun"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs39_q81",
+  "exam": 39,
+  "q": "মেসোপটেমীয় সভ্যতা গড়ে উঠেছিল কোথায়?",
+  "options": [
+   "হোয়াংহো নদীর তীরে",
+   "ইয়াংসিকিয়াং নদীর তীরে",
+   "নীলনদের তীরে",
+   "ট্রাইগ্রিস ও ইউফ্রেটিস নদীর তীরে"
+  ],
+  "answer": 3,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs39_q91",
+  "exam": 39,
+  "q": "মায়া সভ্যতা বিশ্বের কোন অঞ্চলে বিরাজমান ছিল?",
+  "options": [
+   "পূর্ব এশিয়া",
+   "মধ্য আমেরিকা",
+   "মধ্যপ্রাচ্য",
+   "পূর্ব আফ্রিকা"
+  ],
+  "answer": 1,
+  "topic": "intl-affairs/countries"
+ },
+ {
+  "ref": "bcs38_q103",
+  "exam": 38,
+  "q": "কোন সাইটটি কেনা-বেচার জন্য নয়?",
+  "options": [
+   "ekhanei.com",
+   "olx.com",
+   "google.com",
+   "amazon.com"
+  ],
+  "answer": 2,
+  "topic": "ict/internet"
+ },
+ {
+  "ref": "bcs33_q39",
+  "exam": 33,
+  "q": "একটি আয়তাকার ঘরের প্রস্থ তার দৈর্ঘ্যের ২/৩ অংশ। ঘরটির পরিসীমা ৪০ মিটার হলে তার ক্ষেত্রফল কত?",
+  "options": [
+   "৬০ বর্গমিটার",
+   "৯৬ বর্গমিটার",
+   "৭২ বর্গমিটার",
+   "৬৪ বর্গমিটার"
+  ],
+  "answer": 1,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs24_q2",
+  "exam": 24,
+  "q": "রবীন্দ্রনাথ ঠাকুরের কোন গ্রন্থটি উপন্যাস?",
+  "options": [
+   "শেষের কবিতা",
+   "বলাকা",
+   "ডাকঘর",
+   "কালান্তর"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs15_q71",
+  "exam": 15,
+  "q": "‘গ্রিনহাউজ ইফেক্টের’ পরিণতিতে বাংলাদেশের সবচেয়ে গুরুতর প্রত্যক্ষ ক্ষতি কি হবে?",
+  "options": [
+   "উত্তাপ অনেক বেড়ে যাবে",
+   "নিম্নভূমি নিমজ্জিত হবে",
+   "সাইক্লোনের প্রবণতা বাড়বে",
+   "বৃষ্টিপাত কমে যাবে"
+  ],
+  "answer": 1,
+  "topic": "geography/climate-change"
+ },
+ {
+  "ref": "bcs13_q58",
+  "exam": 13,
+  "q": "জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+  "options": [
+   "হামিদুর রহমান",
+   "তানভির কবির",
+   "মাইনুল হোসেন",
+   "মাযহারুল ইসলাম"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs45_q41",
+  "exam": 45,
+  "q": "Who is not a Victorian Poet?",
+  "options": [
+   "Alfred Tennyson",
+   "Robert Browning",
+   "William Wordsworth",
+   "Matthew Arnold"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q42",
+  "exam": 45,
+  "q": "Which of the following novels was written by George Orwell?",
+  "options": [
+   "1984",
+   "Brave New World",
+   "A Clockwork Orange",
+   "For Whom the Bell Tolls"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q46",
+  "exam": 45,
+  "q": "The poem ''To his Coy Mistress'' was written by-",
+  "options": [
+   "Andrew Marvell",
+   "John Donne",
+   "George Herbert",
+   "Henry Vaughan"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q48",
+  "exam": 45,
+  "q": "The character, Elizabeth Bennett, appears in the novel-",
+  "options": [
+   "Pride and Prejudice",
+   "Tess of the D'llrberville",
+   "Wuthering Heights",
+   "Jane Eyre"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q51",
+  "exam": 45,
+  "q": "Don Juan was composed by—",
+  "options": [
+   "W.B. Yeats",
+   "E.B. Browning",
+   "George Gordon Byron",
+   "Alexander Pope"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q54",
+  "exam": 45,
+  "q": "'Ulysses' is a poem written by—",
+  "options": [
+   "Robert Browning",
+   "Wordsworth",
+   "S.T. Coleridge",
+   "Alfred Tennyson"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q56",
+  "exam": 45,
+  "q": "Clym Yeobright is the protagonist of the novel—",
+  "options": [
+   "David Copperfield",
+   "Adam Bede",
+   "A Passage to India",
+   "The Return of the Native"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs45_q69",
+  "exam": 45,
+  "q": "Desdemona is a character in the following Shakespearean play :",
+  "options": [
+   "Macbeth",
+   "Othello",
+   "Hamlet",
+   "King Lear"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs38_q17",
+  "exam": 38,
+  "q": "বাংলা ভাষায় ব্যবহৃত মৌলিক স্বরধ্বনি কয়টি?",
+  "options": [
+   "৭টি",
+   "৮টি",
+   "৬টি",
+   "১১টি"
+  ],
+  "answer": 0,
+  "topic": "bangla/phonetics"
+ },
+ {
+  "ref": "bcs35_q143",
+  "exam": 35,
+  "q": "What would be the right synonym for ''initiative''?",
+  "options": [
+   "apathy",
+   "indolence",
+   "enterprise",
+   "Activity"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs34_q60",
+  "exam": 34,
+  "q": "১৯৭১ সনের কত তারিখে মুজিবনগরে স্বাধীন বাংলাদেশের অস্থায়ী সরকার গঠিত হয়?",
+  "options": [
+   "৭ মার্চ ১৯৭১ খৃঃ",
+   "২৬ মার্চ ১৯৭১ খৃঃ",
+   "১০ এপ্রিল ১৯৭১ খৃঃ",
+   "১৬ ডিসেম্বর ১৯৭১ খৃঃ"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs45_q75",
+  "exam": 45,
+  "q": "নিচের কোনটি সরলরেখার সমীকরণ?",
+  "options": [
+   "x/y = y/2",
+   "x2 + y = 1",
+   "x/y = ½",
+   "x = 1/y"
+  ],
+  "answer": 2,
+  "topic": "math/geometry"
+ },
+ {
+  "ref": "bcs36_q156",
+  "exam": 36,
+  "q": "বর্তমানে NAM-এর সদস্য সংখ্যা---",
+  "options": [
+   "১২০",
+   "১৫",
+   "৭৭",
+   "২১"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs38_q19",
+  "exam": 38,
+  "q": "“Null and Void'' এর বাংলা পরিভাষা কোনটি?",
+  "options": [
+   "বাতিল",
+   "পালাবদল",
+   "মামুলি",
+   "নিরপেক্ষ"
+  ],
+  "answer": 0,
+  "topic": "bangla/terms-translation"
+ },
+ {
+  "ref": "bcs46_q32",
+  "exam": 46,
+  "q": "বার্ষিক ৫% হার মুনাফায় ৪০০ টাকার ২ বছরের চক্রবৃদ্ধি মূলধন কত?",
+  "options": [
+   "৪৪০ টাকা",
+   "৪৪১ টাকা",
+   "৪৪৫ টাকা",
+   "৪৫০ টাকা"
+  ],
+  "answer": 1,
+  "topic": "math/percent"
+ },
+ {
+  "ref": "bcs37_q57",
+  "exam": 37,
+  "q": "বেনাপোল স্থলবন্দর সংলগ্ন ভারতীয় স্থলবন্দর-",
+  "options": [
+   "পেট্রাপোল",
+   "কৃষ্ণনগড়",
+   "ডউকি",
+   "মোহাদিপুর"
+  ],
+  "answer": 0,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs28_q89",
+  "exam": 28,
+  "q": "কোনটি পানিতে দ্রবীভূত হত না?",
+  "options": [
+   "গ্লিসারিন",
+   "ফিটকিরি",
+   "সোডিয়াম ক্লোরাইড",
+   "ক্যালসিয়াম কার্বনেট"
+  ],
+  "answer": 3,
+  "topic": "science/chemistry"
+ },
+ {
+  "ref": "bcs34_q55",
+  "exam": 34,
+  "q": "Tiger : Zoology : : Mars : ____.",
+  "options": [
+   "Astrology",
+   "Cryptology",
+   "Astronomy",
+   "Telescope"
+  ],
+  "answer": 2,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs34_q59",
+  "exam": 34,
+  "q": "Botany is to plants as Zoology is to-",
+  "options": [
+   "Flowers",
+   "Rivers",
+   "Mountains",
+   "Animals"
+  ],
+  "answer": 3,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs22_q1",
+  "exam": 22,
+  "q": "বাংলা সাহিত্যের ইতিহাস বিষয়ক প্রথম উল্লেখযোগ্য গ্রন্থ কার রচনা ?",
+  "options": [
+   "দীনেশচন্দ্র সেনগুপ্ত",
+   "সুনীতিকুমার চট্টোপাধ্যায়",
+   "মুহম্মদ শহীদুল্লাহ",
+   "সুকুমার সেন"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs22_q7",
+  "exam": 22,
+  "q": "কোন কবিতা রচনার কারণে নজরুল ইসলামের কারাদণ্ড হয়েছিল?",
+  "options": [
+   "বিদ্রোহী",
+   "আনন্দময়ীর আগমনে",
+   "কাণ্ডারী হুশিয়ার",
+   "অগ্রপথিক"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs22_q17",
+  "exam": 22,
+  "q": "পদাবলী লিখেছেন-",
+  "options": [
+   "রবীন্দ্রনাথ ঠাকুর",
+   "মাইকেল মধুসূদন",
+   "ঈশ্বরচন্দ্র গুপ্ত",
+   "কায়কোবাদ"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs33_q42",
+  "exam": 33,
+  "q": "মুজিবনগর কোন জেলায় অবস্থিত?",
+  "options": [
+   "যশোর",
+   "কুষ্টিয়া",
+   "মেহেরপুর",
+   "চুয়াডাঙ্গা"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs33_q51",
+  "exam": 33,
+  "q": "বাংলাদেশের প্রথম প্রধান সেনাপতি কে ছিলেন?",
+  "options": [
+   "মে. জে. জিয়াউর রহমান",
+   "মে. জে. সফিউল্লা",
+   "লে. জে. এইচ. এম. এরশাদ",
+   "জে. আতাউল গণি ওসমানি"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/war-1971"
+ },
+ {
+  "ref": "bcs30_q63",
+  "exam": 30,
+  "q": "প্রাচীন চন্দ্রদ্বীপের বর্তমান নাম কি?",
+  "options": [
+   "মালদ্বীপ",
+   "সন্দ্বীপ",
+   "হাতিয়া",
+   "বরিশাল"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/ancient"
+ },
+ {
+  "ref": "bcs48_q31",
+  "exam": 48,
+  "q": "In the sentence 'Still waters run deep', what part of speech is 'Still'?",
+  "options": [
+   "Noun",
+   "Adjective",
+   "Adverb",
+   "Conjunction"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs10_q36",
+  "exam": 10,
+  "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান প্রবর্তিত হয়–",
+  "options": [
+   "১৭ এপ্রিল, ১৯৯১",
+   "১৬ ডিসেস্বর, ১৯৭২",
+   "৭ মার্চ, ১৯৭২",
+   "২৬ মার্চ, ১৯৭৩"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs50_q137",
+  "exam": 50,
+  "q": "Habeas Corpus writ দায়ের করা হয় সংবিধানের ______ অনুচ্ছেদ লংঘনের কারনে।",
+  "options": [
+   "৩১",
+   "৩২",
+   "৩৪",
+   "৩৩"
+  ],
+  "answer": 3,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs50_q141",
+  "exam": 50,
+  "q": "সংবাদপত্রের স্বাধীনতা কোন্ ধরনের অধিকার?",
+  "options": [
+   "ব্যাক্তিগত",
+   "সামাজিক",
+   "রাষ্ট্রীয়",
+   "নীতিগত"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs50_q150",
+  "exam": 50,
+  "q": "বাংলাদেশের সংবিধানের রক্ষাকর্তা কে?",
+  "options": [
+   "প্রধান বিচারপতি",
+   "প্রধানমন্ত্রী",
+   "সেনাবাহিনী প্রধান",
+   "রাষ্ট্রপতি"
+  ],
+  "answer": 0,
+  "topic": "bd-affairs/constitution"
+ },
+ {
+  "ref": "bcs44_q38",
+  "exam": 44,
+  "q": "'Sweet are the uses of adversity’ is quoted from Shakespeare's –",
+  "options": [
+   "Julius Caesar",
+   "Macbeth",
+   "Comedy of Errors",
+   "As you Like It"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q41",
+  "exam": 44,
+  "q": "\"Life's but a walking shadow, a poor player, That struts and frets his hour upon the stage, And then is heard no more;” These memorable lines in Shakespearean tragedy are spoken by -",
+  "options": [
+   "Lady Macbeth",
+   "Banquo",
+   "Duncan",
+   "Macbeth"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q44",
+  "exam": 44,
+  "q": "\"All changed, changed utterly: A terrible beauty is born.” This extract is taken from W. B. Yeats' poem titled—",
+  "options": [
+   "No Second Troy",
+   "Easter 1916",
+   "The Second Coming",
+   "The Wild Swans at Coole"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q46",
+  "exam": 44,
+  "q": "The poetic drama ‘Murder in the Cathedral’ was written by—",
+  "options": [
+   "Harlod Pinter",
+   "G. B. Shaw",
+   "T. S. Eliot",
+   "Samuel Beckett"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q47",
+  "exam": 44,
+  "q": "'All for Love' is a drama written by—",
+  "options": [
+   "John Dryden",
+   "William Congreve",
+   "John Bunyan",
+   "Francis Bacon"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q49",
+  "exam": 44,
+  "q": "Caliban is an important character from Shakespeare's—",
+  "options": [
+   "The Tempest",
+   "Hamlet",
+   "Macbeth",
+   "Othello"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q54",
+  "exam": 44,
+  "q": "Who wrote the picaresque novel titled 'Tom Jones'?",
+  "options": [
+   "Samuel Richardson",
+   "Horace Walpole",
+   "Henry Fielding",
+   "Laurence Sterne"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q55",
+  "exam": 44,
+  "q": "The story of 'Moby Dick' centers on—",
+  "options": [
+   "a mermaid",
+   "a whale",
+   "a crocodile",
+   "a shark"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q56",
+  "exam": 44,
+  "q": "'He prayeth best, who loveth best.’ —Who said it?",
+  "options": [
+   "John Milton",
+   "John Donne",
+   "Lord Byron",
+   "S.T. Coleridge"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q61",
+  "exam": 44,
+  "q": "\"Oh, lift me as a wave, a leaf, a cloud! I fall upon the thorns of life! I bleed!\" The extract is taken from P. B. Shelley's poem—",
+  "options": [
+   "The Cloud",
+   "To a Skylark",
+   "Ode to the West Wind",
+   "Adonais"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q62",
+  "exam": 44,
+  "q": "Who wrote the short story 'The Ant and the Grasshopper'?",
+  "options": [
+   "Guy de Maupassant",
+   "W. Somerset Maugham",
+   "J. K. Rawlings",
+   "O' Henry"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q67",
+  "exam": 44,
+  "q": "Alexander Pope's 'Essay on Man' is a—",
+  "options": [
+   "novel",
+   "treatise",
+   "short story",
+   "poem"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs44_q69",
+  "exam": 44,
+  "q": "Francis Bacon is an illustrious—",
+  "options": [
+   "essayist",
+   "dramatist",
+   "novelist",
+   "journalist"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs21_q5",
+  "exam": 21,
+  "q": "'কবর' নাটক কার রচনা?",
+  "options": [
+   "শহীদুল্লাহ কায়সার",
+   "জহির রায়হান",
+   "মুনীর চৌধুরী",
+   "সত্যেন সেন"
+  ],
+  "answer": 2,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs33_q79",
+  "exam": 33,
+  "q": "The idiom ''put up with'' means-",
+  "options": [
+   "stay together",
+   "tolerate",
+   "keep trust",
+   "Protect"
+  ],
+  "answer": 1,
+  "topic": "english/vocabulary"
+ },
+ {
+  "ref": "bcs42_q31",
+  "exam": 42,
+  "q": "‘বাবা’ কোন ভাষার অন্তর্গত শব্দ?",
+  "options": [
+   "তৎসম",
+   "তদ্ভব",
+   "ফারসী",
+   "তুর্কি"
+  ],
+  "answer": 3,
+  "topic": "bangla/word-origin"
+ },
+ {
+  "ref": "bcs44_q81",
+  "exam": 44,
+  "q": "একটি সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ২ সে.মি. এবং উচ্চতা x সে.মি. হলে, x এর মান কোনটি?",
+  "options": [
+   "√2",
+   "√3",
+   "২",
+   "৩"
+  ],
+  "answer": 1,
+  "topic": "math/mensuration"
+ },
+ {
+  "ref": "bcs21_q67",
+  "exam": 21,
+  "q": "ঐতিহাসিক ২১ দফা দাবির প্রথম দাবি কি ছিল?",
+  "options": [
+   "প্রাদেশিক স্বায়ত্তশাসন",
+   "বাংলাকে অন্যতম রাষ্ট্রভাষা করা",
+   "পূর্ব বাংলার অর্থনৈতিক বৈষম্য দূরীকরণ",
+   "বিনা ক্ষতিপূরণে জমিদারি স্বত্বের উচ্ছেদ সাধন"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/1952-1970"
+ },
+ {
+  "ref": "bcs36_q54",
+  "exam": 36,
+  "q": "This could have worked if I ____ been more cautious.",
+  "options": [
+   "had",
+   "have",
+   "might",
+   "would"
+  ],
+  "answer": 0,
+  "topic": "english/blanks"
+ },
+ {
+  "ref": "bcs20_q7",
+  "exam": 20,
+  "q": "কোনটি মুক্তিযুদ্ধভিত্তিক উপন্যাস?",
+  "options": [
+   "চিলেকোঠার সেপাই",
+   "আগুনের পরশমণি",
+   "একাত্তরের দিনগুলি",
+   "পায়ের আওয়াজ পাওয়া যায়"
+  ],
+  "answer": 1,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs34_q73",
+  "exam": 34,
+  "q": "অ্যামনেস্টি ইন্টারন্যাশনাল-এর সদর দপ্তর কোথায় অবস্থিত?",
+  "options": [
+   "লন্ডন",
+   "নিউইয়র্ক",
+   "প্যারিস",
+   "ভিয়েনা"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/alliances"
+ },
+ {
+  "ref": "bcs13_q28",
+  "exam": 13,
+  "q": "ইসলামের ইতিহাস ও ঐতিহ্য কোন কাব্যের উপজীব্য?",
+  "options": [
+   "জিঞ্জির- কাজী নজরুল ইসলাম",
+   "সাত সাগরের মাঝি – ফররুখ আহমদ",
+   "দিলরুবা – আবদুল কাদির",
+   "নূরনামা – আবদুল হাকিম"
+  ],
+  "answer": 1,
+  "topic": "bangla/medieval"
+ },
+ {
+  "ref": "bcs24_q53",
+  "exam": 24,
+  "q": "বাংলাদেশের জাতীয় পতাকার ডিজাইনার কে?",
+  "options": [
+   "জয়নুল আবেদিন",
+   "কামরুল হাসান",
+   "হামিদুর রহমান",
+   "হাশেম খান"
+  ],
+  "answer": 1,
+  "topic": "bd-affairs/culture"
+ },
+ {
+  "ref": "bcs35_q53",
+  "exam": 35,
+  "q": "ভারতীয় কোন রাজ্যের সাথে বাংলাদেশের কোনো সীমান্ত নেই?",
+  "options": [
+   "আসাম",
+   "মিজোরাম",
+   "ত্রিপুরা",
+   "নাগাল্যান্ড"
+  ],
+  "answer": 3,
+  "topic": "geography/bd-land"
+ },
+ {
+  "ref": "bcs34_q80",
+  "exam": 34,
+  "q": "'চর্যাপদ' কত সালে আবিষ্কৃত হয়?",
+  "options": [
+   "১৮০০",
+   "১৮৫৭",
+   "১৯০৭",
+   "১৯০৯"
+  ],
+  "answer": 2,
+  "topic": "bangla/medieval"
+ },
+ {
+  "ref": "bcs34_q21",
+  "exam": 34,
+  "q": "পরমাণুর নিউক্লিয়াসে কি কি থাকে?",
+  "options": [
+   "নিউট্রন ও প্রোটন",
+   "ইলেকট্রন ও প্রোটন",
+   "নিউট্রন ও পজিট্রন",
+   "ইলেকট্রন ও পজিট্রন"
+  ],
+  "answer": 0,
+  "topic": "science/atom-space"
+ },
+ {
+  "ref": "bcs28_q63",
+  "exam": 28,
+  "q": "ঢাকায় সর্বপ্রথম কবে বাংলার রাজধানী স্থাপিত হয়?",
+  "options": [
+   "১২০৬ খ্রিস্টাব্দে",
+   "১৩১০ খ্রিস্টাব্দে",
+   "১৬১০ খ্রিস্টাব্দে",
+   "১৫২৬ খ্রিস্টাব্দে"
+  ],
+  "answer": 2,
+  "topic": "bd-affairs/ancient"
+ },
+ {
+  "ref": "bcs43_q40",
+  "exam": 43,
+  "q": "Who wrote the play “The Way of the World”?",
+  "options": [
+   "William Shakespeare",
+   "William Congreve",
+   "Ben Jonson",
+   "Oscar Wilde"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q41",
+  "exam": 43,
+  "q": "“Better to reign in Hell, than serve in Heav'n.'' --Who wrote this?",
+  "options": [
+   "Geoffrey Chaucer",
+   "Christopher Marlowe",
+   "John Milton",
+   "P. B. Shelley"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q42",
+  "exam": 43,
+  "q": "Who is not an Irish writer?",
+  "options": [
+   "Oscar Wilde",
+   "James Joyce",
+   "Jonathan Swift",
+   "D. H. Lawrence"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q46",
+  "exam": 43,
+  "q": "'No Second Troy' is a-",
+  "options": [
+   "short story",
+   "novel",
+   "poem",
+   "drama"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q47",
+  "exam": 43,
+  "q": "Who is not a modern poet?",
+  "options": [
+   "W. B. Yeats",
+   "W. H. Auden",
+   "John Keats",
+   "T. S. Eliot"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q48",
+  "exam": 43,
+  "q": "Who is the author of the novel 'The God of Small Things'?.",
+  "options": [
+   "Thomas Hardy",
+   "Jhumpa Lahiri",
+   "R. K. Narayan",
+   "Arundhati Roy"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q49",
+  "exam": 43,
+  "q": "Which of the following novels is not written by an English writer?",
+  "options": [
+   "A Passage to India",
+   "Sons and Lovers",
+   "One Hundred Years of Solitude",
+   "Pride and Prejudice"
+  ],
+  "answer": 2,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q52",
+  "exam": 43,
+  "q": "'Moby Dick', a novel, was written by -",
+  "options": [
+   "Herman Melville",
+   "Nathaniel Hawthorne",
+   "Mark Twain",
+   "William Faulkner"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q54",
+  "exam": 43,
+  "q": "O' Henry was from -",
+  "options": [
+   "Canada",
+   "America",
+   "England",
+   "Ireland"
+  ],
+  "answer": 1,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q55",
+  "exam": 43,
+  "q": "Where is the setting of the play 'Hamlet'?",
+  "options": [
+   "England",
+   "Italy",
+   "France",
+   "Denmark"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q59",
+  "exam": 43,
+  "q": "Who is the author of 'Jane Eyre'?",
+  "options": [
+   "Charlotte Brontë",
+   "Emily Brontë",
+   "Jane Austen",
+   "Mary Shelley"
+  ],
+  "answer": 0,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs43_q69",
+  "exam": 43,
+  "q": "What kind of play is 'Julius Caesar'?",
+  "options": [
+   "romantic",
+   "anti-romantic",
+   "comedy",
+   "historical"
+  ],
+  "answer": 3,
+  "topic": "english/writers-works"
+ },
+ {
+  "ref": "bcs19_q20",
+  "exam": 19,
+  "q": "‘আমার ভাইয়ের রক্তে রাঙ্গানো ২১শে ফেব্রুয়ারি’ গানের রচয়িতা কে?",
+  "options": [
+   "আব্দুল গাফ্ফার চৌধুরী",
+   "আলতাফ মাহমুদ",
+   "আব্দুল লতিফ",
+   "আব্দুল আলীম"
+  ],
+  "answer": 0,
+  "topic": "bangla/modern-writers"
+ },
+ {
+  "ref": "bcs37_q81",
+  "exam": 37,
+  "q": "IMF এর সদর দপ্তর অবস্থিত -",
+  "options": [
+   "ওয়াশিংটন ডিসি",
+   "নিউইয়র্ক",
+   "জেনেভা",
+   "রোম"
+  ],
+  "answer": 0,
+  "topic": "intl-affairs/economic-bodies"
+ },
+ {
+  "ref": "bcs47_q38",
+  "exam": 47,
+  "q": "Select the sentence in which 'fast' is an adverb:",
+  "options": [
+   "Don't drive so fast!",
+   "Technology is expanding at a fast pace.",
+   "Muslims fast during Ramadan.",
+   "Ushashi went on a 24-hour fast to detox."
+  ],
+  "answer": 0,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q39",
+  "exam": 47,
+  "q": "'It was a cowardly attack on a defenceless man.' Here 'cowardly' is a/an ______.",
+  "options": [
+   "adverb",
+   "adjective",
+   "noun",
+   "conjunction"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q40",
+  "exam": 47,
+  "q": "'The river flows past the village.' Here 'past' is a/an-",
+  "options": [
+   "noun",
+   "verb",
+   "adverb",
+   "preposition"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q41",
+  "exam": 47,
+  "q": "'Ihana sleeps only for four hours a night.' In this sentence the verb 'sleeps' is ______ .",
+  "options": [
+   "causative",
+   "intransitive",
+   "transitive",
+   "factitive"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q42",
+  "exam": 47,
+  "q": "'He started teaching Hamlet.' Here 'teaching' is a/an-",
+  "options": [
+   "participle",
+   "infinitive",
+   "verbal noun",
+   "gerund"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q48",
+  "exam": 47,
+  "q": "Tell me frankly why you did this. the underlined part is a/an-",
+  "options": [
+   "adjective clause",
+   "noun clause",
+   "adverbial clause",
+   "adverbial phrase"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q49",
+  "exam": 47,
+  "q": "The prefix 'non' can be added to ______.",
+  "options": [
+   "office",
+   "regular",
+   "partisan",
+   "obey"
+  ],
+  "answer": 2,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q52",
+  "exam": 47,
+  "q": "Select the right determiner: 'She works as ______ FBI analyst.'",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "none of the above"
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q53",
+  "exam": 47,
+  "q": "'We met Medha carrying a bouquet of red roses.' Here 'carrying' is a/an ______.",
+  "options": [
+   "gerund",
+   "infinitive",
+   "verbal noun",
+   "participle"
+  ],
+  "answer": 3,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs47_q54",
+  "exam": 47,
+  "q": "'Five years have passed since his father died'. Identify the correct simple form of the sentence from the following options:",
+  "options": [
+   "His father has died five years ago.",
+   "His father died five years ago.",
+   "His father has died for five years.",
+   "His father died since five years."
+  ],
+  "answer": 1,
+  "topic": "english/parts-clause"
+ },
+ {
+  "ref": "bcs35_q110",
+  "exam": 35,
+  "q": "বাংলা ভাষায় মৌলিক স্বরধ্বনির সংখ্যা কত?",
+  "options": [
+   "৭ টি",
+   "৯টি",
+   "১১ টি",
+   "১৩ টি"
+  ],
+  "answer": 0,
+  "topic": "bangla/phonetics"
+ }
+]

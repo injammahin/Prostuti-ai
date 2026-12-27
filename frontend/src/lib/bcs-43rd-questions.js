@@ -49,7 +49,7 @@ export const bcs43rdQuestions = [
       "পড়ু"
     ],
     "answer": 2,
-    "explanation": "সঠিক উত্তরঃ গ) বেতা \nবিশেষ্য, বিশেষণ ও ধন্যাত্মক অব্যয়ের পর ‘আ’ প্রত্যয়যোগে যে সব ধাতু \nগঠিত হয়, সেগুলোকে নামধাতু  বলা হয়। \nযেমন - \n- সে ঘুমাচ্ছে। এখানে, 'ঘুম্ ' থেকে নাম ধাতু 'ঘুমা'। \n- রাসেল ধমকাচ্ছে। এখানে 'ধমক্ ' থেকে নাম ধাতু 'ধমকা' \nতেমনিভাবে, \nঅপশনের 'বেতা' একটি নাম ধাতু। 'বেত্ ' এর সাথে 'আ' প্রত্যয়যুক্তি \nহয়ে বেতা নাম ধাতু গঠিত হয়েছে। \nউৎস: মাধ্যমিক বাংলা ব্যাকরণ বই (২০১৯ সংস্করণ)।",
+    "explanation": "সঠিক উত্তরঃ গ) বেতা \nবিশেষ্য, বিশেষণ ও ধনাত্মক অব্যয়ের পর ‘আ’ প্রত্যয়যোগে যে সব ধাতু \nগঠিত হয়, সেগুলোকে নামধাতু  বলা হয়। \nযেমন - \n- সে ঘুমাচ্ছে। এখানে, 'ঘুম্ ' থেকে নাম ধাতু 'ঘুমা'। \n- রাসেল ধমকাচ্ছে। এখানে 'ধমক্ ' থেকে নাম ধাতু 'ধমকা' \nতেমনিভাবে, \nঅপশনের 'বেতা' একটি নাম ধাতু। 'বেত্ ' এর সাথে 'আ' প্রত্যয়যুক্তি \nহয়ে বেতা নাম ধাতু গঠিত হয়েছে। \nউৎস: মাধ্যমিক বাংলা ব্যাকরণ বই (২০১৯ সংস্করণ)।",
     "cancelled": false
   },
   {
@@ -169,7 +169,7 @@ export const bcs43rdQuestions = [
       "মহামহোপাধ্যায়"
     ],
     "answer": 3,
-    "explanation": "সঠিক উত্তরঃ ঘ) মহামহোপাধ্যায় \nহরপ্রসাদ শাস্ত্রী বাংলা সাহিতেয্র ইতিহাসে এক স্মরণীয় নাম। \n- তিনি একাধারে শিক্ষাবিদ, সাহিতিয্ক, বহুভাষাবিদ, দার্শনিক, পন্ডিত, \nপ্রত্নতত্ত্ববিদ ও ঐতিহাসিক। \n- তার উপাধি ছিলো - মহামহোপাধ্যায়। ১৮৯৮ সালে তাকে এই উপাধি \nপ্রদান করা হয়। \n- তিনি ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থশালা থেকে বাংলা \nসাহিতেয্র আদিগ্রন্থ চর্যাপদ আবিস্কার করেন। \n- ১৯১৬ সালে 'বঙ্গীয় সাহিত্য পরিষদ' থেকে তার সম্পাদনায় 'হাজার \nবছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা' নামে চর্যাপদ প্রকাশিত \nহয়। \nতার রচিত সাহিত্যকর্ম: \n- বেণের মেয়ে (উপন্যাস), - বাল্ফীকির জয় \n- মেঘদূত, - প্রাচীন বাংলার গৌরব \nউৎস: বাংলা ভাষা ও সাহিত্য জিজ্ঞাসা - ড. সৌমিত্র শেখর ও \nবাংলাপিডিয়া।",
+    "explanation": "সঠিক উত্তরঃ ঘ) মহামহোপাধ্যায় \nহরপ্রসাদ শাস্ত্রী বাংলা সাহিতেয্র ইতিহাসে এক স্মরণীয় নাম। \n- তিনি একাধারে শিক্ষাবিদ, সাহিতিয্ক, বহুভাষাবিদ, দার্শনিক, পন্ডিত, \nপ্রত্নতত্ত্ববিদ ও ঐতিহাসিক। \n- তার উপাধি ছিলো - মহামহোপাধ্যায়। ১৮৯৮ সালে তাকে এই উপাধি \nপ্রদান করা হয়। \n- তিনি ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থশালা থেকে বাংলা \nসাহিতেয্র আদিগ্রন্থ চর্যাপদ আবিষ্কার করেন। \n- ১৯১৬ সালে 'বঙ্গীয় সাহিত্য পরিষদ' থেকে তার সম্পাদনায় 'হাজার \nবছরের পুরাণ বাঙ্গালা ভাষায় বৌদ্ধগান ও দোহা' নামে চর্যাপদ প্রকাশিত \nহয়। \nতার রচিত সাহিত্যকর্ম: \n- বেণের মেয়ে (উপন্যাস), - বাল্ফীকির জয় \n- মেঘদূত, - প্রাচীন বাংলার গৌরব \nউৎস: বাংলা ভাষা ও সাহিত্য জিজ্ঞাসা - ড. সৌমিত্র শেখর ও \nবাংলাপিডিয়া।",
     "cancelled": false
   },
   {
@@ -1969,7 +1969,7 @@ export const bcs43rdQuestions = [
       "A traitor is not trusted by anybody."
     ],
     "answer": 3,
-    "explanation": "সঠিক উত্তরঃ ঘ) A traitor is not trusted by anybody. \nPassive করতে হলে, \n- Subject – Object হয়, Object – Subject হয়। \n- অতিরিক্তি be verb বসে। \n- মূল Verb এর Past Participle বসে। \n- Object এর আগে by বসে। \nএই হিসেবে \"Nobody trusts a traitor\" এর Passive হওয়া উচিৎ - \n- A traitor is trusted by nobody.  \nকিন্তু Nobody = not anybody. \nঅতএব, A traitor is trusted by nobody = A traitor is not \ntrusted by anybody. \nসুতরাং সঠিক উত্তর - ঘ) A traitor is not trusted by anybody.",
+    "explanation": "সঠিক উত্তরঃ ঘ) A traitor is not trusted by anybody. \nPassive করতে হলে, \n- Subject – Object হয়, Object – Subject হয়। \n- অতিরিক্তি be verb বসে। \n- মূল Verb এর Past Participle বসে। \n- Object এর আগে by বসে। \nএই হিসেবে \"Nobody trusts a traitor\" এর Passive হওয়া উচিত - \n- A traitor is trusted by nobody.  \nকিন্তু Nobody = not anybody. \nঅতএব, A traitor is trusted by nobody = A traitor is not \ntrusted by anybody. \nসুতরাং সঠিক উত্তর - ঘ) A traitor is not trusted by anybody.",
     "cancelled": false
   },
   {
@@ -2441,7 +2441,7 @@ export const bcs43rdQuestions = [
     "difficulty": "medium",
     "source": "43rd BCS",
     "lang": "bn",
-    "body": "একটি কোণের মান তার সম্পূরক কোণের মানের অর্ধেকের সমান।  কোণটির মান কত?",
+    "body": "একটি কোণের মান তার সম্পূরক কোণের মানের অর্ধেকের সমান।  কোনটির মান কত?",
     "options": [
       "৩০°",
       "৬০°",
@@ -2569,7 +2569,7 @@ export const bcs43rdQuestions = [
       "126°"
     ],
     "answer": 3,
-    "explanation": "সঠিক উত্তরঃ ঘ) 126° \nআমরা জানি, বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক। \n∠BDC কোণটি বৃত্তস্থ কোণ। \nসুতরাং, ∠BDC বৃত্তস্থ কোণটির জন্য \nপ্রবৃদ্ধ কেন্দ্রস্থ কোণ ∠BOC = 2∠BDC \n∠BDC = (1/2) প্রবৃদ্ধ কেন্দ্রস্থ কোণ ∠BOC \nপ্রবৃদ্ধ কেন্দ্রস্থ  কোণ ∠BOC = 360° - স্থূলকোণ ∠BOC \n                             = 360° - 108° \n                             = 252° \n∠BDC = (1/2) × 252° \n         ∠x = 126° \n \nসাধারণ বিজ্ঞান",
+    "explanation": "সঠিক উত্তরঃ ঘ) 126° \nআমরা জানি, বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক। \n∠BDC কোনটি বৃত্তস্থ কোণ। \nসুতরাং, ∠BDC বৃত্তস্থ কোনটির জন্য \nপ্রবৃদ্ধ কেন্দ্রস্থ কোণ ∠BOC = 2∠BDC \n∠BDC = (1/2) প্রবৃদ্ধ কেন্দ্রস্থ কোণ ∠BOC \nপ্রবৃদ্ধ কেন্দ্রস্থ  কোণ ∠BOC = 360° - স্থূলকোণ ∠BOC \n                             = 360° - 108° \n                             = 252° \n∠BDC = (1/2) × 252° \n         ∠x = 126° \n \nসাধারণ বিজ্ঞান",
     "cancelled": false
   },
   {
@@ -2689,7 +2689,7 @@ export const bcs43rdQuestions = [
       "যে কোনো মান"
     ],
     "answer": 0,
-    "explanation": "সঠিক উত্তরঃ ক) শূন্য \nতড়িৎ কোষের সাহাযেয্ কোন বর্তনীতে তড়িৎ প্রবাহ করলে বর্তনীতে \nকোষের ধন পাত থেকে ঋণ পাতে এবং কোষের অভ্যন্তরে ঋণ পাত \nথেকে ধন পাতে তড়িৎ প্রবাহ হয়। পাতদ্বিয়ের মধ্যবর্তী রাসায়নিক পদার্থ \nতড়িৎ প্রবাহে যে বাধার সৃষ্টি করে তাকে কোষের অভ্যন্তরীণ রোধ বলে। \nআদর্শ তড়িৎ উৎসের অভ্যন্তরীণ রোধকে শূন্য ধরা হয়ে থাকে। \nAn ideal battery is an emf source that maintains a \nconstant terminal voltage, independent of the current \n\n \n Page 19 of 40 \nbetween the two terminals. An ideal battery has no \ninternal resistance, and the terminal voltage is equal to \nthe emf of the battery. \nসুত্র: \n- পদার্থবিজ্ঞান, এসএসসি, উন্মুক্তি বিশ্ববিদ্যালয়। \n- University Physics Volume 2, Authors: Samuel J. Ling; \nWilliam Moebs; and Jeff Sanny.",
+    "explanation": "সঠিক উত্তরঃ ক) শূন্য \nতড়িৎ কোষের সাহাযেয্ কোন বর্তনীতে তড়িৎ প্রবাহ করলে বর্তনীতে \nকোষের ধন পাত থেকে ঋণ পাতে এবং কোষের অভ্যন্তরে ঋণ পাত \nথেকে ধন পাতে তড়িৎ প্রবাহ হয়। পাতদ্বিয়ের মধ্যবর্তী রাসায়নিক পদার্থ \nতড়িৎ প্রবাহে যে বাধার সৃষ্টি করে তাকে কোষের অভ্যন্তরীণ রোধ বলে। \nআদর্শ তড়িৎ উৎসের অভ্যন্তরীণ রোধকে শূন্য ধরা হয়ে থাকে। \nAn ideal battery is an emf source that maintains a \nconstant terminal voltage, independent of the current \n\n \n Page 19 of 40 \nbetween the two terminals. An ideal battery has no \ninternal resistance, and the terminal voltage is equal to \nthe emf of the battery. \nসূত্র: \n- পদার্থবিজ্ঞান, এসএসসি, উন্মুক্তি বিশ্ববিদ্যালয়। \n- University Physics Volume 2, Authors: Samuel J. Ling; \nWilliam Moebs; and Jeff Sanny.",
     "cancelled": false
   },
   {
@@ -2869,7 +2869,7 @@ export const bcs43rdQuestions = [
       "পোলিও"
     ],
     "answer": 1,
-    "explanation": "সঠিক উত্তরঃ খ) স্মলপক্স \n \n\n \n Page 20 of 40 \nঅপশনগুলোর মধেয্ একমাত্র খ) স্মলপক্স DNA টাইপ ভাইরাসঘটিত। \nSmallpox বা গুটিবসন্ত মানবজাতির ইতিহাসে একমাত্র রোগ যেটা \nসম্পূর্ণভাবে নির্মূল হয়েছে। \n- WHO ১৯৮০ সালে গুটিবসন্ত নির্মূলের ঘোষণা দেয়। \n- গুটিবসন্ত হয় - ভেরিওলা ভাইরাসের কারনে। (DNA Type) \n- সর্বশেষ ১৯৭৭ সালে সোমালিয়াতে দেখা গিয়েছিল। \nভ্যাক্সিনঃ এডয়ার্ড জেনার ১৭৯৬ সালে ৈতরি করেন। \nগণস্বাস্থেয্র ইতিহাসে এটাকেই সবচেয়ে বড় সফলতা বলা যায়। \nSmallpox is an acute contagious disease caused by the \nvariola virus, a member of the orthopoxvirus family. It \nwas one of the most devastating diseases known to \nhumanity and caused millions of deaths before it was \neradicated. It is believed to have existed for at least 3000 \nyears. \nThe smallpox vaccine, created by Edward Jenner in 1796, \nwas the first successful vaccine to be developed. He \nobserved that milkmaids who previously had caught \ncowpox did not catch smallpox and showed that a similar \ninoculation could be used to prevent smallpox in other \npeople. \nThe World Health Organization launched an intensified \nplan to eradicate smallpox in 1967. Widespread \nimmunization and surveillance were conducted around the \nworld for several years. The last known natural case was \nin Somalia in 1977. In 1980 WHO declared smallpox \neradicated – the only infectious disease to achieve this \ndistinction. This remains among the most notable and \nprofound public health successes in history. \nSource: WHO \nPoxviruses are brick or oval-shaped viruses with \nlarge double-stranded DNA genomes. Poxviruses exist \nthroughout the world and cause disease in humans and \nmany other types of animals. Poxvirus infections typically \nresult in the formation of lesions, skin nodules, or \ndisseminated rash. \nInfection in humans usually occurs due to contact with \ncontaminated animals, people, or materials. While some \npoxviruses, such as smallpox (variola virus), no longer \nexist in nature, other poxviruses can still cause disease. \nThese include monkeypox virus, orf virus, molluscum \ncontagiosum, and others. \nContent source: Centers for Disease Control and Prevention \n(CDC), USA Govt.",
+    "explanation": "সঠিক উত্তরঃ খ) স্মলপক্স \n \n\n \n Page 20 of 40 \nঅপশনগুলোর মধেয্ একমাত্র খ) স্মলপক্স DNA টাইপ ভাইরাসঘটিত। \nSmallpox বা গুটিবসন্ত মানবজাতির ইতিহাসে একমাত্র রোগ যেটা \nসম্পূর্ণভাবে নির্মূল হয়েছে। \n- WHO ১৯৮০ সালে গুটিবসন্ত নির্মূলের ঘোষণা দেয়। \n- গুটিবসন্ত হয় - ভেরিওলা ভাইরাসের কারণে। (DNA Type) \n- সর্বশেষ ১৯৭৭ সালে সোমালিয়াতে দেখা গিয়েছিল। \nভ্যাক্সিনঃ এডয়ার্ড জেনার ১৭৯৬ সালে ৈতরি করেন। \nগণস্বাস্থেয্র ইতিহাসে এটাকেই সবচেয়ে বড় সফলতা বলা যায়। \nSmallpox is an acute contagious disease caused by the \nvariola virus, a member of the orthopoxvirus family. It \nwas one of the most devastating diseases known to \nhumanity and caused millions of deaths before it was \neradicated. It is believed to have existed for at least 3000 \nyears. \nThe smallpox vaccine, created by Edward Jenner in 1796, \nwas the first successful vaccine to be developed. He \nobserved that milkmaids who previously had caught \ncowpox did not catch smallpox and showed that a similar \ninoculation could be used to prevent smallpox in other \npeople. \nThe World Health Organization launched an intensified \nplan to eradicate smallpox in 1967. Widespread \nimmunization and surveillance were conducted around the \nworld for several years. The last known natural case was \nin Somalia in 1977. In 1980 WHO declared smallpox \neradicated – the only infectious disease to achieve this \ndistinction. This remains among the most notable and \nprofound public health successes in history. \nSource: WHO \nPoxviruses are brick or oval-shaped viruses with \nlarge double-stranded DNA genomes. Poxviruses exist \nthroughout the world and cause disease in humans and \nmany other types of animals. Poxvirus infections typically \nresult in the formation of lesions, skin nodules, or \ndisseminated rash. \nInfection in humans usually occurs due to contact with \ncontaminated animals, people, or materials. While some \npoxviruses, such as smallpox (variola virus), no longer \nexist in nature, other poxviruses can still cause disease. \nThese include monkeypox virus, orf virus, molluscum \ncontagiosum, and others. \nContent source: Centers for Disease Control and Prevention \n(CDC), USA Govt.",
     "cancelled": false
   },
   {
@@ -3319,7 +3319,7 @@ export const bcs43rdQuestions = [
       "HTML"
     ],
     "answer": 2,
-    "explanation": "সঠিক উত্তরঃ গ) URL \nURL - একটি ওয়েবসাইট বা পেজের পূর্নাঙ্গ অয্াড্রেোসকে URL বলে। \nURL এর র্পূণূপ হলো - Uniform Resources Locator. \nURL এর তিনটি অনশন থাকে; যেমন- \nhttps://www.google.com/maps \n- এখানে প্রথম অপশন(https://) হলো প্রটোকল, \n- দ্বিতিীয় অপশন (www.google.com) হলো ডোমেইন নেম, \n- পরের অংশ (maps) হলো ফাইল এর নাম। \nHTML হলো Hyper Text Mark-up Language যা World Wide \nWeb(www) ব্রাউজারে তথ্য প্রদর্শন বা ওয়েব পেইজে তথ্য উপস্থাপন ও \nফরমেট করতে প্রোগ্রামারগণ ব্যবহার করেন। \nSource: তথ্য ও যোগাযোগ প্রযুক্তিি(একাদশ - দ্বিাদশ শ্রেণী), প্রকৌশলী \nমজিবুর রহমান।",
+    "explanation": "সঠিক উত্তরঃ গ) URL \nURL - একটি ওয়েবসাইট বা পেজের পূর্ণাঙ্গ অয্াড্রেোসকে URL বলে। \nURL এর র্পূণূপ হলো - Uniform Resources Locator. \nURL এর তিনটি অনশন থাকে; যেমন- \nhttps://www.google.com/maps \n- এখানে প্রথম অপশন(https://) হলো প্রটোকল, \n- দ্বিতিীয় অপশন (www.google.com) হলো ডোমেইন নেম, \n- পরের অংশ (maps) হলো ফাইল এর নাম। \nHTML হলো Hyper Text Mark-up Language যা World Wide \nWeb(www) ব্রাউজারে তথ্য প্রদর্শন বা ওয়েব পেইজে তথ্য উপস্থাপন ও \nফরমেট করতে প্রোগ্রামারগণ ব্যবহার করেন। \nSource: তথ্য ও যোগাযোগ প্রযুক্তিি(একাদশ - দ্বিাদশ শ্রেণী), প্রকৌশলী \nমজিবুর রহমান।",
     "cancelled": false
   },
   {
@@ -4549,7 +4549,7 @@ export const bcs43rdQuestions = [
       "বন্দর গবেষণা"
     ],
     "answer": 0,
-    "explanation": "সঠিক উত্তরঃ ক) জনসংখ্যা গবেষণা \nNIPORT (নিপোর্ট) বা National Institute of Population \nResearch and Training হলো বাংলাদেশের জনসংখ্যা বিষয়ক জাতীয় \nগবেষণা প্রতিষ্ঠান। \n- এটি ১৯৭৭ সালে স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীনে প্রতিষ্ঠিত \nহয় যা ঢাকার আজিমপুরে অবস্থিত। \n- নিপোর্ট স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীন জেলা, উপজেলা, \nইউনিয়ন ও মাঠ পর্যায়ের কর্মকর্তা-কর্মচারিদের জ্ঞান ও দক্ষতা বৃদ্ধির \nলক্ষেয্ প্রশিক্ষণের ব্যবস্থা করে থাকে। \n(সূত্রঃ NIPORT ওয়েবসাইট)",
+    "explanation": "সঠিক উত্তরঃ ক) জনসংখ্যা গবেষণা \nNIPORT (নিপোর্ট) বা National Institute of Population \nResearch and Training হলো বাংলাদেশের জনসংখ্যা বিষয়ক জাতীয় \nগবেষণা প্রতিষ্ঠান। \n- এটি ১৯৭৭ সালে স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীনে প্রতিষ্ঠিত \nহয় যা ঢাকার আজিমপুরে অবস্থিত। \n- নিপোর্ট স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের অধীন জেলা, উপজেলা, \nইউনিয়ন ও মাঠ পর্যায়ের কর্মকর্তা-কর্মচারীদের জ্ঞান ও দক্ষতা বৃদ্ধির \nলক্ষেয্ প্রশিক্ষণের ব্যবস্থা করে থাকে। \n(সূত্রঃ NIPORT ওয়েবসাইট)",
     "cancelled": false
   },
   {
@@ -4699,7 +4699,7 @@ export const bcs43rdQuestions = [
       "৯ নম্বর"
     ],
     "answer": 2,
-    "explanation": "সঠিক উত্তরঃ গ) ৮ নম্বর \nবীরশ্রেষ্ঠ শহীদ ল্যান্স নায়েক নূর মোহাম্মদ শেখ: \n- বীরশ্রেষ্ঠ নূর মোহাম্মদ শেখের জন্ম ২৬শে ফেব্রুয়ারি ১৯৩৬, যশোর \nজেলার অন্র্তঃগত নড়াইল মহকু মার মহিষখোলা গ্রামে। \n- পিতা আমানত শেখ ছিলেন কৃ ষক এবং মাতা জেন্নাতুন নেসা ছিলেন \nগৃহিণী। ৈশশবেই বাবা-মা হারিয়ে অনেকটা সংসার বিরাগী জীবন যাপনে \nঅভ্যস্থ হয়ে পড়েন। \n- সংসারের প্রতি মন ফিরিয়ে আনতে অবিভাবকরা তাকে ১৯৫২ সালে \nমাত্র ১৬ বছর বয়সে বিয়ে করান। \n- ২৬শে ফেব্রুয়ারি ১৯৫৯, তদানিন্তন ইপিআর-এ ৈসনিক হিসেবে \nযোগদান করেন। তার ই.পি.আর ক্রমিক নম্বর ছিল - ৯৪৫৯। \n- ১৯৬৫ সালের পাক-ভারত যুদ্ধে দিনাজপুর সেক্টোরে যুদ্ধরত অবস্থায় \nআহত হন। যুদ্ধ শেষে তিনি 'তকমা-ই-জং' ও 'সিতারা-ই-হারব' মেডেল \nলাভ করেন। \n- মার্চ ১৯৭১এ তিনি ছুটি ভোগরত ছিলেন গ্রামের বাড়িতে। পাকিস্তানী \nবাহিনীর গণহত্যার খবর পেয়ে অসুস্থ অবস্থায় চুয়াডাঙ্গায় ইপিআর-এর \n৪নং উইং এ নিজ কোম্পানির সাথে যোগ দিয়ে বিদ্রোহ করেন পাকিস্তান \nসেনাবাহিনীর বিরুদ্ধে। \n- সেক্টোর গঠন হলে তাদের উপর ন্যস্ত হয় ৮নং সেক্টোরের দায়িত্ব। তিনি \nনিয়োগ পান বয়রা সাব-সেক্টোরে। \n- এই সাব-সেক্টোরের অধীনে গোয়ালহাটি, ছুটিপুর ঘাট, ছুটিপুর সেনাক্যাম্প, \nবরনী আক্রমণে অংশ নেন এবং বীরত্ব প্রদর্শন করেন। \n- বরনীতে নিজের জীবনের ঝু কি নিয়ে সাব-সেক্টোর কমান্ডার ক্যাপ্টেন \nনাজমুল হুদার জীবন রক্ষা করেন। \n- ৫ই সেপ্টেম্বর ১৯৭১, সুতিপুর প্রতিরক্ষা অবস্থানের সামনে ষ্ট্যান্ডিং \nপেট্রেোলের অধিনায়কের দায়িত্ব পালনের সময় পাকিস্তান সেনাবাহিনীর \nআক্রমণ নস্যাৎ করে দেন প্রায় একাই। \n- আহত অবস্থায় অধীনস্থ ৈসনিকদের নিরাপদে পিছনে পাঠিয়ে দেন এবং \nশত্রর মোকাবেলা অব্যাহত রাখার সময় শাহাদাত বরণ করেন। \n- পরবর্তীতে সহযোদ্ধারা তার মৃতদেহ উদ্ধার করে সীমান্তবর্তী যুদ্ধক্ষেত্র \nকাশীপুরে সমাহিত করে। \n- স্বাধীন বাংলাদেশ সরকার বীরত্বের স্বীকৃ তি স্বরুপ তাকে 'বীরশ্রেষ্ঠ' \nখেতাবে ভূষিত করে। \nউৎস: মুক্তিযিুদ্ধ বিষয়ক মন্ত্রণালয় ওয়েবসাইট।",
+    "explanation": "সঠিক উত্তরঃ গ) ৮ নম্বর \nবীরশ্রেষ্ঠ শহীদ ল্যান্স নায়েক নূর মোহাম্মদ শেখ: \n- বীরশ্রেষ্ঠ নূর মোহাম্মদ শেখের জন্ম ২৬শে ফেব্রুয়ারি ১৯৩৬, যশোর \nজেলার অন্র্তঃগত নড়াইল মহকু মার মহিষখোলা গ্রামে। \n- পিতা আমানত শেখ ছিলেন কৃ ষক এবং মাতা জেন্নাতুন নেসা ছিলেন \nগৃহিণী। ৈশশবেই বাবা-মা হারিয়ে অনেকটা সংসার বিরাগী জীবন যাপনে \nঅভ্যস্থ হয়ে পড়েন। \n- সংসারের প্রতি মন ফিরিয়ে আনতে অবিভাবকরা তাকে ১৯৫২ সালে \nমাত্র ১৬ বছর বয়সে বিয়ে করান। \n- ২৬শে ফেব্রুয়ারি ১৯৫৯, তদানিন্তন ইপিআর-এ ৈসনিক হিসেবে \nযোগদান করেন। তার ই.পি.আর ক্রমিক নম্বর ছিল - ৯৪৫৯। \n- ১৯৬৫ সালের পাক-ভারত যুদ্ধে দিনাজপুর সেক্টোরে যুদ্ধরত অবস্থায় \nআহত হন। যুদ্ধ শেষে তিনি 'তকমা-ই-জং' ও 'সিতারা-ই-হারব' মেডেল \nলাভ করেন। \n- মার্চ ১৯৭১এ তিনি ছুটি ভোগরত ছিলেন গ্রামের বাড়িতে। পাকিস্তানি \nবাহিনীর গণহত্যার খবর পেয়ে অসুস্থ অবস্থায় চুয়াডাঙ্গায় ইপিআর-এর \n৪নং উইং এ নিজ কোম্পানির সাথে যোগ দিয়ে বিদ্রোহ করেন পাকিস্তান \nসেনাবাহিনীর বিরুদ্ধে। \n- সেক্টোর গঠন হলে তাদের উপর ন্যস্ত হয় ৮নং সেক্টোরের দায়িত্ব। তিনি \nনিয়োগ পান বয়রা সাব-সেক্টোরে। \n- এই সাব-সেক্টোরের অধীনে গোয়ালহাটি, ছুটিপুর ঘাট, ছুটিপুর সেনাক্যাম্প, \nবরনী আক্রমণে অংশ নেন এবং বীরত্ব প্রদর্শন করেন। \n- বরনীতে নিজের জীবনের ঝু কি নিয়ে সাব-সেক্টোর কমান্ডার ক্যাপ্টেন \nনাজমুল হুদার জীবন রক্ষা করেন। \n- ৫ই সেপ্টেম্বর ১৯৭১, সুতিপুর প্রতিরক্ষা অবস্থানের সামনে ষ্ট্যান্ডিং \nপেট্রেোলের অধিনায়কের দায়িত্ব পালনের সময় পাকিস্তান সেনাবাহিনীর \nআক্রমণ নস্যাৎ করে দেন প্রায় একাই। \n- আহত অবস্থায় অধীনস্থ ৈসনিকদের নিরাপদে পিছনে পাঠিয়ে দেন এবং \nশত্রর মোকাবেলা অব্যাহত রাখার সময় শাহাদাত বরণ করেন। \n- পরবর্তীতে সহযোদ্ধারা তার মৃতদেহ উদ্ধার করে সীমান্তবর্তী যুদ্ধক্ষেত্র \nকাশীপুরে সমাহিত করে। \n- স্বাধীন বাংলাদেশ সরকার বীরত্বের স্বীকৃ তি স্বরুপ তাকে 'বীরশ্রেষ্ঠ' \nখেতাবে ভূষিত করে। \nউৎস: মুক্তিযিুদ্ধ বিষয়ক মন্ত্রণালয় ওয়েবসাইট।",
     "cancelled": false
   },
   {
@@ -4879,7 +4879,7 @@ export const bcs43rdQuestions = [
       "১৫ ডিসেম্বর"
     ],
     "answer": 0,
-    "explanation": "সঠিক উত্তরঃ ক) ১৫ সেপ্টেম্বর \nআন্তর্জাতিক গণতন্ত্র দিবস জাতিসংঘ কতৃর্ক ২০০৭ সাল থেকে সদস্যভূক্তি \nদেশগুলোতে গনতন্ত্র সম্পর্কে আগ্রহ সৃষ্টি এবং গনতন্ত্র চর্চাকে উৎসাহিত \nকরার জন্য প্রচলিত একটি বিশেষ দিন, যা প্রতি বছর '১৫ \nসেপ্টেম্বর' তারিখে পালিত হয়। \nএছাড়াও জাতিসংঘের নির্ধারইত কয়েকটি গুরুত্বপূর্ণ দিবস: \n- ২১ মার্চ - আন্তর্জাতিক বর্ণৈবষম্য দূরীকরণ দিবস \n- ২৫ এপ্রিল - বিশ্ব ম্যালেরিয়া দিবস \n- ২২ মে - বিশ্ব জীবৈবচিত্র্য দিবস \nউৎস: জাতিসংঘ ওয়েবসাইট।",
+    "explanation": "সঠিক উত্তরঃ ক) ১৫ সেপ্টেম্বর \nআন্তর্জাতিক গণতন্ত্র দিবস জাতিসংঘ কতৃর্ক ২০০৭ সাল থেকে সদস্যভূক্তি \nদেশগুলোতে গণতন্ত্র সম্পর্কে আগ্রহ সৃষ্টি এবং গণতন্ত্র চর্চাকে উৎসাহিত \nকরার জন্য প্রচলিত একটি বিশেষ দিন, যা প্রতি বছর '১৫ \nসেপ্টেম্বর' তারিখে পালিত হয়। \nএছাড়াও জাতিসংঘের নির্ধারইত কয়েকটি গুরুত্বপূর্ণ দিবস: \n- ২১ মার্চ - আন্তর্জাতিক বর্ণৈবষম্য দূরীকরণ দিবস \n- ২৫ এপ্রিল - বিশ্ব ম্যালেরিয়া দিবস \n- ২২ মে - বিশ্ব জীবৈবচিত্র্য দিবস \nউৎস: জাতিসংঘ ওয়েবসাইট।",
     "cancelled": false
   },
   {
@@ -5209,7 +5209,7 @@ export const bcs43rdQuestions = [
       "ভারত-ভুটান"
     ],
     "answer": 2,
-    "explanation": "সঠিক উত্তরঃ গ) ভারত-চীন \nনাথু লা পাস (Nathula Pass) - চীন ও ভারতের মধেয্ অবস্থিত একটি \nগিরিপথ। \n- এটি তিব্বত ও সিকিম সীমান্তে অবস্থিত। \n- এটি চীনের পুরাতণ সিল্ক রোডের একটি অংশ। \n- এটি সমুদ্র পৃষ্ঠ থেকে প্রায় ১৪,৪৫০ ফু ট উপরে অবস্থিত। \n- বর্তমানে চীন-ভারতের বাণিজেয্র অন্যতম রূট হিসাবে এই গিরিপথটি \nব্যবহৃত হয়। \nউৎস: সিকিমের সরকারি ওয়েবসাইট।",
+    "explanation": "সঠিক উত্তরঃ গ) ভারত-চীন \nনাথু লা পাস (Nathula Pass) - চীন ও ভারতের মধেয্ অবস্থিত একটি \nগিরিপথ। \n- এটি তিব্বত ও সিকিম সীমান্তে অবস্থিত। \n- এটি চীনের পুরাতন সিল্ক রোডের একটি অংশ। \n- এটি সমুদ্র পৃষ্ঠ থেকে প্রায় ১৪,৪৫০ ফু ট উপরে অবস্থিত। \n- বর্তমানে চীন-ভারতের বাণিজেয্র অন্যতম রূট হিসাবে এই গিরিপথটি \nব্যবহৃত হয়। \nউৎস: সিকিমের সরকারি ওয়েবসাইট।",
     "cancelled": false
   },
   {
@@ -5299,7 +5299,7 @@ export const bcs43rdQuestions = [
       "২১"
     ],
     "answer": 2,
-    "explanation": "সঠিক উত্তরঃ গ) ১৭ \nটেকসই উন্নয়ন লক্ষ্যমাত্রা (SDG): \n- SDG - এর র্পূণূপ Sustainable Development Goals বা টেকসই \nউন্নয়ন লক্ষ্য। \n- SDGs-এর মেয়াদ ২০১৬ থেকে ২০৩০ সাল। এতে মোট ১৭টি ৈবশ্বিক \nলক্ষ্য (Goals) এর আওতায় ১৬৯টি টার্গেট অন্তর্ভুক্তি রয়েছে। \n- বিশ্বের সকল দেশের সকল নাগরিকের জন্য একটি অধিকতর উন্নত \nভবিষ্যৎ নিশ্চিতের জন্য জাতিসংঘ টেকসই উন্নয়ন লক্ষ্য প্রণয়ন করে। \n- UNDP - এর প্রত্যক্ষ সহযোগীতায় এবং জাতিসংঘের অন্যান্য সকল \nঅঙ্গ ও বিশেষ সংস্থার সহযোগীতায় ২০৩০ সালের মধেয্ এই লক্ষ্য ও \nটার্গেট সমূহ বাস্তবায়নের সময়সীমা নির্ধারণ করা হয়। ভবিষ্যৎ প্রজন্মের \nজন্য একটি নিরাপদ ও বাসযোগ্য পরিবেশ নিশ্চিত করার জন্য প্রাকৃ তিক \nও খনিজ সম্পদের টেকসই ব্যবহার নিশ্চিত করা জরুরী। \nউৎস: জাতিসংঘ ও UNDP ওয়েবসাইট",
+    "explanation": "সঠিক উত্তরঃ গ) ১৭ \nটেকসই উন্নয়ন লক্ষ্যমাত্রা (SDG): \n- SDG - এর র্পূণূপ Sustainable Development Goals বা টেকসই \nউন্নয়ন লক্ষ্য। \n- SDGs-এর মেয়াদ ২০১৬ থেকে ২০৩০ সাল। এতে মোট ১৭টি ৈবশ্বিক \nলক্ষ্য (Goals) এর আওতায় ১৬৯টি টার্গেট অন্তর্ভুক্তি রয়েছে। \n- বিশ্বের সকল দেশের সকল নাগরিকের জন্য একটি অধিকতর উন্নত \nভবিষ্যৎ নিশ্চিতের জন্য জাতিসংঘ টেকসই উন্নয়ন লক্ষ্য প্রণয়ন করে। \n- UNDP - এর প্রত্যক্ষ সহযোগীতায় এবং জাতিসংঘের অন্যান্য সকল \nঅঙ্গ ও বিশেষ সংস্থার সহযোগীতায় ২০৩০ সালের মধেয্ এই লক্ষ্য ও \nটার্গেট সমূহ বাস্তবায়নের সময়সীমা নির্ধারণ করা হয়। ভবিষ্যৎ প্রজন্মের \nজন্য একটি নিরাপদ ও বাসযোগ্য পরিবেশ নিশ্চিত করার জন্য প্রাকৃ তিক \nও খনিজ সম্পদের টেকসই ব্যবহার নিশ্চিত করা জরুরি। \nউৎস: জাতিসংঘ ও UNDP ওয়েবসাইট",
     "cancelled": false
   },
   {

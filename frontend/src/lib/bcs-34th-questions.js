@@ -449,7 +449,7 @@ export const bcs34thQuestions = [
     "difficulty": "medium",
     "source": "34th BCS",
     "lang": "bn",
-    "body": "ইউবিযা িাি থেকে উবিে বক খােয উপাোন গ্রহন কশ্নি?",
+    "body": "ইউবিযা িাি থেকে উবিে বক খােয উপাোন গ্রহণ কশ্নি?",
     "options": [
       "ফিফিাি",
       "নাইশ্নরাশ্নজন",

@@ -655,7 +655,7 @@ export const bcs18thQuestions = [
       "Seamstress : Scissors"
     ],
     "answer": 3,
-    "explanation": "Painter (চিত্রশিল্পী) এবং brush (তুলি), Lower (আইনজীবী) এবং brief (সংক্ষীপ্ত), Seamstress (মেয়ে দর্জি) এবং Scissiors (কাঁচি দিয়ে কাঁটা)। যেহেতু Carpenter (কাঠমিস্ত্রী) Saw দিয়ে কাঠ কাটে এবং seamstress (মহিলা দর্জি) Scissor দিয়ে কাপড় কাটে।",
+    "explanation": "Painter (চিত্রশিল্পী) এবং brush (তুলি), Lower (আইনজীবী) এবং brief (সংক্ষিপ্ত), Seamstress (মেয়ে দর্জি) এবং Scissiors (কাঁচি দিয়ে কাঁটা)। যেহেতু Carpenter (কাঠমিস্ত্রী) Saw দিয়ে কাঠ কাটে এবং seamstress (মহিলা দর্জি) Scissor দিয়ে কাপড় কাটে।",
     "cancelled": false
   },
   {

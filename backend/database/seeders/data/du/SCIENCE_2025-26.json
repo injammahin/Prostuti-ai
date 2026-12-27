@@ -114,7 +114,7 @@
       "paper": "2nd",
       "chapter": "চল তড়িৎ",
       "topic": "তড়িৎ বর্তনী",
-      "question_bn": "একজন শিক্ষার্থীকে দুটি ভিন্ন ভিন্ন রোধ ${R}_{1}$ এবং ${R}_{2}$ দেয়া হলো। এগুলোকে বিভিন্নভাবে সংযোগ করে সে 3Ω, 4Ω, 12Ω, এবং 16Ω রোধ তৈরী করতে পারে। ${R}_{1}$ এবং ${R}_{2}$ এর মান কত??(A student is given two different resistors ${R}_{1}$ and ${R}_{2}$ By using these resistors in different connections, he can obtain 3 Ω, 4Ω, 12 Ω, and 16Ω resistances. What are the values of ${R}_{1}$ and ${R}_{2}$)",
+      "question_bn": "একজন শিক্ষার্থীকে দুটি ভিন্ন ভিন্ন রোধ ${R}_{1}$ এবং ${R}_{2}$ দেয়া হলো। এগুলোকে বিভিন্নভাবে সংযোগ করে সে 3Ω, 4Ω, 12Ω, এবং 16Ω রোধ তৈরি করতে পারে। ${R}_{1}$ এবং ${R}_{2}$ এর মান কত??(A student is given two different resistors ${R}_{1}$ and ${R}_{2}$ By using these resistors in different connections, he can obtain 3 Ω, 4Ω, 12 Ω, and 16Ω resistances. What are the values of ${R}_{1}$ and ${R}_{2}$)",
       "options": {
         "a": "3 Ω,4 Ω",
         "b": "2 Ω, 12 Ω",
@@ -290,7 +290,7 @@
       "paper": "2nd",
       "chapter": "তাপগতিবিদ্যা",
       "topic": "তাপগতিবিদ্যার সূত্র",
-      "question_bn": "একটি তাপীয় ইঞ্জিন প্রতি চক্রে ধণাত্মক কাজ করে এবং তাপ হারায়, কিন্তু ইঞ্জিনটি কোন তাপ গ্রহণ করেনা। ইঞ্জিনটি তাপগতিবিদ্যার কোন সূত্রকে লঙ্ঘন করে? (A heat engine does positive work and loses energy in each cycle, but it does not take any energy. Which law of thermodynamics does the engine violate?)",
+      "question_bn": "একটি তাপীয় ইঞ্জিন প্রতি চক্রে ধনাত্মক কাজ করে এবং তাপ হারায়, কিন্তু ইঞ্জিনটি কোন তাপ গ্রহণ করেনা। ইঞ্জিনটি তাপগতিবিদ্যার কোন সূত্রকে লঙ্ঘন করে? (A heat engine does positive work and loses energy in each cycle, but it does not take any energy. Which law of thermodynamics does the engine violate?)",
       "options": {
         "a": "তৃতীয় সূত্র (Third Law)",
         "b": "দ্বিতীয় সূত্র (Second Law)",
@@ -1258,7 +1258,7 @@
       "paper": "1st",
       "chapter": "গুণগত রসায়ন ও রাসায়নিক পরিবর্তন",
       "topic": "রসায়নের মৌলিক নীতি",
-      "question_bn": "নিচের কোন জোড়া ক্ষারীয় বাফার দ্রবণ তৈরী করে? (Which of the following pairs forms an alkaline buffer solution?)",
+      "question_bn": "নিচের কোন জোড়া ক্ষারীয় বাফার দ্রবণ তৈরি করে? (Which of the following pairs forms an alkaline buffer solution?)",
       "options": {
         "a": "HCOOH + HCOONa",
         "b": "HCI + NaOH",

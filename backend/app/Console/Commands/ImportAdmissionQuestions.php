@@ -7,6 +7,7 @@ use App\Models\AdmissionQuestionSet;
 use App\Models\AdmissionUnit;
 use App\Models\Question;
 use App\Models\Subject;
+use App\Services\MathText;
 use Illuminate\Console\Command;
 use Illuminate\Support\Str;
 
@@ -99,13 +100,13 @@ class ImportAdmissionQuestions extends Command
                 ->keyBy(fn (Question $q): string => $this->normalizeStem($q->body));
 
             foreach ($data['questions'] ?? [] as $idx => $item) {
-                $stem = trim((string) ($item['question_bn'] ?? ''));
+                $stem = trim(MathText::plain((string) ($item['question_bn'] ?? '')));
                 $optsObj = $item['options'] ?? [];
                 $options = [
-                    trim((string) ($optsObj['a'] ?? '')),
-                    trim((string) ($optsObj['b'] ?? '')),
-                    trim((string) ($optsObj['c'] ?? '')),
-                    trim((string) ($optsObj['d'] ?? '')),
+                    trim(MathText::plain((string) ($optsObj['a'] ?? ''))),
+                    trim(MathText::plain((string) ($optsObj['b'] ?? ''))),
+                    trim(MathText::plain((string) ($optsObj['c'] ?? ''))),
+                    trim(MathText::plain((string) ($optsObj['d'] ?? ''))),
                 ];
 
                 if ($stem === '' || in_array('', $options, true)) {
@@ -147,7 +148,7 @@ class ImportAdmissionQuestions extends Command
                     'body' => $stem,
                     'options' => $options,
                     'answer_index' => $ansIndex,
-                    'explanation' => $item['explanation_bn'] ?? null,
+                    'explanation' => filled($item['explanation_bn'] ?? null) ? MathText::plain($item['explanation_bn']) : null,
                     'answer_confidence' => $item['answer_confidence'] ?? 'single_source',
                     'review_note' => $item['review_note'] ?? null,
                     'verified' => $shouldPublish ? true : ($existing ? $existing->verified : false),
@@ -172,6 +173,6 @@ class ImportAdmissionQuestions extends Command
 
     private function normalizeStem(string $text): string
     {
-        return mb_strtolower((string) preg_replace('/\s+/u', ' ', trim($text)));
+        return mb_strtolower((string) preg_replace('/\s+/u', ' ', trim(MathText::plain($text))));
     }
 }

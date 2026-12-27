@@ -30,8 +30,8 @@ class AdmissionPortalTest extends TestCase
         $question = Question::factory()->create(['admission_unit_id' => $unit->id, 'admission_session' => '2025-26', 'number_in_paper' => 1]);
 
         $this->get('/admission')->assertOk()->assertSee('/admission/ru', false);
-        $this->get('/admission/ru')->assertOk()->assertSee('/admission/ru/A', false);
-        $this->get('/admission/ru/A')->assertOk()->assertSee('/admission/ru/A/2025-26', false);
+        $this->get('/admission/ru')->assertOk()->assertSee('/admission/ru/A', false)->assertSee('FAQPage', false)->assertSee('সাধারণ জিজ্ঞাসা');
+        $this->get('/admission/ru/A')->assertOk()->assertSee('/admission/ru/A/2025-26', false)->assertSee('FAQPage', false);
         $this->get('/admission/ru/A/2025-26')->assertOk()->assertSee(strip_tags($question->body))->assertDontSee('noindex');
 
         $this->get('/admission/nowhere')->assertNotFound();

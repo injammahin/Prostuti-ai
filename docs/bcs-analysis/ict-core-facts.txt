@@ -1,0 +1,192 @@
+# Core ICT facts, written from model knowledge (not checked against a source). Format: "## section" then "term | fact".
+## কম্পিউটারের ইতিহাস ও প্রজন্ম
+Abacus | প্রথম গণনাযন্ত্র; চীনে উদ্ভব
+Charles Babbage | কম্পিউটারের জনক; Difference Engine ও Analytical Engine
+Ada Lovelace | প্রথম প্রোগ্রামার
+Alan Turing | আধুনিক কম্পিউটার বিজ্ঞান ও কৃত্রিম বুদ্ধিমত্তার জনক; Turing Test
+ENIAC | প্রথম ইলেকট্রনিক সাধারণ উদ্দেশ্যের কম্পিউটার (১৯৪৬)
+UNIVAC-1 | প্রথম বাণিজ্যিক কম্পিউটার (১৯৫১)
+প্রথম প্রজন্ম | ভ্যাকুয়াম টিউব
+দ্বিতীয় প্রজন্ম | ট্রানজিস্টর
+তৃতীয় প্রজন্ম | ইন্টিগ্রেটেড সার্কিট (IC)
+চতুর্থ প্রজন্ম | মাইক্রোপ্রসেসর (VLSI); প্রথম মাইক্রোপ্রসেসর Intel 4004 (১৯৭১)
+পঞ্চম প্রজন্ম | কৃত্রিম বুদ্ধিমত্তা, সমান্তরাল প্রক্রিয়াকরণ
+বাংলাদেশে প্রথম কম্পিউটার | IBM 1620, ১৯৬৪ সালে পরমাণু শক্তি কেন্দ্র, ঢাকা
+সুপার কম্পিউটার | গতি মাপা হয় FLOPS-এ
+## হার্ডওয়্যার ও মেমোরি
+CPU | তিন অংশ: ALU, Control Unit, Register
+ALU | গাণিতিক ও যৌক্তিক কাজ করে
+Register | CPU-র ভেতরের দ্রুততম অস্থায়ী মেমোরি
+Cache memory | CPU ও RAM-এর মাঝে দ্রুতগতির মেমোরি
+RAM | অস্থায়ী (volatile) মেমোরি; বিদ্যুৎ গেলে তথ্য মুছে যায়
+ROM | স্থায়ী (non-volatile); BIOS থাকে
+EPROM | অতিবেগুনি রশ্মি দিয়ে মোছা যায়
+EEPROM | বিদ্যুৎ দিয়ে মোছা যায়; Flash memory এর একটি রূপ
+Virtual memory | হার্ডডিস্কের অংশকে RAM হিসেবে ব্যবহার
+SSD | চলমান অংশ ছাড়া flash-ভিত্তিক স্টোরেজ; HDD-র চেয়ে দ্রুত
+Motherboard | কম্পিউটারের প্রধান সার্কিট বোর্ড
+GPU | গ্রাফিক্স প্রক্রিয়াকরণ ইউনিট
+UPS | Uninterruptible Power Supply
+Input device | Keyboard, Mouse, Scanner, OCR, OMR, MICR, Microphone, Light pen
+Output device | Monitor, Printer, Plotter, Speaker, Projector
+OMR | বহুনির্বাচনি উত্তরপত্র পড়ে
+MICR | ব্যাংকের চেক পড়ে
+OCR | ছাপা লেখা শনাক্ত করে টেক্সটে রূপান্তর
+Plotter | বড় নকশা ও মানচিত্র ছাপে
+## সংখ্যা পদ্ধতি ও ডেটার একক
+Bit | Binary Digit; ক্ষুদ্রতম একক
+Byte | ৮ বিট
+Nibble | ৪ বিট
+1 KB | ১০২৪ বাইট
+ক্রম | KB < MB < GB < TB < PB < EB < ZB < YB
+Binary | ভিত্তি ২
+Octal | ভিত্তি ৮
+Decimal | ভিত্তি ১০
+Hexadecimal | ভিত্তি ১৬ (0-9, A-F)
+ASCII | ৭ বিট, ১২৮টি অক্ষর
+Unicode | বিশ্বের সব ভাষার অক্ষর; বাংলা লেখা যায়
+BCD | Binary Coded Decimal
+## লজিক গেট
+মৌলিক গেট | AND, OR, NOT
+সার্বজনীন গেট | NAND ও NOR (এগুলো দিয়ে সব গেট বানানো যায়)
+XOR | ইনপুট ভিন্ন হলে আউটপুট ১
+XNOR | ইনপুট সমান হলে আউটপুট ১
+বুলিয়ান বীজগণিত | জর্জ বুল
+De Morgan's law | (A+B)' = A'·B' এবং (A·B)' = A'+B'
+## সফটওয়্যার ও অপারেটিং সিস্টেম
+System software | অপারেটিং সিস্টেম, ড্রাইভার, ইউটিলিটি
+Application software | Word processor, Spreadsheet, Browser
+Operating system | কম্পিউটার ও ব্যবহারকারীর মধ্যে মধ্যস্থতাকারী; উদাহরণ Windows, Linux, macOS, Android
+Linux | ওপেন সোর্স; লিনাস টরভাল্ডস (১৯৯১)
+Android | Google; Linux kernel-ভিত্তিক
+Booting | কম্পিউটার চালু হয়ে OS লোড হওয়া
+Firmware | ROM-এ স্থায়ীভাবে রাখা সফটওয়্যার
+Open source | উৎস কোড সবার জন্য উন্মুক্ত
+Freeware | বিনামূল্যের সফটওয়্যার
+Compiler | পুরো প্রোগ্রাম একসাথে অনুবাদ করে
+Interpreter | এক লাইন করে অনুবাদ করে
+Assembler | অ্যাসেম্বলি ভাষাকে মেশিন ভাষায় রূপান্তর
+## প্রোগ্রামিং ভাষা
+Machine language | ০ ও ১; নিম্নস্তরের ভাষা
+FORTRAN | প্রথম উচ্চস্তরের ভাষা; বিজ্ঞান ও প্রকৌশল
+COBOL | ব্যবসায়িক কাজে
+C | Dennis Ritchie, Bell Labs (১৯৭২)
+C++ | Bjarne Stroustrup; অবজেক্ট ওরিয়েন্টেড
+Java | James Gosling, Sun Microsystems
+Python | Guido van Rossum
+HTML | ওয়েব পেজ তৈরির মার্কআপ ভাষা
+Algorithm | সমস্যা সমাধানের ধাপভিত্তিক নির্দেশনা
+Flowchart | অ্যালগরিদমের চিত্ররূপ
+Bug | প্রোগ্রামের ভুল; Debugging = ভুল সংশোধন
+## ডেটাবেস
+DBMS | ডেটাবেস ব্যবস্থাপনা সফটওয়্যার; উদাহরণ Oracle, MySQL, MS Access
+RDBMS | টেবিলভিত্তিক সম্পর্কযুক্ত ডেটাবেস; ধারণা E. F. Codd
+SQL | Structured Query Language; ডেটাবেস থেকে তথ্য খোঁজা ও পরিবর্তন
+Primary key | প্রতিটি রেকর্ডকে অনন্যভাবে শনাক্ত করে
+Foreign key | অন্য টেবিলের primary key-র সঙ্গে সম্পর্ক তৈরি করে
+Record | টেবিলের একটি সারি (row); Field = কলাম
+Data warehouse | বিশ্লেষণের জন্য বিপুল তথ্যের সংগ্রহশালা
+Data mining | বড় ডেটা থেকে প্যাটার্ন খুঁজে বের করা
+## নেটওয়ার্ক ও যোগাযোগ
+LAN | একটি ভবন বা প্রতিষ্ঠানের ভেতরের নেটওয়ার্ক
+MAN | একটি শহরজুড়ে নেটওয়ার্ক
+WAN | দেশ বা মহাদেশজুড়ে; ইন্টারনেট সবচেয়ে বড় WAN
+PAN | ব্যক্তিগত ছোট নেটওয়ার্ক (Bluetooth)
+Topology | Bus, Star, Ring, Mesh, Tree, Hybrid
+Star topology | সব কম্পিউটার একটি কেন্দ্রীয় hub/switch-এ যুক্ত
+Mesh topology | প্রতিটি নোড অন্য সব নোডের সঙ্গে যুক্ত
+Hub | সব পোর্টে ডেটা পাঠায়
+Switch | নির্দিষ্ট ঠিকানায় ডেটা পাঠায় (MAC address দেখে)
+Router | ভিন্ন নেটওয়ার্ককে যুক্ত করে; IP address দেখে পথ ঠিক করে
+Modem | Modulator-Demodulator; ডিজিটাল ও অ্যানালগ সংকেত রূপান্তর
+Gateway | ভিন্ন প্রোটোকলের নেটওয়ার্ক যুক্ত করে
+Bandwidth | ডেটা পরিবহনের হার; একক bps
+Optical fiber | আলোর পূর্ণ অভ্যন্তরীণ প্রতিফলনে ডেটা পাঠায়; দ্রুততম তার
+Twisted pair | সবচেয়ে সস্তা ও প্রচলিত তার
+Bluetooth | স্বল্প দূরত্বের তারবিহীন যোগাযোগ
+Wi-Fi | IEEE 802.11
+WiMAX | IEEE 802.16
+Simplex | একমুখী (রেডিও, টিভি)
+Half duplex | উভমুখী কিন্তু একসময়ে একদিকে (ওয়াকি-টকি)
+Full duplex | একসঙ্গে উভমুখী (টেলিফোন)
+## OSI মডেল ও প্রোটোকল
+OSI model | ৭টি লেয়ার: Physical, Data Link, Network, Transport, Session, Presentation, Application
+Network layer | IP, routing; Router কাজ করে
+Transport layer | TCP ও UDP
+Data link layer | MAC address; Switch কাজ করে
+TCP/IP model | ৪টি লেয়ার
+IPv4 | ৩২ বিট ঠিকানা
+IPv6 | ১২৮ বিট ঠিকানা
+MAC address | ৪৮ বিট; নেটওয়ার্ক কার্ডের স্থায়ী ঠিকানা
+HTTP | ওয়েব পেজ আদান-প্রদান; HTTPS নিরাপদ (SSL/TLS)
+FTP | ফাইল আদান-প্রদান
+SMTP | ই-মেইল পাঠানো
+POP3 ও IMAP | ই-মেইল গ্রহণ
+DNS | ডোমেইন নামকে IP ঠিকানায় রূপান্তর
+DHCP | স্বয়ংক্রিয়ভাবে IP ঠিকানা দেয়
+## ইন্টারনেট ও ওয়েব
+ARPANET | ইন্টারনেটের পূর্বসূরি (১৯৬৯), যুক্তরাষ্ট্রের প্রতিরক্ষা বিভাগ
+World Wide Web | Tim Berners-Lee (১৯৮৯)
+প্রথম ওয়েব ব্রাউজার | WorldWideWeb; জনপ্রিয় প্রথম গ্রাফিক্যাল ব্রাউজার Mosaic
+URL | Uniform Resource Locator
+ISP | Internet Service Provider
+বাংলাদেশে ইন্টারনেট | ১৯৯৬ সালে অনলাইন (VSAT) সংযোগ
+প্রথম সাবমেরিন ক্যাবল | SEA-ME-WE 4 (২০০৬, কক্সবাজার); দ্বিতীয় SEA-ME-WE 5 (কুয়াকাটা)
+Search engine | Google, Bing, Yahoo
+Cookie | ব্রাউজারে রাখা ছোট তথ্য ফাইল
+Domain .gov.bd | বাংলাদেশ সরকারের ওয়েবসাইট
+## মোবাইল ও তারবিহীন প্রযুক্তি
+1G | অ্যানালগ ভয়েস
+2G | ডিজিটাল ভয়েস, SMS (GSM, CDMA)
+3G | মোবাইল ইন্টারনেট, ভিডিও কল
+4G | LTE; উচ্চগতির ইন্টারনেট
+5G | অতি উচ্চগতি, কম latency; বাংলাদেশে পরীক্ষামূলক চালু ২০২১
+GPS | উপগ্রহভিত্তিক অবস্থান নির্ণয়
+RFID | রেডিও তরঙ্গে বস্তু শনাক্তকরণ
+NFC | খুব কাছ থেকে তারবিহীন তথ্য বিনিময় (কন্টাক্টলেস পেমেন্ট)
+বঙ্গবন্ধু স্যাটেলাইট-১ | বাংলাদেশের প্রথম যোগাযোগ উপগ্রহ, উৎক্ষেপণ ১২ মে ২০১৮; SpaceX Falcon 9
+## সাইবার নিরাপত্তা
+Virus | অন্য প্রোগ্রামের সঙ্গে যুক্ত হয়ে ছড়ায়
+Worm | নিজে নিজে নেটওয়ার্কে ছড়ায়
+Trojan horse | দরকারি প্রোগ্রামের ছদ্মবেশে ক্ষতিকর প্রোগ্রাম
+Ransomware | ফাইল লক করে মুক্তিপণ চায় (WannaCry)
+Spyware | গোপনে তথ্য চুরি করে
+Phishing | ভুয়া ই-মেইল বা ওয়েবসাইটে পাসওয়ার্ড/তথ্য চুরি
+Spam | অযাচিত গণ ই-মেইল
+DoS / DDoS | অনুরোধের বন্যায় সার্ভার অচল করা
+Firewall | অননুমোদিত প্রবেশ ঠেকায়
+Encryption | তথ্যকে সংকেতে রূপান্তর; Decryption উল্টো
+Two-factor authentication | পাসওয়ার্ডের সঙ্গে আরেকটি যাচাই (OTP)
+Biometrics | আঙুলের ছাপ, চোখের মণি, মুখমণ্ডল দিয়ে শনাক্তকরণ
+Hacker | White hat = নৈতিক হ্যাকার; Black hat = অপরাধী হ্যাকার
+প্রথম কম্পিউটার ভাইরাস | Creeper; প্রথম পিসি ভাইরাস Brain (পাকিস্তান, ১৯৮৬)
+## আধুনিক প্রযুক্তি
+Artificial Intelligence | যন্ত্রকে মানুষের মতো চিন্তা ও সিদ্ধান্ত নিতে শেখানো; শব্দটি John McCarthy (১৯৫৬)
+Machine learning | ডেটা থেকে নিজে শেখা
+ChatGPT | OpenAI-এর তৈরি ভাষাভিত্তিক AI চ্যাটবট (২০২২)
+Generative AI | নতুন লেখা, ছবি, শব্দ তৈরি করে
+Robotics | রোবট শব্দটি কারেল চাপেকের নাটক থেকে; সোফিয়া প্রথম নাগরিকত্ব পাওয়া রোবট (সৌদি আরব)
+Cloud computing | ইন্টারনেটের মাধ্যমে কম্পিউটিং সেবা; SaaS, PaaS, IaaS
+IoT | Internet of Things; যন্ত্রের সঙ্গে যন্ত্রের ইন্টারনেট সংযোগ
+Big Data | বিপুল ও জটিল ডেটা; 5V: Volume, Velocity, Variety, Veracity, Value
+Blockchain | বিকেন্দ্রীভূত লেজার; Bitcoin-এর ভিত্তি
+Bitcoin | প্রথম ক্রিপ্টোকারেন্সি (২০০৯); প্রবর্তক ছদ্মনাম সাতোশি নাকামোতো
+Virtual Reality | কৃত্রিম ত্রিমাত্রিক পরিবেশে উপস্থিতির অনুভূতি
+Augmented Reality | বাস্তব দৃশ্যের ওপর ডিজিটাল তথ্য যোগ
+Metaverse | ভার্চুয়াল ত্রিমাত্রিক সামাজিক জগৎ
+Nanotechnology | ১ থেকে ১০০ ন্যানোমিটার মাপে প্রযুক্তি
+Bioinformatics | জীববিজ্ঞানের তথ্য কম্পিউটারে বিশ্লেষণ
+Quantum computing | Qubit দিয়ে গণনা
+Industry 4.0 | চতুর্থ শিল্পবিপ্লব: AI, IoT, রোবটিক্স, বিগ ডেটা
+## ই-গভর্ন্যান্স ও বাংলাদেশ
+e-commerce প্রকার | B2B, B2C, C2C, B2G, G2C
+e-governance | সরকারি সেবা অনলাইনে
+ন্যাশনাল ডেটা সেন্টার | কালিয়াকৈর, গাজীপুর (বঙ্গবন্ধু হাই-টেক সিটি)
+জাতীয় তথ্য বাতায়ন | সরকারের সব ওয়েবসাইটের একক প্ল্যাটফর্ম
+৯৯৯ | জাতীয় জরুরি সেবা নম্বর
+৩৩৩ | সরকারি তথ্য ও সেবার কল সেন্টার
+ডিজিটাল নিরাপত্তা আইন ২০১৮ | পরে বাতিল হয়ে সাইবার নিরাপত্তা আইন ২০২৩; ২০২৫ সালে সাইবার সুরক্ষা অধ্যাদেশ
+তথ্য ও যোগাযোগ প্রযুক্তি আইন | ২০০৬
+ICT Division | ডাক, টেলিযোগাযোগ ও তথ্যপ্রযুক্তি মন্ত্রণালয়ের অধীন
+BTRC | বাংলাদেশ টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন
+টেলিটক | বাংলাদেশের রাষ্ট্রীয় মোবাইল অপারেটর

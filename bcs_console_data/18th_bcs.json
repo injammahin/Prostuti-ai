@@ -608,7 +608,7 @@
       "option_c": "Lawyer : brief",
       "option_d": "Seamstress : Scissors",
       "correct_answer": "D",
-      "solve_note": "Painter (চিত্রশিল্পী) এবং brush (তুলি), Lower (আইনজীবী) এবং brief (সংক্ষীপ্ত), Seamstress (মেয়ে দর্জি) এবং Scissiors (কাঁচি দিয়ে কাঁটা)। যেহেতু Carpenter (কাঠমিস্ত্রী) Saw দিয়ে কাঠ কাটে এবং seamstress (মহিলা দর্জি) Scissor দিয়ে কাপড় কাটে।",
+      "solve_note": "Painter (চিত্রশিল্পী) এবং brush (তুলি), Lower (আইনজীবী) এবং brief (সংক্ষিপ্ত), Seamstress (মেয়ে দর্জি) এবং Scissiors (কাঁচি দিয়ে কাঁটা)। যেহেতু Carpenter (কাঠমিস্ত্রী) Saw দিয়ে কাঠ কাটে এবং seamstress (মহিলা দর্জি) Scissor দিয়ে কাপড় কাটে।",
       "question_image_paths": [],
       "solve_note_image_paths": [],
       "has_question_image": 0,

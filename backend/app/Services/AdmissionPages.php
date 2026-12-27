@@ -9,6 +9,7 @@ use App\Models\AdmissionUnit;
 use App\Models\Post;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
 
 /**
@@ -115,8 +116,9 @@ class AdmissionPages
             title: PublicPage::searchTitle("{$short} ভর্তি প্রশ্ন ও উত্তর সমাধান: {$inst['name_bn']}"),
             description: PublicPage::fit("{$inst['name_bn']} ({$inst['name_en']}) ভর্তি পরীক্ষার ইউনিটভিত্তিক বিগত প্রশ্ন, সঠিক উত্তর, ফ্রি অনুশীলন এবং সর্বশেষ ভর্তি বিজ্ঞপ্তি। {$inst['name_en']} admission question solution.", 160),
             view: 'seo.admission-institution',
-            viewData: ['inst' => $inst, 'units' => $data['units'], 'notices' => $data['notices'], 'note' => $data['note'], 'path' => $path, 'guides' => self::guides($code)],
+            viewData: ['inst' => $inst, 'units' => $data['units'], 'notices' => $data['notices'], 'note' => $data['note'], 'path' => $path, 'guides' => self::guides($code), 'faq' => $faq = self::institutionFaq($inst, collect($data['units']))],
             lang: 'bn',
+            jsonLd: $faq ? [ReferencePages::faqLd($faq)] : [],
             crumbs: ['Home' => '/', self::HUB_NAME => self::HUB, $inst['name_bn'] => $path],
         );
     }
@@ -140,7 +142,8 @@ class AdmissionPages
             title: PublicPage::searchTitle("{$short} {$data['name_bn']} প্রশ্ন ও উত্তর সমাধান: বিগত সব বছর"),
             description: PublicPage::fit("{$inst['name_bn']} {$data['name_bn']} ভর্তি পরীক্ষার বিগত প্রশ্ন ও সমাধান".($sessions->isNotEmpty() ? ' ('.$sessions->pluck('session')->take(6)->implode(', ').')' : '').'। সঠিক উত্তর ও ফ্রি অনুশীলন।', 160),
             view: 'seo.admission-unit',
-            viewData: ['inst' => $inst, 'unit' => $data, 'sessions' => $sessions, 'path' => $path, 'guides' => self::guides($code)],
+            viewData: ['inst' => $inst, 'unit' => $data, 'sessions' => $sessions, 'path' => $path, 'guides' => self::guides($code), 'faq' => $faq = self::unitFaq($inst, $data, $sessions)],
+            jsonLd: $faq ? [ReferencePages::faqLd($faq)] : [],
             // Not for search results until it has questions, unless people already find it there.
             index: $sessions->sum('questions_count') > 0 || SearchVisits::isFound($path),
             lang: 'bn',
@@ -180,6 +183,80 @@ class AdmissionPages
             jsonLd: [PublicPage::article($path, $headline, "{$inst['name_bn']} {$unit['name_bn']} {$session} ভর্তি প্রশ্ন ও সমাধান", null, null, null, 'bn')],
             crumbs: ['Home' => '/', self::HUB_NAME => self::HUB, $inst['name_bn'] => self::HUB."/{$code}", $unit['name_bn'] => $unitPath, $session => $path],
         );
+    }
+
+    /**
+     * Questions students ask about a university, answered only from our own data.
+     *
+     * @param  array<string, mixed>  $inst
+     * @param  Collection<int, array<string, mixed>>  $units
+     * @return list<array{0: string, 1: string}>
+     */
+    private static function institutionFaq(array $inst, Collection $units): array
+    {
+        $short = $inst['short_bn'] ?: $inst['short_en'] ?: strtoupper($inst['code']);
+        $withQuestions = $units->filter(fn (array $unit): bool => $unit['questions_count'] > 0);
+        $faq = [];
+
+        if ($withQuestions->isNotEmpty()) {
+            $faq[] = ["{$short} ভর্তি পরীক্ষার বিগত প্রশ্ন কোথায় পাব?", 'এই পেজে '.$withQuestions->pluck('name_bn')->implode(', ').' ইউনিটের মোট '.Bangla::digits($withQuestions->sum('questions_count')).'টি বিগত প্রশ্ন সঠিক উত্তর ও ধাপে ধাপে ব্যাখ্যাসহ আছে। ইউনিট বেছে নিয়ে সেশন অনুযায়ী প্রশ্ন দেখুন এবং ফ্রি অনুশীলন করুন।'];
+        }
+
+        $dated = $units->filter(fn (array $unit): bool => $unit['exam_date'] && $unit['date_status'] === 'confirmed');
+
+        if ($dated->isNotEmpty()) {
+            $faq[] = ["{$short} ভর্তি পরীক্ষা কবে?", $dated->map(fn (array $unit): string => $unit['name_bn'].': '.Bangla::date(Carbon::parse($unit['exam_date'])))->implode('; ').'। তারিখ বদলাতে পারে, তাই অফিসিয়াল বিজ্ঞপ্তি দেখে নিন।'];
+        }
+
+        if ($units->isNotEmpty()) {
+            $faq[] = ["{$short}-তে কয়টি ইউনিটে ভর্তি পরীক্ষা হয়?", Bangla::digits($units->count()).'টি: '.$units->pluck('name_bn')->implode(', ').'।'];
+        }
+
+        if ($inst['total_seats']) {
+            $faq[] = ["{$short}-তে মোট আসন কত?", 'প্রায় '.Bangla::digits($inst['total_seats']).'টি আসন। ইউনিটভিত্তিক আসন ভর্তি বিজ্ঞপ্তিতে দেওয়া থাকে।'];
+        }
+
+        if ($inst['official_url']) {
+            $faq[] = ["{$short} ভর্তির আবেদন কোথায় করব?", "অফিসিয়াল ওয়েবসাইটে: {$inst['official_url']}। আবেদনের সময় ও যোগ্যতা সেখানে প্রকাশিত বিজ্ঞপ্তিতে থাকে।"];
+        }
+
+        if ($withQuestions->isNotEmpty()) {
+            $faq[] = ['অল্প সময়ে কীভাবে প্রস্তুতি নেব?', 'আগে শেষ ৫ বছরের প্রশ্ন সমাধান করুন, কারণ একই টপিক বারবার আসে। ভুল প্রশ্নগুলোর ব্যাখ্যা পড়ুন, তারপর সময় ধরে অনুশীলন করুন।'];
+        }
+
+        return $faq;
+    }
+
+    /**
+     * @param  array<string, mixed>  $inst
+     * @param  array<string, mixed>  $unit
+     * @param  Collection<int, array<string, mixed>>  $sessions
+     * @return list<array{0: string, 1: string}>
+     */
+    private static function unitFaq(array $inst, array $unit, Collection $sessions): array
+    {
+        $name = ($inst['short_bn'] ?: $inst['short_en'] ?: strtoupper($inst['code'])).' '.$unit['name_bn'];
+        $filled = $sessions->filter(fn (array $session): bool => $session['questions_count'] > 0);
+        $faq = [];
+
+        if ($filled->isNotEmpty()) {
+            $faq[] = ["{$name}-এর কোন কোন বছরের প্রশ্ন আছে?", $filled->pluck('session')->implode(', ').' সেশনের মোট '.Bangla::digits($filled->sum('questions_count')).'টি প্রশ্ন, সঠিক উত্তর ও ব্যাখ্যাসহ।'];
+            $latest = $filled->first();
+
+            if ($latest['total_marks'] || $latest['duration_min']) {
+                $faq[] = ["{$name} পরীক্ষায় কত নম্বর ও কত সময়?", "{$latest['session']} সেশনে".($latest['total_marks'] ? ' পূর্ণমান '.Bangla::digits($latest['total_marks']) : '').($latest['duration_min'] ? ', সময় '.Bangla::digits($latest['duration_min']).' মিনিট' : '').'। নতুন বছরের মান ভর্তি বিজ্ঞপ্তিতে মিলিয়ে নিন।'];
+            }
+        }
+
+        if ($unit['exam_date'] && $unit['date_status'] === 'confirmed') {
+            $faq[] = ["{$name} ভর্তি পরীক্ষা কবে?", Bangla::date(Carbon::parse($unit['exam_date'])).'। তারিখ বদলালে অফিসিয়াল বিজ্ঞপ্তি অনুসরণ করুন।'];
+        }
+
+        if ($filled->isNotEmpty()) {
+            $faq[] = ['প্রশ্নের ব্যাখ্যা কি আছে?', 'হ্যাঁ, প্রতিটি প্রশ্নের সঠিক উত্তরের পাশে ধাপে ধাপে বাংলা ব্যাখ্যা আছে। অনুশীলনে উত্তর দেওয়ার পর ব্যাখ্যা দেখা যায়।'];
+        }
+
+        return $faq;
     }
 
     /**

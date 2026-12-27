@@ -176,7 +176,7 @@
       "paper": "2nd",
       "chapter": "চল তড়িৎ",
       "topic": "তড়িৎ বর্তনী",
-      "question_bn": "নীচের বর্তনীতে তড়িৎপ্রবাহ ${I}_{1}$ এর মান কত? (What is the value of the current ${I}_{1}$ in the circuit below?)",
+      "question_bn": "নিচের বর্তনীতে তড়িৎপ্রবাহ ${I}_{1}$ এর মান কত? (What is the value of the current ${I}_{1}$ in the circuit below?)",
       "options": {
         "a": "2 A",
         "b": "4 A",
@@ -198,7 +198,7 @@
       "paper": "1st",
       "chapter": "ভৌত জগৎ ও পরিমাপ / বলবিদ্যা",
       "topic": "পদার্থবিজ্ঞানের মৌলিক ধারণা",
-      "question_bn": "কাগজের ভার হিসাবে ব্যবহৃত একটি পুরু কাচ (প্রতিসরাঙ্ক 1.5) খণ্ডের উপর থেকে খাড়া নীচের দিকে তাকালে কাগজের উপর একটি দাগ কাচের উপর প্রান্ত থেকে 6 cm নীচে দেখা যায়। কাচ খণ্ডটির পুরুত্ব কত? (When you look downward from the top of a thick glass (refractive index 1.5) slab used as a paper weight, a mark on the paper is seen 6 cm below from the top of the slab. What is the thickness of the glass slab?)",
+      "question_bn": "কাগজের ভার হিসাবে ব্যবহৃত একটি পুরু কাচ (প্রতিসরাঙ্ক 1.5) খণ্ডের উপর থেকে খাড়া নিচের দিকে তাকালে কাগজের উপর একটি দাগ কাচের উপর প্রান্ত থেকে 6 cm নিচে দেখা যায়। কাচ খণ্ডটির পুরুত্ব কত? (When you look downward from the top of a thick glass (refractive index 1.5) slab used as a paper weight, a mark on the paper is seen 6 cm below from the top of the slab. What is the thickness of the glass slab?)",
       "options": {
         "a": "4 cm",
         "b": "6 cm",
@@ -506,7 +506,7 @@
       "paper": "1st",
       "chapter": "গুণগত রসায়ন ও রাসায়নিক পরিবর্তন",
       "topic": "রসায়নের মৌলিক নীতি",
-      "question_bn": "আর্দ্র বাতাসের সংস্পর্শে ক্যালশিয়াম কার্বাইড নিম্নের কোন যৌগটি উৎপন্ন করে? (Which of the following compound is produced when calcium carbide gets contact with moist air?)",
+      "question_bn": "আর্দ্র বাতাসের সংস্পর্শে ক্যালসিয়াম কার্বাইড নিম্নের কোন যৌগটি উৎপন্ন করে? (Which of the following compound is produced when calcium carbide gets contact with moist air?)",
       "options": {
         "a": "Ethene",
         "b": "Ethane",
@@ -576,7 +576,7 @@
       "options": {
         "a": "সার্বজনীন নির্দেশক দিয়ে পরীক্ষা। (Test with universal indicator)",
         "b": "সোডিয়াম কার্বনেট গুড়া যোগে। (Addition of sodium carbonate powder)",
-        "c": "ম্যাগনেশিয়াম ফিতা যোগে। (Addition of magnesium ribbon)",
+        "c": "ম্যাগনেসিয়াম ফিতা যোগে। (Addition of magnesium ribbon)",
         "d": "বেরিয়াম নাইট্রেট দ্রবণ যোগে। (Addition of barium nitrate solution )"
       },
       "correct_answer": "d",

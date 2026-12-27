@@ -660,7 +660,7 @@
       "paper": null,
       "chapter": "সাধারণ অনুশীলন",
       "topic": "ভর্তি প্রস্তুতি",
-      "question_bn": "MBO এর পূর্ণ রুপ কি?",
+      "question_bn": "MBO এর পূর্ণ রূপ কি?",
       "options": {
         "a": "Management by operations",
         "b": "Managing Business operations",
@@ -1147,12 +1147,12 @@
       "question_bn": "নিচের কোনটি মার্কেটিং প্রমোশনের উপাদান হিসেবে বিবেচিত নয়?",
       "options": {
         "a": "বিজ্ঞাপন",
-        "b": "পরিবহণ",
+        "b": "পরিবহন",
         "c": "বিক্রয় উন্নয়ন",
         "d": "গণযোগাযোগ"
       },
       "correct_answer": "b",
-      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'পরিবহণ'।",
+      "explanation_bn": "পাঠ্যবই ও প্রামাণ্য তথ্য অনুযায়ী এই প্রশ্নের সঠিক উত্তর হলো 'পরিবহন'।",
       "difficulty": "medium",
       "verified": false,
       "reported_count": 0,

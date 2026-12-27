@@ -1,0 +1,3002 @@
+[
+ {
+  "name": "John Keats",
+  "topic": "english/writers-works",
+  "as_wrong": 3.73,
+  "as_answer": 1.19
+ },
+ {
+  "name": "Hamlet",
+  "topic": "english/writers-works",
+  "as_wrong": 1.68,
+  "as_answer": 3.0
+ },
+ {
+  "name": "William Wordsworth",
+  "topic": "english/writers-works",
+  "as_wrong": 1.82,
+  "as_answer": 2.83
+ },
+ {
+  "name": "Thomas Hardy",
+  "topic": "english/writers-works",
+  "as_wrong": 4.21,
+  "as_answer": 0
+ },
+ {
+  "name": "King Lear",
+  "topic": "english/writers-works",
+  "as_wrong": 3.28,
+  "as_answer": 0.6
+ },
+ {
+  "name": "Lord Byron",
+  "topic": "english/writers-works",
+  "as_wrong": 2.74,
+  "as_answer": 1.04
+ },
+ {
+  "name": "John Milton",
+  "topic": "english/writers-works",
+  "as_wrong": 2.21,
+  "as_answer": 1.47
+ },
+ {
+  "name": "প্যারিস চুক্তি",
+  "topic": "intl-affairs/climate-treaties",
+  "as_wrong": 3.8,
+  "as_answer": 0
+ },
+ {
+  "name": "প্লেটো",
+  "topic": "ethics/definitions",
+  "as_wrong": 2.67,
+  "as_answer": 1.09
+ },
+ {
+  "name": "আল মাহমুদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 2.81,
+  "as_answer": 0.71
+ },
+ {
+  "name": "ডেনমার্ক",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.08,
+  "as_answer": 2.59
+ },
+ {
+  "name": "Othello",
+  "topic": "english/writers-works",
+  "as_wrong": 2.76,
+  "as_answer": 0.56
+ },
+ {
+  "name": "সৌদি আরব",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 2.12,
+  "as_answer": 1.25
+ },
+ {
+  "name": "Christopher Marlowe",
+  "topic": "english/writers-works",
+  "as_wrong": 3.0,
+  "as_answer": 0.27
+ },
+ {
+  "name": "মিথেন",
+  "topic": "science/chemistry",
+  "as_wrong": 1.98,
+  "as_answer": 1.26
+ },
+ {
+  "name": "নরওয়ে",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 2.44,
+  "as_answer": 0.7
+ },
+ {
+  "name": "Robert Browning",
+  "topic": "english/writers-works",
+  "as_wrong": 3.04,
+  "as_answer": 0
+ },
+ {
+  "name": "John Dryden",
+  "topic": "english/writers-works",
+  "as_wrong": 2.42,
+  "as_answer": 0.52
+ },
+ {
+  "name": "আইনের শাসন",
+  "topic": "ethics/importance",
+  "as_wrong": 1.58,
+  "as_answer": 1.43
+ },
+ {
+  "name": "সুইজারল্যান্ড",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 2.12,
+  "as_answer": 0.82
+ },
+ {
+  "name": "সৈয়দ শামসুল হক",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.79,
+  "as_answer": 0.84
+ },
+ {
+  "name": "Charles Dickens",
+  "topic": "english/writers-works",
+  "as_wrong": 1.42,
+  "as_answer": 1.16
+ },
+ {
+  "name": "বার্ট্রান্ড রাসেল",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.6,
+  "as_answer": 1.09
+ },
+ {
+  "name": "সেলিনা হোসেন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 2.67,
+  "as_answer": 0
+ },
+ {
+  "name": "হরপ্রসাদ শাস্ত্রী",
+  "topic": "bangla/medieval",
+  "as_wrong": 2.05,
+  "as_answer": 0.6
+ },
+ {
+  "name": "Alexander Pope",
+  "topic": "english/writers-works",
+  "as_wrong": 2.26,
+  "as_answer": 0.34
+ },
+ {
+  "name": "মিশর",
+  "topic": "intl-affairs/theory-history",
+  "as_wrong": 2.58,
+  "as_answer": 0
+ },
+ {
+  "name": "POST → Bootloader → Kernel",
+  "topic": "ict/hardware",
+  "as_wrong": 1.94,
+  "as_answer": 0.65
+ },
+ {
+  "name": "মাইকেল মধুসূদন দত্ত",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.25,
+  "as_answer": 1.78
+ },
+ {
+  "name": "ভিটামিন",
+  "topic": "science/food",
+  "as_wrong": 2.55,
+  "as_answer": 0
+ },
+ {
+  "name": "জহির রায়হান",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.1,
+  "as_answer": 1.11
+ },
+ {
+  "name": "ধূমকেতু",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 1.85,
+  "as_answer": 0.68
+ },
+ {
+  "name": "ইসমাইল হোসেন সিরাজী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.68,
+  "as_answer": 0.65
+ },
+ {
+  "name": "পদ্মা",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.74,
+  "as_answer": 0.8
+ },
+ {
+  "name": "কার্বন ডাইঅক্সাইড",
+  "topic": "science/chemistry",
+  "as_wrong": 2.51,
+  "as_answer": 0
+ },
+ {
+  "name": "মালদ্বীপ",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 2.06,
+  "as_answer": 0.37
+ },
+ {
+  "name": "শামসুদ্দিন আবুল কালাম",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 2.41,
+  "as_answer": 0
+ },
+ {
+  "name": "ব্রাসেলস",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 1.56,
+  "as_answer": 0.87
+ },
+ {
+  "name": "হবিগঞ্জ",
+  "topic": "geography/bd-land",
+  "as_wrong": 2.39,
+  "as_answer": 0
+ },
+ {
+  "name": "Vitamin C",
+  "topic": "science/food",
+  "as_wrong": 1.81,
+  "as_answer": 0.6
+ },
+ {
+  "name": "সিরিয়া",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 0.9,
+  "as_answer": 1.54
+ },
+ {
+  "name": "John Donne",
+  "topic": "english/writers-works",
+  "as_wrong": 1.56,
+  "as_answer": 0.73
+ },
+ {
+  "name": "চুনাপাথর",
+  "topic": "geography/bd-land",
+  "as_wrong": 2.33,
+  "as_answer": 0
+ },
+ {
+  "name": "Jane Austen",
+  "topic": "english/writers-works",
+  "as_wrong": 1.55,
+  "as_answer": 0.7
+ },
+ {
+  "name": "মেঘনা",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.97,
+  "as_answer": 0.36
+ },
+ {
+  "name": "কিয়োটো প্রোটোকল",
+  "topic": "intl-affairs/climate-treaties",
+  "as_wrong": 2.3,
+  "as_answer": 0
+ },
+ {
+  "name": "ঈশ্বরচন্দ্র গুপ্ত",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.53,
+  "as_answer": 1.37
+ },
+ {
+  "name": "আইসোটোপ",
+  "topic": "science/diseases",
+  "as_wrong": 1.17,
+  "as_answer": 1.17
+ },
+ {
+  "name": "ভিয়েতনাম",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 1.89,
+  "as_answer": 0.42
+ },
+ {
+  "name": "কুয়েত",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 2.29,
+  "as_answer": 0
+ },
+ {
+  "name": "রাজা রামমোহন রায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.81,
+  "as_answer": 0.36
+ },
+ {
+  "name": "কাহ্নপা",
+  "topic": "bangla/medieval",
+  "as_wrong": 2.0,
+  "as_answer": 0.27
+ },
+ {
+  "name": "বরিশাল",
+  "topic": "bd-affairs/population",
+  "as_wrong": 1.47,
+  "as_answer": 0.84
+ },
+ {
+  "name": "Robert Frost",
+  "topic": "english/writers-works",
+  "as_wrong": 1.55,
+  "as_answer": 0.65
+ },
+ {
+  "name": "শরৎচন্দ্র চট্টোপাধ্যায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 2.12,
+  "as_answer": 0.11
+ },
+ {
+  "name": "পোল্যান্ড",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 2.26,
+  "as_answer": 0
+ },
+ {
+  "name": "জন স্টুয়ার্ট মিল",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.22,
+  "as_answer": 1.04
+ },
+ {
+  "name": "কানাডা",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 2.19,
+  "as_answer": 0.06
+ },
+ {
+  "name": "মৌলভীবাজার",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 0.29,
+  "as_answer": 2.05
+ },
+ {
+  "name": "বগুড়া",
+  "topic": "bd-affairs/industry-places",
+  "as_wrong": 1.45,
+  "as_answer": 0.83
+ },
+ {
+  "name": "সুকুমার সেন",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.88,
+  "as_answer": 1.31
+ },
+ {
+  "name": "অগ্নিবীণা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.96,
+  "as_answer": 0.93
+ },
+ {
+  "name": "পদ্মাবতী",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.06,
+  "as_answer": 1.1
+ },
+ {
+  "name": "Oracle",
+  "topic": "ict/database",
+  "as_wrong": 1.3,
+  "as_answer": 0.9
+ },
+ {
+  "name": "গ্রিস",
+  "topic": "intl-affairs/theory-history",
+  "as_wrong": 2.13,
+  "as_answer": 0
+ },
+ {
+  "name": "Edward Fitzgerald",
+  "topic": "english/writers-works",
+  "as_wrong": 0,
+  "as_answer": 1.94
+ },
+ {
+  "name": "দক্ষিণ আমেরিকা",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.72,
+  "as_answer": 0.42
+ },
+ {
+  "name": "আবুল ফজল",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.39,
+  "as_answer": 0.56
+ },
+ {
+  "name": "শিল্প",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.68,
+  "as_answer": 0.45
+ },
+ {
+  "name": "Ben Jonson",
+  "topic": "english/writers-works",
+  "as_wrong": 1.73,
+  "as_answer": 0.31
+ },
+ {
+  "name": "Ballad",
+  "topic": "english/literary-terms",
+  "as_wrong": 2.05,
+  "as_answer": 0
+ },
+ {
+  "name": "James Joyce",
+  "topic": "english/writers-works",
+  "as_wrong": 1.61,
+  "as_answer": 0.39
+ },
+ {
+  "name": "William Shakespeare",
+  "topic": "english/writers-works",
+  "as_wrong": 1.83,
+  "as_answer": 0.18
+ },
+ {
+  "name": "জর্ডান",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 1.46,
+  "as_answer": 0.58
+ },
+ {
+  "name": "Somerset Maugham",
+  "topic": "english/writers-works",
+  "as_wrong": 1.44,
+  "as_answer": 0.52
+ },
+ {
+  "name": "বান্দরবান",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.11,
+  "as_answer": 0.93
+ },
+ {
+  "name": "বঙ্গদর্শন",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 1.99,
+  "as_answer": 0
+ },
+ {
+  "name": "পুণ্ড্রু",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 0.52,
+  "as_answer": 1.51
+ },
+ {
+  "name": "ফররুখ আহমদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.69,
+  "as_answer": 0.99
+ },
+ {
+  "name": "Alfred Tennyson",
+  "topic": "english/writers-works",
+  "as_wrong": 0.9,
+  "as_answer": 0.98
+ },
+ {
+  "name": "The Return of the Native",
+  "topic": "english/writers-works",
+  "as_wrong": 1.02,
+  "as_answer": 0.85
+ },
+ {
+  "name": "হরিকেল",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 1.94,
+  "as_answer": 0
+ },
+ {
+  "name": "George Orwell",
+  "topic": "english/writers-works",
+  "as_wrong": 1.04,
+  "as_answer": 0.81
+ },
+ {
+  "name": "A Passage to India",
+  "topic": "english/writers-works",
+  "as_wrong": 1.46,
+  "as_answer": 0.42
+ },
+ {
+  "name": "যমুনা",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.34,
+  "as_answer": 0.6
+ },
+ {
+  "name": "ইংল্যান্ডে",
+  "topic": "geography/world",
+  "as_wrong": 1.43,
+  "as_answer": 0.48
+ },
+ {
+  "name": "দক্ষিণ আফ্রিকা",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.91,
+  "as_answer": 0
+ },
+ {
+  "name": "আয়কর",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.9,
+  "as_answer": 0
+ },
+ {
+  "name": "ইমানুয়েল কান্ট",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.48,
+  "as_answer": 1.42
+ },
+ {
+  "name": "শেষের কবিতা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.73,
+  "as_answer": 0.12
+ },
+ {
+  "name": "Register",
+  "topic": "ict/memory",
+  "as_wrong": 0.31,
+  "as_answer": 1.65
+ },
+ {
+  "name": "সুনীতিকুমার চট্টোপাধ্যায়",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.53,
+  "as_answer": 0.34
+ },
+ {
+  "name": "সৈয়দ মুজতবা আলী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.57,
+  "as_answer": 0.22
+ },
+ {
+  "name": "ইতালি",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.45,
+  "as_answer": 0.43
+ },
+ {
+  "name": "পঞ্চগড়",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.7,
+  "as_answer": 0.16
+ },
+ {
+  "name": "G. B. Shaw",
+  "topic": "english/writers-works",
+  "as_wrong": 1.17,
+  "as_answer": 0.63
+ },
+ {
+  "name": "D. H. Lawrence",
+  "topic": "english/writers-works",
+  "as_wrong": 1.31,
+  "as_answer": 0.48
+ },
+ {
+  "name": "শওকত আলী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.79,
+  "as_answer": 0.8
+ },
+ {
+  "name": "কর্ণফুলি",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.36,
+  "as_answer": 0.48
+ },
+ {
+  "name": "জাতিসংঘ উন্নয়ন কর্মসূচি",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.82,
+  "as_answer": 0
+ },
+ {
+  "name": "শনিবারের চিঠি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.52,
+  "as_answer": 1.0
+ },
+ {
+  "name": "গণতন্ত্র",
+  "topic": "ethics/importance",
+  "as_wrong": 1.82,
+  "as_answer": 0
+ },
+ {
+  "name": "রাউটার",
+  "topic": "ict/network",
+  "as_wrong": 0.65,
+  "as_answer": 1.21
+ },
+ {
+  "name": "রক্তকরবী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 1.4
+ },
+ {
+  "name": "Francis Bacon",
+  "topic": "english/writers-works",
+  "as_wrong": 1.81,
+  "as_answer": 0
+ },
+ {
+  "name": "মূল্য সংযোজন কর",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 0,
+  "as_answer": 1.9
+ },
+ {
+  "name": "রামরাম বসু",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.17,
+  "as_answer": 0.63
+ },
+ {
+  "name": "সেন্টমার্টিন",
+  "topic": "geography/bd-land",
+  "as_wrong": 0.7,
+  "as_answer": 1.15
+ },
+ {
+  "name": "কৃষ্ণচন্দ্র মজুমদার",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 0.54,
+  "as_answer": 1.27
+ },
+ {
+  "name": "সংযুক্ত আরব আমিরাত",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.25,
+  "as_answer": 0.58
+ },
+ {
+  "name": "Joseph Conrad",
+  "topic": "english/writers-works",
+  "as_wrong": 1.08,
+  "as_answer": 0.65
+ },
+ {
+  "name": "সৈয়দ নজরুল ইসলাম",
+  "topic": "bd-affairs/government",
+  "as_wrong": 1.78,
+  "as_answer": 0
+ },
+ {
+  "name": "হামিদুর রহমান",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 1.63,
+  "as_answer": 0.15
+ },
+ {
+  "name": "কল্লোল",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 0.7,
+  "as_answer": 1.09
+ },
+ {
+  "name": "Samuel Beckett",
+  "topic": "english/writers-works",
+  "as_wrong": 1.06,
+  "as_answer": 0.65
+ },
+ {
+  "name": "নেদারল্যান্ডস",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.69,
+  "as_answer": 0.08
+ },
+ {
+  "name": "প্রলয়োল্লাস",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.14,
+  "as_answer": 1.25
+ },
+ {
+  "name": "Virginia Woolf",
+  "topic": "english/writers-works",
+  "as_wrong": 1.76,
+  "as_answer": 0
+ },
+ {
+  "name": "নাইজেরিয়া",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.76,
+  "as_answer": 0
+ },
+ {
+  "name": "বিচারপতি আবু সাঈদ চৌধুরী",
+  "topic": "bd-affairs/1952-1970",
+  "as_wrong": 1.35,
+  "as_answer": 0.42
+ },
+ {
+  "name": "ওয়াশিংটন",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 1.7,
+  "as_answer": 0.04
+ },
+ {
+  "name": "Romeo and Juliet",
+  "topic": "english/writers-works",
+  "as_wrong": 1.73,
+  "as_answer": 0
+ },
+ {
+  "name": "লর্ড কার্জন",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 0.87,
+  "as_answer": 0.88
+ },
+ {
+  "name": "Matthew Arnold",
+  "topic": "english/writers-works",
+  "as_wrong": 0.98,
+  "as_answer": 0.65
+ },
+ {
+  "name": "বাস্তববাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.25,
+  "as_answer": 0.34
+ },
+ {
+  "name": "ফকির গরীবুল্লাহ",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.81,
+  "as_answer": 0.86
+ },
+ {
+  "name": "আসাম",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.67,
+  "as_answer": 0
+ },
+ {
+  "name": "মন্ট্রিল প্রটোকল",
+  "topic": "intl-affairs/climate-treaties",
+  "as_wrong": 0.6,
+  "as_answer": 1.08
+ },
+ {
+  "name": "নাইট্রিক অক্সাইড",
+  "topic": "science/chemistry",
+  "as_wrong": 1.07,
+  "as_answer": 0.6
+ },
+ {
+  "name": "William Congreve",
+  "topic": "english/writers-works",
+  "as_wrong": 1.12,
+  "as_answer": 0.48
+ },
+ {
+  "name": "সোনার তরী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.6,
+  "as_answer": 0.81
+ },
+ {
+  "name": "নির্মলেন্দু গুণ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.3,
+  "as_answer": 0.27
+ },
+ {
+  "name": "রূপসী বাংলা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.79,
+  "as_answer": 0.65
+ },
+ {
+  "name": "চন্দ্রবিন্দু",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.63,
+  "as_answer": 0
+ },
+ {
+  "name": "Arthur Miller",
+  "topic": "english/writers-works",
+  "as_wrong": 1.63,
+  "as_answer": 0
+ },
+ {
+  "name": "সংবাদ প্রভাকর",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 1.62,
+  "as_answer": 0
+ },
+ {
+  "name": "কম্বোডিয়া",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.14,
+  "as_answer": 0.48
+ },
+ {
+  "name": "Oscar Wilde",
+  "topic": "english/writers-works",
+  "as_wrong": 1.61,
+  "as_answer": 0
+ },
+ {
+  "name": "রাখালী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.29,
+  "as_answer": 1.02
+ },
+ {
+  "name": "Sonnet",
+  "topic": "english/literary-terms",
+  "as_wrong": 0.94,
+  "as_answer": 0.7
+ },
+ {
+  "name": "ঘূর্ণিঝড়",
+  "topic": "geography/disaster",
+  "as_wrong": 1.61,
+  "as_answer": 0
+ },
+ {
+  "name": "পরিকল্পনা মন্ত্রনালয়",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.6,
+  "as_answer": 0
+ },
+ {
+  "name": "যুগবাণী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 1.22
+ },
+ {
+  "name": "ফরিদপুর",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 0.98,
+  "as_answer": 0.63
+ },
+ {
+  "name": "ক্রীতদাসের হাসি",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 1.41,
+  "as_answer": 0.16
+ },
+ {
+  "name": "Jonathan Swift",
+  "topic": "english/writers-works",
+  "as_wrong": 0.48,
+  "as_answer": 0.99
+ },
+ {
+  "name": "আফগানিস্তান",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 0.68,
+  "as_answer": 0.93
+ },
+ {
+  "name": "আইসোবার",
+  "topic": "science/diseases",
+  "as_wrong": 1.56,
+  "as_answer": 0
+ },
+ {
+  "name": "মানবাধিকার",
+  "topic": "ethics/establishing",
+  "as_wrong": 1.56,
+  "as_answer": 0
+ },
+ {
+  "name": "Scott Fitzgerald",
+  "topic": "english/writers-works",
+  "as_wrong": 1.55,
+  "as_answer": 0
+ },
+ {
+  "name": "William Fitzgerald",
+  "topic": "english/writers-works",
+  "as_wrong": 1.55,
+  "as_answer": 0
+ },
+ {
+  "name": "জর্জ ডব্লিউ বুশ",
+  "topic": "intl-affairs/theory-history",
+  "as_wrong": 1.55,
+  "as_answer": 0
+ },
+ {
+  "name": "তুরস্ক",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 0.55,
+  "as_answer": 1.02
+ },
+ {
+  "name": "স্পীকার",
+  "topic": "bd-affairs/government",
+  "as_wrong": 1.55,
+  "as_answer": 0
+ },
+ {
+  "name": "Phishing",
+  "topic": "ict/cyber",
+  "as_wrong": 1.0,
+  "as_answer": 0.56
+ },
+ {
+  "name": "ম্যাগনেসিয়াম",
+  "topic": "science/chemistry",
+  "as_wrong": 1.24,
+  "as_answer": 0.31
+ },
+ {
+  "name": "প্রধান বিচারপতি",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 0.75,
+  "as_answer": 0.8
+ },
+ {
+  "name": "ইছামতি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.8,
+  "as_answer": 0.56
+ },
+ {
+  "name": "বুদ্ধদেব বসু",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.06,
+  "as_answer": 0.36
+ },
+ {
+  "name": "খনিজ লবণ",
+  "topic": "science/food",
+  "as_wrong": 1.53,
+  "as_answer": 0
+ },
+ {
+  "name": "অ্যারিস্টটল",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.53,
+  "as_answer": 0
+ },
+ {
+  "name": "মেঘালয়",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.53,
+  "as_answer": 0
+ },
+ {
+  "name": "আবুল হাসান",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.74,
+  "as_answer": 0.6
+ },
+ {
+  "name": "প্যারীচাঁদ মিত্র",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.27,
+  "as_answer": 0.19
+ },
+ {
+  "name": "সিন্ধু হিন্দোল",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.32,
+  "as_answer": 0.14
+ },
+ {
+  "name": "হাসান হাফিজুর রহমান",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.89,
+  "as_answer": 0.47
+ },
+ {
+  "name": "SMTP",
+  "topic": "ict/internet",
+  "as_wrong": 0.98,
+  "as_answer": 0.52
+ },
+ {
+  "name": "শশাঙ্কদেবের",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.08,
+  "as_answer": 0.42
+ },
+ {
+  "name": "হাঙ্গেরি",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 1.5,
+  "as_answer": 0
+ },
+ {
+  "name": "কাদম্বরী দেবী",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 1.49,
+  "as_answer": 0
+ },
+ {
+  "name": "বঙ্গবন্ধু শেখ মুজিবুর রহমান",
+  "topic": "bd-affairs/government",
+  "as_wrong": 0,
+  "as_answer": 1.56
+ },
+ {
+  "name": "আলজেরিয়া",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 0.75,
+  "as_answer": 0.76
+ },
+ {
+  "name": "ডাকঘর",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.48,
+  "as_answer": 0
+ },
+ {
+  "name": "আমজাদ হোসেন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.48,
+  "as_answer": 0
+ },
+ {
+  "name": "ছোটগল্প",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.47,
+  "as_answer": 0
+ },
+ {
+  "name": "তাজউদ্দীন আহমেদ",
+  "topic": "bd-affairs/government",
+  "as_wrong": 1.47,
+  "as_answer": 0
+ },
+ {
+  "name": "নূরনামা",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.86,
+  "as_answer": 0.6
+ },
+ {
+  "name": "Norton",
+  "topic": "ict/cyber",
+  "as_wrong": 1.46,
+  "as_answer": 0
+ },
+ {
+  "name": "চাঁদপুর",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.18,
+  "as_answer": 0.29
+ },
+ {
+  "name": "E. M. Forster",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.74
+ },
+ {
+  "name": "দিবারাত্রির কাব্য",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.46,
+  "as_answer": 0
+ },
+ {
+  "name": "প্রেমেন্দ্র মিত্র",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.46,
+  "as_answer": 0
+ },
+ {
+  "name": "DHCP",
+  "topic": "ict/mobile",
+  "as_wrong": 1.45,
+  "as_answer": 0
+ },
+ {
+  "name": "রামসার কনভেনশন",
+  "topic": "intl-affairs/climate-treaties",
+  "as_wrong": 1.44,
+  "as_answer": 0
+ },
+ {
+  "name": "ইয়াংসি",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.44,
+  "as_answer": 0
+ },
+ {
+  "name": "Wuthering Heights",
+  "topic": "english/writers-works",
+  "as_wrong": 0.56,
+  "as_answer": 0.8
+ },
+ {
+  "name": "কাজী আবদুল ওদুদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.44,
+  "as_answer": 0
+ },
+ {
+  "name": "মায়ানমার",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 0.98,
+  "as_answer": 0.48
+ },
+ {
+  "name": "অস্তিত্ববাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.6,
+  "as_answer": 0.65
+ },
+ {
+  "name": "প্যারালেক্স",
+  "topic": "science/atom-space",
+  "as_wrong": 0.82,
+  "as_answer": 0.65
+ },
+ {
+  "name": "গাজীপুর",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.11,
+  "as_answer": 0.34
+ },
+ {
+  "name": "শেখ হাসিনাকে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.96,
+  "as_answer": 0.36
+ },
+ {
+  "name": "BIMSTEC",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 1.04,
+  "as_answer": 0.39
+ },
+ {
+  "name": "তাম্রলিপ্ত",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 1.42,
+  "as_answer": 0
+ },
+ {
+  "name": "HTML",
+  "topic": "ict/internet",
+  "as_wrong": 1.42,
+  "as_answer": 0
+ },
+ {
+  "name": "ভূমিধস",
+  "topic": "geography/disaster",
+  "as_wrong": 1.42,
+  "as_answer": 0
+ },
+ {
+  "name": "ভূমি রাজস্ব",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.42,
+  "as_answer": 0
+ },
+ {
+  "name": "সিকান্দর আবু জাফর",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 1.29,
+  "as_answer": 0.13
+ },
+ {
+  "name": "মেরু অঞ্চল",
+  "topic": "geography/lat-long",
+  "as_wrong": 0.16,
+  "as_answer": 1.23
+ },
+ {
+  "name": "রাজশাহী ও রংপুর",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 1.41,
+  "as_answer": 0
+ },
+ {
+  "name": "কাজী মোতাহার হোসেন",
+  "topic": "science/atom-space",
+  "as_wrong": 1.41,
+  "as_answer": 0
+ },
+ {
+  "name": "Facebook",
+  "topic": "ict/internet",
+  "as_wrong": 1.41,
+  "as_answer": 0
+ },
+ {
+  "name": "Encryption",
+  "topic": "ict/mobile",
+  "as_wrong": 1.41,
+  "as_answer": 0
+ },
+ {
+  "name": "রফিক আজাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.4,
+  "as_answer": 0
+ },
+ {
+  "name": "সিঙ্গাপুর",
+  "topic": "intl-affairs/leaders",
+  "as_wrong": 0.68,
+  "as_answer": 0.75
+ },
+ {
+  "name": "জামালপুর",
+  "topic": "bd-affairs/industry-places",
+  "as_wrong": 1.4,
+  "as_answer": 0
+ },
+ {
+  "name": "ক্লোরোপ্লাস্ট",
+  "topic": "science/cells",
+  "as_wrong": 0.99,
+  "as_answer": 0.42
+ },
+ {
+  "name": "কলম্বো",
+  "topic": "geography/disaster",
+  "as_wrong": 1.32,
+  "as_answer": 0.07
+ },
+ {
+  "name": "মুহম্মদ এনামুল হক",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.39,
+  "as_answer": 0
+ },
+ {
+  "name": "Pride and Prejudice",
+  "topic": "english/writers-works",
+  "as_wrong": 0.78,
+  "as_answer": 0.56
+ },
+ {
+  "name": "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.38,
+  "as_answer": 0
+ },
+ {
+  "name": "পায়ের আওয়াজ পাওয়া যায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.0,
+  "as_answer": 0.29
+ },
+ {
+  "name": "দারিদ্র বিমোচন",
+  "topic": "intl-affairs/un",
+  "as_wrong": 1.38,
+  "as_answer": 0
+ },
+ {
+  "name": "হুমায়ূন আহমেদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.58,
+  "as_answer": 0.61
+ },
+ {
+  "name": "ভার্সাই চুক্তি",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 0,
+  "as_answer": 1.44
+ },
+ {
+  "name": "মঙ্গল",
+  "topic": "science/atom-space",
+  "as_wrong": 0.75,
+  "as_answer": 0.65
+ },
+ {
+  "name": "অর্থ মন্ত্রনালয়",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.37,
+  "as_answer": 0
+ },
+ {
+  "name": "এস ওয়াজেদ আলী",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 1.37,
+  "as_answer": 0
+ },
+ {
+  "name": "Jane Eyre",
+  "topic": "english/writers-works",
+  "as_wrong": 1.36,
+  "as_answer": 0
+ },
+ {
+  "name": "বিসর্জন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.36,
+  "as_answer": 0
+ },
+ {
+  "name": "আহসান হাবীব",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.36,
+  "as_answer": 0
+ },
+ {
+  "name": "আনিসুর রহমান",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 1.36,
+  "as_answer": 0
+ },
+ {
+  "name": "মৃত্যুঞ্জয় বিদ্যালঙ্কার",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.17,
+  "as_answer": 0.14
+ },
+ {
+  "name": "Aldous Leonard Huxley",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.65
+ },
+ {
+  "name": "Mark Twain",
+  "topic": "english/writers-works",
+  "as_wrong": 1.35,
+  "as_answer": 0
+ },
+ {
+  "name": "নুরুল ইসলাম",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 1.09,
+  "as_answer": 0.27
+ },
+ {
+  "name": "শিশু মৃত্যুহার হ্রাস",
+  "topic": "bd-affairs/population",
+  "as_wrong": 1.35,
+  "as_answer": 0
+ },
+ {
+  "name": "কুহেলিকা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 1.04
+ },
+ {
+  "name": "পদার্থ বিজ্ঞান",
+  "topic": "bd-affairs/1952-1970",
+  "as_wrong": 0,
+  "as_answer": 1.4
+ },
+ {
+  "name": "বনলতা সেন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.34,
+  "as_answer": 0
+ },
+ {
+  "name": "Linux",
+  "topic": "ict/software",
+  "as_wrong": 1.34,
+  "as_answer": 0
+ },
+ {
+  "name": "নিতুন কুণ্ডু",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 0.75,
+  "as_answer": 0.59
+ },
+ {
+  "name": "জামাল নজরুল ইসলাম",
+  "topic": "science/atom-space",
+  "as_wrong": 0,
+  "as_answer": 1.41
+ },
+ {
+  "name": "W. H. Auden",
+  "topic": "english/writers-works",
+  "as_wrong": 1.34,
+  "as_answer": 0
+ },
+ {
+  "name": "ব্রাজিল",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.04,
+  "as_answer": 0.3
+ },
+ {
+  "name": "সিরাজগঞ্জে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.21,
+  "as_answer": 0.08
+ },
+ {
+  "name": "মধুমালতী",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.31,
+  "as_answer": 0
+ },
+ {
+  "name": "উইলিয়াম কেরি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.99,
+  "as_answer": 0.25
+ },
+ {
+  "name": "ভোলা",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.31,
+  "as_answer": 0
+ },
+ {
+  "name": "মাইক্রোকন্ট্রোলার",
+  "topic": "ict/hardware",
+  "as_wrong": 0.51,
+  "as_answer": 0.82
+ },
+ {
+  "name": "Thomas Gray",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.6
+ },
+ {
+  "name": "রিচার্ড নিক্সন",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 1.31,
+  "as_answer": 0
+ },
+ {
+  "name": "রাসেল",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.6,
+  "as_answer": 0.71
+ },
+ {
+  "name": "As you Like It",
+  "topic": "english/writers-works",
+  "as_wrong": 0.73,
+  "as_answer": 0.52
+ },
+ {
+  "name": "কাজী দৌলত",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.14,
+  "as_answer": 0.15
+ },
+ {
+  "name": "পশ্চিম আফ্রিকা",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 0.56,
+  "as_answer": 0.75
+ },
+ {
+  "name": "লোহা",
+  "topic": "science/chemistry",
+  "as_wrong": 0.57,
+  "as_answer": 0.74
+ },
+ {
+  "name": "উত্তর, পশ্চিম",
+  "topic": "geography/weather",
+  "as_wrong": 1.29,
+  "as_answer": 0
+ },
+ {
+  "name": "নয়াদিল্লি",
+  "topic": "geography/disaster",
+  "as_wrong": 0.82,
+  "as_answer": 0.49
+ },
+ {
+  "name": "জবাবদিহিতা",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.28,
+  "as_answer": 0
+ },
+ {
+  "name": "স্বর্ণকুমারী দেবী",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 0,
+  "as_answer": 1.29
+ },
+ {
+  "name": "স্ট্রাটোমণ্ডল",
+  "topic": "geography/weather",
+  "as_wrong": 0.88,
+  "as_answer": 0.42
+ },
+ {
+  "name": "ঢাকায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.27,
+  "as_answer": 0
+ },
+ {
+  "name": "শিউলিমালা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.27,
+  "as_answer": 0
+ },
+ {
+  "name": "গামা রশ্মি",
+  "topic": "science/light",
+  "as_wrong": 0.85,
+  "as_answer": 0.44
+ },
+ {
+  "name": "অক্ষয়কুমার দত্ত",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.94,
+  "as_answer": 0.25
+ },
+ {
+  "name": "কবিতার কথা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.97
+ },
+ {
+  "name": "Pygmalion",
+  "topic": "english/writers-works",
+  "as_wrong": 0.8,
+  "as_answer": 0.42
+ },
+ {
+  "name": "আতাউর রহমান খান",
+  "topic": "bd-affairs/1952-1970",
+  "as_wrong": 1.26,
+  "as_answer": 0
+ },
+ {
+  "name": "লুইপা",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.27,
+  "as_answer": 0.98
+ },
+ {
+  "name": "নাথানিয়েল ব্রাসি হ্যালহেড",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.26,
+  "as_answer": 0
+ },
+ {
+  "name": "চীন ও রাশিয়া",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 1.25,
+  "as_answer": 0
+ },
+ {
+  "name": "সাকিব-আল-হাসান",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 1.25,
+  "as_answer": 0
+ },
+ {
+  "name": "ড. কু দরত-ই-খুদা",
+  "topic": "science/atom-space",
+  "as_wrong": 1.25,
+  "as_answer": 0
+ },
+ {
+  "name": "পরাবাস্তববাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.25,
+  "as_answer": 0
+ },
+ {
+  "name": "মনসামঙ্গল",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.13,
+  "as_answer": 0.11
+ },
+ {
+  "name": "সমরেশ বসু",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.7,
+  "as_answer": 0.42
+ },
+ {
+  "name": "লেবানন",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 1.24,
+  "as_answer": 0
+ },
+ {
+  "name": "মুশফিকুর রহিম",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 0.6,
+  "as_answer": 0.65
+ },
+ {
+  "name": "COD = BOD",
+  "topic": "geography/climate-change",
+  "as_wrong": 0.84,
+  "as_answer": 0.42
+ },
+ {
+  "name": "তাজউদ্দিন আহমদ",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 0.76,
+  "as_answer": 0.48
+ },
+ {
+  "name": "পেট্রোল",
+  "topic": "science/chemistry",
+  "as_wrong": 1.23,
+  "as_answer": 0
+ },
+ {
+  "name": "Mary Shelley",
+  "topic": "english/writers-works",
+  "as_wrong": 1.23,
+  "as_answer": 0
+ },
+ {
+  "name": "পঞ্চদশ",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 0.6,
+  "as_answer": 0.65
+ },
+ {
+  "name": "Java",
+  "topic": "ict/database",
+  "as_wrong": 1.23,
+  "as_answer": 0
+ },
+ {
+  "name": "Julius Caesar",
+  "topic": "english/writers-works",
+  "as_wrong": 0.52,
+  "as_answer": 0.65
+ },
+ {
+  "name": "To a Skylark",
+  "topic": "english/writers-works",
+  "as_wrong": 0.52,
+  "as_answer": 0.65
+ },
+ {
+  "name": "Charlotte Brontë",
+  "topic": "english/writers-works",
+  "as_wrong": 0.7,
+  "as_answer": 0.48
+ },
+ {
+  "name": "The Tempest",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.52
+ },
+ {
+  "name": "Ode to the West Wind",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.52
+ },
+ {
+  "name": "দেবেন্দ্রনাথ ঠাকুর",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.43,
+  "as_answer": 0.6
+ },
+ {
+  "name": "আবুল মনসুর আহমদ",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 0,
+  "as_answer": 1.23
+ },
+ {
+  "name": "Ezra Pound",
+  "topic": "english/writers-works",
+  "as_wrong": 1.21,
+  "as_answer": 0
+ },
+ {
+  "name": "হাই কোর্ট",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 1.21,
+  "as_answer": 0
+ },
+ {
+  "name": "Google",
+  "topic": "ict/internet",
+  "as_wrong": 0.6,
+  "as_answer": 0.6
+ },
+ {
+  "name": "দেশভাগ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.7,
+  "as_answer": 0.39
+ },
+ {
+  "name": "হেগেল",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.6,
+  "as_answer": 0.6
+ },
+ {
+  "name": "বিটা রশ্মি",
+  "topic": "science/light",
+  "as_wrong": 1.2,
+  "as_answer": 0
+ },
+ {
+  "name": "মাল্টিপ্লেক্সার",
+  "topic": "ict/number-system",
+  "as_wrong": 1.19,
+  "as_answer": 0
+ },
+ {
+  "name": "Rosalind",
+  "topic": "english/writers-works",
+  "as_wrong": 1.19,
+  "as_answer": 0
+ },
+ {
+  "name": "সোডিয়াম",
+  "topic": "science/chemistry",
+  "as_wrong": 0.23,
+  "as_answer": 0.99
+ },
+ {
+  "name": "UNCTAD",
+  "topic": "ethics/establishing",
+  "as_wrong": 0.77,
+  "as_answer": 0.42
+ },
+ {
+  "name": "বিষ্ণু দে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.41,
+  "as_answer": 0.6
+ },
+ {
+  "name": "সুনীল গঙ্গোপাধ্যায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.55,
+  "as_answer": 0.48
+ },
+ {
+  "name": "Emily Brontë",
+  "topic": "english/writers-works",
+  "as_wrong": 1.18,
+  "as_answer": 0
+ },
+ {
+  "name": "World Bank",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 0.42,
+  "as_answer": 0.8
+ },
+ {
+  "name": "Touch Screen",
+  "topic": "ict/hardware",
+  "as_wrong": 0.29,
+  "as_answer": 0.91
+ },
+ {
+  "name": "ম্যানিলা",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 0.56,
+  "as_answer": 0.64
+ },
+ {
+  "name": "কামিনী রায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.5,
+  "as_answer": 0.52
+ },
+ {
+  "name": "স্পেন",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.11,
+  "as_answer": 0.06
+ },
+ {
+  "name": "HTTPS",
+  "topic": "ict/internet",
+  "as_wrong": 0,
+  "as_answer": 1.17
+ },
+ {
+  "name": "George Eliot",
+  "topic": "english/writers-works",
+  "as_wrong": 0.87,
+  "as_answer": 0.27
+ },
+ {
+  "name": "গোবিন্দদাস",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "The Cloud",
+  "topic": "english/writers-works",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "Adonais",
+  "topic": "english/writers-works",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "laaS",
+  "topic": "ict/cloud-ai",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "SaaS",
+  "topic": "ict/cloud-ai",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "লিসবন",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.17,
+  "as_answer": 0
+ },
+ {
+  "name": "Hard Disk",
+  "topic": "ict/memory",
+  "as_wrong": 1.16,
+  "as_answer": 0
+ },
+ {
+  "name": "সিংগাপুর",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 1.16,
+  "as_answer": 0
+ },
+ {
+  "name": "ফিলিপাইন",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.16,
+  "as_answer": 0
+ },
+ {
+  "name": "UNDP",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.05,
+  "as_answer": 0.11
+ },
+ {
+  "name": "Ernest Hemingway",
+  "topic": "english/writers-works",
+  "as_wrong": 0.34,
+  "as_answer": 0.74
+ },
+ {
+  "name": "বিষের বাঁশি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.15,
+  "as_answer": 0
+ },
+ {
+  "name": "PaaS",
+  "topic": "ict/cloud-ai",
+  "as_wrong": 0.52,
+  "as_answer": 0.65
+ },
+ {
+  "name": "বালুচর",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.77,
+  "as_answer": 0.29
+ },
+ {
+  "name": "বিষের বাঁশী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.34,
+  "as_answer": 0.62
+ },
+ {
+  "name": "মিজোরাম",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.02,
+  "as_answer": 0.13
+ },
+ {
+  "name": "দ্বিজেন্দ্রলাল রায়",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.95,
+  "as_answer": 0.14
+ },
+ {
+  "name": "তামার তার",
+  "topic": "science/light",
+  "as_wrong": 1.13,
+  "as_answer": 0
+ },
+ {
+  "name": "কায়কোবাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.13,
+  "as_answer": 0
+ },
+ {
+  "name": "পরার্থে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.13,
+  "as_answer": 0
+ },
+ {
+  "name": "মদনমোহন তর্কালঙ্কার",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.87
+ },
+ {
+  "name": "NATO",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 0.58,
+  "as_answer": 0.56
+ },
+ {
+  "name": "মৌর্য",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "ডেকার্ট",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "জন লক",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "গ্রীস",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "পৃথিবীর কেন্দ্রে",
+  "topic": "geography/lat-long",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "আউশ ধান",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "হেলাল হাফিজ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.12,
+  "as_answer": 0
+ },
+ {
+  "name": "Thomas Kyd",
+  "topic": "english/writers-works",
+  "as_wrong": 0.75,
+  "as_answer": 0.34
+ },
+ {
+  "name": "ইমানূয়েল কান্ট",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.56,
+  "as_answer": 0.56
+ },
+ {
+  "name": "আজারবাইজান",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 0.39,
+  "as_answer": 0.75
+ },
+ {
+  "name": "হালদা",
+  "topic": "bd-affairs/agriculture",
+  "as_wrong": 0,
+  "as_answer": 1.16
+ },
+ {
+  "name": "Harold Pinter",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.42
+ },
+ {
+  "name": "গারো",
+  "topic": "bd-affairs/population",
+  "as_wrong": 0.13,
+  "as_answer": 1.02
+ },
+ {
+  "name": "ফসফরাস",
+  "topic": "science/cells",
+  "as_wrong": 0.94,
+  "as_answer": 0.18
+ },
+ {
+  "name": "Graphics Processing Unit",
+  "topic": "ict/hardware",
+  "as_wrong": 0.56,
+  "as_answer": 0.56
+ },
+ {
+  "name": "পর্তুগাল",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 0.39,
+  "as_answer": 0.72
+ },
+ {
+  "name": "Firewall",
+  "topic": "ict/cyber",
+  "as_wrong": 0.52,
+  "as_answer": 0.6
+ },
+ {
+  "name": "ওমান",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.1,
+  "as_answer": 0
+ },
+ {
+  "name": "Locksley Hall",
+  "topic": "english/writers-works",
+  "as_wrong": 0.39,
+  "as_answer": 0.65
+ },
+ {
+  "name": "জলীয় বাষ্প",
+  "topic": "science/chemistry",
+  "as_wrong": 1.09,
+  "as_answer": 0
+ },
+ {
+  "name": "romantic",
+  "topic": "english/writers-works",
+  "as_wrong": 1.09,
+  "as_answer": 0
+ },
+ {
+  "name": "Virtual Reality",
+  "topic": "ict/cloud-ai",
+  "as_wrong": 1.09,
+  "as_answer": 0
+ },
+ {
+  "name": "হুমায়ুন আজাদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.14,
+  "as_answer": 0.73
+ },
+ {
+  "name": "Elegy",
+  "topic": "english/literary-terms",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "হিন্দি",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "আবদুল কাদির",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "বাখরাবাদ",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "হরিপুর",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "সাভার",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 0.99,
+  "as_answer": 0.08
+ },
+ {
+  "name": "রেহমান সোবহান",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 0.6,
+  "as_answer": 0.48
+ },
+ {
+  "name": "পুনর্বাসন",
+  "topic": "geography/disaster",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "শবরপা",
+  "topic": "bangla/medieval",
+  "as_wrong": 1.08,
+  "as_answer": 0
+ },
+ {
+  "name": "Morte d Arthur",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.39
+ },
+ {
+  "name": "জ্ঞানদাস",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.93,
+  "as_answer": 0.14
+ },
+ {
+  "name": "কুমিল্লা ও নোয়াখালী",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 0.6,
+  "as_answer": 0.48
+ },
+ {
+  "name": "ভাঙার গান",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.07,
+  "as_answer": 0
+ },
+ {
+  "name": "Twelfth Night",
+  "topic": "english/writers-works",
+  "as_wrong": 1.07,
+  "as_answer": 0
+ },
+ {
+  "name": "Measure for Measure",
+  "topic": "english/writers-works",
+  "as_wrong": 1.07,
+  "as_answer": 0
+ },
+ {
+  "name": "মেসোমণ্ডল",
+  "topic": "geography/weather",
+  "as_wrong": 1.07,
+  "as_answer": 0
+ },
+ {
+  "name": "মস্কো",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 1.06,
+  "as_answer": 0
+ },
+ {
+  "name": "বাংলাদেশ ব্যাংক",
+  "topic": "bd-affairs/economy",
+  "as_wrong": 1.06,
+  "as_answer": 0
+ },
+ {
+  "name": "নৌকা",
+  "topic": "bd-affairs/1952-1970",
+  "as_wrong": 0.08,
+  "as_answer": 1.01
+ },
+ {
+  "name": "Cloud Computing",
+  "topic": "ict/cloud-ai",
+  "as_wrong": 0,
+  "as_answer": 1.09
+ },
+ {
+  "name": "শহীদুল জহির",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.27,
+  "as_answer": 0.6
+ },
+ {
+  "name": "ASEAN",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 0.73,
+  "as_answer": 0.34
+ },
+ {
+  "name": "ত্রিপুরা",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.05,
+  "as_answer": 0
+ },
+ {
+  "name": "হাঁসুলী বাঁকের উপকথা",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.05,
+  "as_answer": 0
+ },
+ {
+  "name": "মানসী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.37,
+  "as_answer": 0.52
+ },
+ {
+  "name": "HTTP",
+  "topic": "ict/network",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "পটুয়াখালী ও বরগুনা",
+  "topic": "geography/bd-land",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "ধর্ম",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "জেরেমি বেন্থাম",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "হার্বার্ট স্পেন্সার",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "আমলাতন্ত্র",
+  "topic": "ethics/importance",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "ডোম সম্প্রদায়ের জীবন কাহিনী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.8
+ },
+ {
+  "name": "অশনি সংকেত",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.8
+ },
+ {
+  "name": "SAARC",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "হলুদ",
+  "topic": "science/light",
+  "as_wrong": 0.47,
+  "as_answer": 0.6
+ },
+ {
+  "name": "তিতাস",
+  "topic": "geography/bd-land",
+  "as_wrong": 0,
+  "as_answer": 1.08
+ },
+ {
+  "name": "Vanity Fair",
+  "topic": "english/writers-works",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "সক্রেটিস",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.48,
+  "as_answer": 0.56
+ },
+ {
+  "name": "টাকা",
+  "topic": "ethics/development",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "Mathew Arnold",
+  "topic": "english/writers-works",
+  "as_wrong": 0.99,
+  "as_answer": 0.05
+ },
+ {
+  "name": "সুভাষ দত্ত",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "মৌলিক অধিকার",
+  "topic": "ethics/establishing",
+  "as_wrong": 0,
+  "as_answer": 1.04
+ },
+ {
+  "name": "প্যারিস, ফ্রান্স",
+  "topic": "intl-affairs/un",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "The Lotos-Eaters",
+  "topic": "english/writers-works",
+  "as_wrong": 1.04,
+  "as_answer": 0
+ },
+ {
+  "name": "আখতারুজ্জামান ইলিয়াস",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.42,
+  "as_answer": 0.48
+ },
+ {
+  "name": "নৈতিক চেতনা",
+  "topic": "ethics/definitions",
+  "as_wrong": 0,
+  "as_answer": 1.04
+ },
+ {
+  "name": "Rudyard Kipling",
+  "topic": "english/writers-works",
+  "as_wrong": 1.03,
+  "as_answer": 0
+ },
+ {
+  "name": "রাঙ্গামাটি",
+  "topic": "bd-affairs/government",
+  "as_wrong": 0.5,
+  "as_answer": 0.56
+ },
+ {
+  "name": "England",
+  "topic": "english/writers-works",
+  "as_wrong": 1.02,
+  "as_answer": 0
+ },
+ {
+  "name": "প্রশান্ত মহাসাগরে",
+  "topic": "intl-affairs/countries",
+  "as_wrong": 0.48,
+  "as_answer": 0.55
+ },
+ {
+  "name": "রমেশচন্দ্র মজুমদার",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 1.02,
+  "as_answer": 0
+ },
+ {
+  "name": "এশিয়া উন্নয়ন ব্যাংক",
+  "topic": "ethics/definitions",
+  "as_wrong": 1.02,
+  "as_answer": 0
+ },
+ {
+  "name": "হ্যারি এস. ট্রুম্যান",
+  "topic": "intl-affairs/conflicts",
+  "as_wrong": 0.3,
+  "as_answer": 0.75
+ },
+ {
+  "name": "William Blake",
+  "topic": "english/writers-works",
+  "as_wrong": 0.48,
+  "as_answer": 0.48
+ },
+ {
+  "name": "সুধীন্দ্রনাথ দত্ত",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.86,
+  "as_answer": 0.11
+ },
+ {
+  "name": "short story",
+  "topic": "english/writers-works",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "অসীম",
+  "topic": "science/electricity",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "Man-in-the-Middle",
+  "topic": "ict/cyber",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "এম মনসুর আলী",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "দীনেশচন্দ্র সেন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.83,
+  "as_answer": 0.13
+ },
+ {
+  "name": "Andrew Marvell",
+  "topic": "english/writers-works",
+  "as_wrong": 0.39,
+  "as_answer": 0.56
+ },
+ {
+  "name": "The Victorian Age",
+  "topic": "english/ages",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "অর্থনীতি",
+  "topic": "bd-affairs/1952-1970",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "এ এইচ এম কামরুজ্জামান",
+  "topic": "bd-affairs/war-1971",
+  "as_wrong": 0.48,
+  "as_answer": 0.52
+ },
+ {
+  "name": "চণ্ডীদাস",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.25,
+  "as_answer": 0.75
+ },
+ {
+  "name": "পাহাড়পুর",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "অ্যামপ্লিফায়ার",
+  "topic": "science/electricity",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "ওডোমিটার",
+  "topic": "science/heat-force",
+  "as_wrong": 1.0,
+  "as_answer": 0
+ },
+ {
+  "name": "শূন্য",
+  "topic": "science/electricity",
+  "as_wrong": 0,
+  "as_answer": 1.0
+ },
+ {
+  "name": "নতুন দিল্লি",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 0.7,
+  "as_answer": 0.31
+ },
+ {
+  "name": "আবু জাফর ওবায়দুল্লাহ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.42,
+  "as_answer": 0.44
+ },
+ {
+  "name": "Safari",
+  "topic": "ict/internet",
+  "as_wrong": 0.39,
+  "as_answer": 0.6
+ },
+ {
+  "name": "কক্সবাজার",
+  "topic": "geography/weather",
+  "as_wrong": 0.56,
+  "as_answer": 0.45
+ },
+ {
+  "name": "মোহাম্মদ বরকতুল্লাহ",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "জি. সি. দেব",
+  "topic": "ethics/definitions",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "Epic",
+  "topic": "english/literary-terms",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "Denmark",
+  "topic": "english/writers-works",
+  "as_wrong": 0,
+  "as_answer": 0.9
+ },
+ {
+  "name": "ইথেন",
+  "topic": "science/chemistry",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "সোনারগাঁ",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 0.51,
+  "as_answer": 0.5
+ },
+ {
+  "name": "কৃষ্ণনগর",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "MySQL",
+  "topic": "ict/database",
+  "as_wrong": 0.52,
+  "as_answer": 0.48
+ },
+ {
+  "name": "Denial of Service",
+  "topic": "ict/cyber",
+  "as_wrong": 0.52,
+  "as_answer": 0.48
+ },
+ {
+  "name": "দীনবন্ধু মিত্র",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.99,
+  "as_answer": 0
+ },
+ {
+  "name": "কিউবা",
+  "topic": "intl-affairs/security",
+  "as_wrong": 0.61,
+  "as_answer": 0.39
+ },
+ {
+  "name": "প্রবোধচন্দ্র বাগচী",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.42,
+  "as_answer": 0.56
+ },
+ {
+  "name": "Joseph Addison",
+  "topic": "english/writers-works",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "International Court of Justice",
+  "topic": "intl-affairs/un",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "আরজ আলী মাতুব্বর",
+  "topic": "ethics/definitions",
+  "as_wrong": 0,
+  "as_answer": 0.99
+ },
+ {
+  "name": "ঢাকা বিশ্ববিদ্যালয়",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "নাগাল্যান্ড",
+  "topic": "geography/bd-land",
+  "as_wrong": 0,
+  "as_answer": 1.02
+ },
+ {
+  "name": "রাঙামাটি",
+  "topic": "geography/bd-land",
+  "as_wrong": 0.7,
+  "as_answer": 0.29
+ },
+ {
+  "name": "David Copperfield",
+  "topic": "english/writers-works",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "Adam Bede",
+  "topic": "english/writers-works",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "সুনামগঞ্জ",
+  "topic": "bd-affairs/population",
+  "as_wrong": 0.98,
+  "as_answer": 0
+ },
+ {
+  "name": "রাজশাহী বিশ্ববিদ্যালয়",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 0.75,
+  "as_answer": 0.23
+ },
+ {
+  "name": "ইউরেনিয়াম",
+  "topic": "science/chemistry",
+  "as_wrong": 0.97,
+  "as_answer": 0
+ },
+ {
+  "name": "ময়নামতি",
+  "topic": "bd-affairs/ancient",
+  "as_wrong": 0.97,
+  "as_answer": 0
+ },
+ {
+  "name": "পূর্ববঙ্গ ও পশ্চিমবঙ্গ",
+  "topic": "bd-affairs/british",
+  "as_wrong": 0.97,
+  "as_answer": 0
+ },
+ {
+  "name": "অ্যা উচ্চারণ বোঝাতে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.75
+ },
+ {
+  "name": "হরফের ছড়া",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0,
+  "as_answer": 0.75
+ },
+ {
+  "name": "ট্রপোমণ্ডল",
+  "topic": "geography/weather",
+  "as_wrong": 0.65,
+  "as_answer": 0.34
+ },
+ {
+  "name": "নিউজিল্যান্ড",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 0.82,
+  "as_answer": 0.15
+ },
+ {
+  "name": "ট্যাকোমিটার",
+  "topic": "science/heat-force",
+  "as_wrong": 0.22,
+  "as_answer": 0.78
+ },
+ {
+  "name": "ওয়েব সার্ভার",
+  "topic": "ict/network",
+  "as_wrong": 0.56,
+  "as_answer": 0.42
+ },
+ {
+  "name": "নেকড়ে অরণ্যে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.34,
+  "as_answer": 0.48
+ },
+ {
+  "name": "পটাশিয়াম",
+  "topic": "science/cells",
+  "as_wrong": 0.96,
+  "as_answer": 0
+ },
+ {
+  "name": "Charles Lamb",
+  "topic": "english/writers-works",
+  "as_wrong": 0.96,
+  "as_answer": 0
+ },
+ {
+  "name": "সৈয়দ সুলতান",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.96,
+  "as_answer": 0
+ },
+ {
+  "name": "ব্রজবুলি",
+  "topic": "bangla/medieval",
+  "as_wrong": 0,
+  "as_answer": 0.95
+ },
+ {
+  "name": "জয়পুরহাট",
+  "topic": "bd-affairs/industry-places",
+  "as_wrong": 0.96,
+  "as_answer": 0
+ },
+ {
+  "name": "Database Management System",
+  "topic": "ict/database",
+  "as_wrong": 0.42,
+  "as_answer": 0.56
+ },
+ {
+  "name": "আলতাফ মাহমুদ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.38,
+  "as_answer": 0.44
+ },
+ {
+  "name": "শহীদুল্লা কায়সার",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.84,
+  "as_answer": 0.09
+ },
+ {
+  "name": "সংস্কৃত",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.56,
+  "as_answer": 0.39
+ },
+ {
+  "name": "গ্রানাডা",
+  "topic": "bd-affairs/foreign-recent",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "ম্যানগ্রোভ বন",
+  "topic": "geography/bd-land",
+  "as_wrong": 0.48,
+  "as_answer": 0.48
+ },
+ {
+  "name": "চতুর্থ তফসিল",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "ষষ্ঠ তফসিল",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "সপ্তম তফসিল",
+  "topic": "bd-affairs/constitution",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "নৌকাডুবি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "বিভূতিভূষণ বন্দ্যোপাধ্যায়কে",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "Edmund Spenser",
+  "topic": "english/writers-works",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "George Herbert",
+  "topic": "english/writers-works",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "Henry Vaughan",
+  "topic": "english/writers-works",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "Guy de Maupassant",
+  "topic": "english/writers-works",
+  "as_wrong": 0.52,
+  "as_answer": 0.39
+ },
+ {
+  "name": "Lady Macbeth",
+  "topic": "english/writers-works",
+  "as_wrong": 0.52,
+  "as_answer": 0.39
+ },
+ {
+  "name": "পটুয়াখালী",
+  "topic": "bd-affairs/industry-places",
+  "as_wrong": 0,
+  "as_answer": 0.99
+ },
+ {
+  "name": "প্রবন্ধ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.51,
+  "as_answer": 0.34
+ },
+ {
+  "name": "আবুল হোসেন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.95,
+  "as_answer": 0
+ },
+ {
+  "name": "হংকং",
+  "topic": "intl-affairs/alliances",
+  "as_wrong": 0.44,
+  "as_answer": 0.52
+ },
+ {
+  "name": "বিনিয়োগ বৃদ্ধি পায়",
+  "topic": "ethics/development",
+  "as_wrong": 0,
+  "as_answer": 0.91
+ },
+ {
+  "name": "জলবায়ু পরিবর্তন",
+  "topic": "geography/climate-change",
+  "as_wrong": 0,
+  "as_answer": 0.99
+ },
+ {
+  "name": "Graham Greene",
+  "topic": "english/writers-works",
+  "as_wrong": 0.65,
+  "as_answer": 0.27
+ },
+ {
+  "name": "পূর্ববঙ্গ ও আসাম",
+  "topic": "bd-affairs/british",
+  "as_wrong": 0,
+  "as_answer": 0.97
+ },
+ {
+  "name": "কালো বরফ",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "আগ্নেয় শিলা",
+  "topic": "geography/rocks",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "দাশরথি রায়",
+  "topic": "bangla/medieval",
+  "as_wrong": 0.52,
+  "as_answer": 0.42
+ },
+ {
+  "name": "The Eighteen century",
+  "topic": "english/ages",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "বিচার বিভাগ",
+  "topic": "bd-affairs/government",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "লিটন দাস",
+  "topic": "bd-affairs/culture",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "মাইটোকন্ড্রিয়া",
+  "topic": "science/cells",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "বিবিধার্থ সংগ্রহ",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "রূপা",
+  "topic": "science/electricity",
+  "as_wrong": 0.69,
+  "as_answer": 0.25
+ },
+ {
+  "name": "কালি ও কলম",
+  "topic": "bangla/magazines-war",
+  "as_wrong": 0.94,
+  "as_answer": 0
+ },
+ {
+  "name": "ফিটকিরি",
+  "topic": "science/chemistry",
+  "as_wrong": 0.58,
+  "as_answer": 0.36
+ },
+ {
+  "name": "প্রদোষে প্রাকৃতজন",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.93,
+  "as_answer": 0
+ },
+ {
+  "name": "মানস সরোবর",
+  "topic": "geography/bd-land",
+  "as_wrong": 0.93,
+  "as_answer": 0
+ },
+ {
+  "name": "দক্ষতা",
+  "topic": "ethics/importance",
+  "as_wrong": 0.31,
+  "as_answer": 0.65
+ },
+ {
+  "name": "ধূসর পাণ্ডুলিপি",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.86,
+  "as_answer": 0.05
+ },
+ {
+  "name": "আবদুল গাফফার চৌধুরী",
+  "topic": "bangla/modern-writers",
+  "as_wrong": 0.25,
+  "as_answer": 0.52
+ },
+ {
+  "name": "নাটোর",
+  "topic": "bd-affairs/industry-places",
+  "as_wrong": 0.93,
+  "as_answer": 0
+ },
+ {
+  "name": "নাইরোবি",
+  "topic": "intl-affairs/economic-bodies",
+  "as_wrong": 0.93,
+  "as_answer": 0
+ },
+ {
+  "name": "স্বজনপ্রীতি",
+  "topic": "ethics/importance",
+  "as_wrong": 0.65,
+  "as_answer": 0.29
+ }
+]

@@ -1,0 +1,425 @@
+# Deep ICT note, written from model knowledge (not checked against a source; cannot be backtested fairly).
+# "## topic-id | title" then "term | fact". Topic ids match the question bank.
+## ict/cloud-ai | ক্লাউড, AI, রোবট, IoT, ব্লকচেইন
+Cloud computing | ইন্টারনেটের মাধ্যমে চাহিদামতো (on-demand) কম্পিউটিং রিসোর্স; ব্যবহার অনুযায়ী বিল (utility computing / pay-as-you-go)
+IaaS | Infrastructure as a Service: ভার্চুয়াল মেশিন, স্টোরেজ, নেটওয়ার্ক ভাড়া; উদাহরণ AWS EC2, Google Compute Engine
+PaaS | Platform as a Service: প্রোগ্রামারের অ্যাপ তৈরি ও চালানোর প্ল্যাটফর্ম; উদাহরণ Google App Engine, Heroku
+SaaS | Software as a Service: সরাসরি ব্যবহারযোগ্য সফটওয়্যার; উদাহরণ Gmail, Google Docs, Microsoft 365
+Cloud deployment | Public, Private, Hybrid, Community cloud
+Cloud সুবিধা | স্কেলেবিলিটি, কম প্রাথমিক খরচ, যেকোনো জায়গা থেকে প্রবেশ; ঝুঁকি: তথ্যের গোপনীয়তা, ইন্টারনেটনির্ভরতা
+Virtualization | এক ভৌত মেশিনে একাধিক ভার্চুয়াল মেশিন; ক্লাউডের মূল ভিত্তি; Hypervisor (VMware, Hyper-V)
+Edge computing | ডেটা যেখানে তৈরি তার কাছেই প্রক্রিয়াকরণ; latency কমে
+Fog computing | ক্লাউড ও এজ ডিভাইসের মাঝের স্তরে প্রক্রিয়াকরণ
+Serverless | সার্ভার ব্যবস্থাপনা ছাড়া কোড চালানো (AWS Lambda)
+বড় ক্লাউড সেবাদাতা | Amazon Web Services, Microsoft Azure, Google Cloud
+Artificial Intelligence | মানুষের মতো শেখা, যুক্তি ও সিদ্ধান্তের ক্ষমতা যন্ত্রে; শব্দটি John McCarthy, Dartmouth সম্মেলন ১৯৫৬
+AI-এর জনক | John McCarthy; Alan Turing তাত্ত্বিক ভিত্তি (Turing Test, ১৯৫০)
+Narrow AI | নির্দিষ্ট একটি কাজে দক্ষ (বর্তমানের সব AI); General AI = মানুষের মতো সর্বক্ষেত্রে বুদ্ধি (এখনো নেই)
+Machine Learning | ডেটা থেকে নিজে শেখা; প্রকার: Supervised (লেবেলযুক্ত ডেটা), Unsupervised (লেবেল ছাড়া, clustering), Reinforcement (পুরস্কার-শাস্তি)
+Deep Learning | বহুস্তরের নিউরাল নেটওয়ার্ক; ছবি ও কণ্ঠ শনাক্তকরণে ব্যবহৃত
+Neural network | মানুষের মস্তিষ্কের নিউরনের অনুকরণে তৈরি মডেল
+NLP | Natural Language Processing: মানুষের ভাষা বোঝা ও তৈরি; চ্যাটবট, অনুবাদ
+Computer Vision | ছবি ও ভিডিও বোঝা; Face recognition, স্বচালিত গাড়ি
+Face recognition | Applied AI / Computer Vision ও Deep Learning (CNN) ব্যবহার করে
+Expert system | বিশেষজ্ঞের জ্ঞান দিয়ে সিদ্ধান্ত দেয়; প্রথম দিকের উদাহরণ MYCIN (রোগ নির্ণয়)
+LLM | Large Language Model: বিপুল লেখা থেকে প্রশিক্ষিত ভাষা মডেল; Transformer স্থাপত্য
+LLM চালাতে | GPU (Graphics Card) সবচেয়ে গুরুত্বপূর্ণ; সমান্তরাল গণনা করে
+GPT | Generative Pre-trained Transformer; ChatGPT প্রকাশ নভেম্বর ২০২২, OpenAI
+প্রধান AI চ্যাটবট | ChatGPT (OpenAI), Gemini (Google), Claude (Anthropic), Copilot (Microsoft), Llama (Meta), DeepSeek (চীন)
+Generative AI | নতুন লেখা, ছবি, অডিও, ভিডিও তৈরি করে; DALL·E, Midjourney ছবি তৈরি করে
+Prompt | AI-কে দেওয়া নির্দেশনা বা প্রশ্ন
+AI hallucination | AI যখন আত্মবিশ্বাসের সঙ্গে ভুল তথ্য দেয়
+Deepfake | AI দিয়ে তৈরি ভুয়া ছবি, ভিডিও বা কণ্ঠ
+Turing Test | যন্ত্রের বুদ্ধিমত্তা যাচাইয়ের পরীক্ষা, Alan Turing (১৯৫০)
+Robot শব্দ | কারেল চাপেকের নাটক R.U.R. (১৯২০); Robotics শব্দ আইজ্যাক আসিমভ
+Sophia | হ্যানসন রোবোটিক্সের তৈরি; সৌদি আরবের নাগরিকত্ব পাওয়া প্রথম রোবট (২০১৭)
+Industrial robot | ঝুঁকিপূর্ণ ও পুনরাবৃত্ত কাজ; প্রথম শিল্প রোবট Unimate
+IoT | Internet of Things: সেন্সরযুক্ত যন্ত্র ইন্টারনেটে যুক্ত হয়ে নিজেরা তথ্য বিনিময় করে; শব্দটি Kevin Ashton (১৯৯৯)
+IoT ব্যবহার | স্মার্ট হোম, স্মার্ট সিটি, পরিধেয় যন্ত্র, Precision Agriculture (IoT ও সেন্সর), স্বাস্থ্য পর্যবেক্ষণ
+Smart home | IoT দিয়ে বাতি, তালা, তাপমাত্রা দূর থেকে নিয়ন্ত্রণ
+Big Data | বিপুল, দ্রুত ও বৈচিত্র্যময় ডেটা; বৈশিষ্ট্য Volume, Velocity, Variety (সঙ্গে Veracity, Value)
+Hadoop | Big Data সংরক্ষণ ও প্রক্রিয়াকরণের ওপেন সোর্স কাঠামো
+Data science | ডেটা থেকে জ্ঞান ও সিদ্ধান্ত বের করা
+Blockchain | বিকেন্দ্রীভূত ও পরিবর্তন-অযোগ্য ডিজিটাল লেজার; প্রতিটি ব্লক আগের ব্লকের hash-এ যুক্ত
+Blockchain ব্যবহার | ক্রিপ্টোকারেন্সি, সাপ্লাই চেইন, ভূমি রেকর্ড, স্মার্ট কন্ট্রাক্ট
+Bitcoin | প্রথম ক্রিপ্টোকারেন্সি; ২০০৮ সালে শ্বেতপত্র, ২০০৯ সালে চালু; ছদ্মনাম সাতোশি নাকামোতো
+Ethereum | স্মার্ট কন্ট্রাক্ট প্ল্যাটফর্ম; প্রতিষ্ঠাতা Vitalik Buterin
+Smart contract | শর্ত পূরণ হলে স্বয়ংক্রিয়ভাবে কার্যকর হওয়া চুক্তি (ব্লকচেইনে)
+NFT | Non-Fungible Token: অনন্য ডিজিটাল সম্পদের মালিকানা
+Mining | ব্লকচেইনে লেনদেন যাচাই করে নতুন ব্লক যোগ করা
+Quantum computing | Qubit ব্যবহার করে; superposition ও entanglement; জনক David Deutsch (তত্ত্ব প্রস্তাব Richard Feynman)
+Qubit | একসঙ্গে ০ ও ১ উভয় অবস্থায় থাকতে পারে
+Virtual Reality | সম্পূর্ণ কৃত্রিম ত্রিমাত্রিক পরিবেশ; হেডসেট লাগে
+Augmented Reality | বাস্তব দৃশ্যের ওপর ডিজিটাল তথ্য; উদাহরণ Pokémon GO
+Mixed Reality | বাস্তব ও ভার্চুয়াল বস্তুর মিথস্ক্রিয়া
+Metaverse | ভার্চুয়াল ত্রিমাত্রিক সামাজিক জগৎ; Facebook-এর নাম Meta (২০২১)
+Digital twin | বাস্তব বস্তুর হুবহু ডিজিটাল প্রতিরূপ
+3D printing | স্তরে স্তরে উপাদান জমিয়ে বস্তু তৈরি (Additive manufacturing)
+Nanotechnology | ১–১০০ ন্যানোমিটার স্কেলে প্রযুক্তি; ১ ন্যানোমিটার = ১০⁻⁹ মিটার
+Biometrics | আঙুলের ছাপ, মুখ, চোখের আইরিস, কণ্ঠ দিয়ে শনাক্তকরণ
+Bioinformatics | জীববিজ্ঞানের তথ্য (DNA, প্রোটিন) কম্পিউটারে বিশ্লেষণ
+Genetic engineering | DNA পরিবর্তন করে বৈশিষ্ট্য বদলানো
+Fourth Industrial Revolution | AI, IoT, রোবটিক্স, বিগ ডেটা, ব্লকচেইনের সমন্বয়; ধারণা Klaus Schwab (WEF)
+Self-driving car | AI, সেন্সর, LiDAR, GPS ব্যবহার করে
+Drone | মনুষ্যবিহীন আকাশযান (UAV)
+## ict/hardware | হার্ডওয়্যার, CPU, ইনপুট-আউটপুট
+CPU | কম্পিউটারের মস্তিষ্ক; অংশ: ALU, Control Unit, Register
+Control Unit | সব অংশের কাজ সমন্বয় ও নিয়ন্ত্রণ করে
+ALU | গাণিতিক (যোগ, বিয়োগ) ও যৌক্তিক (তুলনা) কাজ
+Instruction cycle | Fetch → Decode → Execute (→ Store)
+Clock speed | প্রসেসরের গতি; একক Hertz (GHz)
+Core | প্রসেসরের স্বাধীন প্রক্রিয়াকরণ একক; Dual core, Quad core
+RISC | Reduced Instruction Set Computer: সরল, কম নির্দেশ, কম বিদ্যুৎ; স্মার্টফোনে ARM
+CISC | Complex Instruction Set Computer: জটিল নির্দেশ; ডেস্কটপে Intel x86
+ARM | স্মার্টফোন ও ট্যাবলেটে প্রধান প্রসেসর স্থাপত্য (RISC)
+Microprocessor | একটি চিপে পুরো CPU; প্রথম Intel 4004 (১৯৭১)
+Microcontroller | এক চিপে CPU, মেমোরি ও ইনপুট-আউটপুট; এমবেডেড সিস্টেমে ব্যবহৃত (ওয়াশিং মেশিন, মাইক্রোওয়েভ)
+Embedded system | নির্দিষ্ট কাজের জন্য যন্ত্রের ভেতরে স্থাপিত কম্পিউটার
+SoC | System on Chip: স্মার্টফোনে CPU, GPU, মডেম এক চিপে
+GPU | গ্রাফিক্স ও সমান্তরাল গণনা; AI ও গেমিংয়ে অপরিহার্য; NVIDIA
+Booting ক্রম | পাওয়ার অন → BIOS/UEFI → POST → Bootloader → Kernel → OS
+POST | Power On Self Test: চালুর সময় হার্ডওয়্যার পরীক্ষা
+BIOS | Basic Input Output System; ROM-এ থাকে; নতুন রূপ UEFI
+Cold boot / Warm boot | বন্ধ থেকে চালু / চালু অবস্থায় রিস্টার্ট
+Benchmarking | সিস্টেমের কর্মক্ষমতা (performance) পরিমাপ
+কর্মক্ষমতায় প্রভাব | Clock speed, RAM, Cache, Core সংখ্যা; ROM-এর আকার প্রভাব ফেলে না
+Motherboard | প্রধান সার্কিট বোর্ড; সব যন্ত্রাংশ যুক্ত থাকে
+Chipset | মাদারবোর্ডে ডেটা চলাচল নিয়ন্ত্রণ করে
+Bus | ডেটা চলাচলের পথ: Data bus, Address bus, Control bus
+Port | USB, HDMI (অডিও-ভিডিও), VGA, Ethernet (RJ-45)
+USB | Universal Serial Bus; প্লাগ অ্যান্ড প্লে
+SMPS | Switch Mode Power Supply: কম্পিউটারে বিদ্যুৎ সরবরাহ
+UPS | বিদ্যুৎ চলে গেলে সাময়িক বিদ্যুৎ দেয়
+Input device | Keyboard, Mouse, Scanner, Joystick, Light pen, Microphone, Webcam, Touch screen, Barcode reader
+Output device | Monitor, Printer, Plotter, Speaker, Projector
+উভয় (I/O) | Touch screen, Modem, Network card
+OCR | Optical Character Recognition: ছবি থেকে টেক্সটে রূপান্তর
+OMR | Optical Mark Reader: বহুনির্বাচনি উত্তরপত্র পড়ে
+MICR | Magnetic Ink Character Recognition: ব্যাংকের চেক পড়ে
+Barcode / QR code | অপটিক্যাল রিডিং; QR = Quick Response, দ্বিমাত্রিক কোড, জাপানের Denso Wave
+Pixel | Picture element: ছবির ক্ষুদ্রতম একক
+Resolution | পর্দার পিক্সেল সংখ্যা (যেমন ১৯২০ × ১০৮০)
+DPI | Dots per inch: প্রিন্টার ও স্ক্যানারের রেজোলিউশন
+PPM | Pages per minute: প্রিন্টারের গতি
+Monitor প্রকার | CRT, LCD, LED, OLED; refresh rate একক Hz
+Printer প্রকার | Impact (Dot matrix) ও Non-impact (Inkjet, Laser); Laser সবচেয়ে দ্রুত ও মানসম্মত
+Plotter | বড় নকশা, মানচিত্র ও প্রকৌশল নকশা ছাপে
+Keyboard | QWERTY বিন্যাস; সাধারণত ১০৪টি কী
+Mouse | উদ্ভাবক Douglas Engelbart
+Touch screen | ইনপুট ও আউটপুট উভয়
+Supercomputer | দ্রুততম; গতি FLOPS-এ; আবহাওয়া পূর্বাভাস ও গবেষণায়
+Mainframe | বড় প্রতিষ্ঠানে একসঙ্গে বহু ব্যবহারকারী (ব্যাংক)
+Minicomputer | মাঝারি আকার
+Microcomputer | ব্যক্তিগত কম্পিউটার (PC, ল্যাপটপ)
+Analog / Digital / Hybrid | অ্যানালগ: অবিচ্ছিন্ন মান (থার্মোমিটার); ডিজিটাল: বিচ্ছিন্ন মান (০, ১); হাইব্রিড: উভয় (হাসপাতালের ICU যন্ত্র)
+## ict/network | নেটওয়ার্ক ও প্রোটোকল (HTTP, DNS, IPv6)
+Computer network | তথ্য ও রিসোর্স ভাগাভাগির জন্য যুক্ত কম্পিউটার
+PAN | ব্যক্তিগত, কয়েক মিটার (Bluetooth)
+LAN | একটি ভবন বা ক্যাম্পাস; Ethernet
+MAN | একটি শহর
+WAN | দেশ বা মহাদেশ; সবচেয়ে বেশি এলাকাজুড়ে; ইন্টারনেট সবচেয়ে বড় WAN
+Topology | নেটওয়ার্কের ভৌত বিন্যাস
+Bus topology | একটি প্রধান তারে সবাই যুক্ত; তার কাটলে পুরো নেটওয়ার্ক বন্ধ
+Star topology | কেন্দ্রীয় Hub/Switch-এ সব যুক্ত; সবচেয়ে প্রচলিত; কেন্দ্র নষ্ট হলে সব বন্ধ
+Ring topology | বৃত্তাকারে যুক্ত; ডেটা একদিকে ঘোরে (token)
+Mesh topology | প্রতিটি নোড সবার সঙ্গে যুক্ত; সবচেয়ে নির্ভরযোগ্য, সবচেয়ে ব্যয়বহুল
+Tree topology | Star-এর স্তরবিন্যাস
+Client-server | সার্ভার সেবা দেয়, ক্লায়েন্ট সেবা নেয়
+Peer-to-peer | সব কম্পিউটার সমান মর্যাদার
+Hub | সব পোর্টে ডেটা পাঠায় (broadcast); Physical layer
+Switch | MAC ঠিকানা দেখে নির্দিষ্ট পোর্টে পাঠায়; Data link layer
+Router | ভিন্ন নেটওয়ার্কের মধ্যে যোগাযোগ; IP দেখে পথ নির্ধারণ; Network layer
+Bridge | একই ধরনের দুটি LAN যুক্ত করে
+Gateway | ভিন্ন প্রোটোকলের নেটওয়ার্ক যুক্ত করে
+Repeater | দুর্বল সংকেতকে শক্তিশালী করে দূরত্ব বাড়ায়
+Modem | Modulation-Demodulation: ডিজিটাল ↔ অ্যানালগ রূপান্তর
+NIC | Network Interface Card; MAC ঠিকানা থাকে
+OSI model | ISO প্রণীত, ৭ স্তর: Physical, Data link, Network, Transport, Session, Presentation, Application
+OSI মনে রাখার কৌশল | All People Seem To Need Data Processing (৭ থেকে ১)
+Physical layer | বিট পাঠানো, তার, সংকেত
+Data link layer | ফ্রেম, MAC ঠিকানা, ত্রুটি শনাক্তকরণ
+Network layer | প্যাকেট, IP ঠিকানা, রাউটিং
+Transport layer | TCP ও UDP; segment; end-to-end নির্ভরযোগ্যতা
+Session layer | সংযোগ স্থাপন ও বজায় রাখা
+Presentation layer | এনক্রিপশন, কম্প্রেশন, ডেটার রূপ পরিবর্তন
+Application layer | HTTP, FTP, SMTP, DNS
+TCP/IP model | ৪ স্তর: Network access, Internet, Transport, Application
+TCP | সংযোগভিত্তিক, নির্ভরযোগ্য (ই-মেইল, ওয়েব)
+UDP | সংযোগহীন, দ্রুত কিন্তু নিশ্চয়তা নেই (ভিডিও স্ট্রিমিং, অনলাইন গেম, DNS)
+IP address | নেটওয়ার্কে যন্ত্রের যৌক্তিক ঠিকানা
+IPv4 | ৩২ বিট; ৪ ভাগ, যেমন 192.168.0.1; প্রায় ৪.৩ বিলিয়ন ঠিকানা
+IPv6 | ১২৮ বিট; হেক্সাডেসিমেল, ৮ ভাগ
+MAC address | ৪৮ বিট, NIC-এর স্থায়ী ভৌত ঠিকানা
+Private IP | 10.x.x.x, 172.16–31.x.x, 192.168.x.x
+Localhost | 127.0.0.1
+DNS | Domain Name System: ডোমেইন নামকে IP ঠিকানায় রূপান্তর
+DHCP | স্বয়ংক্রিয়ভাবে IP ঠিকানা বরাদ্দ
+HTTP | ওয়েব পেজ স্থানান্তর; পোর্ট ৮০
+HTTPS | HTTP + নিরাপত্তা (SSL/TLS এনক্রিপশন); পোর্ট ৪৪৩
+FTP | ফাইল স্থানান্তর; পোর্ট ২০/২১
+SMTP | ই-মেইল পাঠানো; পোর্ট ২৫
+POP3 / IMAP | ই-মেইল গ্রহণ (POP3 নামিয়ে আনে, IMAP সার্ভারে রাখে)
+SSH | নিরাপদ দূরবর্তী লগইন; পোর্ট ২২
+Telnet | দূরবর্তী লগইন (অনিরাপদ)
+Bandwidth | প্রতি সেকেন্ডে ডেটা পরিবহনের পরিমাণ; একক bps
+Mbps | Megabits per second
+Latency | ডেটা পৌঁছাতে দেরি
+Packet switching | ডেটা ছোট প্যাকেটে ভাগ করে পাঠানো (ইন্টারনেট)
+Circuit switching | স্থায়ী পথ তৈরি করে যোগাযোগ (প্রচলিত টেলিফোন)
+Transmission mode | Simplex (একমুখী: টিভি), Half duplex (ওয়াকি-টকি), Full duplex (টেলিফোন)
+Twisted pair | সবচেয়ে সস্তা ও প্রচলিত; RJ-45
+Coaxial cable | ক্যাবল টিভি
+Optical fiber | আলোর পূর্ণ অভ্যন্তরীণ প্রতিফলন; দ্রুততম, বিদ্যুৎচুম্বকীয় বাধামুক্ত
+Wireless media | রেডিও তরঙ্গ, মাইক্রোওয়েভ, ইনফ্রারেড, স্যাটেলাইট
+VPN | Virtual Private Network: পাবলিক নেটওয়ার্কে এনক্রিপ্টেড ব্যক্তিগত সংযোগ
+Intranet / Extranet | প্রতিষ্ঠানের ভেতরের নেটওয়ার্ক / বাইরের নির্দিষ্ট অংশীদারদের জন্য
+## ict/software | সফটওয়্যার, OS, প্রোগ্রামিং
+Software প্রকার | System software (OS, ড্রাইভার, ইউটিলিটি) ও Application software (Word, Excel, Browser)
+Operating System | হার্ডওয়্যার ও ব্যবহারকারীর মধ্যস্থতাকারী; প্রসেস, মেমোরি, ফাইল ও ডিভাইস ব্যবস্থাপনা
+Kernel | OS-এর কেন্দ্রীয় অংশ
+GUI | Graphical User Interface: আইকন ও ছবি দিয়ে নির্দেশ; CLI = লেখা কমান্ড দিয়ে (DOS)
+Multitasking | একসঙ্গে একাধিক প্রোগ্রাম চালানো; Windows একটি multitasking OS
+Multiprogramming / Multiprocessing | একাধিক প্রোগ্রাম মেমোরিতে / একাধিক প্রসেসর
+Time sharing | প্রতিটি ব্যবহারকারীকে পালা করে CPU-র সময়
+Real-time OS | নির্দিষ্ট সময়ের মধ্যে সাড়া দেয় (বিমান নিয়ন্ত্রণ)
+Windows | Microsoft; প্রথম সংস্করণ ১৯৮৫
+Linux | ওপেন সোর্স; Linus Torvalds, ১৯৯১; মাসকট পেঙ্গুইন (Tux)
+Unix | Bell Labs, ১৯৬৯; Ken Thompson ও Dennis Ritchie
+Android | Google; Linux kernel-ভিত্তিক; মোবাইলে সবচেয়ে বেশি ব্যবহৃত
+iOS / macOS | Apple
+Device driver | হার্ডওয়্যারকে OS-এর সঙ্গে যুক্ত করে
+Utility software | Antivirus, Disk cleanup, Compression (WinZip)
+Firmware | ROM-এ স্থায়ী সফটওয়্যার (BIOS)
+Open source | উৎস কোড উন্মুক্ত (Linux, Firefox, LibreOffice)
+Freeware / Shareware | বিনামূল্যে / কিছুদিন বিনামূল্যে পরে টাকা
+Machine language | ০ ও ১; প্রথম প্রজন্ম; সরাসরি CPU বোঝে
+Assembly language | স্মারক সংকেত (ADD, MOV); Assembler দিয়ে অনুবাদ
+High-level language | মানুষের ভাষার কাছাকাছি; Compiler বা Interpreter লাগে
+Compiler | পুরো প্রোগ্রাম একবারে অনুবাদ; দ্রুত চলে; C, C++
+Interpreter | লাইন ধরে অনুবাদ ও চালানো; Python, JavaScript
+Source code / Object code | প্রোগ্রামারের লেখা / অনুবাদের পর মেশিন কোড
+FORTRAN | প্রথম উচ্চস্তরের ভাষা (১৯৫৭, IBM, John Backus); বিজ্ঞান
+COBOL | ব্যবসায়িক কাজ; Grace Hopper-এর অবদান
+BASIC | শিক্ষার্থীদের জন্য সহজ ভাষা
+C | Dennis Ritchie, ১৯৭২, Bell Labs
+C++ | Bjarne Stroustrup; অবজেক্ট ওরিয়েন্টেড
+Java | James Gosling, Sun Microsystems (১৯৯৫); Write once, run anywhere
+Python | Guido van Rossum (১৯৯১); AI ও ডেটা সায়েন্সে জনপ্রিয়
+JavaScript | ওয়েব পেজকে ইন্টারঅ্যাকটিভ করে
+OOP | Object Oriented Programming: Class, Object, Encapsulation, Inheritance, Polymorphism, Abstraction
+Algorithm | সমস্যা সমাধানের সসীম ধাপের ক্রম
+Flowchart | অ্যালগরিদমের চিত্ররূপ; ডিম্বাকার = শুরু/শেষ, আয়তক্ষেত্র = প্রক্রিয়া, রম্বস = সিদ্ধান্ত, সামান্তরিক = ইনপুট/আউটপুট
+Pseudocode | সাধারণ ভাষায় লেখা প্রোগ্রামের খসড়া
+Time complexity | Big-O দিয়ে প্রকাশ; দ্রুত থেকে ধীর: O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ)
+Big-O তুলনা | বড় n-এর জন্য O(n log n) অ্যালগরিদম O(n²)-এর চেয়ে দ্রুত
+Binary search | সাজানো তালিকায় O(log n)
+Linear search | O(n)
+Sorting | Bubble sort O(n²), Merge sort O(n log n), Quick sort গড়ে O(n log n)
+Data structure | Array, Linked list, Stack (LIFO), Queue (FIFO), Tree, Graph
+Stack | Last In First Out; push ও pop
+Queue | First In First Out
+Bug / Debugging | প্রোগ্রামের ভুল / ভুল খুঁজে সংশোধন; প্রথম 'bug' শব্দ Grace Hopper-এর ঘটনা
+Syntax error / Logical error | ভাষার নিয়ম ভঙ্গ / ফল ভুল কিন্তু প্রোগ্রাম চলে
+Version control | Git; GitHub কোড সংরক্ষণের প্ল্যাটফর্ম
+## ict/internet | ইন্টারনেট, ওয়েব, ই-কমার্স
+Internet | নেটওয়ার্কের নেটওয়ার্ক; পূর্বসূরি ARPANET (১৯৬৯, মার্কিন প্রতিরক্ষা বিভাগ)
+ইন্টারনেটের জনক | Vint Cerf ও Bob Kahn (TCP/IP)
+WWW | World Wide Web: hyperlink-যুক্ত ডকুমেন্টের সংগ্রহ; Tim Berners-Lee, CERN, ১৯৮৯
+Internet ও WWW পার্থক্য | Internet = অবকাঠামো; WWW = ইন্টারনেটের ওপর চলা একটি সেবা
+Web browser | Chrome, Firefox, Safari, Edge, Opera; প্রথম জনপ্রিয় গ্রাফিক্যাল ব্রাউজার Mosaic
+Search engine | Google, Bing, Yahoo, DuckDuckGo, Baidu (চীন), Yandex (রাশিয়া); Safari বা Chrome সার্চ ইঞ্জিন নয়
+Google | Larry Page ও Sergey Brin, ১৯৯৮
+Social media | Facebook (Mark Zuckerberg, ২০০৪), X/Twitter (২০০৬), Instagram, LinkedIn (পেশাজীবী), TikTok (চীন); Google সোশ্যাল মিডিয়া নয়
+URL | Uniform Resource Locator; যেমন https://www.example.com
+Domain | .com বাণিজ্যিক, .org সংস্থা, .edu শিক্ষা, .gov সরকার, .bd বাংলাদেশ
+ISP | Internet Service Provider
+HTML | HyperText Markup Language: ওয়েব পেজের কাঠামো
+CSS | ওয়েব পেজের নকশা ও সাজসজ্জা
+Hyperlink | এক পেজ থেকে আরেক পেজে যাওয়ার সংযোগ
+Web server | ওয়েব পেজ সংরক্ষণ ও সরবরাহ করে (Apache)
+Cookie | ব্যবহারকারীর তথ্য রাখতে ব্রাউজারে রাখা ছোট ফাইল
+Cache (browser) | দ্রুত লোড করতে পেজের অংশ স্থানীয়ভাবে রাখা
+Email | Ray Tomlinson (১৯৭১); @ চিহ্ন প্রথম ব্যবহার
+CC / BCC | Carbon copy / Blind carbon copy (অন্য প্রাপকরা দেখে না)
+Spam | অযাচিত গণ ই-মেইল
+Wiki | ব্যবহারকারীরা মিলে সম্পাদনা করে এমন সাইট; Wikipedia ২০০১
+Blog / Vlog | অনলাইন লেখা / ভিডিও ডায়েরি
+Streaming | ডাউনলোড ছাড়াই সরাসরি অডিও-ভিডিও চালানো (YouTube, Netflix)
+VoIP | ইন্টারনেটে কণ্ঠ যোগাযোগ (WhatsApp, Skype কল)
+e-commerce | ইন্টারনেটে কেনাবেচা; প্ল্যাটফর্ম হতে পারে ওয়েবসাইট, মোবাইল অ্যাপ, সোশ্যাল মিডিয়া
+e-commerce প্রকার | B2B (ব্যবসা থেকে ব্যবসা), B2C (Amazon, Daraz), C2C (eBay, বিক্রয়.কম), C2B, B2G, G2C
+নিরাপদ অনলাইন লেনদেন | HTTPS (SSL/TLS) প্রটোকল
+Payment gateway | অনলাইন পেমেন্ট প্রক্রিয়াকরণ (SSLCommerz বাংলাদেশে)
+Mobile financial service | bKash (২০১১), Nagad, Rocket
+Amazon / Alibaba | Jeff Bezos (১৯৯৪) / Jack Ma (চীন)
+Daraz | বাংলাদেশের জনপ্রিয় ই-কমার্স; Alibaba-র মালিকানাধীন
+## ict/number-system | সংখ্যা পদ্ধতি, লজিক গেট, কোড
+Binary | ভিত্তি ২ (০, ১)
+Octal | ভিত্তি ৮ (০–৭); প্রতি অক্টাল অঙ্ক = ৩ বিট
+Decimal | ভিত্তি ১০
+Hexadecimal | ভিত্তি ১৬ (০–৯, A–F); প্রতি হেক্স অঙ্ক = ৪ বিট; লেখা হয় 0x দিয়ে
+Octal → Binary | প্রতি অঙ্ক ৩ বিটে: (24)₈ = 010 100
+Hex → Binary | প্রতি অঙ্ক ৪ বিটে: 0x1234 = 0001 0010 0011 0100
+Binary → Decimal | স্থানীয় মান ২⁰, ২¹, ২²…: (1011)₂ = ১১
+Decimal → Binary | ২ দিয়ে ভাগ করে ভাগশেষ নিচ থেকে ওপরে
+১ এর complement | সব বিট উল্টে দেওয়া
+২ এর complement | ১ এর complement + ১; ঋণাত্মক সংখ্যা প্রকাশে ব্যবহৃত; ০-এর ২ এর complement ০
+Signed number | MSB = চিহ্ন বিট (০ ধনাত্মক, ১ ঋণাত্মক)
+n বিটে মান | 2ⁿ টি ভিন্ন মান; ৮ বিটে ২৫৬টি (০–২৫৫)
+Bit / Nibble / Byte | ১ বিট; ৪ বিট; ৮ বিট
+Word | প্রসেসর একবারে যত বিট নিয়ে কাজ করে (৩২ বা ৬৪ বিট)
+Data একক | 1 KB = 1024 B, 1 MB = 1024 KB, তারপর GB, TB, PB, EB, ZB, YB
+ASCII | American Standard Code for Information Interchange; ৭ বিট, ১২৮ অক্ষর; Extended ASCII ৮ বিট, ২৫৬
+Unicode | বিশ্বের সব লিপি; UTF-8, UTF-16; বাংলা লেখা যায়
+EBCDIC | IBM-এর ৮ বিট কোড
+BCD | প্রতিটি দশমিক অঙ্ক ৪ বিটে
+Gray code | পরপর দুটি সংখ্যায় মাত্র ১ বিট পরিবর্তন
+Parity bit | ত্রুটি শনাক্তের জন্য অতিরিক্ত বিট (Even/Odd)
+Boolean algebra | George Boole (১৮৫৪); মান শুধু ০ ও ১
+Logic gate মৌলিক | AND, OR, NOT
+AND | সব ইনপুট ১ হলে আউটপুট ১ (গুণ)
+OR | যেকোনো একটি ইনপুট ১ হলে আউটপুট ১ (যোগ)
+NOT | ইনপুট উল্টে দেয় (inverter); একটি মাত্র ইনপুট
+NAND / NOR | সার্বজনীন গেট (Universal gate): শুধু এগুলো দিয়েই সব গেট তৈরি করা যায়
+XOR | ইনপুট ভিন্ন হলে ১; Half adder-এর Sum
+XNOR | ইনপুট সমান হলে ১
+De Morgan's theorem | (A+B)' = A'·B'; (A·B)' = A'+B'
+Boolean নিয়ম | A + 1 = 1; A·0 = 0; A + A' = 1; A·A' = 0; A + A = A
+Combinational circuit | আউটপুট শুধু বর্তমান ইনপুটের ওপর নির্ভরশীল: Adder, Encoder, Decoder, Multiplexer
+Sequential circuit | মেমোরি থাকে, আগের অবস্থার ওপর নির্ভরশীল: Flip-flop, Register, Counter (এগুলো কম্বিনেশনাল নয়)
+Half adder | দুটি বিট যোগ; Sum = XOR, Carry = AND
+Full adder | তিনটি বিট যোগ (carry সহ)
+Encoder / Decoder | 2ⁿ ইনপুট → n আউটপুট / n ইনপুট → 2ⁿ আউটপুট
+Multiplexer | বহু ইনপুটের একটি বেছে একটি আউটপুটে (data selector)
+Flip-flop | ১ বিট মেমোরি; Register = কয়েকটি flip-flop
+## ict/mobile | মোবাইল, ওয়্যারলেস (2G–5G, Wi-Fi, Bluetooth)
+1G | অ্যানালগ, শুধু কণ্ঠ (১৯৮০-এর দশক)
+2G | ডিজিটাল কণ্ঠ ও SMS; GSM, CDMA
+2.5G | GPRS (General Packet Radio Service): প্যাকেটভিত্তিক মোবাইল ডেটা
+2.75G | EDGE
+3G | মোবাইল ইন্টারনেট, ভিডিও কল; UMTS, WCDMA; বাংলাদেশে টেলিটক ২০১২
+4G | LTE (Long Term Evolution); বাংলাদেশে ২০১৮
+5G | অতি উচ্চগতি, অতি কম latency, বিপুল যন্ত্র সংযোগ (IoT); বাংলাদেশে টেলিটক পরীক্ষামূলক ১২ ডিসেম্বর ২০২১
+6G | গবেষণা পর্যায়ে
+GSM | Global System for Mobile Communication; SIM কার্ড ব্যবহার
+CDMA | Code Division Multiple Access
+SIM | Subscriber Identity Module; eSIM = যন্ত্রে স্থাপিত ডিজিটাল সিম
+IMEI | প্রতিটি মোবাইল সেটের অনন্য ১৫ অঙ্কের নম্বর
+Cell / BTS | মোবাইল নেটওয়ার্কের ষড়ভুজাকার এলাকা / Base Transceiver Station (টাওয়ার)
+Handover | চলার সময় এক সেল থেকে আরেক সেলে সংযোগ হস্তান্তর
+Roaming | নিজ নেটওয়ার্কের বাইরে সেবা
+Location tracking | মোবাইল অপারেটর Triangulation পদ্ধতি ব্যবহার করে (তিন টাওয়ারের দূরত্ব)
+GPS | Global Positioning System: স্যাটেলাইট সংকেত লাগে; যুক্তরাষ্ট্রের; কমপক্ষে ৪টি উপগ্রহ
+অন্যান্য নেভিগেশন | GLONASS (রাশিয়া), Galileo (ইউরোপ), BeiDou (চীন), NavIC (ভারত)
+Wi-Fi | Wireless Fidelity; IEEE 802.11; সাধারণত 2.4 ও 5 GHz
+Wi-Fi 6 / 7 | 802.11ax / 802.11be
+WiMAX | IEEE 802.16; বড় এলাকা
+Bluetooth | IEEE 802.15.1; স্বল্প দূরত্ব (~১০ মিটার), 2.4 GHz; নাম ডেনমার্কের রাজা Harald Bluetooth থেকে
+Hotspot | মোবাইল বা রাউটার থেকে Wi-Fi শেয়ার
+Infrared | টিভি রিমোট; সরল রেখায় কাজ করে
+NFC | Near Field Communication: কয়েক সেন্টিমিটারে; কন্টাক্টলেস পেমেন্ট
+RFID | রেডিও তরঙ্গে বস্তু শনাক্তকরণ (টোল, লাইব্রেরি, পণ্য ট্র্যাকিং)
+Zigbee | কম শক্তির IoT যোগাযোগ
+Satellite communication | GEO (জিওস্টেশনারি, ~৩৬,০০০ কিমি), MEO, LEO (Starlink)
+Starlink | SpaceX-এর LEO উপগ্রহভিত্তিক ইন্টারনেট; বাংলাদেশে চালু ২০২৫
+বঙ্গবন্ধু স্যাটেলাইট-১ | বাংলাদেশের প্রথম যোগাযোগ উপগ্রহ; উৎক্ষেপণ ১২ মে ২০১৮, ফ্লোরিডা, SpaceX Falcon 9; অবস্থান ১১৯.১° পূর্ব দ্রাঘিমা; নির্মাতা Thales Alenia Space
+Smartphone OS | Android (Google), iOS (Apple), HarmonyOS (Huawei)
+Mobile app store | Google Play Store, Apple App Store
+## ict/memory | মেমোরি ও স্টোরেজ (RAM, ROM, ক্যাশ)
+Memory hierarchy (দ্রুত → ধীর) | Register → Cache → RAM → SSD → HDD → Optical disk → Magnetic tape
+দ্রুততম মেমোরি | Register (CPU-র ভেতরে)
+Cache | CPU ও RAM-এর মাঝে; L1 (দ্রুততম, ছোট), L2, L3; SRAM দিয়ে তৈরি
+Primary memory | RAM ও ROM; CPU সরাসরি ব্যবহার করে
+Secondary memory | HDD, SSD, Pen drive, CD/DVD; স্থায়ী
+RAM | Random Access Memory; অস্থায়ী (volatile); চলমান প্রোগ্রাম থাকে
+SRAM | Static RAM: দ্রুত, ব্যয়বহুল, refresh লাগে না; Cache-এ
+DRAM | Dynamic RAM: বারবার refresh লাগে; প্রধান মেমোরি; DDR4, DDR5
+ROM | Read Only Memory; স্থায়ী (non-volatile); BIOS থাকে
+PROM | একবার লেখা যায়
+EPROM | অতিবেগুনি (UV) রশ্মিতে মুছে আবার লেখা যায়
+EEPROM | বিদ্যুৎ দিয়ে মুছে আবার লেখা যায়
+Flash memory | EEPROM-এর উন্নত রূপ; Pen drive, SSD, মেমোরি কার্ড
+Virtual memory | সেকেন্ডারি স্টোরেজের অংশকে RAM হিসেবে ব্যবহার; Paging
+HDD | চৌম্বকীয়; ঘূর্ণায়মান প্লেটার; গতি RPM; Track ও Sector
+SSD | Flash-ভিত্তিক; চলমান অংশ নেই; HDD-র চেয়ে অনেক দ্রুত; NVMe SSD সবচেয়ে দ্রুত
+Optical disk | CD (~৭০০ MB), DVD (৪.৭ GB), Blu-ray (২৫ GB); লেজার দিয়ে পড়া
+Magnetic tape | ধারাবাহিক প্রবেশ (sequential access); ব্যাকআপে
+Access প্রকার | RAM = Random access; Tape = Sequential access
+Cloud storage | Google Drive, Dropbox, OneDrive
+Volatile / Non-volatile | বিদ্যুৎ গেলে তথ্য মুছে যায় / থাকে
+Buffer | গতির পার্থক্য সামলাতে অস্থায়ী জায়গা
+## ict/cyber | সাইবার নিরাপত্তা
+CIA triad | Confidentiality (গোপনীয়তা), Integrity (অখণ্ডতা), Availability (প্রাপ্যতা)
+Malware | ক্ষতিকর সফটওয়্যারের সাধারণ নাম: Virus, Worm, Trojan, Ransomware, Spyware, Adware
+Virus | অন্য প্রোগ্রামের সঙ্গে যুক্ত হয়ে ছড়ায়, চালালে সক্রিয় হয়
+Worm | নিজে নিজে নেটওয়ার্কে ছড়ায়, হোস্ট প্রোগ্রাম লাগে না
+Trojan Horse | দরকারি সফটওয়্যারের ছদ্মবেশে ম্যালওয়্যার
+Ransomware | ফাইল এনক্রিপ্ট করে মুক্তিপণ চায়; WannaCry (২০১৭)
+Spyware / Keylogger | গোপনে তথ্য চুরি / কী চাপার রেকর্ড রাখে
+Adware | অযাচিত বিজ্ঞাপন দেখায়
+Botnet | হ্যাকারের নিয়ন্ত্রণে থাকা সংক্রমিত কম্পিউটারের নেটওয়ার্ক
+Rootkit | গোপনে প্রশাসনিক নিয়ন্ত্রণ নেয়
+Phishing | ভুয়া ই-মেইল বা ওয়েবসাইট দিয়ে পাসওয়ার্ড, কার্ডের তথ্য চুরি
+Spear phishing | নির্দিষ্ট ব্যক্তিকে লক্ষ্য করে ফিশিং
+Smishing / Vishing | SMS দিয়ে / ফোনকলে প্রতারণা
+Social engineering | মানুষকে ভুলিয়ে তথ্য আদায়
+DoS / DDoS | অনুরোধের বন্যায় সার্ভার অচল করা; DDoS = বহু উৎস থেকে
+Man-in-the-middle | দুই পক্ষের যোগাযোগের মাঝে গোপনে ঢুকে পড়া
+SQL injection | ওয়েব ফর্মে ক্ষতিকর SQL কোড দিয়ে ডেটাবেসে প্রবেশ
+Zero-day | অজানা ও অসংশোধিত দুর্বলতার সুযোগ
+Brute force | সব সম্ভাব্য পাসওয়ার্ড চেষ্টা করা
+Firewall | বাইরের আক্রমণ থেকে প্রাইভেট নেটওয়ার্ক রক্ষা; হার্ডওয়্যার বা সফটওয়্যার
+Antivirus | ভাইরাস শনাক্ত ও অপসারণ
+IDS / IPS | Intrusion Detection / Prevention System
+Encryption | প্লেইন টেক্সটকে সাইফার টেক্সটে রূপান্তর; Decryption উল্টো
+Symmetric encryption | একই চাবি দিয়ে এনক্রিপ্ট ও ডিক্রিপ্ট (AES, DES)
+Asymmetric encryption | Public key ও Private key (RSA)
+Hash | একমুখী ফাংশন; SHA-256, MD5; পাসওয়ার্ড সংরক্ষণ
+Digital signature | প্রেরকের পরিচয় ও বার্তার অখণ্ডতা নিশ্চিত করে
+SSL / TLS | ওয়েবে এনক্রিপ্টেড সংযোগ; HTTPS-এ তালা চিহ্ন
+2FA / MFA | পাসওয়ার্ডের সঙ্গে আরেকটি প্রমাণ (OTP, আঙুলের ছাপ)
+CAPTCHA | মানুষ না বট তা যাচাই
+Hacker প্রকার | White hat (নৈতিক), Black hat (অপরাধী), Grey hat
+Ethical hacking | অনুমতি নিয়ে দুর্বলতা খোঁজা (penetration testing)
+Cyber crime উদাহরণ | পরিচয় চুরি, অনলাইন প্রতারণা, সাইবার বুলিং, হ্যাকিং
+বাংলাদেশ ব্যাংক রিজার্ভ চুরি | ফেব্রুয়ারি ২০১৬; SWIFT ব্যবস্থার মাধ্যমে ৮১ মিলিয়ন ডলার
+প্রথম ভাইরাস | Creeper (১৯৭১); প্রথম PC ভাইরাস Brain (১৯৮৬, পাকিস্তান)
+Cyber security আইন বাংলাদেশ | আইসিটি আইন ২০০৬ → ডিজিটাল নিরাপত্তা আইন ২০১৮ → সাইবার নিরাপত্তা আইন ২০২৩ → সাইবার সুরক্ষা অধ্যাদেশ ২০২৫
+BGD e-GOV CIRT | বাংলাদেশের সরকারি সাইবার ঘটনা মোকাবিলা দল
+## ict/database | ডেটাবেজ (SQL, primary key)
+Database | পরস্পর সম্পর্কিত তথ্যের সুসংগঠিত সংগ্রহ
+DBMS | ডেটাবেস তৈরি ও ব্যবস্থাপনার সফটওয়্যার: Oracle, MySQL, MS SQL Server, PostgreSQL, MS Access
+RDBMS | টেবিলভিত্তিক সম্পর্কযুক্ত ডেটাবেস; ধারণা E. F. Codd (১৯৭০)
+Table / Record / Field | টেবিল = Relation; Record = সারি (Tuple); Field = কলাম (Attribute)
+Primary key | প্রতিটি রেকর্ডকে অনন্যভাবে শনাক্ত করে; খালি (NULL) হতে পারে না
+Foreign key | অন্য টেবিলের primary key; দুই টেবিলের সম্পর্ক তৈরি করে
+Candidate key / Composite key | Primary key হওয়ার যোগ্য সব key / একাধিক ফিল্ড মিলে key
+Relationship | One-to-one, One-to-many, Many-to-many
+SQL | Structured Query Language; IBM-এ উদ্ভব
+DDL | Data Definition Language: CREATE, ALTER, DROP
+DML | Data Manipulation Language: SELECT, INSERT, UPDATE, DELETE
+DCL | GRANT, REVOKE
+SELECT | তথ্য খোঁজা; WHERE শর্ত, ORDER BY সাজানো, GROUP BY দলবদ্ধ
+Normalization | পুনরাবৃত্তি কমাতে টেবিল ভাগ করা (1NF, 2NF, 3NF)
+Index | দ্রুত খোঁজার জন্য
+Query | ডেটাবেসের কাছে তথ্যের অনুরোধ
+NoSQL | টেবিল ছাড়া ডেটাবেস: MongoDB
+Data warehouse | বিশ্লেষণের জন্য বিপুল ঐতিহাসিক তথ্যের ভান্ডার
+Data mining | বড় ডেটা থেকে প্যাটার্ন খোঁজা
+ER diagram | Entity-Relationship চিত্র; আয়তক্ষেত্র = Entity, ডিম্বাকার = Attribute, রম্বস = Relationship
+## ict/history | ইতিহাস ও প্রকারভেদ
+Abacus | প্রাচীনতম গণনাযন্ত্র (চীন)
+Pascaline | Blaise Pascal, প্রথম যান্ত্রিক ক্যালকুলেটর (১৬৪২)
+Charles Babbage | কম্পিউটারের জনক; Difference Engine, Analytical Engine
+Ada Lovelace | প্রথম প্রোগ্রামার
+Herman Hollerith | পাঞ্চ কার্ড; IBM-এর পূর্বসূরি প্রতিষ্ঠান
+Alan Turing | কম্পিউটার বিজ্ঞানের জনক; Turing machine
+Von Neumann | Stored program ধারণা (প্রোগ্রাম ও ডেটা একই মেমোরিতে)
+ENIAC | প্রথম ইলেকট্রনিক সাধারণ উদ্দেশ্যের কম্পিউটার (১৯৪৬); ভ্যাকুয়াম টিউব
+UNIVAC-1 | প্রথম বাণিজ্যিক কম্পিউটার (১৯৫১)
+প্রজন্ম | ১ম ভ্যাকুয়াম টিউব; ২য় ট্রানজিস্টর; ৩য় IC; ৪র্থ মাইক্রোপ্রসেসর (VLSI); ৫ম AI
+Transistor | ১৯৪৭, Bell Labs (Bardeen, Brattain, Shockley)
+IC | Jack Kilby ও Robert Noyce (১৯৫৮)
+প্রথম PC | IBM PC (১৯৮১); Apple I (১৯৭৬)
+বাংলাদেশে প্রথম কম্পিউটার | IBM 1620, ১৯৬৪, পরমাণু শক্তি কেন্দ্র, ঢাকা
+বাংলাদেশ কম্পিউটার কাউন্সিল | BCC

@@ -1315,7 +1315,7 @@ export const bcs17thQuestions = [
       "Slow"
     ],
     "answer": 0,
-    "explanation": "Sluggish- মন্দ, মন্থর, ধীর, Animated- প্রানবন্ত উদ্দীপ্ত। Dull-মুর্খ, Heavy-ভারী, slow-ধীরে।",
+    "explanation": "Sluggish- মন্দ, মন্থর, ধীর, Animated- প্রানবন্ত উদ্দীপ্ত। Dull-মূর্খ, Heavy-ভারী, slow-ধীরে।",
     "cancelled": false
   },
   {

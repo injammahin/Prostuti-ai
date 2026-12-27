@@ -506,7 +506,13 @@ class PublicPageController extends Controller
     }
 
     /** Removed pages that search engines still ask for => the page about the same thing. */
-    private const REPLACED = ['/blog/petrobangla-job-circular-2026' => '/exams/petrobangla'];
+    private const REPLACED = [
+        '/blog/petrobangla-job-circular-2026' => '/exams/petrobangla',
+        '/blog/52nd-bcs-circular' => '/notices/52nd-bcs-circular-status',
+        '/blog/primary-assistant-teacher-recruitment' => '/blog/primary-teacher-recruitment-preparation',
+        '/blog/important-events-2026-top-questions' => '/current-affairs',
+        '/admission/du/AGRI' => '/admission/agri',
+    ];
 
     /**
      * Only asked when nothing is at the address, so a real page is never hidden by it.

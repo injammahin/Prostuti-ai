@@ -1,0 +1,318 @@
+{
+  "create": [
+    {
+      "publish": true,
+      "slug": "50th-bcs-non-cadre-result-2026",
+      "type": "result",
+      "category": "bcs",
+      "status": "result",
+      "exam": "bcs-general",
+      "org": "Bangladesh Public Service Commission (BPSC)",
+      "org_bn": "বাংলাদেশ সরকারি কর্ম কমিশন (বিপিএসসি)",
+      "url": "https://bpsc.gov.bd",
+      "published_on": "2026-12-24",
+      "title": "50th BCS non-cadre result: 396 candidates selected for 399 posts",
+      "title_bn": "৫০তম বিসিএস নন-ক্যাডার ফল প্রকাশ: ৩৯৯ পদের বিপরীতে ৩৯৬ জন নির্বাচিত",
+      "vacancies": "399",
+      "posts": [
+        {
+          "name": "Auditor, Office of the Comptroller and Auditor General (অডিটর)",
+          "grade": "11",
+          "vacancies": "263"
+        },
+        {
+          "name": "Assistant Director, Directorate of National Consumer Rights Protection (সহকারী পরিচালক, জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তর)",
+          "grade": "9",
+          "vacancies": "22"
+        },
+        {
+          "name": "Assistant Director, Department of Labour (সহকারী পরিচালক, শ্রম অধিদপ্তর)",
+          "grade": "9",
+          "vacancies": "12"
+        },
+        {
+          "name": "Chief Inspector, Directorate of Jute (প্রধান পরিদর্শক, পাট অধিদপ্তর)",
+          "grade": "10",
+          "vacancies": "9"
+        }
+      ],
+      "how_to_apply": [
+        "Go to bpsc.gov.bd and open the notice of the 50th BCS non-cadre recommendation (24 December 2026).",
+        "Download the PDF and search your registration number (press Ctrl+F).",
+        "Selected candidates will get the appointment after the medical test, the check of certificates and documents and the background check by the appointing authority."
+      ],
+      "summary": "The Bangladesh Public Service Commission (BPSC) published the 50th BCS non-cadre result on 24 December 2026. 396 candidates were provisionally selected for 399 vacant non-cadre posts of grades 9 to 12. Three posts stay unfilled (one grade-9 and two grade-10 posts, including Audio Visual Artist and Artist in the Department of Labour). The largest group is 263 Auditors (grade 11) in the Office of the Comptroller and Auditor General. Others include 22 Assistant Directors in the Directorate of National Consumer Rights Protection, 12 Assistant Directors in the Department of Labour and 9 Chief Inspectors in the Directorate of Jute. The cadre result came out nine days earlier, on 15 December. Appointment depends on the medical test, document check and background check. The full roll list is in the PDF on bpsc.gov.bd. Sources: BPSC notice; Prothom Alo, 24 December 2026.",
+      "summary_bn": "বাংলাদেশ সরকারি কর্ম কমিশন (বিপিএসসি) ২৪ ডিসেম্বর ২০২৬ তারিখে ৫০তম বিসিএসের নন-ক্যাডার ফল প্রকাশ করেছে। ৯ম থেকে ১২তম গ্রেডের ৩৯৯টি শূন্য নন-ক্যাডার পদের বিপরীতে ৩৯৬ জনকে সাময়িকভাবে নির্বাচন করা হয়েছে। তিনটি পদ পূরণ হয়নি (৯ম গ্রেডের একটি ও ১০ম গ্রেডের দুটি, যার মধ্যে শ্রম অধিদপ্তরের অডিও ভিজ্যুয়াল আর্টিস্ট ও আর্টিস্ট পদ আছে)। সবচেয়ে বেশি নির্বাচিত হয়েছেন মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রকের কার্যালয়ের অডিটর পদে, ২৬৩ জন (১১তম গ্রেড)। এ ছাড়া জাতীয় ভোক্তা অধিকার সংরক্ষণ অধিদপ্তরে সহকারী পরিচালক ২২ জন, শ্রম অধিদপ্তরে সহকারী পরিচালক ১২ জন এবং পাট অধিদপ্তরে প্রধান পরিদর্শক ৯ জন। ক্যাডার পদের ফল প্রকাশিত হয়েছিল নয় দিন আগে, ১৫ ডিসেম্বর। স্বাস্থ্য পরীক্ষা, সনদ যাচাই ও প্রাক-চাকরি তথ্য যাচাইয়ের পর নিয়োগ দেওয়া হবে। পূর্ণ তালিকা bpsc.gov.bd-এর পিডিএফে আছে। সূত্র: বিপিএসসির বিজ্ঞপ্তি; প্রথম আলো, ২৪ ডিসেম্বর ২০২৬।",
+      "meta_description": "50th BCS non-cadre result 2026: 396 selected for 399 posts, 263 Auditors. How to check the PDF on bpsc.gov.bd and the next steps."
+    },
+    {
+      "publish": true,
+      "slug": "50th-bcs-final-result-2026",
+      "type": "result",
+      "category": "bcs",
+      "status": "result",
+      "exam": "bcs-general",
+      "org": "Bangladesh Public Service Commission (BPSC)",
+      "org_bn": "বাংলাদেশ সরকারি কর্ম কমিশন (বিপিএসসি)",
+      "url": "https://bpsc.gov.bd",
+      "published_on": "2026-12-15",
+      "title": "50th BCS final result: 1,434 recommended for cadre posts",
+      "title_bn": "৫০তম বিসিএস চূড়ান্ত ফল প্রকাশ: ক্যাডার পদে ১,৪৩৪ জন সুপারিশপ্রাপ্ত",
+      "how_to_apply": [
+        "Go to bpsc.gov.bd and open the notice of the 50th BCS final result (15 December 2026).",
+        "Download the PDF and search your registration number (press Ctrl+F).",
+        "Recommended candidates then go through the medical test and police verification before the government gazette."
+      ],
+      "summary": "BPSC published the final result of the 50th BCS on 15 December 2026. 1,434 candidates were provisionally recommended for cadre posts on merit, under Rule 17 of the BCS (Age, Qualification and Examination for Direct Recruitment) Rules, 2014. The recommendation is not an appointment order. Some cadre posts stayed unfilled, and news reports give different totals (Prothom Alo's headline counts 1,879 including non-cadre), so check the BPSC PDF for the exact numbers. The result took longer than usual because BPSC checked candidates who were already gazetted in the 45th and 46th BCS, to avoid repeat cadres. Timeline: circular 26 November 2025 (2,150 posts, 290,951 applicants), preliminary 30 January 2026, written exam 9 April to 7 May, written result 23 July (6,165 passed), viva 11 August to 29 September. The non-cadre result came on 24 December. Sources: BPSC notice; Prothom Alo and MyResult.bd, 15 December 2026.",
+      "summary_bn": "বিপিএসসি ১৫ ডিসেম্বর ২০২৬ তারিখে ৫০তম বিসিএসের চূড়ান্ত ফল প্রকাশ করেছে। বাংলাদেশ সিভিল সার্ভিস (বয়স, যোগ্যতা ও সরাসরি নিয়োগের জন্য পরীক্ষা) বিধিমালা, ২০১৪-এর ১৭ বিধি অনুযায়ী মেধার ভিত্তিতে ১,৪৩৪ জনকে ক্যাডার পদে সাময়িকভাবে সুপারিশ করা হয়েছে। এই সুপারিশ নিয়োগপত্র নয়। কিছু ক্যাডার পদ পূরণ হয়নি; সংবাদমাধ্যমে মোট সংখ্যা ভিন্ন ভিন্ন এসেছে (প্রথম আলোর শিরোনামে নন-ক্যাডারসহ ১,৮৭৯ জন), তাই সঠিক সংখ্যা বিপিএসসির পিডিএফে দেখুন। ৪৫তম ও ৪৬তম বিসিএসে গেজেটভুক্ত প্রার্থীদের যাচাই করে 'রিপিট ক্যাডার' এড়াতে এবার ফল দিতে বেশি সময় লেগেছে। সময়রেখা: বিজ্ঞপ্তি ২৬ নভেম্বর ২০২৫ (২,১৫০ পদ, ২,৯০,৯৫১ আবেদন), প্রিলিমিনারি ৩০ জানুয়ারি ২০২৬, লিখিত ৯ এপ্রিল থেকে ৭ মে, লিখিত ফল ২৩ জুলাই (উত্তীর্ণ ৬,১৬৫ জন), মৌখিক ১১ আগস্ট থেকে ২৯ সেপ্টেম্বর। নন-ক্যাডার ফল প্রকাশিত হয়েছে ২৪ ডিসেম্বর। সূত্র: বিপিএসসির বিজ্ঞপ্তি; প্রথম আলো ও মাইরেজাল্ট ডট বিডি, ১৫ ডিসেম্বর ২০২৬।",
+      "meta_description": "50th BCS final result 2026: 1,434 recommended for cadre posts. Check the PDF on bpsc.gov.bd, full timeline and next steps."
+    },
+    {
+      "publish": false,
+      "slug": "ciid-job-circular-2026-108-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Customs Intelligence and Investigation Directorate (CIID)",
+      "org_bn": "শুল্ক গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "url": "https://ciid.teletalk.com.bd",
+      "apply_url": "https://ciid.teletalk.com.bd",
+      "published_on": "2026-12-14",
+      "apply_from": "2026-12-21",
+      "apply_until": "2027-01-19",
+      "title": "108 posts in 9 categories, including 70 Sepoys: apply by 19 January 2027",
+      "title_bn": "শুল্ক গোয়েন্দা ও তদন্ত অধিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬: ৯ ক্যাটাগরিতে ১০৮ পদ, সিপাই ৭০ জন",
+      "vacancies": "108",
+      "posts": [
+        {
+          "name": "Computer Operator (কম্পিউটার অপারেটর)",
+          "grade": "11",
+          "vacancies": "1"
+        },
+        {
+          "name": "Stenographer-cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর)",
+          "grade": "13",
+          "vacancies": "1"
+        },
+        {
+          "name": "Upper Division Assistant (উচ্চমান সহকারী)",
+          "grade": "14",
+          "vacancies": "4"
+        },
+        {
+          "name": "Cashier (ক্যাশিয়ার)",
+          "grade": "14",
+          "vacancies": "1"
+        },
+        {
+          "name": "Stenotypist-cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+          "grade": "14",
+          "vacancies": "2"
+        },
+        {
+          "name": "Office Assistant-cum-Computer Typist (অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+          "grade": "16",
+          "vacancies": "7"
+        },
+        {
+          "name": "Driver (গাড়িচালক)",
+          "grade": "16",
+          "vacancies": "5"
+        },
+        {
+          "name": "Sepoy (সিপাই)",
+          "grade": "17",
+          "vacancies": "70"
+        },
+        {
+          "name": "Office Support Staff (অফিস সহায়ক)",
+          "grade": "20",
+          "vacancies": "17"
+        }
+      ],
+      "eligibility": "Computer Operator: bachelor's (honours) in science, typing 25 wpm Bangla and 30 wpm English. Stenographer: bachelor's, shorthand 50/80 wpm. Upper Division Assistant: bachelor's, 2nd class. Cashier: bachelor's in commerce. Stenotypist: bachelor's, shorthand 45/70 wpm. Office Assistant: HSC, typing 20 wpm. Driver: JSC or SSC and a light and heavy licence. Sepoy: SSC, height 5 ft 4 in (male) or 5 ft 2 in (female). Office Support Staff: SSC.",
+      "age_limit": "18 to 32 years on 1 December 2026 (departmental candidates up to 40).",
+      "fee": "As set in the official circular, paid by Teletalk SMS within 72 hours of submitting the form.",
+      "how_to_apply": [
+        "Apply online at ciid.teletalk.com.bd from 21 December 2026, 10:00 am to 19 January 2027, 5:00 pm.",
+        "Upload a colour photo (300×300 px, up to 100 KB) and signature (300×80 px, up to 60 KB).",
+        "Within 72 hours send SMS from a Teletalk prepaid number: CIID <space> User ID to 16222, then CIID <space> YES <space> PIN to 16222.",
+        "Keep the applicant copy. Sepoys take a physical test first; other posts take written, practical and viva tests."
+      ],
+      "summary": "The Customs Intelligence and Investigation Directorate (CIID) under the Internal Resources Division, Ministry of Finance, will recruit 108 people in 9 categories under the revenue budget (memo no. 2/CIID-HQ/Public Administration/62/Recruitment/2026/2495, dated 14 December 2026). The biggest posts are 70 Sepoys (grade 17, SSC) and 17 Office Support Staff (grade 20, SSC). Age: 18 to 32 years on 1 December 2026. Online applications run from 21 December 2026, 10:00 am to 19 January 2027, 5:00 pm at ciid.teletalk.com.bd. The written exam has 80 marks: Bangla 20, English 20, Maths 20 and general knowledge with customs basics 20. Source: CIID circular, as reported by teletalkjob.com, 20 December 2026; check the official PDF before applying.",
+      "summary_bn": "অর্থ মন্ত্রণালয়ের অভ্যন্তরীণ সম্পদ বিভাগের অধীন শুল্ক গোয়েন্দা ও তদন্ত অধিদপ্তর রাজস্ব খাতে ৯ ক্যাটাগরিতে ১০৮ জন নিয়োগ দেবে (স্মারক নং ২/সিআইআইডি-সদর/জনপ্রশাসন/৬২/নিয়োগ/২০২৬/২৪৯৫, তারিখ ১৪ ডিসেম্বর ২০২৬)। সবচেয়ে বেশি পদ সিপাই ৭০টি (১৭তম গ্রেড, এসএসসি) ও অফিস সহায়ক ১৭টি (২০তম গ্রেড, এসএসসি)। বয়স ১ ডিসেম্বর ২০২৬ তারিখে ১৮ থেকে ৩২ বছর। ciid.teletalk.com.bd-এ অনলাইনে আবেদন ২১ ডিসেম্বর ২০২৬ সকাল ১০টা থেকে ১৯ জানুয়ারি ২০২৭ বিকেল ৫টা পর্যন্ত। লিখিত পরীক্ষা ৮০ নম্বরের: বাংলা ২০, ইংরেজি ২০, গণিত ২০ এবং সাধারণ জ্ঞান ও শুল্ক বিষয়ে প্রাথমিক জ্ঞান ২০। সূত্র: সিআইআইডির বিজ্ঞপ্তি (teletalkjob.com, ২০ ডিসেম্বর ২০২৬); আবেদনের আগে মূল পিডিএফ দেখে নিন।",
+      "meta_description": "CIID job circular 2026: 108 posts in 9 categories, 70 Sepoys (SSC). Age 18-32. Apply at ciid.teletalk.com.bd by 19 January 2027, 5 pm."
+    },
+    {
+      "publish": false,
+      "slug": "forest-department-job-circular-2026-345-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "open",
+      "org": "Bangladesh Forest Department",
+      "org_bn": "বন অধিদপ্তর",
+      "url": "https://bforest.gov.bd",
+      "apply_url": "https://ccffd.teletalk.com.bd",
+      "published_on": "2026-12-23",
+      "apply_from": "2026-12-24",
+      "apply_until": "2027-01-14",
+      "title": "345 posts in 5 categories (grades 14 to 20): apply by 14 January 2027",
+      "title_bn": "বন অধিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬: ৫ ক্যাটাগরিতে ৩৪৫ পদ",
+      "vacancies": "345",
+      "posts": [
+        {
+          "name": "Stenotypist-cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+          "grade": "14"
+        },
+        {
+          "name": "Draftsman, non-diploma (ড্রাফটসম্যান)",
+          "grade": "15"
+        },
+        {
+          "name": "Surveyor (সার্ভেয়ার)",
+          "grade": "15"
+        },
+        {
+          "name": "Office Assistant-cum-Computer Typist (অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+          "grade": "16"
+        },
+        {
+          "name": "Office Support Staff (অফিস সহায়ক)",
+          "grade": "20"
+        }
+      ],
+      "eligibility": "Stenotypist: bachelor's, shorthand 70 wpm English and 45 wpm Bangla. Draftsman: HSC and a draftsman trade course. Surveyor: survey diploma. Office Assistant: HSC, typing 20 wpm. Office Support Staff: SSC.",
+      "age_limit": "18 to 30 years (up to 32 for children of freedom fighters and disabled candidates). Check the reference date in the official circular.",
+      "fee": "As set in the official circular, paid by Teletalk SMS within 72 hours of submitting the form.",
+      "how_to_apply": [
+        "Apply online at ccffd.teletalk.com.bd from 24 December 2026, 10:00 am to 14 January 2027, 5:00 pm.",
+        "Choose the Forest Department post, fill in the form and upload your photo (300×300 px) and signature (300×80 px).",
+        "Within 72 hours send SMS from a Teletalk prepaid number: CCFFD <space> User ID to 16222, then CCFFD <space> YES <space> PIN to 16222.",
+        "Keep the applicant copy with your User ID for the admit card."
+      ],
+      "summary": "The Forest Department under the Ministry of Environment, Forest and Climate Change will recruit 345 people in 5 categories of grades 14 to 20: Stenotypist-cum-Computer Operator, Draftsman (non-diploma), Surveyor, Office Assistant-cum-Computer Typist and Office Support Staff. The circular was published in Daily Jugantor on 23 December 2026. Online applications run from 24 December 2026, 10:00 am to 14 January 2027, 5:00 pm at ccffd.teletalk.com.bd. Selection is by physical measurement, written exam and viva. The post-wise vacancies are given only in the official circular. Sources: Daily Jugantor, 23 December 2026; bdgovtnotice.com; bforest.gov.bd.",
+      "summary_bn": "পরিবেশ, বন ও জলবায়ু পরিবর্তন মন্ত্রণালয়ের অধীন বন অধিদপ্তর ১৪ থেকে ২০তম গ্রেডের ৫ ক্যাটাগরিতে ৩৪৫ জন নিয়োগ দেবে: সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর, ড্রাফটসম্যান (নন-ডিপ্লোমা), সার্ভেয়ার, অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক ও অফিস সহায়ক। বিজ্ঞপ্তিটি ২৩ ডিসেম্বর ২০২৬ তারিখে দৈনিক যুগান্তরে প্রকাশিত হয়েছে। ccffd.teletalk.com.bd-এ অনলাইনে আবেদন ২৪ ডিসেম্বর ২০২৬ সকাল ১০টা থেকে ১৪ জানুয়ারি ২০২৭ বিকেল ৫টা পর্যন্ত। শারীরিক মাপ, লিখিত ও মৌখিক পরীক্ষার মাধ্যমে প্রার্থী বাছাই করা হবে। পদভিত্তিক সংখ্যা মূল বিজ্ঞপ্তিতে দেখুন। সূত্র: দৈনিক যুগান্তর, ২৩ ডিসেম্বর ২০২৬; bdgovtnotice.com; bforest.gov.bd।",
+      "meta_description": "Forest Department job circular 2026: 345 posts in 5 categories (grades 14-20). Apply at ccffd.teletalk.com.bd by 14 January 2027, 5 pm."
+    },
+    {
+      "publish": false,
+      "slug": "dga-job-circular-2026-66-posts",
+      "type": "circular",
+      "category": "govt",
+      "status": "closing",
+      "org": "Directorate of Government Accommodation (DGA)",
+      "org_bn": "সরকারি আবাসন পরিদপ্তর",
+      "url": "https://dga.gov.bd",
+      "apply_url": "https://dga.teletalk.com.bd",
+      "published_on": "2026-12-11",
+      "apply_until": "2026-12-31",
+      "title": "66 posts in 5 categories, including 33 Office Assistants: apply by 31 December",
+      "title_bn": "সরকারি আবাসন পরিদপ্তর নিয়োগ বিজ্ঞপ্তি ২০২৬: ৫ ক্যাটাগরিতে ৬৬ পদ",
+      "vacancies": "66",
+      "posts": [
+        {
+          "name": "Upper Division Assistant (উচ্চমান সহকারী)",
+          "grade": "14",
+          "vacancies": "1"
+        },
+        {
+          "name": "Office Assistant-cum-Computer Typist (অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+          "grade": "16",
+          "vacancies": "33"
+        },
+        {
+          "name": "Assistant Accountant (সহকারী হিসাবরক্ষক)",
+          "grade": "16",
+          "vacancies": "15"
+        },
+        {
+          "name": "Driver (গাড়িচালক)",
+          "grade": "16",
+          "vacancies": "1"
+        },
+        {
+          "name": "Office Support Staff (অফিস সহায়ক)",
+          "grade": "20",
+          "vacancies": "16"
+        }
+      ],
+      "eligibility": "Upper Division Assistant: bachelor's, 2nd class. Office Assistant: HSC, computer training, typing 20 wpm Bangla and English. Assistant Accountant: HSC in commerce. Driver: class 8 (JSC) and a light and heavy licence. Office Support Staff: SSC. All districts can apply.",
+      "age_limit": "18 to 32 years on 1 December 2026. An affidavit is not accepted as proof of age.",
+      "fee": "As set on the Teletalk portal, paid by Teletalk SMS after submitting the form.",
+      "how_to_apply": [
+        "Apply online at dga.teletalk.com.bd by 31 December 2026.",
+        "Upload your photo (300×300 px) and signature (300×80 px) and pay the fee by Teletalk SMS within 72 hours.",
+        "Those who applied under memo 25.43.0000.000.016.01.0001.24-599 and 600 (30 November 2025) for Office Assistant, Assistant Accountant or Office Support Staff need not apply again.",
+        "Do not apply for several posts: the written exams may be on the same day."
+      ],
+      "summary": "The Directorate of Government Accommodation (DGA) under the Ministry of Housing and Public Works will recruit 66 people in 5 categories (memo no. 25.43.0000.000.016.01.0001.24-542, 11 December 2026). The posts are 33 Office Assistant-cum-Computer Typists, 15 Assistant Accountants, 16 Office Support Staff, 1 Upper Division Assistant and 1 Driver. Age: 18 to 32 years on 1 December 2026. Applications close on 31 December 2026 at dga.teletalk.com.bd. Earlier applicants under the 30 November 2025 circular do not need to apply again. Sources: DGA circular (dga.gov.bd), as reported by students.bd.",
+      "summary_bn": "গৃহায়ন ও গণপূর্ত মন্ত্রণালয়ের অধীন সরকারি আবাসন পরিদপ্তর ৫ ক্যাটাগরিতে ৬৬ জন নিয়োগ দেবে (স্মারক নং ২৫.৪৩.০০০০.০০০.০১৬.০১.০০০১.২৪-৫৪২, ১১ ডিসেম্বর ২০২৬)। পদগুলো: অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক ৩৩, সহকারী হিসাবরক্ষক ১৫, অফিস সহায়ক ১৬, উচ্চমান সহকারী ১ ও গাড়িচালক ১ জন। বয়স ১ ডিসেম্বর ২০২৬ তারিখে ১৮ থেকে ৩২ বছর। dga.teletalk.com.bd-এ আবেদনের শেষ তারিখ ৩১ ডিসেম্বর ২০২৬। ৩০ নভেম্বর ২০২৫-এর বিজ্ঞপ্তিতে যাঁরা আগে আবেদন করেছেন, তাঁদের আবার আবেদন করতে হবে না। সূত্র: সরকারি আবাসন পরিদপ্তরের বিজ্ঞপ্তি (dga.gov.bd), students.bd।",
+      "meta_description": "DGA job circular 2026: 66 posts, 33 Office Assistants and 15 Assistant Accountants. Age 18-32. Apply at dga.teletalk.com.bd by 31 Dec."
+    }
+  ],
+  "update": [
+    {
+      "slug": "52nd-bcs-circular-status",
+      "title": "52nd BCS circular: BPSC says it will come by the end of December",
+      "title_bn": "৫২তম বিসিএস বিজ্ঞপ্তি: ডিসেম্বরের মধ্যেই প্রকাশের কথা জানাল পিএসসি",
+      "summary": "The 52nd BCS circular is not out yet. BPSC public relations officer S M Matiur Rahman told Prothom Alo on 24 December 2026 that it will be published by the end of December. It is not yet decided whether it will be a general or a special BCS: that depends on the requisition from the Ministry of Public Administration. The maximum age is 32 years, counted from the first day of the month in which the circular is published; candidates have asked for 1 November 2026 as the cut-off because of the delay, but BPSC has not decided this. The 50th BCS circular (26 November 2025) had 2,150 posts. Until the circular appears on bpsc.gov.bd, dates on other websites are not official. Sources: Prothom Alo, 25 December 2026; bpsc.gov.bd.",
+      "summary_bn": "৫২তম বিসিএসের বিজ্ঞপ্তি এখনো প্রকাশিত হয়নি। বিপিএসসির জনসংযোগ কর্মকর্তা এস এম মতিউর রহমান ২৪ ডিসেম্বর ২০২৬ প্রথম আলোকে জানিয়েছেন, ডিসেম্বরের মধ্যেই বিজ্ঞপ্তি প্রকাশ করা হবে। এটি সাধারণ না বিশেষ বিসিএস হবে, তা এখনো ঠিক হয়নি; জনপ্রশাসন মন্ত্রণালয়ের চাহিদাপত্রের ওপর নির্ভর করছে। সর্বোচ্চ বয়স ৩২ বছর, যা বিজ্ঞপ্তি প্রকাশের মাসের প্রথম দিন থেকে গণনা করা হয়; দেরির কারণে প্রার্থীরা ১ নভেম্বর ২০২৬ ধরে বয়স গণনার দাবি জানিয়েছেন, তবে পিএসসি এ বিষয়ে সিদ্ধান্ত দেয়নি। ৫০তম বিসিএসের বিজ্ঞপ্তিতে (২৬ নভেম্বর ২০২৫) পদ ছিল ২,১৫০টি। bpsc.gov.bd-এ বিজ্ঞপ্তি না আসা পর্যন্ত অন্য ওয়েবসাইটের তারিখ অফিসিয়াল নয়। সূত্র: প্রথম আলো, ২৫ ডিসেম্বর ২০২৬; bpsc.gov.bd।",
+      "meta_description": "52nd BCS circular 2026 latest: BPSC says it will be published by the end of December. Age limit 32, general or special still undecided."
+    },
+    {
+      "status": "open",
+      "apply_url": "https://acc.teletalk.com.bd",
+      "published_on": "2026-12-06",
+      "apply_from": "2026-12-09",
+      "apply_until": "2026-12-31",
+      "title": "199 posts in 8 categories, including 120 Data Entry Operators",
+      "title_bn": "দুর্নীতি দমন কমিশন নিয়োগ বিজ্ঞপ্তি ২০২৬: ৮ ক্যাটাগরিতে ১৯৯ পদ",
+      "vacancies": "199",
+      "posts": [
+        {
+          "name": "Assistant Inspector (সহকারী পরিদর্শক)",
+          "grade": "11",
+          "vacancies": "15"
+        },
+        {
+          "name": "Accountant (হিসাবরক্ষক)",
+          "grade": "11",
+          "vacancies": "3"
+        },
+        {
+          "name": "Stenographer-cum-Computer Operator (সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর)",
+          "grade": "13",
+          "vacancies": "3"
+        },
+        {
+          "name": "Stenotypist-cum-Computer Operator (সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর)",
+          "grade": "14",
+          "vacancies": "17"
+        },
+        {
+          "name": "Data Entry/Control Operator (ডাটা এন্ট্রি/কন্ট্রোল অপারেটর)",
+          "grade": "16",
+          "vacancies": "120"
+        },
+        {
+          "name": "Cashier (ক্যাশিয়ার)",
+          "grade": "16",
+          "vacancies": "1"
+        }
+      ],
+      "eligibility": "Assistant Inspector: bachelor's, 2nd class. Accountant: bachelor's in commerce, 2nd class. Stenographer and Stenotypist: bachelor's and computer training with shorthand. Data Entry Operator: HSC, typing 20 wpm and an aptitude test. Cashier: HSC in commerce, 2nd division. Two more categories (40 posts) are in a second advertisement: see the official circular.",
+      "age_limit": "18 to 32 years on 1 December 2026 (departmental candidates get 5 more years for some posts).",
+      "fee": "Tk 168 or Tk 112 depending on the post; Tk 56 for the underprivileged quota. Paid by Teletalk SMS.",
+      "how_to_apply": [
+        "Apply online at acc.teletalk.com.bd. First advertisement: 9 December 2026, 10:00 am to 31 December 2026, 5:00 pm. Second advertisement: 21 December 2026, 10:00 am to 14 January 2027, 5:00 pm.",
+        "Upload a colour photo (300×300 px, up to 100 KB) and signature (300×80 px, up to 60 KB).",
+        "Send SMS from a Teletalk prepaid number: ACC <space> User ID to 16222, then ACC <space> YES <space> PIN to 16222.",
+        "Keep the applicant copy; admit cards will be on acc.teletalk.com.bd."
+      ],
+      "summary": "The Anti-Corruption Commission (ACC) will recruit 199 people in 8 categories through two advertisements (memo no. 04.01.0000.104.99.009.26.50117). The largest post is Data Entry/Control Operator (grade 16, HSC) with 120 vacancies, followed by 17 Stenotypist-cum-Computer Operators and 15 Assistant Inspectors (grade 11). Age: 18 to 32 years on 1 December 2026. Fee: Tk 168 or Tk 112 depending on the post, Tk 56 for the underprivileged quota. The first advertisement (The Daily Star, 6 December) closes on 31 December 2026, 5:00 pm; the second (Daily Jugantor, 13 December) closes on 14 January 2027, 5:00 pm. Sources: ACC advertisements in The Daily Star and Daily Jugantor; bdgovtnotice.com; check the official PDF for which posts are in which advertisement.",
+      "summary_bn": "দুর্নীতি দমন কমিশন (দুদক) দুটি বিজ্ঞপ্তির মাধ্যমে ৮ ক্যাটাগরিতে ১৯৯ জন নিয়োগ দেবে (স্মারক নং ০৪.০১.০০০০.১০৪.৯৯.০০৯.২৬.৫০১১৭)। সবচেয়ে বেশি পদ ডাটা এন্ট্রি/কন্ট্রোল অপারেটর ১২০টি (১৬তম গ্রেড, এইচএসসি); এরপর সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর ১৭টি ও সহকারী পরিদর্শক ১৫টি (১১তম গ্রেড)। বয়স ১ ডিসেম্বর ২০২৬ তারিখে ১৮ থেকে ৩২ বছর। ফি পদভেদে ১৬৮ টাকা বা ১১২ টাকা; অনগ্রসর কোটায় ৫৬ টাকা। প্রথম বিজ্ঞপ্তির (দ্য ডেইলি স্টার, ৬ ডিসেম্বর) আবেদন ৩১ ডিসেম্বর ২০২৬ বিকেল ৫টায় শেষ; দ্বিতীয়টির (দৈনিক যুগান্তর, ১৩ ডিসেম্বর) আবেদন ১৪ জানুয়ারি ২০২৭ বিকেল ৫টা পর্যন্ত। সূত্র: দ্য ডেইলি স্টার ও দৈনিক যুগান্তরে প্রকাশিত দুদকের বিজ্ঞপ্তি; bdgovtnotice.com। কোন পদ কোন বিজ্ঞপ্তিতে, তা মূল পিডিএফে দেখুন।",
+      "meta_description": "ACC (Dudok) job circular 2026: 199 posts, 120 Data Entry Operators (HSC). Age 18-32, fee Tk 56-168. Apply at acc.teletalk.com.bd.",
+      "slug": "acc-job-circular-2026"
+    }
+  ]
+}

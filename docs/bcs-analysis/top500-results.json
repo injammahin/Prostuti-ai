@@ -1,0 +1,203 @@
+{
+ "rows": [
+  [
+   26,
+   82,
+   4,
+   20
+  ],
+  [
+   27,
+   89,
+   3,
+   8
+  ],
+  [
+   28,
+   94,
+   3,
+   5
+  ],
+  [
+   29,
+   84,
+   7,
+   13
+  ],
+  [
+   30,
+   93,
+   10,
+   21
+  ],
+  [
+   31,
+   97,
+   9,
+   16
+  ],
+  [
+   32,
+   99,
+   3,
+   14
+  ],
+  [
+   33,
+   93,
+   3,
+   11
+  ],
+  [
+   34,
+   81,
+   6,
+   16
+  ],
+  [
+   35,
+   177,
+   1,
+   6
+  ],
+  [
+   36,
+   189,
+   6,
+   14
+  ],
+  [
+   37,
+   191,
+   5,
+   15
+  ],
+  [
+   38,
+   191,
+   10,
+   27
+  ],
+  [
+   40,
+   178,
+   7,
+   18
+  ],
+  [
+   41,
+   187,
+   2,
+   6
+  ],
+  [
+   43,
+   190,
+   11,
+   33
+  ],
+  [
+   44,
+   195,
+   5,
+   28
+  ],
+  [
+   45,
+   190,
+   3,
+   29
+  ],
+  [
+   46,
+   193,
+   5,
+   17
+  ],
+  [
+   47,
+   182,
+   2,
+   15
+  ],
+  [
+   50,
+   196,
+   7,
+   13
+  ]
+ ],
+ "topic_boost": {
+  "bangla/modern-writers": 3,
+  "english/vocabulary": 3,
+  "english/blanks": 3,
+  "english/preposition": 2.0113571874999994,
+  "english/correction": 1.3224999999999998,
+  "science/heat-force": 2.313060765624999,
+  "english/writers-works": 3,
+  "english/parts-clause": 2.313060765624999,
+  "bangla/medieval": 1.5208749999999995,
+  "math/numbers": 1.5208749999999995,
+  "math/mensuration": 1.5208749999999995,
+  "bd-affairs/ancient": 1.5208749999999995,
+  "bd-affairs/culture": 1.5208749999999995,
+  "intl-affairs/countries": 2.313060765624999,
+  "science/chemistry": 3,
+  "science/atom-space": 1.5208749999999995,
+  "bd-affairs/foreign-recent": 1.5208749999999995,
+  "math/algebra": 3,
+  "science/cells": 1.3224999999999998,
+  "math/ratio": 1.3224999999999998,
+  "intl-affairs/alliances": 2.0113571874999994,
+  "bangla/word-origin": 1.15,
+  "geography/bd-land": 1.7490062499999994,
+  "bd-affairs/war-1971": 2.0113571874999994,
+  "bangla/magazines-war": 2.0113571874999994,
+  "bangla/idioms": 1.3224999999999998,
+  "bd-affairs/government": 1.7490062499999994,
+  "bd-affairs/industry-places": 1.15,
+  "math/inequality": 1.15,
+  "math/percent": 1.3224999999999998,
+  "intl-affairs/un": 1.3224999999999998,
+  "geography/lat-long": 1.3224999999999998,
+  "science/food": 1.15,
+  "bd-affairs/british": 1.5208749999999995,
+  "intl-affairs/economic-bodies": 1.3224999999999998,
+  "bangla/synonyms": 1.7490062499999994,
+  "bangla/terms-translation": 1.3224999999999998,
+  "bangla/sentence": 1.15,
+  "math/series": 1.15,
+  "mental/problem-solving": 1.3224999999999998,
+  "math/log": 2.0113571874999994,
+  "science/sound": 1.15,
+  "bd-affairs/agriculture": 1.7490062499999994,
+  "bd-affairs/constitution": 1.7490062499999994,
+  "bd-affairs/1952-1970": 1.5208749999999995,
+  "bangla/suffix": 1.15,
+  "science/electricity": 1.3224999999999998,
+  "science/diseases": 1.15,
+  "bangla/prefix-case": 1.15,
+  "english/spelling": 1.15,
+  "math/sets": 1.3224999999999998,
+  "math/geometry": 1.3224999999999998,
+  "ict/internet": 1.15,
+  "mental/numerical": 1.15,
+  "bd-affairs/economy": 1.15,
+  "bd-affairs/population": 1.15,
+  "intl-affairs/awards-days": 1.15,
+  "geography/world": 1.15,
+  "bangla/spelling": 1.15,
+  "ict/hardware": 1.15,
+  "ethics/development": 1.3224999999999998,
+  "bangla/parts-of-speech": 1.15,
+  "bangla/antonyms": 1.15,
+  "mental/verbal": 1.15,
+  "ethics/establishing": 1.5208749999999995,
+  "ethics/definitions": 2.0113571874999994,
+  "ethics/importance": 1.15,
+  "english/ages": 1.15,
+  "english/number-gender": 1.15,
+  "geography/weather": 1.15,
+  "geography/disaster": 1.15
+ }
+}

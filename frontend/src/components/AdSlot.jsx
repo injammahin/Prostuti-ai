@@ -99,19 +99,29 @@ export default function AdSlot({ className = "my-8" }) {
   if (!enabled || !SLOT) return null
 
   return (
-    <div className={`no-print mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Sponsored">
+    <div className={`no-print relative mx-auto max-w-5xl px-4 text-center ${className}`} role="region" aria-label="Sponsored">
       {state === "filled" && <p className="mb-1 text-[11px] uppercase tracking-wider text-muted-foreground">Advertisement · বিজ্ঞাপন</p>}
       {state !== "filled" && <HouseAd />}
-      <ins
-        key={pathname}
-        ref={unit}
-        className="adsbygoogle"
-        style={{ display: state === "unfilled" ? "none" : "block" }}
-        data-ad-client={ADSENSE_CLIENT}
-        data-ad-slot={SLOT}
-        data-ad-format="auto"
-        data-full-width-responsive="true"
-      />
+      {/* Until Google fills it, the unit sits invisibly over the banner, so the space Google reserves never pushes the page or crops the banner. */}
+      <div
+        aria-hidden={state !== "filled"}
+        style={
+          state === "filled"
+            ? undefined
+            : { position: "absolute", top: 0, left: 16, right: 16, height: 0, overflow: "hidden", opacity: 0, pointerEvents: "none" }
+        }
+      >
+        <ins
+          key={pathname}
+          ref={unit}
+          className="adsbygoogle"
+          style={{ display: state === "unfilled" ? "none" : "block" }}
+          data-ad-client={ADSENSE_CLIENT}
+          data-ad-slot={SLOT}
+          data-ad-format="auto"
+          data-full-width-responsive="true"
+        />
+      </div>
     </div>
   )
 }

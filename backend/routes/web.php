@@ -5,6 +5,7 @@ use App\Http\Controllers\NoticePreviewController;
 use App\Http\Controllers\NoticeShareImageController;
 use App\Models\Subscriber;
 use App\Models\User;
+use App\Services\CoverImages;
 use App\Services\IndexNow;
 use Illuminate\Foundation\Http\Middleware\ValidateCsrfToken;
 use Illuminate\Support\Facades\Route;
@@ -26,6 +27,11 @@ Route::get('/robots.txt', function () {
         'Cache-Control' => 'public, max-age=86400',
     ]);
 });
+
+// Only reached when the picture is not a file in the website folder: it is then served from the database.
+Route::get('/covers/{path}', fn (string $path) => CoverImages::response($path))
+    ->where('path', '[A-Za-z0-9/_-]+\.(jpg|jpeg|webp|png)')
+    ->name('covers.show');
 
 // IndexNow checks this file to confirm the site is ours before it accepts the pages we send.
 Route::get('/{indexNowKey}.txt', function (string $indexNowKey) {

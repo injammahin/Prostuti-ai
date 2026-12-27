@@ -1,5 +1,6 @@
 <?php
 
+use App\Services\CoverImages;
 use Illuminate\Foundation\Inspiring;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schedule;
@@ -7,6 +8,11 @@ use Illuminate\Support\Facades\Schedule;
 Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
+
+// Run after adding blog covers: copies them into the database so they show even without the files on the website.
+Artisan::command('covers:store', function () {
+    $this->info('Stored '.CoverImages::storeFromRepository().' covers.');
+})->purpose('Store blog cover images in the database');
 
 // Needs the server cron: * * * * * php artisan schedule:run
 Schedule::command('notices:close-expired')->dailyAt('00:05')->timezone('Asia/Dhaka');

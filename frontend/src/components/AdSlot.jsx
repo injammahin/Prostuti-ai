@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { useLocation } from "react-router"
+import nexolioLogo from "@/assets/nexolio-it-logo.png"
 
 // Google AdSense. Set VITE_ADSENSE_CLIENT (ca-pub-…) to turn ads on, and VITE_ADSENSE_SLOT for this display unit.
 // The AdSense script is loaded only when a public page shows this slot, so exams and practice (under /app) never get ads.
@@ -41,7 +42,7 @@ function HouseAd() {
       <span className="absolute right-2 top-1.5 text-[10px] uppercase tracking-wider text-white/50">Sponsored</span>
       <div className="relative flex flex-col items-center gap-4 px-5 py-5 sm:flex-row sm:gap-6 sm:px-7">
         <div className="shrink-0 bg-white px-3 py-2">
-          <img src="/brand-nexolio-it.png" alt="Nexolio IT" width="150" height="45" loading="lazy" className="h-10 w-auto sm:h-12" />
+          <img src={nexolioLogo} alt="Nexolio IT" width="150" height="45" loading="lazy" className="h-10 w-auto sm:h-12" />
         </div>
         <div className="min-w-0 flex-1 text-center sm:text-left">
           <p className="text-base font-bold leading-snug sm:text-xl">

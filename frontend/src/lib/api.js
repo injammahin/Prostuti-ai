@@ -317,6 +317,7 @@ export const dailyQuizApi = {
 export const siteApi = {
   settings: () => api("/settings"),
   // Browsers driven by automation software (bots, scrapers, test tools) are not visitors.
+  trackAd: (kind, campaign, path) => navigator.webdriver ? Promise.resolve() : api("/ad-event", { method: "POST", silent: true, body: { kind, campaign, visitor_id: visitorId(), path } }).catch(() => {}),
   trackPageView: (path, referrer) => navigator.webdriver ? Promise.resolve() : api("/track", { method: "POST", silent: true, body: { visitor_id: visitorId(), path, referrer: referrer || undefined } }).catch(() => {}),
   sendFeedback: (body) => {
     const width = window.innerWidth

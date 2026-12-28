@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { useLocation } from "react-router"
 import nexolioLogo from "@/assets/nexolio-it-logo.png"
+import { siteApi } from "@/lib/api"
 
 // Google AdSense. Set VITE_ADSENSE_CLIENT (ca-pub-…) to turn ads on, and VITE_ADSENSE_SLOT for this display unit.
 // The AdSense script is loaded only when a public page shows this slot, so exams and practice (under /app) never get ads.
@@ -26,8 +27,26 @@ const HOUSE_URL = "https://nexolioit.com/?utm_source=bd3schools&utm_medium=banne
 
 // Our own banner for Nexolio IT. It fills the slot until Google serves an ad there, then hides itself.
 function HouseAd() {
+  const { pathname } = useLocation()
+  const link = useRef(null)
+
+  // One view per page, counted once at least half the banner has been on screen.
+  useEffect(() => {
+    const el = link.current
+    if (!el || !("IntersectionObserver" in window)) return
+    const seen = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return
+      siteApi.trackAd("view", "nexolio", pathname)
+      seen.disconnect()
+    }, { threshold: 0.5 })
+    seen.observe(el)
+    return () => seen.disconnect()
+  }, [pathname])
+
   return (
     <a
+      ref={link}
+      onClick={() => siteApi.trackAd("click", "nexolio", pathname)}
       href={HOUSE_URL}
       target="_blank"
       rel="sponsored noopener"

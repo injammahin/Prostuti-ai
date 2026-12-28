@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api\V1;
 
 use App\Http\Controllers\Controller;
 use App\Models\ActivityLog;
+use App\Models\AdEvent;
 use App\Models\DailyQuizAttempt;
 use App\Models\Feedback;
 use App\Models\PageView;
@@ -38,6 +39,35 @@ class TrackingController extends Controller
             'user_id' => $user?->id,
             'path' => $validated['path'],
             'referrer' => $this->externalReferrer($validated['referrer'] ?? null, $request),
+            'device' => PageView::deviceFrom($userAgent),
+            'browser' => PageView::browserFrom($userAgent),
+        ]);
+
+        return response()->noContent();
+    }
+
+    /**
+     * Record a house banner being seen on screen or clicked.
+     */
+    public function adEvent(Request $request): Response
+    {
+        $validated = $request->validate([
+            'kind' => ['required', Rule::in(array_keys(AdEvent::KINDS))],
+            'campaign' => ['required', Rule::in(array_keys(AdEvent::CAMPAIGNS))],
+            'visitor_id' => ['required', 'string', 'max:36'],
+            'path' => ['required', 'string', 'max:255'],
+        ]);
+
+        $user = $request->user('sanctum') ?? $request->user('web');
+        if ($user?->isHiddenFromAnalytics() || $this->isAutomated($request)) {
+            return response()->noContent();
+        }
+
+        $userAgent = $request->userAgent();
+
+        AdEvent::query()->create([
+            ...$validated,
+            'user_id' => $user?->id,
             'device' => PageView::deviceFrom($userAgent),
             'browser' => PageView::browserFrom($userAgent),
         ]);

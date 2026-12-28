@@ -85,6 +85,22 @@ for f in sorted(glob.glob('database/seeders/data/model-tests/bcs-52-standard-*.t
         x = [y.strip() for y in l.split(' | ')]
         if s == 'ethics' and len(x) > 4: MTQ.append(dict(q=x[0], a=x[1], opts=x[1:5]))
 MTQ = [m for m in dedupe(MTQ, seen) if not BAD.search(noexam(m['q'] + m['a']))]
+
+# Judgement practice written by hand: options shuffled the same way on every build, answer and reason under each question.
+import hashlib
+body.append('<h2>বিচারমূলক প্রশ্নের অনুশীলন</h2><p class=i>সাম্প্রতিক ধরনের প্রশ্ন: সবচেয়ে ভালো উত্তর বাছাই। আগে নিজে উত্তর দিন, পরে ➜ উত্তর ও কারণ মিলিয়ে নিন।</p>')
+nj = 0
+for l in open(HERE2 + '/ethics-judgement-practice.txt', encoding='utf-8'):
+    l = l.strip()
+    if l.startswith('## '): body.append(f'<h3>{html.escape(l[3:])}</h3>'); continue
+    x = [y.strip() for y in l.split(' | ')]
+    if l.startswith('#') or len(x) < 6: continue
+    q, right, wrong, why = x[0], x[1], x[2:5], x[5]
+    k = int(hashlib.md5(q.encode()).hexdigest(), 16) % 4
+    opts = wrong[:k] + [right] + wrong[k:]
+    nj += 1; n += 1
+    body.append(f'<div class=q><b>{n}.</b> {html.escape(q)} <span class=o>' + ' '.join(f'({L[i]}) {html.escape(o)}' for i, o in enumerate(opts))
+                + f'</span> <span class=a>➜ ({L[k]}) {html.escape(right)}</span> <span class=o>কারণ: {html.escape(why)}</span></div>')
 body.append('<h2>অনুশীলনের প্রশ্ন ও উত্তর</h2>')
 for it in MTQ: n += 1; body.append(qline(n, it))
 
@@ -97,4 +113,4 @@ doc = doc.replace('পিএসসি', 'সরকারি কর্ম কম�
 assert not BAD.search(re.sub(r'<[^>]+>', ' ', doc)), 'exam name left'
 t = tempfile.mktemp(suffix='.html'); open(t, 'w', encoding='utf-8').write(doc); out = os.path.abspath(HERE2 + '/ethics-note.pdf')
 subprocess.run([browser(), '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--user-data-dir=' + tempfile.mkdtemp(), '--print-to-pdf=' + out, pathlib.Path(t).as_uri()], check=True, timeout=300, capture_output=True)
-print('old', nold, 'facts', nfacts, 'practice', n - nold, 'pages', len(re.findall(rb'/Type\s*/Page[^s]', open(out, 'rb').read())), out)
+print('judgement', nj, 'old', nold, 'facts', nfacts, 'practice', n - nold, 'pages', len(re.findall(rb'/Type\s*/Page[^s]', open(out, 'rb').read())), out)

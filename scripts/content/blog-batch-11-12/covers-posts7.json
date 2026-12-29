@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "cop31-antalya-climate-summit-2026-gk",
+  "category": "news",
+  "cover": {
+   "label": "COP31",
+   "line1": "আন্তালিয়া",
+   "line2": "জলবায়ু সভা",
+   "tagline": "চুক্তি ছাড়াই শেষ, কী জানবেন"
+  }
+ },
+ {
+  "slug": "nobel-peace-prize-2026-navi-pillay",
+  "category": "guide",
+  "cover": {
+   "label": "NOBEL PEACE",
+   "line1": "নোবেল শান্তি",
+   "line2": "নাভি পিল্লাই",
+   "tagline": "রুয়ান্ডা থেকে রোহিঙ্গা মামলা"
+  }
+ },
+ {
+  "slug": "apec-shenzhen-summit-2026-trump-xi-putin-trilateral",
+  "category": "ntrca",
+  "cover": {
+   "label": "APEC 2026",
+   "line1": "অ্যাপেক",
+   "line2": "শেনজেন বৈঠক",
+   "tagline": "ট্রাম্প-সি-পুতিন প্রথম এক টেবিলে"
+  }
+ },
+ {
+  "slug": "un-secretary-general-selection-2026-caretaker-catherine-pollard",
+  "category": "bcs",
+  "cover": {
+   "label": "UN CHIEF",
+   "line1": "জাতিসংঘের",
+   "line2": "অন্তর্বর্তী",
+   "tagline": "প্রথম নারী, মেয়াদ দুই মাস"
+  }
+ },
+ {
+  "slug": "uk-new-prime-minister-andy-burnham-2026",
+  "category": "tips",
+  "cover": {
+   "label": "UK PM",
+   "line1": "যুক্তরাজ্যে",
+   "line2": "নতুন সরকার",
+   "tagline": "অ্যান্ডি বার্নহাম, ৫৯তম"
+  }
+ },
+ {
+  "slug": "g20-miami-summit-2026-doral-declaration",
+  "category": "primary",
+  "cover": {
+   "label": "G20 MIAMI",
+   "line1": "জি-২০",
+   "line2": "মায়ামি ২০২৬",
+   "tagline": "ডোরাল ঘোষণায় কী আছে"
+  }
+ },
+ {
+  "slug": "russia-ukraine-christmas-ceasefire-2026",
+  "category": "admission",
+  "cover": {
+   "label": "UKRAINE",
+   "line1": "ইউক্রেনে",
+   "line2": "যুদ্ধবিরতি",
+   "tagline": "তিন দফা বিরতি, শান্তি কত দূর"
+  }
+ },
+ {
+  "slug": "brics-summit-2026-new-delhi-declaration",
+  "category": "bank",
+  "cover": {
+   "label": "BRICS 2026",
+   "line1": "ব্রিকস",
+   "line2": "নয়াদিল্লি",
+   "tagline": "ঘোষণা, সদস্য ও অংশীদার"
+  }
+ },
+ {
+  "slug": "israel-new-pm-gadi-eisenkot-gaza-stabilization-force-2026",
+  "category": "news",
+  "cover": {
+   "label": "ISRAEL",
+   "line1": "ইসরায়েলে",
+   "line2": "নতুন সরকার",
+   "tagline": "নেতানিয়াহু যুগের অবসান, গাজা"
+  }
+ },
+ {
+  "slug": "us-midterm-election-2026-results-gk",
+  "category": "guide",
+  "cover": {
+   "label": "US MIDTERMS",
+   "line1": "মার্কিন",
+   "line2": "মধ্যবর্তী ভোট",
+   "tagline": "দুই কক্ষই ডেমোক্র্যাটদের"
+  }
+ }
+]

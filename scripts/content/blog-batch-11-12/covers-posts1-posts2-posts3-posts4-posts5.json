@@ -1,0 +1,202 @@
+[
+ {
+  "slug": "52nd-special-bcs-circular-2026-published",
+  "category": "news",
+  "cover": {
+   "label": "CIRCULAR OUT",
+   "line1": "বিজ্ঞপ্তি প্রকাশ",
+   "line2": "৭০০ পদ",
+   "tagline": "প্রশাসন ৪০০ · পুলিশ ৩০০"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-mark-distribution",
+  "category": "guide",
+  "cover": {
+   "label": "MARKS",
+   "line1": "নম্বর বণ্টন",
+   "line2": "৩০০ নম্বর",
+   "tagline": "এমসিকিউ ১৫০ · বুদ্ধিমত্তা ৫০ · মৌখিক ১০০"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-syllabus",
+  "category": "ntrca",
+  "cover": {
+   "label": "SYLLABUS",
+   "line1": "বিশেষ বিসিএস",
+   "line2": "সিলেবাস",
+   "tagline": "পাঁচ বিষয়ের টপিক ও গুরুত্ব"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-online-apply-guide",
+  "category": "bcs",
+  "cover": {
+   "label": "HOW TO APPLY",
+   "line1": "অনলাইনে",
+   "line2": "আবেদনের নিয়ম",
+   "tagline": "ফরম, ছবি, ফি ধাপে ধাপে"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-age-eligibility",
+  "category": "tips",
+  "cover": {
+   "label": "ELIGIBILITY",
+   "line1": "বয়স ও",
+   "line2": "যোগ্যতা",
+   "tagline": "১ ডিসেম্বর ২০২৬ ধরে ২১–৩২"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-physical-requirements",
+  "category": "primary",
+  "cover": {
+   "label": "FITNESS",
+   "line1": "শারীরিক",
+   "line2": "যোগ্যতা",
+   "tagline": "পুলিশ ও প্রশাসনের উচ্চতা-ওজন"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-intelligence-test",
+  "category": "admission",
+  "cover": {
+   "label": "IQ TEST",
+   "line1": "বুদ্ধিমত্তা",
+   "line2": "পরীক্ষা ৫০",
+   "tagline": "পাস ২৫ নিশ্চিত করার কৌশল"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-viva-preparation",
+  "category": "bank",
+  "cover": {
+   "label": "VIVA",
+   "line1": "মৌখিক",
+   "line2": "পরীক্ষা ১০০",
+   "tagline": "প্রশাসন ও পুলিশের সম্ভাব্য প্রশ্ন"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-75-day-study-plan",
+  "category": "news",
+  "cover": {
+   "label": "STUDY PLAN",
+   "line1": "৭৫ দিনের",
+   "line2": "রুটিন",
+   "tagline": "মার্চের পরীক্ষার জন্য"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-bangla-preparation",
+  "category": "guide",
+  "cover": {
+   "label": "BANGLA 30",
+   "line1": "বাংলা ভাষা",
+   "line2": "ও সাহিত্য",
+   "tagline": "বেশি আসা টপিক ও পড়ার ক্রম"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-english-preparation",
+  "category": "ntrca",
+  "cover": {
+   "label": "ENGLISH 30",
+   "line1": "English",
+   "line2": "Language",
+   "tagline": "Vocabulary, Literature, Grammar"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-bangladesh-affairs-preparation",
+  "category": "bcs",
+  "cover": {
+   "label": "BANGLADESH 30",
+   "line1": "বাংলাদেশ",
+   "line2": "বিষয়াবলি",
+   "tagline": "মুক্তিযুদ্ধ, সংবিধান, সরকার"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-international-affairs-preparation",
+  "category": "tips",
+  "cover": {
+   "label": "WORLD 30",
+   "line1": "আন্তর্জাতিক",
+   "line2": "বিষয়াবলি",
+   "tagline": "দেশ, জাতিসংঘ, জোট, সংঘাত"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-math-reasoning-preparation",
+  "category": "primary",
+  "cover": {
+   "label": "MATH 30",
+   "line1": "গাণিতিক",
+   "line2": "যুক্তি ৩০",
+   "tagline": "বীজগণিত, শতকরা ও শর্টকাট"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-negative-marking-strategy",
+  "category": "admission",
+  "cover": {
+   "label": "STRATEGY",
+   "line1": "নেগেটিভ",
+   "line2": "মার্কিং",
+   "tagline": "কতটি উত্তর দেবেন"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-admin-vs-police-cadre",
+  "category": "bank",
+  "cover": {
+   "label": "CADRE CHOICE",
+   "line1": "প্রশাসন",
+   "line2": "নাকি পুলিশ?",
+   "tagline": "কাজ, পদোন্নতি ও জীবনধারা"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-rumors-fact-check",
+  "category": "news",
+  "cover": {
+   "label": "FACT CHECK",
+   "line1": "গুঞ্জন",
+   "line2": "বনাম সত্য",
+   "tagline": "বিজ্ঞপ্তি মিলিয়ে যাচাই"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-vs-general-bcs",
+  "category": "guide",
+  "cover": {
+   "label": "COMPARE",
+   "line1": "বিশেষ বনাম",
+   "line2": "সাধারণ বিসিএস",
+   "tagline": "কী বদলাল, কী বদলাবেন"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-most-repeated-topics",
+  "category": "ntrca",
+  "cover": {
+   "label": "ANALYSIS",
+   "line1": "বারবার আসা",
+   "line2": "নাম ও টপিক",
+   "tagline": "১০ম–৫০তম বিসিএস বিশ্লেষণ"
+  }
+ },
+ {
+  "slug": "52nd-special-bcs-last-week-exam-day-guide",
+  "category": "bcs",
+  "cover": {
+   "label": "EXAM DAY",
+   "line1": "শেষ ৭ দিন ও",
+   "line2": "পরীক্ষার দিন",
+   "tagline": "রিভিশন, ওএমআর ও চেকলিস্ট"
+  }
+ }
+]

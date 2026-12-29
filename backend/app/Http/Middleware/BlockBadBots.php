@@ -21,7 +21,8 @@ class BlockBadBots
     ];
 
     /** Always answered, so search engines and IndexNow can read them and the host can check the site is up. */
-    private const ALWAYS_OPEN = ['robots.txt', 'sitemap.xml', 'sitemap-*.xml', 'up', '*.txt'];
+    /** api/v1/bkash-sms: the admin's phone forwards bKash SMS (often as okhttp); its secret token guards it. */
+    private const ALWAYS_OPEN = ['robots.txt', 'sitemap.xml', 'sitemap-*.xml', 'up', '*.txt', 'api/v1/bkash-sms'];
 
     public function handle(Request $request, Closure $next): Response
     {

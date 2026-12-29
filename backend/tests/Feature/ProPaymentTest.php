@@ -192,4 +192,12 @@ class ProPaymentTest extends TestCase
         $this->actingAs($user)->postJson('/api/v1/pro/payments', ['trx_id' => 'ABC12'])->assertStatus(422);
         $this->assertSame(0, ProPayment::query()->count());
     }
+
+    public function test_an_android_sms_forwarder_is_not_blocked_as_a_bot(): void
+    {
+        $this->withHeader('User-Agent', 'okhttp/4.12.0')
+            ->postJson('/api/v1/bkash-sms?token=secret-token', ['text' => self::SMS])
+            ->assertOk()
+            ->assertSee('ok');
+    }
 }

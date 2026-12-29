@@ -300,7 +300,7 @@ class ReferencePages
 
         return new PublicPage(
             path: $path,
-            title: PublicPage::searchTitle("{$district['name_bn']} জেলা: দর্শনীয় স্থান, ইতিহাস, উপজেলা ও তথ্য | {$district['name']}"),
+            title: PublicPage::searchTitle(self::districtTitle($district, $hero !== null)),
             description: PublicPage::fit("{$district['name_bn']} জেলার দর্শনীয় স্থান ছবিসহ: ".implode(', ', array_slice($district['places'], 0, 3))."। {$division['name_bn']} বিভাগের এই জেলার ইতিহাস, {$count}টি উপজেলা".($area ? ", আয়তন {$area} বর্গকিমি" : '').' ও পরীক্ষার তথ্য।', 160),
             view: 'seo.district',
             viewData: ['district' => $district, 'division' => $division, 'neighbours' => $neighbours, 'faq' => $faq, 'count' => $count, 'media' => $media, 'hero' => $hero, 'places' => $places, 'area' => $area, 'population' => $population, 'populationYear' => $populationYear],
@@ -397,5 +397,18 @@ class ReferencePages
         $file = resource_path('data/district-media.json');
 
         return $media ??= is_file($file) ? json_decode((string) file_get_contents($file), true) : [];
+    }
+
+    /**
+     * Searchers ask for a district's "দর্শনীয় স্থান", so the title starts with it; the English name only when it fits.
+     *
+     * @param  array<string, mixed>  $district
+     */
+    private static function districtTitle(array $district, bool $photos): string
+    {
+        $title = "{$district['name_bn']} জেলার দর্শনীয় স্থান".($photos ? ' (ছবিসহ)' : '').', ইতিহাস ও উপজেলা';
+        $english = "{$title} | {$district['name']}";
+
+        return mb_strlen("{$english} | bd3schools") <= PublicPage::TITLE_LENGTH ? $english : $title;
     }
 }

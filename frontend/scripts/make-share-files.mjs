@@ -43,6 +43,8 @@ async function openChrome() {
     })
   const run = async (expression) => (await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true })).result.value
   await send("Page.enable")
+  // The site turns away "HeadlessChrome" as a bot, so look like an ordinary browser.
+  await send("Network.setUserAgentOverride", { userAgent: BROWSER })
   return {
     send,
     run,
@@ -59,12 +61,14 @@ async function openChrome() {
   }
 }
 
-const read = async (address) => (await fetch(base + address)).text()
+const read = async (address) => (await fetch(base + address, { headers: { "User-Agent": BROWSER } })).text()
 const addresses = async (sitemap) => [...(await read(sitemap)).matchAll(/<loc>https?:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1] || "/")
 const decode = (text) => text.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim()
 const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;")
 
 /** The page's heading: [main line, second line]. */
+const BROWSER = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
 async function heading(address) {
   const html = await read(address)
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? ""

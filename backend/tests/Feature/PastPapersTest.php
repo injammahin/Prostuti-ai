@@ -121,4 +121,18 @@ class PastPapersTest extends TestCase
             ->assertJsonCount(5, 'questions')
             ->assertJsonMissingPath('questions.0.answer_index');
     }
+
+    public function test_an_incomplete_paper_exam_never_mixes_in_other_papers_questions(): void
+    {
+        config(['bcs_papers.first' => 45, 'bcs_papers.latest' => 49]);
+        $subject = Subject::factory()->create();
+        $own = Question::factory()->count(3)->for($subject)->create(['source' => '49th BCS']);
+        Question::factory()->count(5)->for($subject)->create(['source' => '45th BCS']);
+
+        $ids = $this->postJson(route('api.v1.practice.store'), ['mode' => 'past_exam', 'paper' => '49th BCS', 'count' => 200])
+            ->assertCreated()
+            ->collect('questions')->pluck('id')->all();
+
+        $this->assertEqualsCanonicalizing($own->pluck('id')->all(), $ids);
+    }
 }

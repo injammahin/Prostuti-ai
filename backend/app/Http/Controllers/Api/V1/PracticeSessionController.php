@@ -136,6 +136,7 @@ class PracticeSessionController extends Controller
         return response()->json([
             'id' => $session->id,
             'mode' => $session->mode,
+            'finished' => $session->isFinished(),
             'exam' => $session->exam?->only(['slug', 'name', 'name_bn']),
             'subject' => $session->subject?->only(['slug', 'name', 'name_bn']),
             // Admission portal: the unit the session is for, so the page can lead back to it.

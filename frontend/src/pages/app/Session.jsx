@@ -105,6 +105,29 @@ export function Option({ i, text, state, onClick, disabled, lang }) {
   )
 }
 
+// Unfinished sessions on this device, by what was asked for (mode, exam, subject, paper, count), for 2 days.
+const OPEN_KEY = "open-practice-sessions"
+const openKey = (params) => ["mode", "exam", "subject", "paper", "n", "count"].map((k) => params.get(k) || "").join("|")
+const readAll = () => {
+  try {
+    const all = JSON.parse(localStorage.getItem(OPEN_KEY) || "{}") || {}
+    const fresh = Object.fromEntries(Object.entries(all).filter(([, v]) => Date.now() - v.at < 2 * 24 * 3600 * 1000))
+    return fresh
+  } catch {
+    return {}
+  }
+}
+const saveAll = (all) => {
+  try {
+    localStorage.setItem(OPEN_KEY, JSON.stringify(all))
+  } catch {
+    // Storage blocked: sessions are then not resumed.
+  }
+}
+const readOpen = (key) => (key.replace(/\|/g, "") ? readAll()[key]?.id : null)
+const writeOpen = (key, id) => saveAll({ ...readAll(), [key]: { id, at: Date.now() } })
+const clearOpen = (id) => saveAll(Object.fromEntries(Object.entries(readAll()).filter(([, v]) => String(v.id) !== String(id))))
+
 export default function Session() {
   const [params, setParams] = useSearchParams()
   const sessionId = params.get("id")
@@ -143,12 +166,16 @@ export default function Session() {
           const firstOpen = data.questions.findIndex((q) => !done[q.id])
           setIdx(firstOpen === -1 ? 0 : firstOpen)
         })
-        .catch((e) => setLoadError(e.message))
+        .catch((e) => {
+          clearOpen(sessionId)
+          setLoadError(e.message)
+        })
       return
     }
     if (starting.current) return
     starting.current = true
-    practiceApi
+    // The same exam or practice opened again while one is unfinished: continue it instead of starting over.
+    const startNew = () => practiceApi
       .start({
         mode: params.get("mode") === "wrong" ? "mistakes" : params.get("mode") || "drill",
         exam: params.get("exam"),
@@ -158,9 +185,29 @@ export default function Session() {
       })
       .then((data) => {
         setSession(data)
+        writeOpen(openKey(params), data.id)
         setParams({ id: data.id }, { replace: true })
       })
       .catch((e) => setLoadError(e.message))
+    const unfinished = readOpen(openKey(params))
+    if (!unfinished) {
+      startNew()
+      return
+    }
+    practiceApi
+      .show(unfinished)
+      .then((data) => {
+        if (data.finished) {
+          clearOpen(unfinished)
+          startNew()
+        } else {
+          setParams({ id: unfinished }, { replace: true })
+        }
+      })
+      .catch(() => {
+        clearOpen(unfinished)
+        startNew()
+      })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sessionId])
 
@@ -240,6 +287,7 @@ export default function Session() {
         }
       }
       setSummary(await practiceApi.finish(session.id))
+      clearOpen(session.id)
       if (examMode) {
         try {
           localStorage.removeItem(`exam-started-${session.id}`)

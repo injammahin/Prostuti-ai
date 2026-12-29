@@ -2,7 +2,6 @@
 
 namespace App\Models;
 
-use App\Services\PastPapers;
 use Database\Factories\PracticeSessionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
@@ -80,7 +79,7 @@ class PracticeSession extends Model
     {
         $questionIds = match (true) {
             $unit !== null => self::pickForUnit($user, $unit, $mode, $subject, $count, $paper),
-            in_array($mode, ['past', 'past_exam'], true) && filled($paper) => self::pickPaper($paper, $count, fullSet: $mode === 'past_exam'),
+            in_array($mode, ['past', 'past_exam'], true) && filled($paper) => self::pickPaper($paper, $count),
             $mode === 'mistakes' => self::pickMistakes($user, $count),
             $mode === 'diagnostic' => self::pickAcrossSubjects($exam, $count),
             default => self::pickFresh($user, $exam, $subject, $count, pastPapersOnly: in_array($mode, ['past', 'past_exam'], true)),
@@ -133,12 +132,12 @@ class PracticeSession extends Model
     }
 
     /**
-     * All live questions of one previous paper (e.g. "47th BCS"), in the order they were added. The timed exam is
-     * completed to a full set with questions from other papers, the same ones the solutions page shows.
+     * All live questions of one previous paper (e.g. "47th BCS"), in the order they were added. Only that paper's own
+     * questions: students complained when questions of other papers appeared in a paper's exam.
      *
      * @return list<int>
      */
-    private static function pickPaper(string $paper, int $count, bool $fullSet): array
+    private static function pickPaper(string $paper, int $count): array
     {
         $own = Question::query()
             ->live()
@@ -147,9 +146,7 @@ class PracticeSession extends Model
             ->limit($count)
             ->pluck('id');
 
-        $fillers = ($fullSet && (int) $paper > 0) ? PastPapers::fillers((int) $paper) : collect();
-
-        return $own->concat($fillers)->take($count)->values()->all();
+        return $own->values()->all();
     }
 
     /**

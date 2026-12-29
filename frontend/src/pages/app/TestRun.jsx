@@ -21,6 +21,31 @@ import { examOfTest } from "@/lib/exam-tests"
 import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
 
+const progressKey = (testId) => `model-test-progress-${testId}`
+const readProgress = (testId) => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(progressKey(testId)) || "null")
+    // An attempt left for more than a day is not resumed.
+    return saved && Date.now() - saved.startedAt < 24 * 3600 * 1000 ? saved : null
+  } catch {
+    return null
+  }
+}
+const writeProgress = (testId, value) => {
+  try {
+    localStorage.setItem(progressKey(testId), JSON.stringify(value))
+  } catch {
+    // Storage blocked (private mode): the attempt just cannot be resumed.
+  }
+}
+const clearProgress = (testId) => {
+  try {
+    localStorage.removeItem(progressKey(testId))
+  } catch {
+    // ignore
+  }
+}
+
 export default function TestRun() {
   const nav = useNavigate()
   const { L } = useApp()
@@ -37,6 +62,14 @@ export default function TestRun() {
   const [grid, setGrid] = useState(false)
   const [confirm, setConfirm] = useState(false)
   const [exit, setExit] = useState(false)
+  const [restored, setRestored] = useState(false)
+
+  // Keep progress after every change, so leaving the page by mistake loses nothing.
+  useEffect(() => {
+    if (!restored) return
+    const saved = readProgress(testId)
+    if (saved) writeProgress(testId, { ...saved, answers, marked, idx })
+  }, [restored, testId, answers, marked, idx])
 
   // Fetch test and full questions
   useEffect(() => {
@@ -47,9 +80,20 @@ export default function TestRun() {
       .then((res) => {
         if (!mounted) return
         if (res?.test && res?.questions && res.questions.length > 0) {
+          const full = res.test.duration_seconds || res.test.duration_minutes * 60 || 7200
           setTestInfo(res.test)
           setQs(res.questions)
-          setLeft(res.test.duration_seconds || res.test.duration_minutes * 60 || 7200)
+          // Resume an unfinished attempt on this device: answers, marks, position and the clock started earlier.
+          const saved = readProgress(testId)
+          const startedAt = saved?.startedAt || Date.now()
+          if (saved) {
+            setAnswers(saved.answers || {})
+            setMarked(saved.marked || [])
+            setIdx(Math.min(saved.idx || 0, res.questions.length - 1))
+          }
+          setLeft(Math.max(0, full - Math.floor((Date.now() - startedAt) / 1000)))
+          writeProgress(testId, { ...(saved || {}), startedAt })
+          setRestored(true)
         }
       })
       .catch(() => {
@@ -67,6 +111,7 @@ export default function TestRun() {
   const duration = (testInfo?.duration_minutes ? testInfo.duration_minutes * 60 : 7200)
 
   const submit = () => {
+    clearProgress(testId)
     nav("/app/model-test/result", {
       replace: true,
       state: {

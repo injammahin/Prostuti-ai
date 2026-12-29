@@ -16,12 +16,12 @@ use Illuminate\Support\Facades\File;
  */
 class BcsTargetController extends Controller
 {
-    /** Topics of each subject open to guests: the first ones in the file, which keeps the page's order. */
+    /** Topics of each subject open to everyone: the first ones in the file, which keeps the page's order. The rest need Pro. */
     private const FREE_TOPICS = 3;
 
     /**
      * A question asked in several papers with the same options is given once, with the other papers in `also_in`.
-     * `groups` are the parts of the topic's notes it belongs to.
+     * `groups` are the parts of the topic's notes it belongs to; `papers` the numbers of every BCS that asked it, oldest first.
      */
     public function show(Request $request, string $subject, string $topic): JsonResponse
     {
@@ -31,7 +31,7 @@ class BcsTargetController extends Controller
         abort_if($groups === null, 404);
 
         $place = collect($topics)->keys()->filter(fn (string $key): bool => str_starts_with($key, "{$subject}/"))->values()->search("{$subject}/{$topic}");
-        abort_if($place >= self::FREE_TOPICS && ! $request->user('sanctum'), 401, 'Log in to open this topic.');
+        abort_if($place >= self::FREE_TOPICS && ! $request->user('sanctum')?->isPro(), 402, 'Pro needed.');
 
         $groupsByRef = [];
         foreach ($groups as $group => $refs) {
@@ -56,6 +56,7 @@ class BcsTargetController extends Controller
                     'groups' => $same->flatMap(fn (Question $question): array => $groupsByRef[$question->ref])->unique()->values(),
                     'paper' => PastPapers::label((int) $same->first()->source),
                     'also_in' => $same->skip(1)->map(fn (Question $question): array => PastPapers::label((int) $question->source))->values(),
+                    'papers' => $same->map(fn (Question $question): int => (int) $question->source)->unique()->sort()->values(),
                 ])
                 ->values(),
         ]);

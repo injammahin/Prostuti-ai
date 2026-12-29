@@ -19,6 +19,7 @@ import {
 import { Button } from "@/components/ui/button"
 import { HeroCard, Panel, SectionTitle, IconBox, Bar, StatCard, DateChip, Trend } from "@/components/shared"
 import Illustration from "@/components/Illustration"
+import ProIntroCard from "@/components/ProIntroCard"
 import { SubjectTile, subjectAccent } from "@/components/SubjectIcon"
 import { notices } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
@@ -193,6 +194,8 @@ export default function Today() {
             <Illustration name="think" className="hidden aspect-square w-40 shrink-0 @2xl:grid @4xl:w-48" />
           </div>
         </HeroCard>
+
+        {!isGuest && <ProIntroCard />}
 
         {error && (
           <Panel className="flex items-center justify-between gap-3 text-sm">

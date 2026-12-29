@@ -178,9 +178,17 @@ export const pastPapersApi = {
   },
 }
 
+/** Pro by bKash: price, number to pay, the student's payments; claim sends the TrxID. */
+export const proApi = {
+  show: () => api("/pro"),
+  claim: (body) => api("/pro/payments", { method: "POST", body, silent: true }),
+}
+
 /** "52nd BCS Target": the previous questions of one topic with answers, newest paper first. */
 export const bcsTargetApi = {
   show: (subject, topic) => api(`/bcs-target/${encodeURIComponent(subject)}/${encodeURIComponent(topic)}`),
+  /** Pro: a full subject exam, questions shared across its topics by the 52nd BCS forecast. */
+  exam: (subject, count = 30) => api(`/bcs-target/${encodeURIComponent(subject)}/exam?count=${count}`),
 }
 
 /** Unrestricted subject + topic question bank reader. */

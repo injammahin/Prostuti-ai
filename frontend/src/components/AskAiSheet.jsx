@@ -69,7 +69,7 @@ class AiErrorBoundary extends Component {
 }
 
 /** Renders the tutor's light formatting: **bold**, "- " bullets and paragraphs. */
-function RichText({ text }) {
+export function RichText({ text }) {
   // Each text piece sits in its own <span> so tools that rewrite page text (e.g. Chrome translate) don't break React's DOM updates.
   const inline = (line) =>
     line.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>

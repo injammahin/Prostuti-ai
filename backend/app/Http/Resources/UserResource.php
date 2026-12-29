@@ -28,6 +28,8 @@ class UserResource extends JsonResource
             'track' => $this->track,
             'admission' => $this->admission,
             'is_admin' => $this->is_admin,
+            'is_pro' => $this->isPro(),
+            'pro_until' => $this->pro_until,
             'has_google' => $this->google_id !== null,
             'created_at' => $this->created_at,
         ];

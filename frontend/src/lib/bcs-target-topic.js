@@ -14,14 +14,17 @@ export const hasNotes = (subject, topic) => Boolean(loaderFor(subject, topic))
 /** The subject's colour, with the brand blue in place of red for Bangla. */
 export const targetAccent = (slug) => subjectAccent(slug === "bangla" ? "default" : slug)
 
-/** The topic in the address, its notes and its previous questions. `topic` is undefined when there is no such page. `locked`: log in first. */
+/**
+ * The topic in the address, its notes and its previous questions. `topic` is undefined when there is no such page.
+ * `locked`: a Pro topic and the student has no Pro; `needLogin`: they are not even logged in.
+ */
 export function useTargetTopic() {
-  const { isGuest } = useApp()
+  const { isGuest, isPro } = useApp()
   const { subject: subjectSlug, topic: topicId } = useParams()
   const subject = TARGET_SUBJECTS.find((s) => s.slug === subjectSlug)
   const load = loaderFor(subjectSlug, topicId)
   const topic = load && subject?.topics.find((t) => t.id === topicId)
-  const locked = Boolean(topic) && isGuest && needsAccount(subject, topicId)
+  const locked = Boolean(topic) && !isPro && needsAccount(subject, topicId)
   const open = Boolean(topic) && !locked
   const path = `${subjectSlug}/${topicId}`
   const notes = useApi(load, [path], { enabled: open, key: `target-notes-${path}` })
@@ -31,6 +34,7 @@ export function useTargetTopic() {
     subject,
     topic,
     locked,
+    needLogin: locked && isGuest,
     path,
     notes: notes.data,
     questions: questions.data?.questions,

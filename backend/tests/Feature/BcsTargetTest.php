@@ -27,10 +27,10 @@ class BcsTargetTest extends TestCase
         $make($draft, 'Draft question', Question::STATUS_DRAFT);
         Question::factory()->for($subject)->create(['ref' => 'bcs50_q999', 'source' => '50th BCS']);
 
-        $response = $this->actingAs(User::factory()->create(), 'sanctum')->getJson(route('api.v1.bcs-target.show', ['bangla', 'samas']))
+        $response = $this->actingAs(User::factory()->create(['pro_until' => now()->addMonth()]), 'sanctum')->getJson(route('api.v1.bcs-target.show', ['bangla', 'samas']))
             ->assertOk()
             ->assertJsonCount(2, 'questions')
-            ->assertJsonStructure(['questions' => [['id', 'body', 'options', 'answer_index', 'explanation', 'groups', 'paper' => ['name', 'name_bn'], 'also_in']]]);
+            ->assertJsonStructure(['questions' => [['id', 'body', 'options', 'answer_index', 'explanation', 'groups', 'paper' => ['name', 'name_bn'], 'also_in', 'papers']]]);
 
         $papers = collect($response->json('questions'))->pluck('paper.number');
         $this->assertSame($papers->sortDesc()->values()->all(), $papers->all());
@@ -52,19 +52,29 @@ class BcsTargetTest extends TestCase
             ->assertJsonCount(2, 'questions')
             ->assertJsonPath('questions.0.paper.number', 45)
             ->assertJsonPath('questions.0.also_in.0.number', 35)
+            ->assertJsonPath('questions.0.papers', [35, 45])
             ->assertJsonPath('questions.1.id', $other->id);
     }
 
-    public function test_guests_open_only_the_first_three_topics_of_a_subject(): void
+    public function test_the_first_three_topics_of_a_subject_are_open_to_guests(): void
     {
         foreach (['modern-writers', 'medieval', 'spelling'] as $topic) {
             $this->getJson(route('api.v1.bcs-target.show', ['bangla', $topic]))->assertOk();
         }
+    }
 
-        $this->getJson(route('api.v1.bcs-target.show', ['bangla', 'magazines-war']))->assertUnauthorized();
-        $this->getJson(route('api.v1.bcs-target.show', ['bangla', 'metre-voice']))->assertUnauthorized();
+    public function test_the_other_topics_need_pro(): void
+    {
+        $this->getJson(route('api.v1.bcs-target.show', ['bangla', 'magazines-war']))->assertPaymentRequired();
 
         $this->actingAs(User::factory()->create(), 'sanctum')
+            ->getJson(route('api.v1.bcs-target.show', ['bangla', 'metre-voice']))
+            ->assertPaymentRequired();
+    }
+
+    public function test_a_pro_user_opens_every_topic(): void
+    {
+        $this->actingAs(User::factory()->create(['pro_until' => now()->addMonth()]), 'sanctum')
             ->getJson(route('api.v1.bcs-target.show', ['bangla', 'metre-voice']))
             ->assertOk();
     }

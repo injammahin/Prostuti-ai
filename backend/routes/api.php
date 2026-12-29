@@ -6,6 +6,7 @@ use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AiVivaController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\BcsTargetController;
+use App\Http\Controllers\Api\V1\BcsTargetExamController;
 use App\Http\Controllers\Api\V1\CatalogController;
 use App\Http\Controllers\Api\V1\CurrentAffairController;
 use App\Http\Controllers\Api\V1\DailyQuizController;
@@ -17,6 +18,7 @@ use App\Http\Controllers\Api\V1\PageController;
 use App\Http\Controllers\Api\V1\PastPaperController;
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\PracticeSessionController;
+use App\Http\Controllers\Api\V1\ProController;
 use App\Http\Controllers\Api\V1\PushController;
 use App\Http\Controllers\Api\V1\QuestionBankController;
 use App\Http\Controllers\Api\V1\QuestionSearchController;
@@ -76,6 +78,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('share-links/{slug}', [ShareLinkController::class, 'show'])->name('share-links.show');
     Route::get('past-papers', [PastPaperController::class, 'index'])->name('past-papers');
     Route::get('past-papers/{number}', [PastPaperController::class, 'show'])->where('number', '[a-zA-Z0-9-]+')->name('past-papers.show');
+    Route::get('bcs-target/{subject}/exam', [BcsTargetExamController::class, 'show'])->middleware('throttle:30,1,bcs-target-exam')->name('bcs-target.exam');
     Route::get('bcs-target/{subject}/{topic}', [BcsTargetController::class, 'show'])->name('bcs-target.show');
     Route::get('question-bank', [QuestionBankController::class, 'index'])->name('question-bank');
     Route::get('questions/search', [QuestionSearchController::class, 'index'])->name('questions.search');
@@ -102,6 +105,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('feedback', [TrackingController::class, 'feedback'])->middleware('throttle:10,1,feedback')->name('feedback');
     Route::post('push/subscribe', [PushController::class, 'subscribe'])->middleware('throttle:20,1,push')->name('push.subscribe');
     Route::post('push/unsubscribe', [PushController::class, 'unsubscribe'])->middleware('throttle:20,1,push')->name('push.unsubscribe');
+    Route::post('bkash-sms', [ProController::class, 'sms'])->middleware('throttle:60,1,bkash-sms')->name('bkash-sms');
     Route::post('push/click', [PushController::class, 'click'])->middleware('throttle:60,1,push-click')->name('push.click');
 
     Route::prefix('practice/sessions')->name('practice.')->middleware('throttle:120,1,practice')->group(function () {
@@ -115,6 +119,8 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
         Route::get('me', [AuthController::class, 'me'])->name('me');
         Route::patch('me', [AuthController::class, 'updateProfile'])->name('me.update');
         Route::delete('me', [AuthController::class, 'destroy'])->middleware('throttle:5,1,delete-account')->name('me.destroy');
+        Route::get('pro', [ProController::class, 'show'])->name('pro.show');
+        Route::post('pro/payments', [ProController::class, 'claim'])->middleware('throttle:10,1,pro-claim')->name('pro.claim');
         Route::get('me/stats', [StatsController::class, 'show'])->name('me.stats');
         Route::get('me/mistakes', [MistakeController::class, 'index'])->name('me.mistakes');
         Route::get('me/live-exams', [LiveExamController::class, 'myHistory'])->name('me.live-exams');

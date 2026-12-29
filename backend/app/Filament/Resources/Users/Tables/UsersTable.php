@@ -6,10 +6,15 @@ use App\Filament\Resources\Users\Actions\EmailStudentsAction;
 use App\Filament\Resources\Users\Schemas\UserForm;
 use App\Filament\Resources\Users\UserResource;
 use App\Models\User;
+use Filament\Actions\Action;
+use Filament\Actions\ActionGroup;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\ViewAction;
+use Filament\Forms\Components\TextInput;
+use Filament\Notifications\Notification;
+use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
@@ -61,6 +66,13 @@ class UsersTable
                     ->since()
                     ->sortable(query: fn (Builder $query, string $direction): Builder => $query->orderBy('tokens_max_last_used_at', $direction)->orderBy('last_login_at', $direction))
                     ->placeholder('Never'),
+                TextColumn::make('pro_until')
+                    ->label('Pro')
+                    ->badge()
+                    ->getStateUsing(fn (User $record): ?string => $record->pro_until?->isFuture() ? 'Pro until '.$record->pro_until->format('j M') : ($record->pro_until ? 'Ended '.$record->pro_until->format('j M') : null))
+                    ->color(fn (User $record): string => $record->pro_until?->isFuture() ? 'success' : 'gray')
+                    ->sortable()
+                    ->placeholder('Free'),
                 TextColumn::make('created_at')
                     ->label('Joined')
                     ->date()
@@ -88,12 +100,40 @@ class UsersTable
                             ->where(fn (Builder $q): Builder => $q->whereNull('last_login_at')->orWhere('last_login_at', '<', $since))
                             ->whereDoesntHave('tokens', fn (Builder $tokens): Builder => $tokens->where('name', 'web')->where('last_used_at', '>=', $since));
                     }),
+                SelectFilter::make('pro')
+                    ->label('Pro')
+                    ->options(['active' => 'Pro now', 'ended' => 'Pro ended', 'never' => 'Never Pro'])
+                    ->query(fn (Builder $query, array $data): Builder => match ($data['value'] ?? null) {
+                        'active' => $query->where('pro_until', '>', now()),
+                        'ended' => $query->where('pro_until', '<=', now()),
+                        'never' => $query->whereNull('pro_until'),
+                        default => $query,
+                    }),
                 TernaryFilter::make('emails_unsubscribed_at')
                     ->label('Email unsubscribed')
                     ->nullable(),
             ])
             ->recordActions([
                 UserResource::loginAsAction(),
+                ActionGroup::make([
+                    Action::make('givePro')
+                        ->label('Give Pro')
+                        ->icon(Heroicon::OutlinedStar)
+                        ->color('success')
+                        ->schema([TextInput::make('days')->label('Days of Pro')->numeric()->minValue(1)->maxValue(3650)->default(30)->required()])
+                        ->action(function (User $record, array $data): void {
+                            $record->extendPro((int) $data['days']);
+                            Notification::make()->title("{$record->name} is Pro until ".$record->pro_until->format('j M Y'))->success()->send();
+                        }),
+                    Action::make('endPro')
+                        ->label('End Pro')
+                        ->icon(Heroicon::OutlinedNoSymbol)
+                        ->color('danger')
+                        ->visible(fn (User $record): bool => (bool) $record->pro_until?->isFuture())
+                        ->requiresConfirmation()
+                        ->modalDescription('Pro stops now. Their payments stay in the list.')
+                        ->action(fn (User $record) => $record->forceFill(['pro_until' => null])->save()),
+                ])->label('Pro')->icon(Heroicon::OutlinedStar)->button()->size('sm'),
                 ViewAction::make(),
                 EditAction::make(),
             ])

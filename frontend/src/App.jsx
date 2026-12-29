@@ -106,12 +106,14 @@ const PastPapers = a(() => import("@/pages/app/PastPapers"))
 const BcsTarget = a(() => import("@/pages/app/BcsTarget"))
 const BcsTargetTopic = a(() => import("@/pages/app/BcsTargetTopic"))
 const BcsTargetPractice = a(() => import("@/pages/app/BcsTargetPractice"))
+const BcsTargetExam = a(() => import("@/pages/app/BcsTargetExam"))
 const PaperSolutions = a(() => import("@/pages/app/PaperSolutions"))
 const TestResult = a(() => import("@/pages/app/TestResult"))
 const Written = a(() => import("@/pages/app/Written"))
 const WrittenAnswer = a(() => import("@/pages/app/WrittenAnswer"))
 const WrittenResult = a(() => import("@/pages/app/WrittenResult"))
 const Plan = a(() => import("@/pages/app/Plan"))
+const ProPlan = a(() => import("@/pages/app/ProPlan"))
 const Progress = a(() => import("@/pages/app/Progress"))
 const Notebook = a(() => import("@/pages/app/Notebook"))
 const Alerts = a(() => import("@/pages/app/Alerts"))
@@ -367,12 +369,14 @@ function AppRoutes() {
           <Route path="bcs-papers/:number" element={<PaperSolutions />} />
           <Route path="bcs-target" element={<BcsTarget />} />
           <Route path="bcs-target/:subject" element={<BcsTarget />} />
+          <Route path="bcs-target/:subject/exam" element={<MembersOnly><BcsTargetExam /></MembersOnly>} />
           <Route path="bcs-target/:subject/:topic" element={<BcsTargetTopic />} />
           <Route path="bcs-target/:subject/:topic/practice" element={<BcsTargetPractice />} />
           <Route path="topic-map" element={<TopicMap />} />
           <Route path="written/*" element={<Navigate to="/app/practice" replace />} />
           <Route path="written" element={<Navigate to="/app/practice" replace />} />
           <Route path="medical" element={<Navigate to="/app/practice" replace />} />
+          <Route path="pro" element={<MembersOnly><ProPlan /></MembersOnly>} />
           <Route path="plan" element={<MembersOnly><Plan /></MembersOnly>} />
           <Route path="progress" element={<MembersOnly><Progress /></MembersOnly>} />
           <Route path="notebook" element={<MembersOnly><Notebook /></MembersOnly>} />

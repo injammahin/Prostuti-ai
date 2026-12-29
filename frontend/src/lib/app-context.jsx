@@ -104,6 +104,8 @@ export function AppProvider({ children }) {
   const fmtDate = useCallback((date, options) => new Date(date).toLocaleDateString(bn ? "bn-BD" : "en-GB", options), [bn])
   const isGuest = !state.user || !!state.user.guest
   const isAdmin = Boolean(state.user?.is_admin)
+  /** Pro: the paid premium 52nd BCS Target (all topics, subject exams, detailed practice). */
+  const isPro = !isGuest && Boolean(state.user?.is_pro)
 
   /** Returns true when the user has an account; otherwise opens the sign-up prompt. */
   const requireAccount = useCallback(
@@ -120,6 +122,7 @@ export function AppProvider({ children }) {
       ...state,
       isGuest,
       isAdmin,
+      isPro,
       set,
       t,
       bn,

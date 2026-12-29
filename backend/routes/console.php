@@ -29,3 +29,6 @@ Schedule::command('live-exams:send-results')->everyFiveMinutes()->withoutOverlap
 
 // Web push: morning reminder to browsers that follow the daily quiz.
 Schedule::command('push:daily-quiz')->dailyAt('09:00')->timezone('Asia/Dhaka')->withoutOverlapping();
+
+// Pro: "3 days left" and "Pro ended" emails, once each per Pro end date.
+Schedule::command('pro:send-reminders')->hourly()->withoutOverlapping();

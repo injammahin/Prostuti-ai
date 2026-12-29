@@ -2,6 +2,8 @@
 
 namespace App\Filament\Resources\Users\Schemas;
 
+use App\Models\User;
+use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Section;
@@ -43,6 +45,16 @@ class UserForm
                             ->options(self::EXAMS)
                             ->default('bcs-general')
                             ->required(),
+                    ]),
+                Section::make('Pro')
+                    ->description('Pro opens the premium 52nd BCS Target. bKash payments set this by themselves; change it here to give or take away Pro.')
+                    ->schema([
+                        DateTimePicker::make('pro_until')
+                            ->label('Pro until')
+                            ->native(false)
+                            ->seconds(false)
+                            ->dehydrated(false)
+                            ->saveRelationshipsUsing(fn (User $record, $state) => $record->forceFill(['pro_until' => $state])->save()),
                     ]),
                 Section::make('Password')
                     ->description('Passwords are stored one-way encrypted, so the current one can never be shown. Set a new one here, or leave it empty to keep the current password.')

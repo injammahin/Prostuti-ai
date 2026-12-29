@@ -57,6 +57,24 @@ class User extends Authenticatable implements FilamentUser
         return $adminEmail !== '' && hash_equals($adminEmail, strtolower(trim((string) $email)));
     }
 
+    /**
+     * Pro opens the premium 52nd BCS Target: every topic, the subject exams and the detailed practice.
+     * The admin always has it, so the premium pages can be checked.
+     */
+    public function isPro(): bool
+    {
+        return $this->is_admin || ($this->pro_until !== null && $this->pro_until->isFuture());
+    }
+
+    /**
+     * Adds $days of Pro, counted from the end of any Pro the user still has.
+     */
+    public function extendPro(int $days): void
+    {
+        $from = $this->pro_until !== null && $this->pro_until->isFuture() ? $this->pro_until : now();
+        $this->forceFill(['pro_until' => $from->copy()->addDays($days)])->save();
+    }
+
     public function isHiddenFromAnalytics(): bool
     {
         $email = strtolower(trim((string) $this->email));
@@ -161,6 +179,9 @@ class User extends Authenticatable implements FilamentUser
         return [
             'email_verified_at' => 'datetime',
             'last_login_at' => 'datetime',
+            'pro_until' => 'datetime',
+            'pro_reminder_sent_for' => 'datetime',
+            'pro_expiry_sent_for' => 'datetime',
             'emails_unsubscribed_at' => 'datetime',
             'password' => 'hashed',
             'admission' => 'array',

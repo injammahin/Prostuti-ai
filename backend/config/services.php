@@ -18,6 +18,17 @@ return [
         'key' => env('POSTMARK_API_KEY'),
     ],
 
+    /*
+     * Pro by bKash Send Money: the number students pay to, the price for one period, and the token the admin's phone
+     * adds when it forwards bKash SMS to /api/v1/bkash-sms.
+     */
+    'bkash' => [
+        'number' => env('BKASH_NUMBER', '01978675507'),
+        'price' => (int) env('PRO_PRICE', 49),
+        'days' => (int) env('PRO_DAYS', 30),
+        'sms_token' => env('BKASH_SMS_TOKEN'),
+    ],
+
     'resend' => [
         'key' => env('RESEND_API_KEY'),
     ],

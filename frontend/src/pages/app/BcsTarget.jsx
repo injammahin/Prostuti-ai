@@ -1,12 +1,13 @@
 import { useState } from "react"
 import { Link, Navigate, useParams } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faArrowRight, faBookOpen, faBullseye, faCheck, faCircleInfo, faLightbulb, faListCheck, faLock } from "@fortawesome/free-solid-svg-icons"
+import { faArrowRight, faBookOpen, faBullseye, faCheck, faCircleInfo, faCrown, faLightbulb, faListCheck } from "@fortawesome/free-solid-svg-icons"
 import { Bar, HeroCard, PageHeader, Ring } from "@/components/shared"
 import { SubjectTile } from "@/components/SubjectIcon"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
 import { FREE_TOPICS, TARGET_SUBJECTS, TARGET_TOPIC_COUNT, doneIn, needsAccount, readTargetDone, saveTargetDone } from "@/lib/bcs-target"
+import { IMPORTANCE_LABEL, importanceOf } from "@/lib/bcs-target-forecast"
 import { hasNotes, targetAccent } from "@/lib/bcs-target-topic"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
@@ -14,6 +15,13 @@ import { useSeo } from "@/lib/seo"
 const GRID = "grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 xl:grid-cols-4"
 const CARD =
   "group relative isolate flex h-full w-full flex-col overflow-hidden rounded-2xl border bg-card p-3.5 text-left shadow-[0_1px_2px_rgb(15_40_80/0.04)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_38px_-16px_rgb(15_40_80/0.32)] focus-visible:ring-[3px] focus-visible:ring-primary/30 focus-visible:outline-none md:p-5"
+
+/** Star colours by importance. */
+const STAR_TONE = {
+  3: "bg-gradient-to-r from-indigo-500 to-violet-500 text-white",
+  2: "bg-indigo-500/15 text-indigo-700 dark:text-indigo-300",
+  1: "bg-muted text-muted-foreground",
+}
 
 const ACTION =
   "inline-flex h-9 items-center justify-center gap-1.5 rounded-full px-1 text-xs font-semibold transition-colors focus-visible:ring-[3px] focus-visible:ring-primary/30 focus-visible:outline-none md:h-10 md:text-sm"
@@ -115,7 +123,7 @@ function Subjects({ done }) {
 }
 
 function Topics({ subject, done, toggle }) {
-  const { L, num, isGuest, requireAccount } = useApp()
+  const { L, num, isPro } = useApp()
   const accent = targetAccent(subject.slug)
   const count = doneIn(subject, done)
 
@@ -133,11 +141,18 @@ function Topics({ subject, done, toggle }) {
               <p className="text-sm text-muted-foreground">{L(...subject.syllabus)}</p>
             </div>
           </div>
-          <Button asChild className="h-11 rounded-full px-5 font-semibold">
-            <Link to={`/app/practice/session?mode=drill&subject=${subject.slug}&exam=bcs-general`}>
-              <FontAwesomeIcon icon={faListCheck} /> {L("Practise this subject", "এই বিষয় অনুশীলন করুন")}
-            </Link>
-          </Button>
+          <div className="grid gap-2 sm:flex sm:flex-col lg:flex-row">
+            <Button asChild className="h-11 rounded-full px-5 font-semibold">
+              <Link to={`/app/practice/session?mode=drill&subject=${subject.slug}&exam=bcs-general`}>
+                <FontAwesomeIcon icon={faListCheck} /> {L("Practise this subject", "এই বিষয় অনুশীলন করুন")}
+              </Link>
+            </Button>
+            <Button asChild className="h-11 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-5 font-semibold text-white shadow-md shadow-indigo-500/25 hover:from-indigo-600 hover:to-violet-600">
+              <Link to={`/app/bcs-target/${subject.slug}/exam`}>
+                <FontAwesomeIcon icon={faCrown} /> {L("Full subject exam", "পূর্ণ বিষয় পরীক্ষা")}
+              </Link>
+            </Button>
+          </div>
         </div>
         <div className="mt-4">
           <p className="mb-1.5 text-xs font-semibold text-muted-foreground">
@@ -151,18 +166,29 @@ function Topics({ subject, done, toggle }) {
         </p>
       </div>
 
-      {isGuest && (
-        <p className="flex items-start gap-2 text-sm text-muted-foreground">
-          <FontAwesomeIcon icon={faLock} className="mt-1 text-xs text-primary" />
-          {L(`The first ${FREE_TOPICS} topics are open to everyone. Log in free to open the rest.`, `প্রথম ${num(FREE_TOPICS)}টি টপিক সবার জন্য খোলা। বাকিগুলো খুলতে ফ্রি লগইন করুন।`)}
+      {isPro ? (
+        <p className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-3 py-1 text-xs font-bold text-white">
+          <FontAwesomeIcon icon={faCrown} /> {L("Pro active", "Pro সক্রিয়")}
         </p>
+      ) : (
+        <Link to="/app/pro" className="flex items-center gap-3 rounded-2xl border border-indigo-400/60 bg-gradient-to-r from-indigo-100 via-yellow-50 to-violet-100 px-4 py-3 text-sm hover:from-indigo-200 dark:from-indigo-500/15 dark:via-yellow-500/5 dark:to-violet-500/15">
+          <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-indigo-400 to-violet-500 text-white">
+            <FontAwesomeIcon icon={faCrown} />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-indigo-800 dark:text-indigo-200">{L("Pro: every topic + subject exams — ৳49/month", `Pro: সব টপিক + বিষয়ভিত্তিক পরীক্ষা — ৳${num(39)}/মাস`)}</span>
+            <span className="block text-xs text-muted-foreground">{L(`The first ${FREE_TOPICS} topics are free for everyone.`, `প্রথম ${num(FREE_TOPICS)}টি টপিক সবার জন্য ফ্রি।`)}</span>
+          </span>
+          <FontAwesomeIcon icon={faArrowRight} className="text-indigo-700 dark:text-indigo-300" />
+        </Link>
       )}
 
       <div className={cn("stagger", GRID)}>
         {subject.topics.map((topic) => {
           const key = `${subject.slug}/${topic.id}`
           const isDone = Boolean(done[key])
-          const locked = isGuest && hasNotes(subject.slug, topic.id) && needsAccount(subject, topic.id)
+          const locked = !isPro && hasNotes(subject.slug, topic.id) && needsAccount(subject, topic.id)
+          const { stars, expected } = importanceOf(key)
           return (
             <div key={topic.id} className={cn(CARD, "p-3", isDone && "border-emerald-500/50")}>
               <span aria-hidden className={cn("pointer-events-none absolute -top-12 -right-12 -z-10 size-32 rounded-full blur-2xl transition-transform duration-500 group-hover:scale-125", isDone ? "bg-emerald-200/60" : accent.glow)} />
@@ -171,8 +197,8 @@ function Topics({ subject, done, toggle }) {
                   <FontAwesomeIcon icon={topic.icon} />
                 </span>
                 {locked ? (
-                  <span className="grid size-8 place-items-center rounded-full bg-muted text-xs text-muted-foreground">
-                    <FontAwesomeIcon icon={faLock} />
+                  <span className="inline-flex h-7 items-center gap-1 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-2.5 text-[0.7rem] font-bold text-white">
+                    <FontAwesomeIcon icon={faCrown} /> Pro
                   </span>
                 ) : (
                   <button
@@ -190,11 +216,19 @@ function Topics({ subject, done, toggle }) {
               </div>
               <h3 className="mt-3 text-[0.88rem] leading-snug font-semibold [overflow-wrap:anywhere] md:text-[0.95rem]">{L(topic.name, topic.nameBn)}</h3>
               {topic.marks && <p className={cn("mt-1 text-xs font-bold", accent.text)}>{L(`~${topic.marks} marks`, `গড়ে ${num(topic.marks)} নম্বর`)}</p>}
+              <div className="mt-2 flex flex-wrap items-center gap-1.5">
+                <span className={cn("rounded-full px-2 py-0.5 text-[0.68rem] font-bold whitespace-nowrap", STAR_TONE[stars])}>
+                  {"★".repeat(stars)} {L(...IMPORTANCE_LABEL[stars])}
+                </span>
+              </div>
+              {expected !== undefined && (
+                <p className="mt-1 text-[0.7rem] leading-snug text-muted-foreground">{L(`~${expected} questions likely in the 52nd`, `৫২তম-এ আনুমানিক ~${num(expected)}টি প্রশ্ন`)}</p>
+              )}
               <div className="mt-auto pt-3.5">
                 {locked ? (
-                  <button type="button" onClick={() => requireAccount("open every topic")} className={cn(ACTION, "w-full cursor-pointer bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground after:absolute after:inset-0")}>
-                    <FontAwesomeIcon icon={faLock} className="text-[0.7rem]" /> {L("Log in to open", "লগইন করে খুলুন")}
-                  </button>
+                  <Link to="/app/pro" className={cn(ACTION, "w-full bg-gradient-to-r from-indigo-500 to-violet-500 text-white hover:from-indigo-600 hover:to-violet-600 after:absolute after:inset-0")}>
+                    <FontAwesomeIcon icon={faCrown} className="text-[0.7rem]" /> {L("Open with Pro", "Pro দিয়ে খুলুন")}
+                  </Link>
                 ) : hasNotes(subject.slug, topic.id) ? (
                   <div className="grid grid-cols-2 gap-1.5 md:gap-2">
                     <Link to={`/app/bcs-target/${key}`} className={cn(ACTION, "bg-primary text-primary-foreground hover:bg-primary/90")}>
@@ -218,6 +252,7 @@ function Topics({ subject, done, toggle }) {
         <span>
           {subject.topics.some((t) => t.marks) &&
             L("Topic marks are averages from the 35th to 50th BCS papers, not a promise for the 52nd. ", "টপিকের নম্বর ৩৫তম–৫০তম বিসিএসের প্রশ্নের গড়, ৫২তমতে একই আসবে এমন নিশ্চয়তা নেই। ")}
+          {L("Stars and question counts are estimates from our analysis of previous papers. ", "তারকা ও প্রশ্নসংখ্যা বিগত প্রশ্নের বিশ্লেষণ থেকে আনুমানিক হিসাব। ")}
           {L("If the 52nd BCS circular changes the marks, that is final.", "৫২তম বিসিএসের বিজ্ঞপ্তিতে মানবণ্টন বদলালে সেটিই চূড়ান্ত।")}
         </span>
       </p>

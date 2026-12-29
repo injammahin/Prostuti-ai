@@ -33,6 +33,7 @@ import {
   faBolt,
   faUserTie,
   faEarthAsia,
+  faCrown,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -302,7 +303,7 @@ function ExamSwitcher({ className }) {
 }
 
 function UserMenu({ showName, portal }) {
-  const { user, logout, t, isGuest, L, set } = useApp()
+  const { user, logout, t, isGuest, isPro, L, set } = useApp()
   const nav = useNavigate()
   // Moving to the other portal is saved on the account, so the next sign-in opens it too. Admission needs the HSC group
   // first, so a student without one answers those questions.
@@ -325,7 +326,13 @@ function UserMenu({ showName, portal }) {
         {showName && (
           <span className="hidden text-left leading-tight xl:block">
             <span className="block text-sm font-bold">{user?.name}</span>
-            <span className="text-xs text-muted-foreground">{isGuest ? L("Guest mode", "অতিথি মোড") : L("Free account", "ফ্রি অ্যাকাউন্ট")}</span>
+            {isPro ? (
+              <span className="inline-flex items-center gap-1 text-xs font-bold text-indigo-600 dark:text-indigo-400">
+                <FontAwesomeIcon icon={faCrown} className="text-[0.65rem]" /> {L("Pro member", "Pro সদস্য")}
+              </span>
+            ) : (
+              <span className="text-xs text-muted-foreground">{isGuest ? L("Guest mode", "অতিথি মোড") : L("Free account", "ফ্রি অ্যাকাউন্ট")}</span>
+            )}
           </span>
         )}
       </DropdownMenuTrigger>
@@ -346,6 +353,9 @@ function UserMenu({ showName, portal }) {
           </>
         ) : (
           <>
+            <DropdownMenuItem className="rounded-lg py-2 font-semibold text-indigo-700 dark:text-indigo-400" onClick={() => nav("/app/pro")}>
+              <FontAwesomeIcon icon={faCrown} fixedWidth /> {isPro ? L("Pro (renew)", "Pro (মেয়াদ বাড়ান)") : L("Get Pro — ৳49", "Pro নিন — ৳৪৯")}
+            </DropdownMenuItem>
             <DropdownMenuItem className="rounded-lg py-2" onClick={() => nav(portal.settings)}>
               <FontAwesomeIcon icon={faGear} fixedWidth /> {t("settings")}
             </DropdownMenuItem>

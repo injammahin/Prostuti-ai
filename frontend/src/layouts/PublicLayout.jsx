@@ -18,6 +18,8 @@ import { firstPageDone, firstPageWaiting, pageAddress, serverPage } from "@/lib/
 import { CONTACT_EMAIL, FACEBOOK_URL } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
+const ProPopup = lazy(() => import("@/components/ProPopup"))
+
 // Loaded after the page: not needed to show it.
 const StickyAiChat = lazy(() => import("@/components/StickyAiChat"))
 const GuestNewsletter = lazy(() => import("@/components/GuestNewsletter"))
@@ -189,6 +191,7 @@ export default function PublicLayout() {
         <AdSlot key={`${pathname}-end`} />
       </main>
       <Suspense fallback={null}><GoogleOneTap /></Suspense>
+      <Suspense fallback={null}><ProPopup /></Suspense>
       <FeedbackButton />
       <ReviewPopup />
       <PushPrompt />

@@ -14,7 +14,7 @@ class ModelTestController extends Controller
     /** Everything except the questions themselves, which are large. */
     private const LIST_COLUMNS = [
         'id', 'title', 'title_bn', 'slug', 'exam_slug', 'type', 'duration_minutes', 'total_marks', 'pass_marks', 'negative_marking',
-        'total_questions', 'syllabus', 'difficulty', 'starts_at', 'ends_at', 'attempts_count', 'created_at',
+        'total_questions', 'syllabus', 'difficulty', 'starts_at', 'ends_at', 'attempts_count', 'created_at', 'is_pro',
     ];
 
     /**
@@ -24,13 +24,14 @@ class ModelTestController extends Controller
     {
         $exam = $request->query('exam');
         $query = ModelTest::query()->published();
+        $user = $request->user('sanctum');
 
         if ($exam && $exam !== 'all') {
             $query->where('exam_slug', $exam);
         }
 
         // The questions themselves are large and only needed when a test is opened.
-        $tests = $query->orderBy('created_at', 'desc')->get(self::LIST_COLUMNS)->map(function (ModelTest $test): array {
+        $tests = $query->orderByDesc('is_pro')->orderBy('created_at', 'desc')->get(self::LIST_COLUMNS)->map(function (ModelTest $test) use ($user): array {
             return [
                 'id' => $test->slug ?: (string) $test->id,
                 'db_id' => $test->id,
@@ -55,6 +56,8 @@ class ModelTestController extends Controller
                 'attempts_count' => $test->attempts_count,
                 'starts_at' => $test->starts_at?->toIso8601String(),
                 'ends_at' => $test->ends_at?->toIso8601String(),
+                'is_pro' => $test->is_pro,
+                'locked' => ! $test->isOpenTo($user),
             ];
         });
 
@@ -66,9 +69,13 @@ class ModelTestController extends Controller
     /**
      * Get one model test with all its questions.
      */
-    public function show(string $id): JsonResponse
+    public function show(Request $request, string $id): JsonResponse
     {
         $test = ModelTest::where('slug', $id)->orWhere('id', $id)->firstOrFail();
+
+        if (! $test->isOpenTo($request->user('sanctum'))) {
+            return self::proNeeded($request);
+        }
 
         $questions = $test->questions_data ?? [];
 
@@ -92,6 +99,7 @@ class ModelTestController extends Controller
                 'attempts_count' => $test->attempts_count,
                 'starts_at' => $test->starts_at?->toIso8601String(),
                 'ends_at' => $test->ends_at?->toIso8601String(),
+                'is_pro' => $test->is_pro,
             ],
             'questions' => $questions,
         ]);
@@ -103,6 +111,11 @@ class ModelTestController extends Controller
     public function submit(Request $request, string $id): JsonResponse
     {
         $test = ModelTest::where('slug', $id)->orWhere('id', $id)->firstOrFail();
+
+        if (! $test->isOpenTo($request->user('sanctum'))) {
+            return self::proNeeded($request);
+        }
+
         ModelTest::withoutTimestamps(fn () => $test->increment('attempts_count'));
 
         $userAnswers = $request->input('answers', []);
@@ -226,5 +239,15 @@ class ModelTestController extends Controller
                 'review' => $detailedReview,
             ],
         ]);
+    }
+
+    /**
+     * A Pro test asked for by a guest (401) or a student without Pro (402).
+     */
+    private static function proNeeded(Request $request): JsonResponse
+    {
+        return $request->user('sanctum')
+            ? response()->json(['message' => 'Pro needed.', 'pro' => true], 402)
+            : response()->json(['message' => 'Log in to open this test.', 'pro' => true], 401);
     }
 }

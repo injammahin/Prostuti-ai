@@ -21,6 +21,7 @@ import {
 import { faBookmark as faBookmarkOutline } from "@fortawesome/free-regular-svg-icons"
 import { Button } from "@/components/ui/button"
 import { PageHeader, HeroCard } from "@/components/shared"
+import { ProBanner } from "@/components/ProNudge"
 import { SubjectIcon, subjectAccent } from "@/components/SubjectIcon"
 import AskAiSheet from "@/components/AskAiSheet"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
@@ -194,6 +195,8 @@ export default function QuestionBank() {
           )}
           className="mb-0 md:mb-0"
         />
+
+        <ProBanner place="question-bank" />
 
         {/* Exam filter pills */}
         <div className="no-scrollbar -mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 md:mx-0 md:flex-wrap md:px-0">

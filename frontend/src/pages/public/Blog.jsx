@@ -5,6 +5,7 @@ import { faMagnifyingGlass, faXmark, faNewspaper, faRotateRight } from "@fortawe
 import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import { Crumbs, PageHeader, EmptyState } from "@/components/shared"
+import { ProBanner } from "@/components/ProNudge"
 import { useApi } from "@/lib/use-api"
 import { blogApi } from "@/lib/api"
 import { useApp } from "@/lib/app-context"
@@ -54,6 +55,8 @@ export default function Blog() {
         title={L("BCS & Government Job Preparation Blog", "বিসিএস ও সরকারি চাকরির প্রস্তুতি ব্লগ")}
         subtitle={L("Guides, syllabus breakdowns and exam strategy for BCS and govt job exams.", "বিসিএস ও সরকারি চাকরির পরীক্ষার প্রস্তুতি গাইড, সিলেবাস ও কৌশল।")}
       />
+
+      <ProBanner place="blog" className="mb-4" />
 
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <div className="no-scrollbar -mx-4 flex gap-1.5 overflow-x-auto px-4 md:mx-0 md:px-0">

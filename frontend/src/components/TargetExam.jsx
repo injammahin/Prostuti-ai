@@ -15,6 +15,7 @@ import { useApp } from "@/lib/app-context"
 import { TARGET_SUBJECTS } from "@/lib/bcs-target"
 import { IMPORTANCE_LABEL, importanceOf } from "@/lib/bcs-target-forecast"
 import { cn } from "@/lib/utils"
+import { trackPro } from "@/lib/pro-track"
 
 /** Marks lost for each wrong answer, as in the BCS preliminary. */
 export const NEGATIVE = 0.5
@@ -138,7 +139,7 @@ export function AiHelp({ q }) {
               <FontAwesomeIcon icon={busy && intent === id ? faSpinner : icon} spin={busy && intent === id} /> <span className="bn">{label}</span>
             </button>
           ) : (
-            <Link key={id} to="/app/pro" className={look}>
+            <Link key={id} to="/app/pro" className={look} onClick={() => trackPro("ai_pro_click", { button: id })}>
               <FontAwesomeIcon icon={faCrown} className="text-indigo-500" /> <span className="bn">{label}</span>
               <span className="rounded-full bg-indigo-500 px-1.5 text-[10px] font-bold text-white">Pro</span>
             </Link>

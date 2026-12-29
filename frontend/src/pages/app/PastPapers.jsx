@@ -6,6 +6,7 @@ import { faCircleCheck as faCircleCheckSolid, faBookOpen, faStopwatch, faFileLin
 import { examLink, paperStatus } from "@/lib/papers"
 import { Button } from "@/components/ui/button"
 import { PageHeader, HeroCard } from "@/components/shared"
+import { ProBanner } from "@/components/ProNudge"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
@@ -87,6 +88,8 @@ export default function PastPapers() {
         }
         className="mb-0 md:mb-0"
       />
+
+      {isBcs && <ProBanner place="bcs-papers" />}
 
       {latest && (
         <HeroCard className="p-4 md:p-6">

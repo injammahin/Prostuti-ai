@@ -68,6 +68,19 @@ const BlogPost = p(() => import("@/pages/public/BlogPost"))
 const NoticeBoard = p(() => import("@/pages/public/NoticeBoard"))
 const NoticePage = p(() => import("@/pages/public/NoticePage"))
 const ServerPage = p(() => import("@/pages/public/ServerPage"))
+const LazyProCard = lazy(() => import("@/components/ProNudge").then((m) => ({ default: m.ProCard })))
+/** A Laravel page with the Pro card under its content (BCS papers, current affairs, model tests). */
+function ServerProPage({ place }) {
+  return (
+    <ServerPage>
+      <Suspense fallback={null}>
+        <div className="no-print mx-auto max-w-4xl px-4 pb-10">
+          <LazyProCard place={place} />
+        </div>
+      </Suspense>
+    </ServerPage>
+  )
+}
 const AbroadPage = p(() => import("@/pages/public/AbroadPage"), /^\/study-abroad/)
 const AdmissionHub = p(() => import("@/pages/public/AdmissionHub"), /^\/admission$/)
 const DuLanding = p(() => import("@/pages/public/DuLanding"), /^\/admission\/[^/]+$/)
@@ -309,19 +322,19 @@ function AppRoutes() {
           <Route path="live-exam/:slug" element={<LiveExamDetail />} />
           <Route path="contact" element={<ServerPage />} />
           <Route path="questions/*" element={<ServerPage />} />
-          <Route path="current-affairs" element={<ServerPage />} />
-          <Route path="current-affairs/*" element={<ServerPage />} />
+          <Route path="current-affairs" element={<ServerProPage place="current-affairs" />} />
+          <Route path="current-affairs/*" element={<ServerProPage place="current-affairs" />} />
           <Route path="calendar" element={<Calendar />} />
           <Route path="exams" element={<Exams />} />
           <Route path="exams/:slug" element={<ExamDetail />} />
           <Route path="blog" element={<Blog />} />
           <Route path="blog/:slug" element={<BlogPost />} />
-          <Route path="bcs" element={<ServerPage />} />
-          <Route path="bcs/*" element={<ServerPage />} />
+          <Route path="bcs" element={<ServerProPage place="bcs" />} />
+          <Route path="bcs/*" element={<ServerProPage place="bcs-paper" />} />
           <Route path="ntrca" element={<ServerPage />} />
           <Route path="primary-teacher" element={<ServerPage />} />
           <Route path="bank-jobs" element={<ServerPage />} />
-          <Route path="model-tests" element={<ServerPage />} />
+          <Route path="model-tests" element={<ServerProPage place="model-tests" />} />
           <Route path="holidays-2027" element={<ServerPage />} />
           <Route path="calendar-2027" element={<ServerPage />} />
           <Route path="ajker-tarikh" element={<ServerPage />} />

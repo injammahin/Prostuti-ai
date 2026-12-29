@@ -27,6 +27,7 @@ import { Icon } from "@/components/icon"
 import Illustration from "@/components/Illustration"
 import CountUp from "@/components/CountUp"
 import ReviewsSlider from "@/components/ReviewsSlider"
+import { ProCard } from "@/components/ProNudge"
 import { cn } from "@/lib/utils"
 import { exams, notices, QUESTION_COUNT } from "@/lib/data"
 import { daysUntil, keyDate, noticeTitle, relDays } from "@/lib/format"
@@ -212,6 +213,11 @@ export default function Landing() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Pro for the 52nd Special BCS */}
+      <section className="mx-auto max-w-6xl px-4 pt-10 md:pt-14">
+        <ProCard place="home" />
       </section>
 
       {/* Previous BCS papers */}

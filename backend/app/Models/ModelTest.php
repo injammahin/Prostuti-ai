@@ -20,6 +20,7 @@ class ModelTest extends Model
         'negative_marking' => 'decimal:2',
         'starts_at' => 'datetime',
         'ends_at' => 'datetime',
+        'is_pro' => 'boolean',
     ];
 
     public function exam(): BelongsTo
@@ -35,6 +36,12 @@ class ModelTest extends Model
             'primary' => 'primary-teacher',
             default => $this->exam_slug,
         };
+    }
+
+    /** A Pro test opens only for Pro students (and admins). */
+    public function isOpenTo(?User $user): bool
+    {
+        return ! $this->is_pro || ($user?->isPro() ?? false);
     }
 
     public function scopePublished($query)

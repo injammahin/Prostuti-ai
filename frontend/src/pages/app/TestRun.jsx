@@ -14,7 +14,8 @@ import {
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet"
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog"
-import { Pill } from "@/components/shared"
+import { PageHeader, Pill } from "@/components/shared"
+import ProLocked from "@/components/ProLocked"
 import { Option } from "@/pages/app/Session"
 import { modelTestsApi } from "@/lib/api"
 import { examOfTest } from "@/lib/exam-tests"
@@ -63,6 +64,7 @@ export default function TestRun() {
   const [confirm, setConfirm] = useState(false)
   const [exit, setExit] = useState(false)
   const [restored, setRestored] = useState(false)
+  const [proNeeded, setProNeeded] = useState(false)
 
   // Keep progress after every change, so leaving the page by mistake loses nothing.
   useEffect(() => {
@@ -96,8 +98,9 @@ export default function TestRun() {
           setRestored(true)
         }
       })
-      .catch(() => {
-        /* the "could not load" message below is shown */
+      .catch((e) => {
+        // A Pro test for a guest (401) or a student without Pro (402): show what Pro opens instead.
+        if (mounted && (e?.status === 401 || e?.status === 402)) setProNeeded(true)
       })
       .finally(() => {
         if (mounted) setLoading(false)
@@ -150,6 +153,14 @@ export default function TestRun() {
   }
 
   const q = qs[idx] || qs[0]
+  if (!q && proNeeded) {
+    return (
+      <div className="space-y-4 pb-12">
+        <PageHeader back="/app/model-test" title={L("Pro model test", "Pro মডেল টেস্ট")} subtitle={L("52nd Special BCS", "৫২তম বিশেষ বিসিএস")} />
+        <ProLocked />
+      </div>
+    )
+  }
   if (!q) {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 px-4 text-center">

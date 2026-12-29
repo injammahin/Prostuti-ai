@@ -20,6 +20,8 @@ import {
   faBolt,
   faCheck,
   faRotateRight,
+  faCrown,
+  faLock,
 } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import {
@@ -38,6 +40,7 @@ import { exams } from "@/lib/data"
 import { examOfTest, testsForExam } from "@/lib/exam-tests"
 import { examName } from "@/lib/format"
 import { cn } from "@/lib/utils"
+import { trackPro } from "@/lib/pro-track"
 
 const iconMap = {
   "bcs-general": faLandmark,
@@ -47,6 +50,76 @@ const iconMap = {
   nsi: faLandmark,
   petrobangla: faFlask,
   math: faCalculator,
+}
+
+/** The 10 Pro model tests (52nd special BCS), shown above everything else. */
+function ProTests({ tests }) {
+  const { L, num, isPro } = useApp()
+  if (tests.length === 0) return null
+
+  return (
+    <section className="relative isolate overflow-hidden rounded-3xl border border-indigo-300/60 p-4 md:p-6 dark:border-indigo-500/30">
+      <span aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-br from-indigo-50 via-white to-violet-100/70 dark:from-indigo-950/60 dark:via-card dark:to-violet-950/40" />
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div className="min-w-0">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-3 py-1 text-xs font-bold text-white shadow-sm">
+            <FontAwesomeIcon icon={faCrown} className="text-[0.65rem]" /> {L("Pro · 52nd Special BCS", "Pro · ৫২তম বিশেষ বিসিএস")}
+          </span>
+          <h2 className="bn mt-2 text-lg font-extrabold leading-snug md:text-xl">
+            {L(`${tests.length} special model tests from our BCS analysis`, `আমাদের বিসিএস বিশ্লেষণ থেকে ${num(tests.length)}টি স্পেশাল মডেল টেস্ট`)}
+          </h2>
+          <p className="bn mt-1 text-sm text-muted-foreground">
+            {L(
+              "200 questions each, picked by how often each topic came in the 10th–50th BCS. Past BCS questions and new ones, mixed.",
+              "প্রতিটিতে ২০০ প্রশ্ন, ১০ম থেকে ৫০তম বিসিএসে কোন টপিক কতবার এসেছে তা দেখে বাছাই করা। বিগত বিসিএসের প্রশ্ন আর নতুন প্রশ্ন মিলিয়ে।"
+            )}
+          </p>
+        </div>
+        {!isPro && (
+          <Button asChild className="h-11 shrink-0 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-5 font-bold text-white shadow-md shadow-indigo-500/25 hover:from-indigo-600 hover:to-violet-600">
+            <Link to="/app/pro" onClick={() => trackPro("model_test_pro_click", { place: "unlock-all" })}>
+              <FontAwesomeIcon icon={faCrown} /> {L("Unlock all — ৳49", `সব খুলুন — ৳${num(49)}`)}
+            </Link>
+          </Button>
+        )}
+      </div>
+
+      <div className="-mx-4 mt-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+        {tests.map((test, index) => {
+          const locked = !isPro
+          return (
+            <div key={test.id} className="flex w-[82%] shrink-0 snap-start flex-col justify-between rounded-2xl border border-indigo-200 bg-white/90 p-4 shadow-sm sm:w-auto dark:border-indigo-500/25 dark:bg-card">
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 text-sm font-extrabold text-white">{num(index + 1)}</span>
+                  <span className="text-xs font-medium text-muted-foreground">
+                    {num(test.questions_count)} {L("questions", "প্রশ্ন")} · {L("2 hours", "২ ঘণ্টা")} · -{num(test.negative)}
+                  </span>
+                </div>
+                <h3 className="bn mt-3 text-[0.95rem] leading-snug font-bold">{L(test.title, test.title_bn)}</h3>
+              </div>
+              <Button
+                asChild
+                size="sm"
+                className={cn(
+                  "mt-4 h-10 rounded-full font-semibold",
+                  locked ? "bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:bg-indigo-500/15 dark:text-indigo-200" : "bg-indigo-600 text-white hover:bg-indigo-700"
+                )}
+              >
+                <Link
+                  to={locked ? "/app/pro" : `/app/model-test/run?test=${test.id}`}
+                  onClick={() => trackPro("model_test_pro_click", { test: test.slug || test.id, locked: locked ? "yes" : "no" })}
+                >
+                  <FontAwesomeIcon icon={locked ? faLock : faPlay} className="text-[10px]" />
+                  {locked ? L("Pro only — unlock", "শুধু Pro — খুলুন") : L("Start test", "পরীক্ষা শুরু")}
+                </Link>
+              </Button>
+            </div>
+          )
+        })}
+      </div>
+    </section>
+  )
 }
 
 export default function ModelTests() {
@@ -71,7 +144,8 @@ export default function ModelTests() {
 
   const allTests = useMemo(() => data?.model_tests ?? [], [data])
 
-  const tests = useMemo(() => testsForExam(allTests, mainExam), [allTests, mainExam])
+  const proTests = useMemo(() => allTests.filter((t) => t.is_pro), [allTests])
+  const tests = useMemo(() => testsForExam(allTests.filter((t) => !t.is_pro), mainExam), [allTests, mainExam])
   const bcsFeatured = tests.find((t) => t.type === "full") || tests[0]
   const examHistory = history.filter((h) => (h.examSlug || "bcs-general") === mainExam)
 
@@ -84,6 +158,8 @@ export default function ModelTests() {
           `${examInfo.nameBn}: আসল সময় ও নেগেটিভ মার্কিংসহ মডেল টেস্ট।`
         )}
       />
+
+      <ProTests tests={proTests} />
 
       {/* Featured Model Test */}
       {bcsFeatured && (

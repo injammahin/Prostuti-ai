@@ -9,6 +9,7 @@ import { authApi, proApi } from "@/lib/api"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
+import { trackPro } from "@/lib/pro-track"
 
 const FEATURES = [
   ["All 103 topics of the 52nd BCS Target, full notes", "৫২তম বিসিএস টার্গেটের সব ১০৩টি টপিকের পূর্ণ নোট"],
@@ -53,6 +54,8 @@ export default function ProPlan() {
     if (!isGuest) load()
   }, [isGuest, load])
 
+  useEffect(() => trackPro("pro_page_view", {}, { once: true }), [])
+
   // While a payment is being checked, look again every 10 seconds so Pro shows the moment the SMS arrives.
   const waiting = info?.payments?.some((p) => p.status === "pending")
   useEffect(() => {
@@ -73,12 +76,14 @@ export default function ProPlan() {
     setSending(true)
     try {
       const res = await proApi.claim({ trx_id: trxId.trim(), sender: sender.trim() || undefined })
+      trackPro("pro_submit", { trx: trxId.trim().toUpperCase(), result: res.is_pro ? "pro_on" : res.already ? "already" : res.status })
       setTrxId("")
       setFormOpen(false)
       if (res.already) toast.info(L("You already sent this TrxID. We are checking it.", "আপনি এই TrxID আগেই জমা দিয়েছেন। যাচাই চলছে।"))
       else if (res.is_pro) toast.success(L("Pro is on. Enjoy!", "Pro চালু হয়েছে। শুভকামনা!"))
       load()
     } catch (err) {
+      trackPro("pro_submit_error", { trx: trxId.trim().toUpperCase(), reason: String(err.message || "").slice(0, 100) })
       toast.error(err.message || L("Could not send. Try again.", "জমা দেওয়া যায়নি। আবার চেষ্টা করুন।"))
     } finally {
       setSending(false)
@@ -89,6 +94,7 @@ export default function ProPlan() {
     try {
       const text = await navigator.clipboard.readText()
       const found = trxIdFrom(text)
+      trackPro("pro_paste", { found: found ? "yes" : "no" })
       if (found) setTrxId(found)
       else toast.error(L("Copy the TrxID from the bKash message first.", "আগে bKash-এর মেসেজ থেকে TrxID কপি করুন।"))
     } catch {
@@ -98,6 +104,7 @@ export default function ProPlan() {
 
   const copyNumber = () => {
     navigator.clipboard?.writeText(info.number)
+    trackPro("pro_copy_number")
     toast.success(L("Number copied", "নম্বর কপি হয়েছে"))
   }
 
@@ -323,7 +330,7 @@ function BkashQr() {
       <img src="/bkash-qr.png" alt={L("bKash QR code", "bKash QR কোড")} width="190" height="233" onError={() => setShown(false)} className="w-48 shrink-0 rounded-xl bg-white object-contain" />
       <div className="bn space-y-2 text-center text-sm text-muted-foreground sm:text-left">
         <p>{L("Or scan this QR in the bKash app. On a phone, save it and choose it from the gallery in bKash's scanner.", "অথবা bKash অ্যাপে এই QR স্ক্যান করুন। মোবাইলে থাকলে QR সেভ করে bKash-এর স্ক্যানারে গ্যালারি থেকে বেছে নিন।")}</p>
-        <a href="/bkash-qr.png" download="bd3schools-bkash-qr.png" className="inline-flex h-10 items-center gap-2 rounded-full border-2 border-[#e2136e]/40 px-4 font-semibold text-[#c2105e] hover:bg-[#e2136e]/8 dark:text-pink-300">
+        <a href="/bkash-qr.png" download="bd3schools-bkash-qr.png" onClick={() => trackPro("pro_qr_download")} className="inline-flex h-10 items-center gap-2 rounded-full border-2 border-[#e2136e]/40 px-4 font-semibold text-[#c2105e] hover:bg-[#e2136e]/8 dark:text-pink-300">
           <FontAwesomeIcon icon={faDownload} /> {L("Save QR", "QR ডাউনলোড")}
         </a>
       </div>

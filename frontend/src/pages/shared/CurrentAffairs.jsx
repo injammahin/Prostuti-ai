@@ -2,6 +2,7 @@ import { useState } from "react"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faEarthAsia, faArrowUpRightFromSquare, faEye, faEyeSlash } from "@fortawesome/free-solid-svg-icons"
 import { PageHeader, EmptyState } from "@/components/shared"
+import { ProBanner } from "@/components/ProNudge"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { currentAffairsApi } from "@/lib/api"
@@ -30,6 +31,8 @@ export default function CurrentAffairs() {
         title={L("Weekly current affairs", "সাপ্তাহিক সাম্প্রতিক বিষয়াবলি")}
         subtitle={L("National and international, as questions with answers. New every Sunday.", "জাতীয় ও আন্তর্জাতিক, প্রশ্নোত্তর আকারে। প্রতি রবিবার নতুন।")}
       />
+
+      <ProBanner place="app-current-affairs" className="mb-3" />
 
       {weeks.length > 0 && (
         <div className="-mx-4 mb-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">

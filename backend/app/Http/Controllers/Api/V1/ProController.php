@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Api\V1;
 
 use App\Http\Controllers\Controller;
+use App\Models\ProEvent;
 use App\Models\ProPayment;
 use App\Services\BkashPayments;
 use Illuminate\Http\JsonResponse;
@@ -80,5 +81,34 @@ class ProController extends Controller
         $sms = $this->payments->recordSms(mb_substr($text, 0, 2000));
 
         return response($sms ? 'ok' : 'ignored');
+    }
+
+    /**
+     * Log one thing a visitor did around Pro (popup, "Get Pro" clicks, locked pages) for the admin's activity log.
+     */
+    public function event(Request $request): JsonResponse
+    {
+        $data = $request->validate([
+            'event' => ['required', 'string', 'regex:/^[a-z0-9_]{2,40}$/'],
+            'meta' => ['nullable', 'array', 'max:10'],
+            'path' => ['nullable', 'string', 'max:255'],
+        ]);
+
+        $meta = collect($data['meta'] ?? [])
+            ->filter(fn ($value, $key): bool => is_string($key) && is_scalar($value))
+            ->map(fn ($value): string => mb_substr((string) $value, 0, 120))
+            ->all();
+
+        ProEvent::query()->create([
+            'user_id' => $request->user('sanctum')?->id,
+            'visitor_id' => mb_substr((string) $request->header('X-Visitor-Id'), 0, 64) ?: null,
+            'event' => $data['event'],
+            'place' => isset($meta['place']) ? mb_substr($meta['place'], 0, 60) : null,
+            'meta' => $meta ?: null,
+            'path' => $data['path'] ?? null,
+            'device' => preg_match('/Mobile|Android|iPhone|iPad/i', (string) $request->userAgent()) ? 'mobile' : 'desktop',
+        ]);
+
+        return response()->json(['ok' => true]);
     }
 }

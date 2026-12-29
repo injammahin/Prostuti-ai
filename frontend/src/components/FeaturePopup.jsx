@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faArrowRight, faCheck, faWandMagicSparkles, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { isBusy } from "@/components/Feedback"
+import { proPopupDue } from "@/components/ProPopup"
 import { useApp } from "@/lib/app-context"
 import { loadSettings } from "@/lib/site-settings"
 
@@ -20,7 +21,7 @@ function alreadySeen(id) {
 
 /** The "what's new" popup the admin writes in Site settings. Portal only, and once per browser for each title. */
 export default function FeaturePopup() {
-  const { L } = useApp()
+  const { L, isPro } = useApp()
   const { pathname } = useLocation()
   const [popup, setPopup] = useState(null)
   const [open, setOpen] = useState(false)
@@ -34,13 +35,14 @@ export default function FeaturePopup() {
   }, [])
 
   useEffect(() => {
-    if (!popup || !allowed || alreadySeen(popup.id)) return
+    // Only one popup at a time: while the Pro popup is due for this visit, this one waits for a later visit.
+    if (!popup || !allowed || alreadySeen(popup.id) || (!isPro && proPopupDue())) return
     const timer = setTimeout(() => {
       localStorage.setItem(seenKey(popup.id), "1") // counted as soon as it is shown, however it is closed
       setOpen(true)
     }, SHOW_AFTER_MS)
     return () => clearTimeout(timer)
-  }, [popup, allowed])
+  }, [popup, allowed, isPro])
 
   if (!popup) return null
 

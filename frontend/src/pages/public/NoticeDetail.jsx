@@ -17,6 +17,7 @@ import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
 import { Crumbs, NoticeCard, NoticeTypePill, PageHeader, Panel } from "@/components/shared"
 import ShareButtons from "@/components/ShareButtons"
+import { ProCard } from "@/components/ProNudge"
 import ReportDialog from "@/components/ReportDialog"
 import EligibilityDialog from "@/components/EligibilityDialog"
 import { notices, exams } from "@/lib/data"
@@ -267,6 +268,8 @@ export default function NoticeDetail({ inApp = false, base: portalBase }) {
           </p>
         </aside>
       </div>
+
+      {!portalBase && <ProCard place={inApp ? "app-notice-detail" : "notice-detail"} className="mt-6" />}
 
       <ShareButtons title={noticeTitle(n)} path={`/notices/${n.slug}`} className="mt-6" />
 

@@ -1,3 +1,4 @@
+import { useEffect } from "react"
 import { Link, Navigate, useParams } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
@@ -15,6 +16,7 @@ import ShareButtons from "@/components/ShareButtons"
 import { PostCard } from "@/components/BlogCards"
 import PrepSignIn from "@/components/PrepSignIn"
 import BlogNextSteps from "@/components/BlogNextSteps"
+import { trackPro } from "@/lib/pro-track"
 
 function fileSize(bytes) {
   if (!bytes) return ""
@@ -30,6 +32,16 @@ export default function BlogPost() {
 
 function Article({ slug }) {
   const { L, num, fmtDate } = useApp()
+
+  // Clicks on the Pro box links inside the article, for the admin's Pro activity log.
+  useEffect(() => {
+    const onClick = (event) => {
+      const link = event.target.closest?.(".article .pro-box a, .article a[href^='/app/pro']")
+      if (link) trackPro("blog_pro_click", { place: slug, to: link.getAttribute("href") })
+    }
+    document.addEventListener("click", onClick, true)
+    return () => document.removeEventListener("click", onClick, true)
+  }, [slug])
   const { data, error, loading, reload } = useApi(() => blogApi.show(slug), [slug], { key: `blog-${slug}` })
   const post = data?.data
   const related = data?.related ?? []

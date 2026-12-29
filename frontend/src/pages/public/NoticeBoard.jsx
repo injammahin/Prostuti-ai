@@ -5,6 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCalculator, faMagnifyingGlass, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { EmptyState, NoticeCard } from "@/components/shared"
 import { Input } from "@/components/ui/input"
+import { ProBanner } from "@/components/ProNudge"
 import { notices } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
 import { useNoticesVersion } from "@/lib/notices-store"
@@ -26,6 +27,7 @@ export default function NoticeBoard() {
   return (
     <>
       <div className="mx-auto max-w-3xl px-4 pt-6">
+        <ProBanner place="notices" className="mb-3" />
         <div className="relative">
           <FontAwesomeIcon icon={faMagnifyingGlass} className="absolute top-1/2 left-3.5 -translate-y-1/2 text-sm text-muted-foreground" />
           <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder={L("Search circulars, organisations…", "বিজ্ঞপ্তি বা প্রতিষ্ঠান খুঁজুন…")} className="h-11 rounded-full bg-card pl-10 text-base md:text-sm" aria-label="Search notices" />

@@ -151,17 +151,39 @@ class Post extends Model
     public function renderedBody(): string
     {
         $section = 0;
+        $boxes = [];
 
-        $html = RichContentRenderer::make($this->body)
-            ->fileAttachmentsDisk('public')
-            ->fileAttachmentsVisibility('public')
-            ->toHtml();
+        // The editor has no boxes, so a Pro box (<div class="pro-box"> … <div class="pro-cta">links</div></div>) is taken out,
+        // its inside cleaned like the rest, and put back in its frame.
+        $body = (string) preg_replace_callback('#<div class="pro-box">(.*?)<div class="pro-cta">(.*?)</div>\s*</div>#s', function (array $match) use (&$boxes): string {
+            $links = preg_replace('#^<p>|</p>$#', '', trim(self::clean('<p>'.$match[2].'</p>')));
+            $boxes[] = '<div class="pro-box">'.self::clean($match[1]).'<div class="pro-cta">'.$links.'</div></div>';
+
+            return '<p>%%PRO-BOX-'.(count($boxes) - 1).'%%</p>';
+        }, (string) $this->body);
+
+        $html = self::clean($body);
+
+        foreach ($boxes as $index => $box) {
+            $html = str_replace("<p>%%PRO-BOX-{$index}%%</p>", $box, $html);
+        }
 
         return (string) preg_replace_callback('/<h2(?=[\s>])/', function () use (&$section): string {
             $section++;
 
             return "<h2 id=\"s{$section}\"";
         }, $html);
+    }
+
+    /**
+     * Article HTML as the editor would show it: unsupported tags (scripts, styles) are dropped.
+     */
+    private static function clean(string $html): string
+    {
+        return RichContentRenderer::make($html)
+            ->fileAttachmentsDisk('public')
+            ->fileAttachmentsVisibility('public')
+            ->toHtml();
     }
 
     /**

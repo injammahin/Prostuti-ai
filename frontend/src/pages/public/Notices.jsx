@@ -3,6 +3,7 @@ import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faMagnifyingGlass, faBell, faCalendarDays, faCircleInfo, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { Input } from "@/components/ui/input"
+import { ProBanner } from "@/components/ProNudge"
 import { Button } from "@/components/ui/button"
 import { Crumbs, NoticeCard, PageHeader, Segmented, EmptyState } from "@/components/shared"
 import { notices, exams, noticeTypes } from "@/lib/data"
@@ -59,6 +60,7 @@ export default function Notices({ inApp = false }) {
 
   const body = (
     <>
+      <ProBanner place={inApp ? "app-notices" : "notices"} className="mb-3" />
       <div className="space-y-3">
         <div className="relative">
           <FontAwesomeIcon icon={faMagnifyingGlass} className="absolute top-1/2 left-3.5 -translate-y-1/2 text-sm text-muted-foreground" />

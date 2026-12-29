@@ -1,13 +1,17 @@
-import { Link } from "react-router"
+import { Link, useLocation } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCheck, faCrown, faRightToBracket } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
 import { FREE_TOPICS, TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
+import { trackPro } from "@/lib/pro-track"
+import { useEffect } from "react"
 
 /** Shown in place of a premium 52nd BCS Target page for students without Pro. */
 export default function ProLocked() {
   const { L, num, isGuest, requireAccount } = useApp()
+  const { pathname } = useLocation()
+  useEffect(() => trackPro("locked_view", { place: pathname }, { once: true }), [pathname])
   const perks = [
     L(`Full notes of all ${TARGET_TOPIC_COUNT} topics`, `সব ${num(TARGET_TOPIC_COUNT)}টি টপিকের পূর্ণ নোট`),
     L("Important parts marked, with why they matter", "গুরুত্ব চিহ্নিত অংশ ও কেন গুরুত্বপূর্ণ"),
@@ -42,7 +46,7 @@ export default function ProLocked() {
           {L("Only ৳49 / month", `মাত্র ৳${num(49)} / মাস`)}
         </p>
         <Button asChild className="mt-4 h-12 w-full rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-6 text-base font-bold text-white shadow-lg shadow-indigo-500/30 hover:from-indigo-600 hover:to-violet-600 sm:w-auto">
-          <Link to="/app/pro">
+          <Link to="/app/pro" onClick={() => trackPro("locked_click", { place: pathname })}>
             <FontAwesomeIcon icon={faCrown} /> {L("Get Pro — bKash", "Pro নিন — bKash")}
           </Link>
         </Button>

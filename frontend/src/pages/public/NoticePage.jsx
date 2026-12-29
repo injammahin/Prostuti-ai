@@ -5,6 +5,7 @@ import { useState } from "react"
 import { toast } from "sonner"
 import EligibilityDialog from "@/components/EligibilityDialog"
 import { Button } from "@/components/ui/button"
+import { ProCard } from "@/components/ProNudge"
 import { exams, notices } from "@/lib/data"
 import { examName } from "@/lib/format"
 import { downloadIcs } from "@/lib/ics"
@@ -50,6 +51,9 @@ export default function NoticePage() {
           <EligibilityDialog open={eligibility} onOpenChange={setEligibility} notice={n} />
         </div>
       )}
+      <div className="no-print mx-auto max-w-4xl px-4 pb-10">
+        <ProCard place="notice-detail" />
+      </div>
     </ServerPage>
   )
 }

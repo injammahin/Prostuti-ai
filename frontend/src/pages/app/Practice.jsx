@@ -26,6 +26,7 @@ import {
   HeroCard,
   IconBox,
 } from "@/components/shared";
+import { ProBanner } from "@/components/ProNudge";
 import { catalogApi, statsApi } from "@/lib/api";
 import { useApi } from "@/lib/use-api";
 import { useApp } from "@/lib/app-context";
@@ -109,6 +110,8 @@ export default function Practice() {
         subtitle={L("Pick a subject, answer questions and learn the right answers.", "বিষয় বাছাই করুন, প্রশ্নের উত্তর দিন এবং সঠিক উত্তর শিখুন।")}
         className="mb-4"
       />
+
+      <ProBanner place="practice" className="mb-4" />
 
       {/* Target Exam Filter Pills */}
       <div className="no-scrollbar -mx-4 mb-4 flex gap-2 md:mb-5 overflow-x-auto px-4 md:mx-0 md:px-0">

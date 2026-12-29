@@ -106,6 +106,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('push/subscribe', [PushController::class, 'subscribe'])->middleware('throttle:20,1,push')->name('push.subscribe');
     Route::post('push/unsubscribe', [PushController::class, 'unsubscribe'])->middleware('throttle:20,1,push')->name('push.unsubscribe');
     Route::post('bkash-sms', [ProController::class, 'sms'])->middleware('throttle:60,1,bkash-sms')->name('bkash-sms');
+    Route::post('pro-events', [ProController::class, 'event'])->middleware('throttle:60,1,pro-events')->name('pro-events');
     Route::post('push/click', [PushController::class, 'click'])->middleware('throttle:60,1,push-click')->name('push.click');
 
     Route::prefix('practice/sessions')->name('practice.')->middleware('throttle:120,1,practice')->group(function () {

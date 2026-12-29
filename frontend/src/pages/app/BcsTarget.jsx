@@ -26,7 +26,7 @@ export default function BcsTarget() {
   const subject = TARGET_SUBJECTS.find((s) => s.slug === slug)
 
   useSeo({
-    title: L("52nd BCS Target — bd3schools", "৫২তম বিসিএস টার্গেট — bd3schools"),
+    title: L("52nd Special BCS Target — bd3schools", "৫২তম বিশেষ বিসিএস টার্গেট — bd3schools"),
     description: "৫২তম বিসিএস প্রিলিমিনারি সিলেবাসের ১০টি বিষয় ও সব টপিক, আগের পরীক্ষার গড় নম্বরসহ।",
   })
 
@@ -56,7 +56,7 @@ function Subjects({ done }) {
               <span className="size-1.5 rounded-full bg-glow" />
               {L("New 52nd BCS syllabus", "৫২তম বিসিএসের নতুন সিলেবাস")}
             </span>
-            <h1 className="mt-2 text-xl leading-tight font-bold md:text-3xl">{L("52nd BCS Target", "৫২তম বিসিএস টার্গেট")}</h1>
+            <h1 className="mt-2 text-xl leading-tight font-bold md:text-3xl">{L("52nd Special BCS Target", "৫২তম বিশেষ বিসিএস টার্গেট")}</h1>
             <p className="mt-1 text-sm text-white/85">
               {L(`${TARGET_SUBJECTS.length} subjects · ${TARGET_TOPIC_COUNT} topics · 200 marks`, `${num(TARGET_SUBJECTS.length)}টি বিষয় · ${num(TARGET_TOPIC_COUNT)}টি টপিক · ${num(200)} নম্বর`)}
             </p>
@@ -72,6 +72,17 @@ function Subjects({ done }) {
           />
         </div>
       </HeroCard>
+      {/* The ministry asked for a one-time special BCS (Administration and Police) in December 2026. */}
+      <Link to="/blog/52nd-special-bcs-police-admin-update" className="card block border-primary/30 bg-primary/5 p-4 text-sm hover:bg-primary/10">
+        <p className="font-bold">{L("52nd Special BCS: 700 Administration and Police posts", "৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে ৭০০ পদ")}</p>
+        <p className="mt-1 text-muted-foreground">
+          {L(
+            "Proposed pattern: 150-mark MCQ in Bangla, English, Bangladesh affairs, international affairs and mathematical reasoning (30 each), then a 50-mark intelligence test and a 100-mark viva. Focus on those five subjects here. The circular is final.",
+            "প্রস্তাবিত কাঠামো: ১৫০ নম্বরের এমসিকিউ: বাংলা, ইংরেজি, বাংলাদেশ বিষয়াবলি, আন্তর্জাতিক বিষয়াবলি ও গাণিতিক যুক্তি (প্রতিটি ৩০), এরপর ৫০ নম্বরের বুদ্ধিমত্তা পরীক্ষা ও ১০০ নম্বরের ভাইভা। এখানে ওই পাঁচটি বিষয়ে জোর দিন। চূড়ান্ত হবে বিজ্ঞপ্তি অনুযায়ী।",
+          )}
+        </p>
+        <p className="mt-2 font-semibold text-primary">{L("Read what is confirmed →", "কী নিশ্চিত, বিস্তারিত পড়ুন →")}</p>
+      </Link>
 
       <section>
         <h2 className="mb-3 text-[1.05rem] font-bold">{L("Choose a subject", "বিষয় বেছে নিন")}</h2>
@@ -110,7 +121,7 @@ function Topics({ subject, done, toggle }) {
 
   return (
     <div className="space-y-5 md:space-y-6">
-      <PageHeader back="/app/bcs-target" title={L(subject.name, subject.nameBn)} subtitle={L("52nd BCS Target", "৫২তম বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
+      <PageHeader back="/app/bcs-target" title={L(subject.name, subject.nameBn)} subtitle={L("52nd Special BCS Target", "৫২তম বিশেষ বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
 
       <div className="card relative isolate overflow-hidden p-4 md:p-6">
         <span aria-hidden className={cn("pointer-events-none absolute -top-16 -right-10 -z-10 size-56 rounded-full blur-3xl", accent.glow)} />

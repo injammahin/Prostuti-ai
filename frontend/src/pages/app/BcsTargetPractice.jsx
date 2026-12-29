@@ -21,13 +21,13 @@ export default function BcsTargetPractice() {
   const [size, setSize] = useState(10)
   const [session, setSession] = useState(null)
 
-  useSeo({ title: topic ? `${topic.nameBn}: প্র্যাকটিস — ৫২তম বিসিএস টার্গেট` : "৫২তম বিসিএস টার্গেট" })
+  useSeo({ title: topic ? `${topic.nameBn}: প্র্যাকটিস — ৫২তম বিশেষ বিসিএস টার্গেট` : "৫২তম বিশেষ বিসিএস টার্গেট" })
 
   if (!topic) return <Navigate to={subject ? `/app/bcs-target/${subject.slug}` : "/app/bcs-target"} replace />
   if (locked) {
     return (
       <div className="mx-auto max-w-3xl space-y-4 pb-12 md:space-y-5">
-        <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={L("52nd BCS Target", "৫২তম বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
+        <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={L("52nd Special BCS Target", "৫২তম বিশেষ বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
         <TargetLocked />
       </div>
     )

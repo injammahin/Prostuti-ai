@@ -32,13 +32,13 @@ export default function BcsTargetTopic() {
   const [part, setPart] = useState("all")
   const quiz = useQuestionState()
 
-  useSeo({ title: topic ? `${topic.nameBn} — ৫২তম বিসিএস টার্গেট` : "৫২তম বিসিএস টার্গেট", description: notes?.intro })
+  useSeo({ title: topic ? `${topic.nameBn} — ৫২তম বিশেষ বিসিএস টার্গেট` : "৫২তম বিশেষ বিসিএস টার্গেট", description: notes?.intro })
 
   if (!topic) return <Navigate to={subject ? `/app/bcs-target/${subject.slug}` : "/app/bcs-target"} replace />
   if (locked) {
     return (
       <div className="space-y-4 pb-12 md:space-y-5">
-        <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={L("52nd BCS Target", "৫২তম বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
+        <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={L("52nd Special BCS Target", "৫২তম বিশেষ বিসিএস টার্গেট")} className="mb-4 md:mb-5" />
         <TargetLocked />
       </div>
     )
@@ -59,7 +59,7 @@ export default function BcsTargetTopic() {
 
   return (
     <div className="space-y-4 pb-12 md:space-y-5">
-      <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={`${L("52nd BCS Target", "৫২তম বিসিএস টার্গেট")} · ${L(subject.name, subject.nameBn)}`} className="mb-4 md:mb-5" />
+      <PageHeader back={`/app/bcs-target/${subject.slug}`} title={L(topic.name, topic.nameBn)} subtitle={`${L("52nd Special BCS Target", "৫২তম বিশেষ বিসিএস টার্গেট")} · ${L(subject.name, subject.nameBn)}`} className="mb-4 md:mb-5" />
 
       <div className="card relative isolate overflow-hidden p-4 md:p-6">
         <span aria-hidden className={cn("pointer-events-none absolute -top-16 -right-10 -z-10 size-56 rounded-full blur-3xl", accent.glow)} />

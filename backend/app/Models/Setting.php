@@ -36,17 +36,26 @@ class Setting extends Model
         'review_prompt_round' => 1,
         // The "what's new" popup in the portal. Each visitor sees a given title once.
         'feature_popup_enabled' => true,
-        'feature_popup_badge' => 'নতুন ফিচার',
-        'feature_popup_title' => '৫২তম বিসিএস টার্গেট এখন bd3schools-এ',
-        'feature_popup_text' => 'প্রিলির ১০টি বিষয় টপিক ধরে সাজানো। আগে ছোট নোট পড়ুন, তারপর ওই টপিক থেকেই আসা বিগত বিসিএসের প্রশ্নে অনুশীলন করুন।',
+        ...self::SPECIAL_BCS_POPUP,
+    ];
+
+    /**
+     * The popup announcing the 52nd Special BCS (also written to the database by a migration).
+     *
+     * @var array<string, mixed>
+     */
+    public const SPECIAL_BCS_POPUP = [
+        'feature_popup_badge' => '',
+        'feature_popup_title' => '৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে ৭০০ পদ',
+        'feature_popup_text' => 'জনপ্রশাসন মন্ত্রণালয় পিএসসিকে বিশেষ বিসিএসের বিজ্ঞপ্তি দিতে বলেছে। পরীক্ষা হবে ৩০০ নম্বরের। কী নিশ্চিত আর কী গুঞ্জন, সব এক জায়গায়।',
         'feature_popup_points' => [
-            '১০০টির বেশি টপিকের গোছানো নোট, ছক ও সূত্র',
-            'টপিক ধরে সাজানো ৫,০০০-এর বেশি বিগত বিসিএস প্রশ্ন, উত্তরসহ',
-            'গণিত ও মানসিক দক্ষতার ধাপে ধাপে সমাধান করা উদাহরণ',
-            'প্রতিটি বিষয়ের প্রথম ৩টি টপিক লগইন ছাড়াই ফ্রি',
+            '১৫০ নম্বরের এমসিকিউ: বাংলা, ইংরেজি, বাংলাদেশ, আন্তর্জাতিক ও গাণিতিক যুক্তি',
+            '৫০ নম্বরের বুদ্ধিমত্তা পরীক্ষা ও ১০০ নম্বরের ভাইভা',
+            'যোগ্যতা ও বয়স: বিদ্যমান বিসিএস বিধিমালা অনুযায়ী',
+            '৯০ দিনের প্রস্তুতি পরিকল্পনা ও বিষয়ভিত্তিক টার্গেট',
         ],
-        'feature_popup_button' => 'টার্গেট দেখুন',
-        'feature_popup_link' => '/app/bcs-target',
+        'feature_popup_button' => 'বিস্তারিত পড়ুন',
+        'feature_popup_link' => '/blog/52nd-special-bcs-police-admin-update',
     ];
 
     private const CACHE_KEY = 'site-settings';

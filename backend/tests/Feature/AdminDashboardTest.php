@@ -134,7 +134,7 @@ class AdminDashboardTest extends TestCase
     public function test_the_admin_can_change_and_stop_the_feature_popup(): void
     {
         $this->actingAs(User::factory()->admin()->create());
-        $first = $this->getJson(route('api.v1.settings'))->assertJsonPath('feature_popup.link', '/app/bcs-target')->json('feature_popup');
+        $first = $this->getJson(route('api.v1.settings'))->assertJsonPath('feature_popup.link', Setting::SPECIAL_BCS_POPUP['feature_popup_link'])->json('feature_popup');
 
         // A small correction keeps the id (nobody sees it again); a new title is a new popup.
         Livewire::test(SiteSettings::class)->fillForm(['feature_popup_text' => 'Corrected'])->call('save')->assertHasNoFormErrors();
@@ -156,6 +156,6 @@ class AdminDashboardTest extends TestCase
     {
         Cache::forever('site-settings', ['daily_goal' => 25]);
 
-        $this->getJson(route('api.v1.settings'))->assertOk()->assertJsonPath('daily_goal', 25)->assertJsonPath('feature_popup.link', '/app/bcs-target');
+        $this->getJson(route('api.v1.settings'))->assertOk()->assertJsonPath('daily_goal', 25)->assertJsonPath('feature_popup.link', Setting::SPECIAL_BCS_POPUP['feature_popup_link']);
     }
 }

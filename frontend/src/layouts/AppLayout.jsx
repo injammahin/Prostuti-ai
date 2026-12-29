@@ -72,7 +72,7 @@ const groups = [
       { to: "/app/model-test", key: "tests", icon: faStopwatch, badge: ["20 tests", "২০টি"] },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
-      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye },
+      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
@@ -239,9 +239,6 @@ function SideLink({ item, t, collapsed, tooltip = true }) {
         <FontAwesomeIcon icon={item.icon} className="text-[0.9rem]" />
       </span>
       <span className={cn("min-w-0 flex-1 truncate transition-opacity duration-200", collapsed && "opacity-0")}>{label}</span>
-      {item.highlight && (
-        <span className={cn("shrink-0 rounded-full bg-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-950 transition-opacity duration-200", collapsed && "opacity-0")}>{L("New", "নতুন")}</span>
-      )}
       {item.badge && (
         <span className={cn("relative shrink-0 rounded-full bg-gradient-to-r from-rose-500 to-orange-500 px-2 py-0.5 text-[10px] font-bold text-white shadow-sm shadow-rose-500/40 transition-opacity duration-200", collapsed && "opacity-0")}>
           <span className="absolute -top-0.5 -right-0.5 flex size-2"><span className="absolute inline-flex size-full animate-ping rounded-full bg-rose-400 opacity-75" /><span className="relative inline-flex size-2 rounded-full bg-rose-500" /></span>

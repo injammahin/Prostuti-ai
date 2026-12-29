@@ -17,6 +17,7 @@ class Feedback extends Model
         'page' => 'Was this page helpful?',
         'feedback' => 'Feedback button',
         'exam' => 'Rating after an exam',
+        'pro' => 'Pro review (from a Pro user)',
     ];
 
     public const CATEGORIES = [

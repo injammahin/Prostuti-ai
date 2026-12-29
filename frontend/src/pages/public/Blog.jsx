@@ -14,11 +14,15 @@ import { cn } from "@/lib/utils"
 import { LeadPost, PostCard } from "@/components/BlogCards"
 import { useSearchLog } from "@/lib/use-search-log"
 
+// Cards drawn at first; the rest come with "show more", so phones stay quick.
+const PAGE = 24
+
 export default function Blog() {
   const { L } = useApp()
   const { data, error, loading, reload } = useApi(() => blogApi.list(), [], { key: "blog" })
   const [category, setCategory] = useState("all")
   const [q, setQ] = useState("")
+  const [limit, setLimit] = useState({ key: "", n: PAGE })
 
   useSeo({
     title: "BCS Preparation Blog & Guides | বিসিএস প্রস্তুতি ব্লগ | bd3schools",
@@ -47,6 +51,10 @@ export default function Blog() {
 
   const [lead, ...rest] = list
   const filtering = category !== "all" || q.trim() !== ""
+  const fullList = filtering ? list : rest
+  const listKey = `${category}|${q.trim()}`
+  const shown = limit.key === listKey ? limit.n : PAGE
+  const shownList = fullList.slice(0, shown)
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-6 md:py-10">
@@ -119,13 +127,20 @@ export default function Blog() {
             <>
               {!filtering && lead && <LeadPost post={lead} L={L} />}
               <div className={cn("grid gap-5 sm:grid-cols-2 lg:grid-cols-3", !filtering && "mt-6")}>
-                {(filtering ? list : rest).map((p, i) => (
+                {shownList.map((p, i) => (
                   <Fragment key={p.slug}>
                     <PostCard post={p} L={L} />
                     {i % 6 === 5 && <AdSlot className="col-span-full my-2" />}
                   </Fragment>
                 ))}
               </div>
+              {shownList.length < fullList.length && (
+                <div className="mt-8 flex justify-center">
+                  <Button variant="outline" className="rounded-full px-6" onClick={() => setLimit({ key: listKey, n: shown + PAGE })}>
+                    {L("Show more articles", "আরও লেখা দেখুন")} ({fullList.length - shownList.length})
+                  </Button>
+                </div>
+              )}
             </>
           )}
         </div>

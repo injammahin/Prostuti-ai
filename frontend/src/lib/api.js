@@ -238,7 +238,7 @@ export const subscribeApi = {
 
 /** Reviews the admin chose to show on the website, with the average star rating. */
 export const reviewsApi = {
-  list: () => api("/reviews", { silent: true }),
+  list: (kind) => api(kind ? `/reviews?kind=${kind}` : "/reviews", { silent: true }),
 }
 
 export const blogApi = {

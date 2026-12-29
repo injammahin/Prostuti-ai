@@ -109,7 +109,7 @@ class TrackingController extends Controller
     {
         $validated = $request->validate([
             'kind' => ['required', Rule::in(array_keys(Feedback::KINDS))],
-            'rating' => ['nullable', 'integer', 'between:1,5', Rule::requiredIf(in_array($request->input('kind'), ['site', 'exam'], true))],
+            'rating' => ['nullable', 'integer', 'between:1,5', Rule::requiredIf(in_array($request->input('kind'), ['site', 'exam', 'pro'], true))],
             'helpful' => ['nullable', 'boolean', Rule::requiredIf($request->input('kind') === 'page')],
             'category' => ['nullable', Rule::in(array_keys(Feedback::CATEGORIES)), Rule::requiredIf($request->input('kind') === 'feedback')],
             'message' => ['nullable', 'string', 'max:2000', Rule::requiredIf($request->input('kind') === 'feedback' || $request->filled('rating')), Rule::when($request->filled('rating'), ['min:5'])],
@@ -122,6 +122,8 @@ class TrackingController extends Controller
         ]);
 
         $user = $request->user('sanctum') ?? $request->user('web');
+        // Only someone who really has Pro can review it.
+        abort_if($validated['kind'] === 'pro' && ! ($user?->isPro() ?? false), 403, 'Only Pro users can review Pro.');
         if ($this->isAutomated($request)) {
             return response()->noContent();
         }

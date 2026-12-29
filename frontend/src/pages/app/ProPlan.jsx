@@ -10,6 +10,7 @@ import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 import { trackPro } from "@/lib/pro-track"
+import ProReviews from "@/components/ProReviews"
 
 const FEATURES = [
   ["All 103 topics of the 52nd BCS Target, full notes", "৫২তম বিসিএস টার্গেটের সব ১০৩টি টপিকের পূর্ণ নোট"],
@@ -238,6 +239,8 @@ export default function ProPlan() {
           </p>
         </div>
       )}
+
+      <ProReviews />
 
       {info?.payments?.length > 0 && (
         <div className="card p-4 md:p-6">

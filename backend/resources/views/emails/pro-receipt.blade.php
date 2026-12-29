@@ -87,7 +87,7 @@
                                 <tr>
                                     <td style="padding:16px 24px;font-size:12px;line-height:1.6;color:#555555;">
                                         Pro is active until <strong style="color:#111111;">{{ $until }}</strong>.<br>
-                                        Questions? Reply to this email.
+                                        Questions? Write to <strong style="color:#111111;">{{ config('mail.support') }}</strong> or reply to this email.
                                     </td>
                                     <td align="right" style="padding:16px 24px;">
                                         <span style="display:inline-block;border:2px solid #111111;padding:6px 14px;font-size:14px;font-weight:800;letter-spacing:0.2em;color:#111111;">PAID</span>
@@ -103,7 +103,7 @@
                     </tr>
                     <tr>
                         <td style="padding:18px 8px 0;text-align:center;font-size:11px;line-height:1.6;color:#888888;">
-                            bd3schools.com · This is a computer-generated invoice and needs no signature.
+                            bd3schools.com · {{ config('mail.support') }} · This is a computer-generated invoice and needs no signature.
                         </td>
                     </tr>
                 </table>

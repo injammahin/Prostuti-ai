@@ -20,4 +20,5 @@
             </td>
         </tr>
     </table>
+    <p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#64748b;">প্রশ্ন থাকলে লিখুন: <a href="mailto:{{ config('mail.support') }}" style="color:#1b63a8;">{{ config('mail.support') }}</a></p>
 @endsection

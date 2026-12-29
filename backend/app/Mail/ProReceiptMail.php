@@ -5,6 +5,7 @@ namespace App\Mail;
 use App\Models\ProPayment;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
+use Illuminate\Mail\Mailables\Address;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
@@ -26,7 +27,10 @@ class ProReceiptMail extends Mailable
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'bd3schools Pro চালু হয়েছে — ইনভয়েস '.self::invoiceNumber($this->payment));
+        return new Envelope(
+            subject: 'bd3schools Pro চালু হয়েছে — ইনভয়েস '.self::invoiceNumber($this->payment),
+            replyTo: [new Address((string) config('mail.support'), 'bd3schools')],
+        );
     }
 
     public function content(): Content

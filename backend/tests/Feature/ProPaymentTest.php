@@ -155,6 +155,8 @@ class ProPaymentTest extends TestCase
         $this->assertStringContainsString('INVOICE', $html);
         $this->assertStringContainsString('CLK7X2ABCD', $html);
         $this->assertStringContainsString('৳49.00', $html);
+        $this->assertStringContainsString('bd3schools@gmail.com', $html);
+        $this->assertTrue((new ProReceiptMail(ProPayment::query()->first()))->hasReplyTo('bd3schools@gmail.com'));
     }
 
     public function test_reminder_and_ended_emails_go_out_once(): void

@@ -5,6 +5,7 @@ namespace App\Mail;
 use App\Models\User;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
+use Illuminate\Mail\Mailables\Address;
 use Illuminate\Mail\Mailables\Content;
 use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
@@ -20,7 +21,10 @@ class ProExpiredMail extends Mailable
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'আপনার bd3schools Pro-এর মেয়াদ শেষ হয়েছে');
+        return new Envelope(
+            subject: 'আপনার bd3schools Pro-এর মেয়াদ শেষ হয়েছে',
+            replyTo: [new Address((string) config('mail.support'), 'bd3schools')],
+        );
     }
 
     public function content(): Content

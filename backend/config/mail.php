@@ -110,6 +110,9 @@ return [
     |
     */
 
+    /** Where students write to: shown in emails and used as their reply-to address. */
+    'support' => env('SUPPORT_EMAIL', 'bd3schools@gmail.com'),
+
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),

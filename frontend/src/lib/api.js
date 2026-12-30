@@ -181,6 +181,8 @@ export const pastPapersApi = {
 /** Pro by bKash: price, number to pay, the student's payments; claim sends the TrxID. */
 export const proApi = {
   show: () => api("/pro"),
+  /** Price and bKash number, for visitors too. */
+  plan: () => api("/pro/plan", { silent: true }),
   claim: (body) => api("/pro/payments", { method: "POST", body, silent: true }),
 }
 

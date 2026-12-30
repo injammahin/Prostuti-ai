@@ -113,6 +113,9 @@ return [
     /** Where students write to: shown in emails and used as their reply-to address. */
     'support' => env('SUPPORT_EMAIL', 'bd3schools@gmail.com'),
 
+    // WhatsApp number for student questions (e.g. 8801XXXXXXXXX); the button and email line show only when it is set.
+    'support_whatsapp' => env('SUPPORT_WHATSAPP'),
+
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),

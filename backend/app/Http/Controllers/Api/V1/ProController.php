@@ -17,6 +17,27 @@ class ProController extends Controller
 {
     public function __construct(private BkashPayments $payments) {}
 
+    /**
+     * Price and bKash number for everyone, so a visitor can see how to pay before making an account.
+     */
+    public function plan(): JsonResponse
+    {
+        return response()->json([
+            'price' => BkashPayments::price(),
+            'days' => BkashPayments::days(),
+            'number' => config('services.bkash.number'),
+            ...self::help(),
+        ]);
+    }
+
+    /**
+     * @return array{whatsapp: ?string, video: ?string}
+     */
+    private static function help(): array
+    {
+        return ['whatsapp' => config('mail.support_whatsapp') ?: null, 'video' => config('services.bkash.video') ?: null];
+    }
+
     public function show(Request $request): JsonResponse
     {
         $user = $request->user();
@@ -25,6 +46,7 @@ class ProController extends Controller
             'price' => BkashPayments::price(),
             'days' => BkashPayments::days(),
             'number' => config('services.bkash.number'),
+            ...self::help(),
             'is_pro' => $user->isPro(),
             'pro_until' => $user->pro_until,
             'payments' => $user->hasMany(ProPayment::class)->latest()->limit(10)->get()

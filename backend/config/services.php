@@ -27,6 +27,8 @@ return [
         'price' => (int) env('PRO_PRICE', 49),
         'days' => (int) env('PRO_DAYS', 30),
         'sms_token' => env('BKASH_SMS_TOKEN'),
+        // A short video of paying for Pro (an .mp4 address or a YouTube link), shown on the Pro page when set.
+        'video' => env('PRO_VIDEO_URL'),
     ],
 
     'resend' => [

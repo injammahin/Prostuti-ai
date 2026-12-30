@@ -181,6 +181,7 @@ class User extends Authenticatable implements FilamentUser
             'last_login_at' => 'datetime',
             'pro_until' => 'datetime',
             'pro_reminder_sent_for' => 'datetime',
+            'pro_nudge_sent_at' => 'datetime',
             'pro_expiry_sent_for' => 'datetime',
             'emails_unsubscribed_at' => 'datetime',
             'password' => 'hashed',

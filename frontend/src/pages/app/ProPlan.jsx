@@ -11,6 +11,7 @@ import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 import { trackPro } from "@/lib/pro-track"
 import ProReviews from "@/components/ProReviews"
+import { faWhatsapp } from "@fortawesome/free-brands-svg-icons"
 
 const FEATURES = [
   ["All 103 topics of the 52nd BCS Target, full notes", "৫২তম বিসিএস টার্গেটের সব ১০৩টি টপিকের পূর্ণ নোট"],
@@ -20,6 +21,9 @@ const FEATURES = [
   ["Detailed explanation, why other options are wrong, easy memory tricks", "বিস্তারিত ব্যাখ্যা, অন্য অপশন কেন ভুল ও মনে রাখার সহজ কৌশল"],
   ["Download notes and practice as PDF", "নোট ও প্র্যাকটিস PDF আকারে ডাউনলোড"],
 ]
+
+/** A TrxID a visitor entered before logging in, sent as soon as they are back. */
+const PENDING_KEY = "bd3schools:pro-pending-trx"
 
 const STATUS = {
   pending: ["Checking", "যাচাই চলছে", faHourglassHalf, "bg-amber-500/12 text-amber-700 dark:text-amber-300"],
@@ -53,6 +57,7 @@ export default function ProPlan() {
 
   useEffect(() => {
     if (!isGuest) load()
+    else proApi.plan().then(setInfo).catch(() => {})
   }, [isGuest, load])
 
   useEffect(() => trackPro("pro_page_view", {}, { once: true }), [])
@@ -71,25 +76,55 @@ export default function ProPlan() {
   const price = info?.price ?? 49
   const days = info?.days ?? 30
 
-  const submit = async (e) => {
-    e.preventDefault()
-    if (!requireAccount("get Pro")) return
+  const send = async (trx, from) => {
     setSending(true)
     try {
-      const res = await proApi.claim({ trx_id: trxId.trim(), sender: sender.trim() || undefined })
-      trackPro("pro_submit", { trx: trxId.trim().toUpperCase(), result: res.is_pro ? "pro_on" : res.already ? "already" : res.status })
+      const res = await proApi.claim({ trx_id: trx.trim(), sender: from.trim() || undefined })
+      trackPro("pro_submit", { trx: trx.trim().toUpperCase(), result: res.is_pro ? "pro_on" : res.already ? "already" : res.status })
       setTrxId("")
       setFormOpen(false)
       if (res.already) toast.info(L("You already sent this TrxID. We are checking it.", "আপনি এই TrxID আগেই জমা দিয়েছেন। যাচাই চলছে।"))
       else if (res.is_pro) toast.success(L("Pro is on. Enjoy!", "Pro চালু হয়েছে। শুভকামনা!"))
       load()
     } catch (err) {
-      trackPro("pro_submit_error", { trx: trxId.trim().toUpperCase(), reason: String(err.message || "").slice(0, 100) })
+      trackPro("pro_submit_error", { trx: trx.trim().toUpperCase(), reason: String(err.message || "").slice(0, 100) })
       toast.error(err.message || L("Could not send. Try again.", "জমা দেওয়া যায়নি। আবার চেষ্টা করুন।"))
     } finally {
       setSending(false)
     }
   }
+
+  // A visitor sees everything and pays first; the account is asked for only when the TrxID is sent.
+  const submit = (e) => {
+    e.preventDefault()
+    if (isGuest) {
+      try {
+        sessionStorage.setItem(PENDING_KEY, JSON.stringify({ trx: trxId, sender }))
+      } catch {
+        /* storage unavailable: the form keeps its values while the page stays open */
+      }
+      trackPro("pro_login_needed", { trx: trxId.trim().toUpperCase() })
+      requireAccount("get Pro")
+      return
+    }
+    send(trxId, sender)
+  }
+
+  // Back from logging in: send the TrxID the visitor already entered.
+  useEffect(() => {
+    if (isGuest) return
+    let pending = null
+    try {
+      pending = JSON.parse(sessionStorage.getItem(PENDING_KEY) || "null")
+      sessionStorage.removeItem(PENDING_KEY)
+    } catch {
+      pending = null
+    }
+    if (!pending?.trx) return
+    trackPro("pro_login_done", { trx: pending.trx.trim().toUpperCase() })
+    send(pending.trx, pending.sender || "")
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isGuest])
 
   const pasteTrxId = async () => {
     try {
@@ -141,15 +176,7 @@ export default function ProPlan() {
         </ul>
       </div>
 
-      {isGuest ? (
-        <div className="card flex flex-col items-center gap-3 p-6 text-center">
-          <p className="font-bold">{L("Log in to get Pro", "Pro নিতে লগইন করুন")}</p>
-          <p className="text-sm text-muted-foreground">{L("Pro is added to your account, so you can use it on any device.", "Pro আপনার অ্যাকাউন্টে যুক্ত হবে, তাই যেকোনো ডিভাইসে ব্যবহার করতে পারবেন।")}</p>
-          <Button className="h-12 w-full rounded-2xl bg-[#e2136e] px-6 font-bold text-white hover:bg-[#c8105f] sm:w-auto" onClick={() => requireAccount("get Pro")}>
-            <FontAwesomeIcon icon={faRightToBracket} /> {L("Log in or sign up", "লগইন বা সাইন আপ করুন")}
-          </Button>
-        </div>
-      ) : showStatus ? (
+      {showStatus ? (
         <PaymentStatus payment={latest} onAgain={() => setFormOpen(true)} />
       ) : info && !info.number ? (
         <div className="card p-6 text-center text-sm text-muted-foreground">{L("bKash payment is starting soon.", "bKash পেমেন্ট শিগগিরই চালু হচ্ছে।")}</div>
@@ -171,6 +198,7 @@ export default function ProPlan() {
                 </div>
               ))}
             </div>
+            {info?.video && <PaymentVideo url={info.video} />}
           </div>
           {latest?.status === "rejected" && !formOpen && (
             <p className="bn mx-4 rounded-2xl border border-rose-300 bg-rose-50 px-4 py-3 text-sm text-rose-800 md:mx-6 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-200">
@@ -227,16 +255,33 @@ export default function ProPlan() {
                 <Button type="submit" disabled={sending} className="h-13 rounded-2xl bg-[#e2136e] text-base font-bold text-white shadow-[0_12px_24px_-12px_rgb(226_19_110/0.8)] hover:bg-[#c8105f]">
                   <FontAwesomeIcon icon={faCrown} /> {sending ? L("Sending…", "জমা হচ্ছে…") : L("Get Pro", "Pro চালু করুন")}
                 </Button>
+                {isGuest && (
+                  <p className="flex items-center justify-center gap-1.5 text-center text-xs text-muted-foreground">
+                    <FontAwesomeIcon icon={faRightToBracket} />
+                    {L("Next, log in with Google in one tap, so Pro is added to your account.", "এরপর Google দিয়ে এক ক্লিকে লগইন করবেন, যাতে Pro আপনার অ্যাকাউন্টে যুক্ত হয়।")}
+                  </p>
+                )}
               </form>
             </Step>
           </ol>
           <p className="mx-4 mb-4 flex items-start gap-2 rounded-2xl bg-muted/60 px-3.5 py-3 text-xs leading-relaxed text-muted-foreground md:mx-6 md:mb-6">
             <FontAwesomeIcon icon={faClock} className="mt-0.5" />
             {L(
-              "Pro usually turns on within a few minutes. If it takes longer, we check by hand and turn it on within a few hours. Each TrxID works once.",
-              "সাধারণত কয়েক মিনিটের মধ্যে Pro চালু হয়। দেরি হলে আমরা নিজে যাচাই করে কয়েক ঘণ্টার মধ্যে চালু করে দিই। একটি TrxID একবারই ব্যবহার করা যায়।"
+              "Pro usually turns on within 5 minutes. If it takes longer, we check by hand and turn it on within a few hours. Each TrxID works once.",
+              "সাধারণত ৫ মিনিটের মধ্যে Pro চালু হয়। দেরি হলে আমরা নিজে যাচাই করে কয়েক ঘণ্টার মধ্যে চালু করে দিই। একটি TrxID একবারই ব্যবহার করা যায়।"
             )}
           </p>
+          {info?.whatsapp && (
+            <a
+              href={`https://wa.me/${String(info.whatsapp).replace(/\D/g, "")}?text=${encodeURIComponent("bd3schools Pro নিয়ে প্রশ্ন")}`}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => trackPro("pro_whatsapp_click")}
+              className="mx-4 mb-4 flex items-center justify-center gap-2 rounded-2xl border-2 border-[#25d366] px-4 py-3 text-sm font-bold text-[#128c4a] md:mx-6 md:mb-6 dark:text-[#5fe08f]"
+            >
+              <FontAwesomeIcon icon={faWhatsapp} /> {L("Questions? Ask us on WhatsApp", "প্রশ্ন আছে? WhatsApp করুন")}
+            </a>
+          )}
         </div>
       )}
 
@@ -317,6 +362,30 @@ function PaymentStatus({ payment, onAgain }) {
 }
 
 /** The TrxID from what was pasted: the whole bKash message ("... TrxID CLK7X2ABCD at ...") or just the ID. */
+/** A short recording of paying for Pro: a YouTube link plays in the YouTube player, anything else as a video file. */
+function PaymentVideo({ url }) {
+  const { L } = useApp()
+  const youtube = /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/.exec(url)?.[1]
+  const title = L("How to pay for Pro (video)", "কীভাবে পেমেন্ট করবেন (ভিডিও)")
+
+  return (
+    <div className="mt-4 overflow-hidden rounded-2xl bg-black shadow-sm ring-1 ring-[#e2136e]/15" onPlay={() => trackPro("pro_video_play", {}, { once: true })}>
+      {youtube ? (
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${youtube}`}
+          title={title}
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture"
+          allowFullScreen
+          className="aspect-video w-full"
+        />
+      ) : (
+        <video src={url} controls playsInline preload="metadata" className="max-h-[70vh] w-full" aria-label={title} />
+      )}
+    </div>
+  )
+}
+
 function trxIdFrom(text) {
   const value = String(text ?? "")
   const inMessage = value.match(/TrxID\s*:?\s*([A-Za-z0-9]{8,14})/i)

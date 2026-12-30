@@ -389,7 +389,7 @@ function AppRoutes() {
           <Route path="written/*" element={<Navigate to="/app/practice" replace />} />
           <Route path="written" element={<Navigate to="/app/practice" replace />} />
           <Route path="medical" element={<Navigate to="/app/practice" replace />} />
-          <Route path="pro" element={<MembersOnly><ProPlan /></MembersOnly>} />
+          <Route path="pro" element={<ProPlan />} />
           <Route path="plan" element={<MembersOnly><Plan /></MembersOnly>} />
           <Route path="progress" element={<MembersOnly><Progress /></MembersOnly>} />
           <Route path="notebook" element={<MembersOnly><Notebook /></MembersOnly>} />

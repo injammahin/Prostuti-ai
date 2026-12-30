@@ -44,6 +44,8 @@ class Setting extends Model
         'exam_prelim_approx' => true,
         // The real number of Pro students is shown from this many up.
         'pro_users_min' => 10,
+        // Students preparing with bd3schools: "৪০০+ শিক্ষার্থী আমাদের সাথে প্রস্তুতি নিচ্ছেন". 0 hides it.
+        'students_count' => 0,
         ...self::SPECIAL_BCS_POPUP,
     ];
 

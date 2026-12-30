@@ -24,7 +24,8 @@ class ProTrustSettingsTest extends TestCase
             ->assertJsonPath('exam.apply_until', '2027-01-31')
             ->assertJsonPath('exam.prelim', '2027-03-26')
             ->assertJsonPath('exam.approx', true)
-            ->assertJsonPath('pro.min_users', 5);
+            ->assertJsonPath('pro.min_users', 5)
+            ->assertJsonPath('pro.students', 0);
 
         Setting::put(['exam_countdown_enabled' => false]);
         $this->getJson('/api/v1/settings')->assertJsonPath('exam', null);
@@ -37,12 +38,15 @@ class ProTrustSettingsTest extends TestCase
         $this->actingAs(User::factory()->admin()->create());
 
         Livewire::test(ListFeedback::class)
-            ->callAction('addProReview', ['user_id' => $student->id, 'rating' => 5, 'message' => 'খুব কাজের নোট', 'source' => 'WhatsApp', 'featured' => true])
+            ->callAction('addProReview', ['display_name' => 'Shahrin', 'user_id' => $student->id, 'rating' => 5, 'message' => 'খুব কাজের নোট', 'featured' => true])
+            ->assertHasNoActionErrors()
+            ->callAction('addProReview', ['display_name' => 'রাফি', 'rating' => 4, 'message' => 'ক্লাসগুলো খুব কাজে লেগেছে', 'featured' => true])
             ->assertHasNoActionErrors();
 
-        $review = Feedback::query()->sole();
-        $this->assertSame(['pro', $student->id, 5, true], [$review->kind, $review->user_id, $review->rating, $review->featured]);
+        $this->assertSame(2, Feedback::query()->where('kind', 'pro')->where('featured', true)->count());
 
-        $this->getJson('/api/v1/reviews?kind=pro')->assertJsonPath('data.reviews.0.name', 'Shahrin');
+        $reviews = collect($this->getJson('/api/v1/reviews?kind=pro')->json('data.reviews'))->keyBy('name');
+        $this->assertTrue($reviews['Shahrin']['pro']);
+        $this->assertFalse($reviews['রাফি']['pro']);
     }
 }

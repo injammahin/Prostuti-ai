@@ -26,6 +26,7 @@ class SiteSettingsController extends Controller
                 'days' => BkashPayments::days(),
                 'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
                 'min_users' => max(1, (int) $settings['pro_users_min']),
+                'students' => max(0, (int) $settings['students_count']),
             ],
             'exam' => $settings['exam_countdown_enabled'] ? [
                 'name' => (string) $settings['exam_name'],

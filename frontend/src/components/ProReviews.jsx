@@ -48,7 +48,7 @@ export default function ProReviews() {
       {reviews.length > 0 && (
         <div>
           <h2 className="bn mb-3 font-bold">
-            {L("What Pro users say", "Pro ব্যবহারকারীরা যা বলছেন")}
+            {L("What our students say", "শিক্ষার্থীরা যা বলছেন")}
             {data.count >= 3 && <span className="ml-2 text-sm font-normal text-muted-foreground">★ {num(data.average)} ({num(data.count)})</span>}
           </h2>
           <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0">
@@ -58,7 +58,7 @@ export default function ProReviews() {
                 <Stars rating={r.rating} />
                 <blockquote className="bn mt-2 text-sm leading-relaxed">{r.message}</blockquote>
                 <figcaption className="mt-3 text-xs font-semibold text-muted-foreground">
-                  {r.name || L("A Pro user", "একজন Pro ব্যবহারকারী")} · <span className="text-indigo-600 dark:text-indigo-300">Pro</span>
+                  {r.name || L("A student", "একজন শিক্ষার্থী")} · {r.pro ? <span className="text-indigo-600 dark:text-indigo-300">Pro</span> : L("Student", "শিক্ষার্থী")}
                 </figcaption>
               </figure>
             ))}

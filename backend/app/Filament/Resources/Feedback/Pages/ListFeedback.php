@@ -11,6 +11,7 @@ use App\Models\Setting;
 use Filament\Actions\Action;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Resources\Pages\ListRecords;
@@ -35,19 +36,24 @@ class ListFeedback extends ListRecords
 
         return [
             Action::make('addProReview')
-                ->label('Add Pro review')
                 ->icon(Heroicon::OutlinedPlus)
                 ->color('primary')
-                ->modalDescription('For a review a paying student sent you on WhatsApp, Facebook or by phone. Only students with an approved bKash payment can be chosen, and their name is shown with it. Write their words, not your own.')
+                ->label('Add student review')
+                ->modalHeading('Add student review')
+                ->modalDescription('A review one of your students gave you. Write their words, not your own. It shows as "শিক্ষার্থী", or as "Pro" when you link a student who paid for Pro on the site.')
                 ->schema([
+                    TextInput::make('display_name')
+                        ->label('Name shown')
+                        ->maxLength(80)
+                        ->required(),
                     Select::make('user_id')
-                        ->label('Pro student')
+                        ->label('Pro student on the site (optional)')
+                        ->helperText('Link only a student who paid for Pro; the review then shows "Pro".')
                         ->options(fn (): array => ProPayment::query()->where('status', 'approved')->with('user:id,name,email')->get()
                             ->unique('user_id')
                             ->mapWithKeys(fn (ProPayment $payment): array => [$payment->user_id => "{$payment->user?->name} ({$payment->user?->email})"])
                             ->all())
-                        ->searchable()
-                        ->required(),
+                        ->searchable(),
                     Select::make('rating')
                         ->label('Their rating')
                         ->options([5 => '★★★★★', 4 => '★★★★☆', 3 => '★★★☆☆', 2 => '★★☆☆☆', 1 => '★☆☆☆☆'])
@@ -57,10 +63,6 @@ class ListFeedback extends ListRecords
                         ->rows(4)
                         ->maxLength(1000)
                         ->required(),
-                    Select::make('source')
-                        ->label('Where they said it')
-                        ->options(['WhatsApp' => 'WhatsApp', 'Facebook' => 'Facebook', 'Phone' => 'Phone', 'Email' => 'Email'])
-                        ->required(),
                     Toggle::make('featured')
                         ->label('Show on the website now')
                         ->default(true),
@@ -68,14 +70,15 @@ class ListFeedback extends ListRecords
                 ->action(function (array $data): void {
                     Feedback::query()->create([
                         'kind' => 'pro',
-                        'user_id' => $data['user_id'],
+                        'user_id' => $data['user_id'] ?? null,
+                        'display_name' => $data['display_name'],
                         'rating' => (int) $data['rating'],
                         'message' => $data['message'],
-                        'context' => 'Added by the admin from '.$data['source'],
+                        'context' => 'Added by the admin',
                         'status' => 'done',
                         'featured' => (bool) $data['featured'],
                     ]);
-                    Notification::make()->title('Pro review added')->success()->send();
+                    Notification::make()->title('Review added')->success()->send();
                 }),
             Action::make('askForReviews')
                 ->label('Ask visitors for a review')

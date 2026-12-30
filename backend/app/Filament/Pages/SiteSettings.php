@@ -137,6 +137,12 @@ class SiteSettings extends Page
                         Toggle::make('exam_prelim_approx')
                             ->label('The date is not official yet')
                             ->helperText('Shows "~" before the days left. Turn off when PSC publishes the date.'),
+                        TextInput::make('students_count')
+                            ->label('Students preparing with you')
+                            ->helperText('Shown as "৪০০+ শিক্ষার্থী আমাদের সাথে প্রস্তুতি নিচ্ছেন". 0 hides it.')
+                            ->numeric()
+                            ->minValue(0)
+                            ->required(),
                         TextInput::make('pro_users_min')
                             ->label('Show the Pro student count from')
                             ->helperText('The real number of students with Pro now is shown once it reaches this.')
@@ -173,6 +179,7 @@ class SiteSettings extends Page
         $values['daily_goal'] = (int) $values['daily_goal'];
         $values['daily_quiz_size'] = (int) $values['daily_quiz_size'];
         $values['pro_users_min'] = (int) $values['pro_users_min'];
+        $values['students_count'] = (int) $values['students_count'];
 
         Setting::put($values);
 

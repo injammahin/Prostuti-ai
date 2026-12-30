@@ -1,5 +1,5 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faStar, faUsers } from "@fortawesome/free-solid-svg-icons"
+import { faStar, faUserGraduate, faUsers } from "@fortawesome/free-solid-svg-icons"
 import { useApp } from "@/lib/app-context"
 import { reviewsApi } from "@/lib/api"
 import { useProPrice } from "@/lib/pro-price"
@@ -8,17 +8,17 @@ import { cn } from "@/lib/utils"
 
 /** The Pro reviews and real Pro-user count, loaded once and shared by every Pro box on the page. */
 export function useProTrust() {
-  const { min_users: minUsers = 10 } = useProPrice()
+  const { min_users: minUsers = 10, students = 0 } = useProPrice()
   const { data } = useApi(() => reviewsApi.list("pro"), [], { key: "reviews-pro" })
   const users = data?.pro_users ?? 0
-  return { data, users, showUsers: users >= minUsers, showRating: (data?.count ?? 0) >= 3 }
+  return { data, users, students, showUsers: users >= minUsers, showRating: (data?.count ?? 0) >= 3 }
 }
 
-/** "★ ৪.৮ (১২ রিভিউ) · ৩৫ জন Pro": only real numbers, and only once they are big enough to mean something. */
+/** "★ ৪.৮ (১২ রিভিউ) · ৪০০+ শিক্ষার্থী আমাদের সাথে · ৩৫ জন Pro": the admin's numbers, each once it means something. */
 export default function ProTrust({ className }) {
   const { L, num } = useApp()
-  const { data, users, showUsers, showRating } = useProTrust()
-  if (!showUsers && !showRating) return null
+  const { data, users, students, showUsers, showRating } = useProTrust()
+  if (!showUsers && !showRating && !students) return null
 
   return (
     <p className={cn("bn flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold", className)}>
@@ -26,6 +26,11 @@ export default function ProTrust({ className }) {
         <span className="inline-flex items-center gap-1">
           <FontAwesomeIcon icon={faStar} className="text-amber-400" /> {num(data.average)}
           <span className="font-normal text-muted-foreground">{L(`(${data.count} reviews)`, `(${num(data.count)} রিভিউ)`)}</span>
+        </span>
+      )}
+      {students > 0 && (
+        <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300">
+          <FontAwesomeIcon icon={faUserGraduate} /> {L(`${students}+ students preparing with us`, `${num(students)}+ শিক্ষার্থী আমাদের সাথে প্রস্তুতি নিচ্ছেন`)}
         </span>
       )}
       {showUsers && (

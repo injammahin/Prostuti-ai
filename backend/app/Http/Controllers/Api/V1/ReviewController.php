@@ -32,7 +32,8 @@ class ReviewController extends Controller
             ->get()
             ->map(fn (Feedback $review): array => [
                 'id' => $review->id,
-                'name' => $review->user?->name,
+                'name' => $review->display_name ?: $review->user?->name,
+                'pro' => $review->kind === 'pro' && $review->user_id !== null,
                 'rating' => $review->rating,
                 'message' => $review->message,
                 'date' => $review->created_at->toDateString(),

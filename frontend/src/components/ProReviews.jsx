@@ -4,14 +4,11 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faQuoteLeft, faStar, faUsers } from "@fortawesome/free-solid-svg-icons"
 import { faStar as faStarEmpty } from "@fortawesome/free-regular-svg-icons"
 import { Button } from "@/components/ui/button"
-import { useApi } from "@/lib/use-api"
-import { reviewsApi, siteApi } from "@/lib/api"
+import { siteApi } from "@/lib/api"
 import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
 import { useProPrice } from "@/lib/pro-price"
-
-/** The Pro-user count is shown only from this many up, so a tiny number never puts anyone off. */
-const MIN_USERS = 20
+import { useProTrust } from "@/components/ProTrust"
 
 /** Plain facts about Pro, true for everyone. */
 const FACTS = [
@@ -28,9 +25,8 @@ export default function ProReviews() {
   const { L, num, isPro } = useApp()
   const { price } = useProPrice()
   const facts = [...FACTS, [`৳${num(price)}`, "once, until the 52nd BCS ends, no auto-renew", "একবারই, ৫২তম বিসিএস শেষ পর্যন্ত, অটো-রিনিউ নেই"]]
-  const { data } = useApi(() => reviewsApi.list("pro"), [], { key: "reviews-pro" })
+  const { data, users, showUsers } = useProTrust()
   const reviews = data?.reviews ?? []
-  const users = data?.pro_users ?? 0
 
   return (
     <section className="space-y-4">
@@ -43,7 +39,7 @@ export default function ProReviews() {
         ))}
       </div>
 
-      {users >= MIN_USERS && (
+      {showUsers && (
         <p className="bn flex items-center justify-center gap-2 text-sm font-semibold text-indigo-700 dark:text-indigo-300">
           <FontAwesomeIcon icon={faUsers} /> {L(`${users} students are using Pro now`, `এখন ${num(users)} জন শিক্ষার্থী Pro ব্যবহার করছেন`)}
         </p>

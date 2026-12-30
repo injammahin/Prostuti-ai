@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBookOpen, faCheck, faChevronDown, faCircleExclamation, faCrown, faEye, faEyeSlash, faFire, faLightbulb, faListCheck, faPenToSquare, faRotateRight } from "@fortawesome/free-solid-svg-icons"
 import { PrintBranding, PrintFooter, PrintPdfButton } from "@/components/PrintBranding"
 import ProLocked from "@/components/ProLocked"
+import TopicEndOffer from "@/components/TopicEndOffer"
 import { LETTERS, QuestionItem, sourceLabel, useQuestionTools } from "@/components/QuestionItem"
 import { PageHeader } from "@/components/shared"
 import { Button } from "@/components/ui/button"
@@ -236,6 +237,7 @@ export default function BcsTargetTopic() {
         </div>
       )}
 
+      {notes && <TopicEndOffer subject={subject} topic={topic} />}
       {notes && <PrintFooter />}
       {quiz.aiSheet}
     </div>

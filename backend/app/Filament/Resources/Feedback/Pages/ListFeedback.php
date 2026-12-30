@@ -6,8 +6,12 @@ use App\Filament\Resources\Feedback\FeedbackResource;
 use App\Filament\Resources\Feedback\Widgets\RatingBreakdown;
 use App\Filament\Resources\Feedback\Widgets\ReviewStats;
 use App\Models\Feedback;
+use App\Models\ProPayment;
 use App\Models\Setting;
 use Filament\Actions\Action;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Resources\Pages\ListRecords;
 use Filament\Schemas\Components\Tabs\Tab;
@@ -30,6 +34,49 @@ class ListFeedback extends ListRecords
         $asking = (bool) Setting::get('review_prompt_enabled');
 
         return [
+            Action::make('addProReview')
+                ->label('Add Pro review')
+                ->icon(Heroicon::OutlinedPlus)
+                ->color('primary')
+                ->modalDescription('For a review a paying student sent you on WhatsApp, Facebook or by phone. Only students with an approved bKash payment can be chosen, and their name is shown with it. Write their words, not your own.')
+                ->schema([
+                    Select::make('user_id')
+                        ->label('Pro student')
+                        ->options(fn (): array => ProPayment::query()->where('status', 'approved')->with('user:id,name,email')->get()
+                            ->unique('user_id')
+                            ->mapWithKeys(fn (ProPayment $payment): array => [$payment->user_id => "{$payment->user?->name} ({$payment->user?->email})"])
+                            ->all())
+                        ->searchable()
+                        ->required(),
+                    Select::make('rating')
+                        ->label('Their rating')
+                        ->options([5 => '★★★★★', 4 => '★★★★☆', 3 => '★★★☆☆', 2 => '★★☆☆☆', 1 => '★☆☆☆☆'])
+                        ->required(),
+                    Textarea::make('message')
+                        ->label('What they said')
+                        ->rows(4)
+                        ->maxLength(1000)
+                        ->required(),
+                    Select::make('source')
+                        ->label('Where they said it')
+                        ->options(['WhatsApp' => 'WhatsApp', 'Facebook' => 'Facebook', 'Phone' => 'Phone', 'Email' => 'Email'])
+                        ->required(),
+                    Toggle::make('featured')
+                        ->label('Show on the website now')
+                        ->default(true),
+                ])
+                ->action(function (array $data): void {
+                    Feedback::query()->create([
+                        'kind' => 'pro',
+                        'user_id' => $data['user_id'],
+                        'rating' => (int) $data['rating'],
+                        'message' => $data['message'],
+                        'context' => 'Added by the admin from '.$data['source'],
+                        'status' => 'done',
+                        'featured' => (bool) $data['featured'],
+                    ]);
+                    Notification::make()->title('Pro review added')->success()->send();
+                }),
             Action::make('askForReviews')
                 ->label('Ask visitors for a review')
                 ->icon(Heroicon::OutlinedMegaphone)

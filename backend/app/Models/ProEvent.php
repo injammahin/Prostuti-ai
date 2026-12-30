@@ -34,6 +34,8 @@ class ProEvent extends Model
         'pro_paste' => 'Pasted a TrxID',
         'pro_submit' => 'Sent a TrxID',
         'pro_submit_error' => 'TrxID was refused',
+        'topic_end_view' => 'Finished a free topic, saw the Pro offer',
+        'topic_end_click' => 'Clicked "Get Pro" after a free topic',
         'pro_login_needed' => 'Visitor entered a TrxID, asked to log in',
         'pro_login_done' => 'Logged in, TrxID sent',
         'pro_whatsapp_click' => 'Clicked WhatsApp on the Pro page',

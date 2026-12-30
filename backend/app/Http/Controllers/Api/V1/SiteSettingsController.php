@@ -21,7 +21,18 @@ class SiteSettingsController extends Controller
             'feature_popup' => Setting::featurePopup(),
             'daily_goal' => (int) $settings['daily_goal'],
             'review_prompt' => $settings['review_prompt_enabled'] ? (int) $settings['review_prompt_round'] : null,
-            'pro' => ['price' => BkashPayments::price(), 'days' => BkashPayments::days(), 'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString()],
+            'pro' => [
+                'price' => BkashPayments::price(),
+                'days' => BkashPayments::days(),
+                'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
+                'min_users' => max(1, (int) $settings['pro_users_min']),
+            ],
+            'exam' => $settings['exam_countdown_enabled'] ? [
+                'name' => (string) $settings['exam_name'],
+                'apply_until' => $settings['exam_apply_until'] ?: null,
+                'prelim' => $settings['exam_prelim_date'] ?: null,
+                'approx' => (bool) $settings['exam_prelim_approx'],
+            ] : null,
             'push_key' => config('services.webpush.private_key') ? config('services.webpush.public_key') : null,
         ]);
     }

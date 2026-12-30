@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { loadSettings } from "@/lib/site-settings"
 
 /** Shown until the server answers; the server's PRO_PRICE / PRO_UNTIL are the real values. */
-export const PRO_DEFAULT = { price: 99, days: 30, until: "2027-12-31" }
+export const PRO_DEFAULT = { price: 99, days: 30, until: "2027-12-31", min_users: 10 }
 
 /** The Pro price and its end date from the server, so every banner shows the same offer as the payment page. */
 export function useProPrice() {

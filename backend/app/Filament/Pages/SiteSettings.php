@@ -4,6 +4,7 @@ namespace App\Filament\Pages;
 
 use App\Models\Setting;
 use BackedEnum;
+use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -115,6 +116,35 @@ class SiteSettings extends Page
                             ->maxLength(255)
                             ->live(onBlur: true),
                     ]),
+                Section::make('Exam countdown & Pro trust')
+                    ->description('The countdown shows on the BCS Target, its topics and the Pro page. Use real dates only.')
+                    ->icon(Heroicon::OutlinedClock)
+                    ->columns(2)
+                    ->schema([
+                        Toggle::make('exam_countdown_enabled')
+                            ->label('Show the exam countdown')
+                            ->columnSpanFull(),
+                        TextInput::make('exam_name')
+                            ->label('Exam name')
+                            ->maxLength(40)
+                            ->required(),
+                        DatePicker::make('exam_apply_until')
+                            ->label('Last day to apply')
+                            ->helperText('Hidden after this day.'),
+                        DatePicker::make('exam_prelim_date')
+                            ->label('Preliminary exam date')
+                            ->helperText('The countdown ends on this day.'),
+                        Toggle::make('exam_prelim_approx')
+                            ->label('The date is not official yet')
+                            ->helperText('Shows "~" before the days left. Turn off when PSC publishes the date.'),
+                        TextInput::make('pro_users_min')
+                            ->label('Show the Pro student count from')
+                            ->helperText('The real number of students with Pro now is shown once it reaches this.')
+                            ->numeric()
+                            ->minValue(1)
+                            ->maxValue(1000)
+                            ->required(),
+                    ]),
                 Section::make('Practice')
                     ->icon(Heroicon::OutlinedAcademicCap)
                     ->columns(2)
@@ -142,6 +172,7 @@ class SiteSettings extends Page
         $values = $this->form->getState();
         $values['daily_goal'] = (int) $values['daily_goal'];
         $values['daily_quiz_size'] = (int) $values['daily_quiz_size'];
+        $values['pro_users_min'] = (int) $values['pro_users_min'];
 
         Setting::put($values);
 

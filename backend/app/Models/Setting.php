@@ -36,6 +36,14 @@ class Setting extends Model
         'review_prompt_round' => 1,
         // The "what's new" popup in the portal. Each visitor sees a given title once.
         'feature_popup_enabled' => true,
+        // The exam countdown on the BCS Target, topic and Pro pages ("আবেদন শেষ ... · প্রিলি আর ~N দিন").
+        'exam_countdown_enabled' => true,
+        'exam_name' => '৫২তম বিসিএস',
+        'exam_apply_until' => '2027-01-31',
+        'exam_prelim_date' => '2027-03-26',
+        'exam_prelim_approx' => true,
+        // The real number of Pro students is shown from this many up.
+        'pro_users_min' => 10,
         ...self::SPECIAL_BCS_POPUP,
     ];
 

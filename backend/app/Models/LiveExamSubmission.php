@@ -14,6 +14,7 @@ class LiveExamSubmission extends Model
 
     protected $casts = [
         'answers' => 'array',
+        'section_scores' => 'array',
         'score' => 'decimal:2',
         'result_sent_at' => 'datetime',
         'submitted_at' => 'datetime',

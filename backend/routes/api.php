@@ -89,10 +89,12 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('model-tests/{id}', [ModelTestController::class, 'show'])->name('model-tests.show');
     Route::post('model-tests/{id}/submit', [ModelTestController::class, 'submit'])->middleware('throttle:60,1,model-tests')->name('model-tests.submit');
     Route::get('live-exams', [LiveExamController::class, 'index'])->name('live-exams.index');
+    Route::get('live-exams/spotlight', [LiveExamController::class, 'spotlight'])->name('live-exams.spotlight');
+    Route::post('live-exams/interest', [LiveExamController::class, 'interest'])->middleware('throttle:live-exam')->name('live-exams.interest');
     Route::get('live-exams/{slug}', [LiveExamController::class, 'show'])->name('live-exams.show');
-    Route::post('live-exams/{slug}/register', [LiveExamController::class, 'register'])->middleware('throttle:20,1,live-register')->name('live-exams.register');
+    Route::post('live-exams/{slug}/register', [LiveExamController::class, 'register'])->middleware('throttle:live-exam')->name('live-exams.register');
     Route::get('live-exams/{slug}/questions', [LiveExamController::class, 'questions'])->name('live-exams.questions');
-    Route::post('live-exams/{slug}/submit', [LiveExamController::class, 'submit'])->middleware('throttle:30,1,live-submit')->name('live-exams.submit');
+    Route::post('live-exams/{slug}/submit', [LiveExamController::class, 'submit'])->middleware('throttle:live-exam')->name('live-exams.submit');
     Route::post('ai/explain', [AiTutorController::class, 'ask'])->middleware('throttle:20,1,ai')->name('ai.explain');
     Route::post('ai/explain/stream', [AiTutorController::class, 'stream'])->middleware('throttle:20,1,ai')->name('ai.explain.stream');
     Route::post('ai/chat', [AiChatController::class, 'chat'])->middleware('throttle:30,1,ai-chat')->name('ai.chat');

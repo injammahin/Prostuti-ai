@@ -13,6 +13,11 @@ import {
   faListOl,
   faStar,
   faMinusCircle,
+  faHeart,
+  faSpinner,
+  faLayerGroup,
+  faShieldHalved,
+  faPaperPlane,
 } from "@fortawesome/free-solid-svg-icons"
 import { LiveExamRegisterBar, LiveExamRegisterDialog } from "@/components/LiveExamRegister"
 import { toast } from "sonner"
@@ -22,6 +27,9 @@ import { useApp } from "@/lib/app-context"
 import { liveExamsApi } from "@/lib/api"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
+import LiveExamRunner from "@/components/live-exam/LiveExamRunner"
+import LiveExamResult from "@/components/live-exam/LiveExamResult"
+import { buildSections, clockOffset, dhakaTime, negativeOf, readPaper, readResult, readRun, writePaper, writeRun } from "@/lib/live-exam"
 
 function formatDhaka(iso) {
   if (!iso) return ""
@@ -37,17 +45,6 @@ function formatDhaka(iso) {
       hour12: true,
     }) + " (BD Time)"
   )
-}
-
-function formatCountdown(ms) {
-  if (ms <= 0) return "00:00:00"
-  const totalSec = Math.floor(ms / 1000)
-  const d = Math.floor(totalSec / 86400)
-  const h = Math.floor((totalSec % 86400) / 3600)
-  const m = Math.floor((totalSec % 3600) / 60)
-  const s = totalSec % 60
-  const pad = (n) => String(n).padStart(2, "0")
-  return d > 0 ? `${d}d ${pad(h)}h ${pad(m)}m ${pad(s)}s` : `${pad(h)}:${pad(m)}:${pad(s)}`
 }
 
 export default function LiveExamDetail() {
@@ -75,13 +72,25 @@ export default function LiveExamDetail() {
   const [dialogOpen, setDialogOpen] = useState(false)
   const [regDone, setRegDone] = useState(null)
 
-  // Exam runner state
-  const [inExam, setInExam] = useState(false)
-  const [questions, setQuestions] = useState([])
-  const [answers, setAnswers] = useState({})
-  const [remainingSec, setRemainingSec] = useState(0)
-  const [submitting, setSubmitting] = useState(false)
-  const startedAtRef = useRef(0)
+  // Exam state: "page" (waiting room / details), "exam" (the paper), "result" (after submitting)
+  const [offset, setOffset] = useState(0)
+  const [view, setView] = useState("page")
+  const [paper, setPaper] = useState(() => readPaper(slug))
+  const [run, setRun] = useState(null)
+  const [endsAtMs, setEndsAtMs] = useState(0)
+  const [localResult, setLocalResult] = useState(() => readResult(slug))
+  const [starting, setStarting] = useState(false)
+  const [interested, setInterested] = useState(() => {
+    try {
+      return localStorage.getItem(`bd3schools:live-interest:${slug}`) === "1"
+    } catch {
+      return false
+    }
+  })
+  const [interestBusy, setInterestBusy] = useState(false)
+  const startingRef = useRef(false)
+  const resumedRef = useRef(false)
+  const prevPhaseRef = useRef(null)
 
   useEffect(() => {
     if (user && !isGuest) {
@@ -93,8 +102,8 @@ export default function LiveExamDetail() {
 
   const loadExam = useCallback(async () => {
     try {
-      setLoading(true)
       const res = await liveExamsApi.show(slug, token)
+      setOffset(clockOffset(res))
       setExam(res.live_exam)
       if (res.live_exam?.my_registration?.token && !token) {
         setToken(res.live_exam.my_registration.token)
@@ -115,9 +124,11 @@ export default function LiveExamDetail() {
   }, [loadExam])
 
   useEffect(() => {
-    const id = setInterval(() => setNowMs(Date.now()), 1000)
+    if (view === "exam") return
+    setNowMs(Date.now() + offset)
+    const id = setInterval(() => setNowMs(Date.now() + offset), 1000)
     return () => clearInterval(id)
-  }, [])
+  }, [offset, view])
 
   useSeo({
     title: exam ? `${exam.title} — Weekly Live Exam | bd3schools` : "Weekly Live Exam | bd3schools",
@@ -162,54 +173,125 @@ export default function LiveExamDetail() {
     }
   }
 
-  const handleStartExam = async () => {
-    try {
-      const res = await liveExamsApi.questions(slug, token)
-      if (res.already_submitted) {
-        toast.info(L("You have already submitted this exam.", "আপনি ইতোমধ্যেই এই পরীক্ষা জমা দিয়েছেন।"))
-        await loadExam()
-        return
+  /** Opens the paper: the questions from the server (kept on this device), or the saved paper when resuming. */
+  const handleStartExam = useCallback(
+    async ({ silent = false } = {}) => {
+      if (startingRef.current) return
+      startingRef.current = true
+      setStarting(true)
+      for (let attempt = 1; attempt <= 6; attempt++) {
+        try {
+          const res = await liveExamsApi.questions(slug, token)
+          if (res.already_submitted) {
+            const result = { submission: res.submission, results_at: res.results_at, answers: readRun(slug)?.answers || {} }
+            setLocalResult(result)
+            writeRun(slug, null)
+            setView("result")
+            loadExam()
+            break
+          }
+          const off = res.server_time || res.server_now ? clockOffset(res) : offset
+          if (res.server_time || res.server_now) setOffset(off)
+          const p = { questions: res.questions || [], sections: res.sections || res.live_exam?.sections || exam?.sections || null }
+          if (!p.questions.length) {
+            toast.error(L("The questions are not ready yet. Please try again in a minute.", "প্রশ্ন এখনো প্রস্তুত হয়নি। এক মিনিট পর আবার চেষ্টা করুন।"))
+            break
+          }
+          writePaper(slug, p)
+          setPaper(p)
+          const ends = Date.parse(res.live_exam?.ends_at || exam?.ends_at) || Date.now() + off + (res.remaining_seconds || 5400) * 1000
+          setEndsAtMs(ends)
+          const saved = readRun(slug)
+          if (saved) setRun(saved)
+          else {
+            const built = buildSections(p.questions, p.sections)
+            const bangla = Math.max(0, built.findIndex((x) => x.slug === "bangla"))
+            const fresh = { answers: {}, marked: {}, section: bangla, index: 0, mode: "list", startedAt: Date.now() }
+            writeRun(slug, fresh)
+            setRun(fresh)
+          }
+          setView("exam")
+          break
+        } catch (err) {
+          // The exam opens at the same second for everyone: a phone clock a little fast, or a busy server, is retried.
+          const retry = err?.status === 0 || err?.status === 429 || err?.status >= 500 || (err?.status === 422 && /not started/i.test(err?.message || ""))
+          if (retry && attempt < 6) {
+            await new Promise((r) => setTimeout(r, 1500 * attempt + Math.random() * 1500))
+            continue
+          }
+          if (!silent || err?.status !== 422) toast.error(err?.message || L("Could not load live exam questions.", "লাইভ পরীক্ষার প্রশ্ন লোড করা যায়নি।"))
+          break
+        }
       }
-      setQuestions(res.questions || [])
-      setRemainingSec(res.remaining_seconds || 3600)
-      startedAtRef.current = Date.now()
-      setInExam(true)
+      startingRef.current = false
+      setStarting(false)
+    },
+    [slug, token, offset, exam, loadExam, L]
+  )
+
+  const handleSubmitted = useCallback(
+    (result) => {
+      setLocalResult(result)
+      setView("result")
       window.scrollTo(0, 0)
+      toast.success(L("Answer sheet submitted!", "উত্তরপত্র জমা হয়েছে!"))
+      loadExam()
+    },
+    [L, loadExam]
+  )
+
+  const handleInterest = async () => {
+    if (interested || interestBusy || !exam) return
+    setInterestBusy(true)
+    try {
+      const res = await liveExamsApi.interest({ slug: exam.slug, live_exam_id: exam.id, source: "live-exam-page" })
+      setInterested(true)
+      try {
+        localStorage.setItem(`bd3schools:live-interest:${slug}`, "1")
+      } catch {}
+      setExam((e) => (e ? { ...e, is_interested: true, interested_count: res?.interested_count ?? (e.interested_count || 0) + 1 } : e))
+      toast.success(L("Noted! We'll remind you before it starts.", "ধন্যবাদ! শুরুর আগে আপনাকে মনে করিয়ে দেওয়া হবে।"))
     } catch (err) {
-      toast.error(err?.message || L("Could not load live exam questions.", "লাইভ পরীক্ষার প্রশ্ন লোড করা যায়নি।"))
+      toast.error(err?.message || L("Please try again.", "আবার চেষ্টা করুন।"))
+    } finally {
+      setInterestBusy(false)
     }
   }
 
-  const handleSubmitExam = useCallback(async () => {
-    if (submitting) return
-    setSubmitting(true)
-    try {
-      const usedSeconds = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000))
-      await liveExamsApi.submit(slug, { answers, used_seconds: usedSeconds, token: token || undefined })
-      toast.success(L("Exam submitted! Your national rank email will arrive 30 minutes after the exam ends.", "পরীক্ষা জমা হয়েছে! পরীক্ষা শেষের ৩০ মিনিট পর ইমেইলে র‍্যাংক পাঠানো হবে।"))
-      setInExam(false)
-      await loadExam()
-    } catch (err) {
-      toast.error(err?.message || L("Failed to submit exam.", "পরীক্ষা জমা দেওয়া যায়নি।"))
-    } finally {
-      setSubmitting(false)
-    }
-  }, [submitting, slug, answers, token, loadExam, L])
+  const sectionsBuilt = useMemo(() => buildSections(paper?.questions, paper?.sections), [paper])
+  const canEnter = Boolean(exam?.my_registration) || Boolean(user && !isGuest)
+  const hasSubmitted = Boolean(exam?.my_submission || localResult)
 
+  // Resume: an exam in progress on this device (a refresh, a closed tab, a lost connection) reopens where it was.
   useEffect(() => {
-    if (!inExam) return
-    const timer = setInterval(() => {
-      setRemainingSec((prev) => {
-        if (prev <= 1) {
-          clearInterval(timer)
-          handleSubmitExam()
-          return 0
-        }
-        return prev - 1
-      })
-    }, 1000)
-    return () => clearInterval(timer)
-  }, [inExam, handleSubmitExam])
+    if (!exam || resumedRef.current) return
+    resumedRef.current = true
+    if (exam.my_submission || localResult) {
+      setView("result")
+      return
+    }
+    const saved = readRun(slug)
+    const ends = Date.parse(exam.ends_at)
+    const serverNow = Date.now() + offset
+    if (!saved || serverNow < Date.parse(exam.starts_at) || serverNow > ends + 115 * 1000) return
+    if (paper?.questions?.length) {
+      setRun(saved)
+      setEndsAtMs(ends)
+      setView("exam")
+    } else handleStartExam({ silent: true })
+  }, [exam, localResult, slug, offset, paper, handleStartExam])
+
+  // The waiting room opens the paper by itself at the start time (spread over a few seconds so the server keeps up).
+  useEffect(() => {
+    const prev = prevPhaseRef.current
+    prevPhaseRef.current = livePhase
+    if (prev === "upcoming" && livePhase === "live" && canEnter && !hasSubmitted && view === "page") {
+      toast.info(L("The exam has started. Opening the question paper…", "পরীক্ষা শুরু হয়েছে। প্রশ্নপত্র খুলছে…"))
+      const t = setTimeout(() => handleStartExam({ silent: true }), 300 + Math.random() * 3500)
+      return () => clearTimeout(t)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [livePhase])
 
   const copyShareUrl = () => {
     navigator.clipboard?.writeText(window.location.href)
@@ -235,67 +317,20 @@ export default function LiveExamDetail() {
     )
   }
 
-  if (inExam) {
-    const answeredCount = Object.keys(answers).length
+  if (view === "exam" && run && sectionsBuilt.length) {
+    return <LiveExamRunner exam={exam} slug={slug} token={token} sections={sectionsBuilt} endsAt={endsAtMs || Date.parse(exam.ends_at)} offset={offset} run={run} onSubmitted={handleSubmitted} />
+  }
+
+  if (view === "result" || hasSubmitted) {
     return (
-      <div className="mx-auto max-w-4xl px-4 py-6">
-        <div className="sticky top-16 z-30 mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border bg-card/95 p-4 shadow-sm backdrop-blur-md">
-          <div>
-            <p className="text-xs font-semibold text-primary uppercase">{L("Live Exam in Progress", "লাইভ পরীক্ষা চলছে")}</p>
-            <h1 className="text-base font-bold md:text-lg">{L(exam.title, exam.title_bn || exam.title)}</h1>
-          </div>
-          <div className="flex items-center gap-3">
-            <div className="rounded-xl bg-muted px-3 py-1.5 text-sm font-semibold">
-              {num(answeredCount)} / {num(questions.length)}
-            </div>
-            <div className={cn("rounded-xl px-3.5 py-1.5 font-mono text-sm font-bold", remainingSec < 300 ? "bg-rose-500/15 text-rose-600" : "bg-primary/10 text-primary")}>
-              <FontAwesomeIcon icon={faClock} className="mr-1.5" />
-              {formatCountdown(remainingSec * 1000)}
-            </div>
-            <Button onClick={handleSubmitExam} disabled={submitting}>
-              {submitting ? L("Submitting…", "জমা হচ্ছে…") : L("Submit Exam", "জমা দিন")}
-            </Button>
-          </div>
-        </div>
-
-        <div className="space-y-4">
-          {questions.map((q, idx) => {
-            const qKey = String(q.id ?? q.number ?? idx + 1)
-            const chosen = answers[qKey]
-            return (
-              <div key={qKey} className="rounded-2xl border bg-card p-5">
-                <p className="text-xs font-semibold text-muted-foreground">
-                  {L("Question", "প্রশ্ন")} {num(idx + 1)} {q.subject_name ? `· ${q.subject_name}` : ""}
-                </p>
-                <p className="mt-1.5 text-base font-medium leading-relaxed">{q.body}</p>
-                <div className="mt-4 grid gap-2 sm:grid-cols-2">
-                  {(q.options || []).map((opt, optIdx) => (
-                    <button
-                      key={optIdx}
-                      type="button"
-                      onClick={() => setAnswers((prev) => ({ ...prev, [qKey]: optIdx }))}
-                      className={cn(
-                        "flex items-center gap-2.5 rounded-xl border px-3.5 py-2.5 text-left text-sm transition-colors",
-                        chosen === optIdx
-                          ? "border-primary bg-primary/10 font-semibold text-primary"
-                          : "hover:border-primary/40 hover:bg-muted/40"
-                      )}
-                    >
-                      <span className="grid size-6 shrink-0 place-items-center rounded-full border text-xs font-bold">
-                        {["ক", "খ", "গ", "ঘ"][optIdx] || String.fromCharCode(65 + optIdx)}
-                      </span>
-                      <span>{opt}</span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )
-          })}
-        </div>
-
-        <div className="mt-8 flex justify-end">
-          <Button size="lg" onClick={handleSubmitExam} disabled={submitting}>
-            {submitting ? L("Submitting…", "জমা হচ্ছে…") : L("Finish & Submit Live Exam", "পরীক্ষা শেষ করে জমা দিন")}
+      <div className="mx-auto max-w-3xl px-4 py-5 md:py-8">
+        <Crumbs items={[[L("Live Exams", "লাইভ পরীক্ষা"), "/live-exams"], [L(exam.title, exam.title_bn || exam.title)]]} />
+        <h1 className="bn mt-1 mb-4 text-xl leading-tight font-extrabold md:text-2xl">{L(exam.title, exam.title_bn || exam.title)}</h1>
+        <LiveExamResult exam={exam} slug={slug} token={token} offset={offset} result={localResult} paper={paper} />
+        <div className="mt-6 rounded-2xl border bg-card p-4 text-center text-sm">
+          <p className="font-semibold">{L("A new live model test every Friday at 8 pm", "প্রতি শুক্রবার রাত ৮টায় নতুন লাইভ মডেল টেস্ট")}</p>
+          <Button asChild variant="outline" className="mt-3 h-10 rounded-full">
+            <Link to="/live-exams">{L("See upcoming live exams", "আসন্ন লাইভ পরীক্ষা দেখুন")}</Link>
           </Button>
         </div>
       </div>
@@ -303,7 +338,6 @@ export default function LiveExamDetail() {
   }
 
   const isRegistered = Boolean(exam.my_registration)
-  const hasSubmitted = Boolean(exam.my_submission)
   const title = L(exam.title, exam.title_bn || exam.title)
   const targetCountdown =
     livePhase === "upcoming"
@@ -326,18 +360,26 @@ export default function LiveExamDetail() {
         : L("Ranks publish in", "র‍্যাংক প্রকাশ হতে বাকি")
   const canRegister = !isRegistered && !hasSubmitted && (livePhase === "upcoming" || livePhase === "live")
   const phaseBadge = {
-    live: [L("Live now", "লাইভ চলছে"), "bg-red-500 text-white"],
+    live: [L("Live now", "লাইভ চলছে"), "bg-rose-600 text-white"],
     upcoming: [L("Upcoming live exam", "আসন্ন লাইভ পরীক্ষা"), "bg-white/20 text-white"],
-    awaiting_results: [L("Ranks being prepared", "র‍্যাংক প্রস্তুত হচ্ছে"), "bg-amber-400 text-amber-950"],
+    awaiting_results: [L("Ranks being prepared", "র‍্যাংক প্রস্তুত হচ্ছে"), "bg-violet-200 text-violet-950"],
     completed: [L("Results published", "ফলাফল প্রকাশিত"), "bg-white/20 text-white"],
   }[livePhase]
   const test = exam.model_test
+  const participants = exam.participants ?? exam.registrations_count ?? 0
+  const qCount = exam.question_count || test?.total_questions || 150
+  const minutes = exam.duration_minutes || test?.duration_minutes || 90
+  const neg = negativeOf(exam)
+  const examSections = Array.isArray(exam.sections) ? exam.sections : []
+  const durationText = L(`${minutes} minutes`, minutes % 60 === 0 ? `${num(minutes / 60)} ঘণ্টা` : minutes > 60 ? `${num(Math.floor(minutes / 60))} ঘণ্টা ${num(minutes % 60)} মিনিট` : `${num(minutes)} মিনিট`)
+  const interestCount = exam.interested_count
+  const isInterested = interested || Boolean(exam.is_interested)
   const startsText = formatDhaka(exam.starts_at)
 
   const mainAction = hasSubmitted || livePhase === "completed" || livePhase === "awaiting_results"
     ? { to: `/app/live-exams/${exam.slug}/rank`, icon: faTrophy, label: L("View national rank", "জাতীয় র‍্যাংক দেখুন") }
-    : livePhase === "live" && isRegistered
-      ? { onClick: handleStartExam, icon: faBolt, label: L("Start the exam now", "এখনই পরীক্ষা শুরু করুন") }
+    : livePhase === "live" && canEnter
+      ? { onClick: () => handleStartExam(), icon: starting ? faSpinner : faBolt, label: starting ? L("Opening the paper…", "প্রশ্নপত্র খুলছে…") : L("Start the exam now", "এখনই পরীক্ষা শুরু করুন") }
       : canRegister
         ? { onClick: () => setDialogOpen(true), icon: faCircleCheck, label: L("Register free", "ফ্রি রেজিস্টার করুন") }
         : null
@@ -369,7 +411,7 @@ export default function LiveExamDetail() {
             </span>
             <span>
               <FontAwesomeIcon icon={faUsers} className="mr-1.5" />
-              {L(`${exam.registrations_count} registered`, `${num(exam.registrations_count)} জন রেজিস্টার্ড`)}
+              {L(`${participants} registered`, `${num(participants)} জন রেজিস্টার্ড`)}
             </span>
           </p>
 
@@ -384,7 +426,7 @@ export default function LiveExamDetail() {
                   [clock.s, L("Sec", "সেকেন্ড")],
                 ].map(([value, label]) => (
                   <div key={label} className="w-[4.25rem] rounded-2xl bg-white/15 py-2 text-center backdrop-blur md:w-20">
-                    <p className="font-mono text-2xl leading-tight font-extrabold tabular-nums md:text-3xl">{pad(value)}</p>
+                    <p className="font-mono text-2xl leading-tight font-extrabold tabular-nums md:text-3xl">{num(pad(value))}</p>
                     <p className="text-[0.65rem] text-white/75">{label}</p>
                   </div>
                 ))}
@@ -405,56 +447,88 @@ export default function LiveExamDetail() {
                   <FontAwesomeIcon icon={mainAction.icon} /> {mainAction.label}
                 </Button>
               ))}
-            {isRegistered && !hasSubmitted && (
+            {isRegistered && (
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-400/20 px-3 py-1.5 text-sm font-semibold text-white">
                 <FontAwesomeIcon icon={faCircleCheck} className="text-emerald-300" /> {L("You're registered", "আপনি রেজিস্টার্ড")}
               </span>
+            )}
+            {livePhase === "upcoming" && (
+              <button type="button" onClick={handleInterest} disabled={isInterested || interestBusy} aria-pressed={isInterested} className={cn("inline-flex h-10 items-center gap-1.5 rounded-full px-4 text-sm font-semibold transition-colors", isInterested ? "bg-white/25 text-white" : "bg-white/15 text-white hover:bg-white/25")}>
+                <FontAwesomeIcon icon={interestBusy ? faSpinner : faHeart} spin={interestBusy} className={cn(isInterested && "text-rose-300")} />
+                {isInterested ? L("Interested", "আগ্রহী") : L("I'm interested", "আমি আগ্রহী")}
+                {interestCount > 0 && <span className="rounded-full bg-white/20 px-1.5 text-xs">{num(interestCount)}</span>}
+              </button>
             )}
           </div>
         </div>
       </section>
 
       {/* Exam facts */}
-      {test && (
-        <div className="mt-4 grid grid-cols-4 gap-2">
-          {[
-            [faListOl, num(test.total_questions), L("Questions", "প্রশ্ন")],
-            [faClock, num(test.duration_minutes), L("Minutes", "মিনিট")],
-            [faStar, num(test.total_marks), L("Marks", "নম্বর")],
-            [faMinusCircle, test.negative_marking > 0 ? `−${test.negative_marking}` : "0", L("Negative", "নেগেটিভ")],
-          ].map(([icon, value, label]) => (
-            <div key={label} className="card flex flex-col items-center px-2 py-3 text-center">
-              <FontAwesomeIcon icon={icon} className="text-sm text-primary" />
-              <p className="mt-1 text-lg leading-tight font-extrabold">{value}</p>
-              <p className="text-[0.7rem] text-muted-foreground">{label}</p>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {/* My result */}
-      {hasSubmitted && (
-        <section className="card mt-4 p-5">
-          <h2 className="flex items-center gap-2 font-bold text-success-ink">
-            <FontAwesomeIcon icon={faCircleCheck} /> {L("You've submitted this exam", "আপনি পরীক্ষা জমা দিয়েছেন")}
-          </h2>
-          <div className="mt-3 grid grid-cols-3 gap-2">
-            {[
-              [L("Score", "স্কোর"), exam.my_submission.score],
-              [L("Correct / Wrong", "সঠিক / ভুল"), `${num(exam.my_submission.correct)} / ${num(exam.my_submission.wrong)}`],
-              [L("National rank", "জাতীয় র‍্যাংক"), livePhase === "completed" && exam.my_submission.rank ? `#${num(exam.my_submission.rank)}` : L("Soon", "শিগগিরই")],
-            ].map(([label, value]) => (
-              <div key={label} className="rounded-xl bg-muted/50 p-3 text-center">
-                <p className="text-xl leading-tight font-extrabold text-primary">{value}</p>
-                <p className="mt-0.5 text-[0.7rem] text-muted-foreground">{label}</p>
-              </div>
-            ))}
+      <div className="mt-4 grid grid-cols-4 gap-2">
+        {[
+          [faListOl, num(qCount), L("Questions", "প্রশ্ন")],
+          [faClock, num(minutes), L("Minutes", "মিনিট")],
+          [faStar, num(test?.total_marks || qCount), L("Marks", "নম্বর")],
+          [faMinusCircle, neg > 0 ? `−${num(neg)}` : num(0), L("Per wrong", "প্রতি ভুলে")],
+        ].map(([icon, value, label]) => (
+          <div key={label} className="card flex flex-col items-center px-2 py-3 text-center">
+            <FontAwesomeIcon icon={icon} className="text-sm text-indigo-600" />
+            <p className="mt-1 text-lg leading-tight font-extrabold">{value}</p>
+            <p className="text-[0.7rem] text-muted-foreground">{label}</p>
           </div>
+        ))}
+      </div>
+
+      {/* Rules */}
+      {livePhase !== "completed" && (
+        <section className="card mt-4 p-4 md:p-5">
+          <h2 className="flex items-center gap-2 text-[1.05rem] font-bold">
+            <FontAwesomeIcon icon={faShieldHalved} className="text-indigo-600" /> {L("Exam rules", "পরীক্ষার নিয়ম")}
+          </h2>
+          <ul className="bn mt-3 grid gap-2 text-sm">
+            {[
+              L(`${qCount} MCQ questions, ${minutes} minutes, like the real 52nd BCS preliminary.`, `${num(qCount)}টি MCQ প্রশ্ন, সময় ${durationText}, ৫২তম বিসিএস প্রিলিমিনারির মতো।`),
+              neg > 0 ? L(`${neg} mark is cut for each wrong answer. Skipping costs nothing.`, `প্রতিটি ভুল উত্তরে ${num(neg)} নম্বর কাটা যাবে। উত্তর না দিলে কাটা নেই।`) : L("No negative marking.", "কোনো নেগেটিভ মার্কিং নেই।"),
+              L("The paper opens on Bangla, but you can start from any section and jump to any question.", "প্রশ্নপত্র বাংলা দিয়ে খুলবে, তবে যেকোনো বিভাগ থেকে শুরু করা যাবে, যেকোনো প্রশ্নে যাওয়া যাবে।"),
+              L("Answers are saved on your phone as you tap. A refresh or a lost connection loses nothing.", "প্রতিটি উত্তর সাথে সাথে ফোনে সংরক্ষিত হয়। রিফ্রেশ হলে বা নেট চলে গেলেও উত্তর হারাবে না।"),
+              L("When the time ends, your answer sheet is submitted by itself.", "সময় শেষ হলে উত্তরপত্র নিজে থেকেই জমা হয়ে যাবে।"),
+              L(`Results and the merit list at ${dhakaTime(exam.results_at)}.`, `ফলাফল ও মেধাক্রম প্রকাশ ${/PM/.test(dhakaTime(exam.results_at)) ? "রাত " : ""}${num(dhakaTime(exam.results_at).replace(/ ?(AM|PM)/, ""))}-এ।`),
+            ].map((text) => (
+              <li key={text} className="flex items-start gap-2.5">
+                <FontAwesomeIcon icon={faCircleCheck} className="mt-1 text-xs text-emerald-600" />
+                <span>{text}</span>
+              </li>
+            ))}
+          </ul>
+          {examSections.length > 0 && (
+            <div className="mt-4">
+              <p className="mb-2 flex items-center gap-1.5 text-xs font-bold text-muted-foreground">
+                <FontAwesomeIcon icon={faLayerGroup} /> {L("Sections", "বিভাগসমূহ")}
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {examSections.map((sec) => (
+                  <span key={sec.slug} className="bn inline-flex items-center gap-1.5 rounded-full border bg-background px-3 py-1 text-sm font-medium">
+                    {L(sec.name || sec.nameEn || sec.nameBn, sec.nameBn || sec.name)} <span className="text-xs font-bold text-indigo-600">{num(sec.count)}</span>
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+          {livePhase === "live" && !canEnter && (
+            <p className="mt-4 flex items-center gap-2 rounded-xl bg-indigo-500/5 px-3 py-2.5 text-sm">
+              <FontAwesomeIcon icon={faPaperPlane} className="text-indigo-600" />
+              <span>
+                {L("Register (free) or ", "পরীক্ষা দিতে ফ্রি রেজিস্টার করুন অথবা ")}
+                <Link to="/login" className="font-semibold text-indigo-600 underline">{L("log in", "লগইন করুন")}</Link>
+                {L(" to take the exam.", "।")}
+              </span>
+            </p>
+          )}
         </section>
       )}
 
       {/* Registered and waiting */}
-      {isRegistered && !hasSubmitted && livePhase === "upcoming" && (
+      {isRegistered && livePhase === "upcoming" && (
         <section className="mt-4 flex items-start gap-3 rounded-2xl border border-success/30 bg-success/5 p-4">
           <FontAwesomeIcon icon={faCircleCheck} className="mt-0.5 text-xl text-success" />
           <div className="text-sm">
@@ -476,7 +550,7 @@ export default function LiveExamDetail() {
           {[
             [faCircleCheck, L("Register free", "ফ্রি রেজিস্টার করুন"), L("Name and email. A confirmation email arrives at once.", "নাম ও ইমেইল দিন। সাথে সাথে কনফার্মেশন ইমেইল।")],
             [faBell, L("Get a reminder", "রিমাইন্ডার পান"), L("We email you 1 hour before the exam starts.", "পরীক্ষার ১ ঘণ্টা আগে ইমেইলে মনে করিয়ে দেওয়া হবে।")],
-            [faTrophy, L("Get your national rank", "জাতীয় র‍্যাংক জানুন"), L("Ranks and your rank card 30 minutes after it ends.", "শেষের ৩০ মিনিট পর র‍্যাংক ও র‍্যাংক কার্ড।")],
+            [faTrophy, L("Get your national rank", "জাতীয় র‍্যাংক জানুন"), L("Score at once, merit list and solutions after the exam.", "জমা দিলেই স্কোর, পরীক্ষা শেষে মেধাক্রম ও সমাধান।")],
           ].map(([icon, head, text], i) => (
             <li key={head} className="card flex items-start gap-3 p-4">
               <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">

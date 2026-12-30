@@ -20,6 +20,8 @@ import { Button } from "@/components/ui/button"
 import { HeroCard, Panel, SectionTitle, IconBox, Bar, StatCard, DateChip, Trend } from "@/components/shared"
 import Illustration from "@/components/Illustration"
 import ProIntroCard from "@/components/ProIntroCard"
+import LiveExamPromo from "@/components/LiveExamPromo"
+import LiveExamTopRanks from "@/components/LiveExamTopRanks"
 import { SubjectTile, subjectAccent } from "@/components/SubjectIcon"
 import { notices } from "@/lib/data"
 import { useApp } from "@/lib/app-context"
@@ -194,6 +196,9 @@ export default function Today() {
             <Illustration name="think" className="hidden aspect-square w-40 shrink-0 @2xl:grid @4xl:w-48" />
           </div>
         </HeroCard>
+
+        <LiveExamTopRanks />
+        <LiveExamPromo source="dashboard" />
 
         {!isGuest && <ProIntroCard />}
 

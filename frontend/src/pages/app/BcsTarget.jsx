@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
 import { useProPrice } from "@/lib/pro-price"
 import ExamCountdown from "@/components/ExamCountdown"
+import LiveExamPromo from "@/components/LiveExamPromo"
 import StudyPlanCard from "@/components/StudyPlanCard"
 import { WeakTopicHubCard } from "@/components/WeakTopicReport"
 
@@ -85,6 +86,7 @@ function Subjects({ done }) {
         </div>
       </HeroCard>
       <ExamCountdown />
+      <LiveExamPromo source="bcs-target" variant="compact" />
       <StudyPlanCard />
       <WeakTopicHubCard />
       {/* The ministry asked for a one-time special BCS (Administration and Police) in December 2026. */}

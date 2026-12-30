@@ -14,6 +14,7 @@ class LiveExamRegistration extends Model
 
     protected $casts = [
         'registered_at' => 'datetime',
+        'started_at' => 'datetime',
         'confirmation_sent_at' => 'datetime',
         'reminder_sent_at' => 'datetime',
     ];

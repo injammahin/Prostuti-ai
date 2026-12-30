@@ -16,6 +16,7 @@ import ShareButtons from "@/components/ShareButtons"
 import { PostCard } from "@/components/BlogCards"
 import PrepSignIn from "@/components/PrepSignIn"
 import BlogNextSteps from "@/components/BlogNextSteps"
+import LiveExamPromo from "@/components/LiveExamPromo"
 import { trackPro } from "@/lib/pro-track"
 
 function fileSize(bytes) {
@@ -191,6 +192,7 @@ function Article({ slug }) {
 
         {intro && <div className={cn("article mt-8", isBn && "bn")} dangerouslySetInnerHTML={{ __html: intro }} />}
         <BlogNextSteps post={post} className={intro ? "my-6" : "mt-8 mb-6"} />
+        {data?.popular && <LiveExamPromo source="blog" variant="compact" className="mb-6" />}
         <div className={cn("article", !intro && "mt-2", isBn && "bn")} dangerouslySetInnerHTML={{ __html: parts[0].slice(intro.length) }} />
         <AdSlot />
         <PrepSignIn topic={[post.title, ...(post.tags || [])].join(" ")} className="no-print my-8" />
@@ -238,6 +240,7 @@ function Article({ slug }) {
         )}
 
         <BlogNextSteps post={post} end className="mt-10" />
+        <LiveExamPromo source="blog" className="mt-8" />
 
         {/* Turn readers into practising students */}
         <div className="hero mt-10 flex flex-col gap-4 rounded-2xl p-6 sm:flex-row sm:items-center sm:justify-between">

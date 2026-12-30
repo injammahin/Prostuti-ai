@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "52nd-special-bcs-weekly-live-model-test",
+  "category": "news",
+  "cover": {
+   "label": "LIVE TEST",
+   "line1": "সাপ্তাহিক লাইভ",
+   "line2": "মডেল টেস্ট",
+   "tagline": "প্রতি শুক্রবার রাত ৮টা · ফ্রি"
+  }
+ },
+ {
+  "slug": "live-model-test-150-questions-90-minutes-time-plan",
+  "category": "tips",
+  "cover": {
+   "label": "90 MIN · 150 Q",
+   "line1": "৯০ মিনিটে",
+   "line2": "১৫০ প্রশ্ন",
+   "tagline": "সময় ব্যবস্থাপনার কৌশল"
+  }
+ },
+ {
+  "slug": "live-model-test-negative-marking-answer-or-skip",
+  "category": "guide",
+  "cover": {
+   "label": "NEGATIVE −0.5",
+   "line1": "নেগেটিভ",
+   "line2": "মার্কিং",
+   "tagline": "কখন উত্তর, কখন ছাড়বেন"
+  }
+ },
+ {
+  "slug": "live-model-test-result-analysis-merit-rank",
+  "category": "bcs",
+  "cover": {
+   "label": "RESULT · RANK",
+   "line1": "ফল ও",
+   "line2": "মেধাক্রম",
+   "tagline": "পরের সপ্তাহের পড়া ঠিক করুন"
+  }
+ }
+]

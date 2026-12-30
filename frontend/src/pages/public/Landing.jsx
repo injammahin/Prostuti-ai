@@ -28,6 +28,7 @@ import Illustration from "@/components/Illustration"
 import CountUp from "@/components/CountUp"
 import ReviewsSlider from "@/components/ReviewsSlider"
 import { ProCard } from "@/components/ProNudge"
+import LiveExamPromo from "@/components/LiveExamPromo"
 import { cn } from "@/lib/utils"
 import { exams, notices, QUESTION_COUNT } from "@/lib/data"
 import { daysUntil, keyDate, noticeTitle, relDays } from "@/lib/format"
@@ -219,6 +220,7 @@ export default function Landing() {
 
       {/* Pro for the 52nd Special BCS */}
       <section className="mx-auto max-w-6xl px-4 pt-10 md:pt-14">
+        <LiveExamPromo source="landing" variant="compact" className="mb-6" />
         <ProCard place="home" />
       </section>
 

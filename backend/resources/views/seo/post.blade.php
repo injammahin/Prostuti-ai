@@ -15,6 +15,7 @@
         @endif
         @include('seo.partials.share', ['path' => "/blog/{$post['slug']}", 'title' => $post['title']])
         <div class="article bn mt-8">{!! $post['body'] !!}</div>
+        @include('seo.partials.live-exam-promo')
         @if ($post['attachments'])
             <h2 class="mt-8 text-lg font-bold">Downloads</h2>
             <ul class="mt-2 space-y-2">@foreach ($post['attachments'] as $file)<li><a href="{{ $file['url'] }}" class="font-semibold text-primary">{{ $file['title'] }}</a> ({{ $file['type'] }})</li>@endforeach</ul>

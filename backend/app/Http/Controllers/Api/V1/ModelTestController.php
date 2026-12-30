@@ -71,7 +71,7 @@ class ModelTestController extends Controller
      */
     public function show(Request $request, string $id): JsonResponse
     {
-        $test = ModelTest::where('slug', $id)->orWhere('id', $id)->firstOrFail();
+        $test = ModelTest::query()->where(fn ($q) => $q->where('slug', $id)->orWhere('id', $id))->where('status', '!=', 'live-exam')->firstOrFail();
 
         if (! $test->isOpenTo($request->user('sanctum'))) {
             return self::proNeeded($request);
@@ -110,7 +110,7 @@ class ModelTestController extends Controller
      */
     public function submit(Request $request, string $id): JsonResponse
     {
-        $test = ModelTest::where('slug', $id)->orWhere('id', $id)->firstOrFail();
+        $test = ModelTest::query()->where(fn ($q) => $q->where('slug', $id)->orWhere('id', $id))->where('status', '!=', 'live-exam')->firstOrFail();
 
         if (! $test->isOpenTo($request->user('sanctum'))) {
             return self::proNeeded($request);

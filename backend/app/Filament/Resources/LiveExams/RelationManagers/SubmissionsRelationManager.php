@@ -21,6 +21,7 @@ class SubmissionsRelationManager extends RelationManager
     {
         return $table
             ->recordTitleAttribute('name')
+            ->modifyQueryUsing(fn ($query) => $query->with('registration:id,phone'))
             ->columns([
                 TextColumn::make('rank')
                     ->label('Rank')
@@ -38,7 +39,8 @@ class SubmissionsRelationManager extends RelationManager
                     ->weight('bold'),
                 TextColumn::make('email')
                     ->searchable()
-                    ->copyable(),
+                    ->copyable()
+                    ->description(fn (LiveExamSubmission $record): ?string => $record->registration?->phone),
                 TextColumn::make('score')
                     ->badge()
                     ->color('primary')
@@ -56,6 +58,11 @@ class SubmissionsRelationManager extends RelationManager
                 TextColumn::make('unanswered')
                     ->label('Skipped')
                     ->numeric(),
+                TextColumn::make('section_scores')
+                    ->label('Sections (score)')
+                    ->state(fn (LiveExamSubmission $record): ?string => self::sectionsLine($record))
+                    ->placeholder('—')
+                    ->wrap(),
                 TextColumn::make('used_seconds')
                     ->label('Time Used')
                     ->formatStateUsing(fn (int $state): string => sprintf('%dm %02ds', intdiv($state, 60), $state % 60))
@@ -81,20 +88,22 @@ class SubmissionsRelationManager extends RelationManager
                     ->color('gray')
                     ->action(function (): StreamedResponse {
                         $exam = $this->getOwnerRecord();
-                        $rows = $exam->submissions()->orderByDesc('score')->orderBy('used_seconds')->get();
+                        $rows = $exam->submissions()->with('registration:id,phone')->orderByDesc('score')->orderBy('used_seconds')->get();
 
                         return response()->streamDownload(function () use ($rows): void {
                             $out = fopen('php://output', 'w');
-                            fputcsv($out, ['Rank', 'Name', 'Email', 'Score', 'Correct', 'Wrong', 'Skipped', 'Used Seconds', 'Submitted (BD)']);
+                            fputcsv($out, ['Rank', 'Name', 'Email', 'Phone', 'Score', 'Correct', 'Wrong', 'Skipped', 'Sections', 'Used Seconds', 'Submitted (BD)']);
                             foreach ($rows as $s) {
                                 fputcsv($out, [
                                     $s->rank ?? 'Pending',
                                     $s->name,
                                     $s->email,
+                                    $s->registration?->phone,
                                     $s->score,
                                     $s->correct,
                                     $s->wrong,
                                     $s->unanswered,
+                                    self::sectionsLine($s),
                                     $s->used_seconds,
                                     $s->submitted_at?->copy()->timezone('Asia/Dhaka')->format('Y-m-d H:i:s'),
                                 ]);
@@ -114,5 +123,15 @@ class SubmissionsRelationManager extends RelationManager
                             ->send();
                     }),
             ]);
+    }
+
+    /** "bangla 21.5 · english 18 · …" */
+    private static function sectionsLine(LiveExamSubmission $record): ?string
+    {
+        $scores = $record->section_scores ?? [];
+
+        return $scores === [] ? null : collect($scores)
+            ->map(fn (array $row, string $slug): string => "{$slug} ".rtrim(rtrim(number_format((float) ($row['score'] ?? 0), 2), '0'), '.'))
+            ->implode(' · ');
     }
 }

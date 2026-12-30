@@ -22,6 +22,7 @@ class LiveExam extends Model
         'registration_open' => 'boolean',
         'reminder_sent_at' => 'datetime',
         'results_sent_at' => 'datetime',
+        'negative_mark' => 'decimal:2',
     ];
 
     public function modelTest(): BelongsTo
@@ -37,6 +38,46 @@ class LiveExam extends Model
     public function submissions(): HasMany
     {
         return $this->hasMany(LiveExamSubmission::class, 'live_exam_id');
+    }
+
+    public function interests(): HasMany
+    {
+        return $this->hasMany(LiveExamInterest::class, 'live_exam_id');
+    }
+
+    /** Marks taken off for each wrong answer: the exam's own setting, else the paper's. */
+    public function negativeMark(): float
+    {
+        return (float) ($this->negative_mark ?? $this->modelTest?->negative_marking ?? 0);
+    }
+
+    /**
+     * Sections in exam order: [{slug, nameBn, count}], from the paper's syllabus, else from the questions themselves.
+     *
+     * @return list<array{slug: string, nameBn: string, count: int}>
+     */
+    public function sections(): array
+    {
+        $test = $this->modelTest;
+        $questions = collect($test?->questions_data ?? []);
+        $counts = $questions->countBy(fn (array $q): string => (string) ($q['section'] ?? $q['subject_slug'] ?? 'general'));
+
+        $syllabus = collect($test?->syllabus ?? [])->filter(fn ($s): bool => is_array($s) && isset($s['slug']));
+        if ($syllabus->isNotEmpty() && $syllabus->every(fn (array $s): bool => $counts->has($s['slug']))) {
+            return $syllabus->map(fn (array $s): array => [
+                'slug' => (string) $s['slug'],
+                'nameBn' => (string) ($s['name_bn'] ?? $s['nameBn'] ?? $s['name'] ?? $s['slug']),
+                'count' => (int) $counts[$s['slug']],
+            ])->values()->all();
+        }
+
+        return $questions
+            ->groupBy(fn (array $q): string => (string) ($q['section'] ?? $q['subject_slug'] ?? 'general'))
+            ->map(fn ($items, string $slug): array => [
+                'slug' => $slug,
+                'nameBn' => (string) ($items->first()['section_name_bn'] ?? $items->first()['subject_name_bn'] ?? $items->first()['subject_name'] ?? $slug),
+                'count' => $items->count(),
+            ])->values()->all();
     }
 
     public function scopePublished($query)
@@ -77,7 +118,7 @@ class LiveExam extends Model
 
         foreach ($subs as $sub) {
             $position++;
-            $key = $sub->score . '|' . $sub->used_seconds;
+            $key = $sub->score.'|'.$sub->used_seconds;
             if ($key !== $prevKey) {
                 $rank = $position;
                 $prevKey = $key;

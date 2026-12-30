@@ -6,6 +6,7 @@ use App\Filament\Resources\LiveExams\Pages\CreateLiveExam;
 use App\Filament\Resources\LiveExams\Pages\EditLiveExam;
 use App\Filament\Resources\LiveExams\Pages\ListLiveExams;
 use App\Filament\Resources\LiveExams\Pages\ViewLiveExam;
+use App\Filament\Resources\LiveExams\RelationManagers\InterestsRelationManager;
 use App\Filament\Resources\LiveExams\RelationManagers\RegistrationsRelationManager;
 use App\Filament\Resources\LiveExams\RelationManagers\SubmissionsRelationManager;
 use App\Models\LiveExam;
@@ -389,6 +390,12 @@ class LiveExamResource extends Resource
                     ->dateTime('D, d M · g:i A')
                     ->description(fn (LiveExam $record): string => $record->starts_at->diffForHumans())
                     ->sortable(),
+                TextColumn::make('interests_count')
+                    ->counts('interests')
+                    ->label('Interested')
+                    ->numeric()
+                    ->alignCenter()
+                    ->sortable(),
                 TextColumn::make('registrations_count')
                     ->counts('registrations')
                     ->label('Registered')
@@ -442,6 +449,7 @@ class LiveExamResource extends Resource
         return [
             RegistrationsRelationManager::class,
             SubmissionsRelationManager::class,
+            InterestsRelationManager::class,
         ];
     }
 

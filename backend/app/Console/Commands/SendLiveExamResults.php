@@ -20,6 +20,8 @@ class SendLiveExamResults extends Command
             ->published()
             ->whereNull('results_sent_at')
             ->where('results_at', '<=', now())
+            // Wait out the 2-minute auto-submit grace so late submissions get their rank email too.
+            ->where('ends_at', '<=', now()->subMinutes(3))
             ->get();
 
         foreach ($exams as $exam) {
@@ -32,7 +34,7 @@ class SendLiveExamResults extends Command
                     $submission->forceFill(['result_sent_at' => now()])->save();
                     $sent++;
                 } catch (\Throwable $e) {
-                    Log::warning('Live exam result mail failed: ' . $e->getMessage(), [
+                    Log::warning('Live exam result mail failed: '.$e->getMessage(), [
                         'live_exam_id' => $exam->id,
                         'email' => $submission->email,
                     ]);

@@ -269,6 +269,8 @@ export const liveExamsApi = {
   submit: (slug, payload) => api(`/live-exams/${encodeURIComponent(slug)}/submit`, { method: "POST", body: payload }),
   myHistory: () => api("/me/live-exams"),
   rank: (slug) => api(`/live-exams/${encodeURIComponent(slug)}/rank`),
+  spotlight: () => api("/live-exams/spotlight"),
+  interest: (payload) => api("/live-exams/interest", { method: "POST", body: payload }),
 }
 
 /** Pages made from the question bank (/bcs, /ntrca …): the same content as at their own address. */

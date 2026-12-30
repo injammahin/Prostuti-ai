@@ -54,6 +54,8 @@ class ProEvent extends Model
         'weak_report_click' => 'Clicked in the weak-topic report',
         'repeated_view' => 'Saw the locked repeated-questions list',
         'repeated_click' => 'Clicked "Get Pro" in the repeated-questions list',
+        'live_solutions_view' => 'Saw the live exam solutions (or their Pro lock)',
+        'live_solutions_click' => 'Clicked "Get Pro" on the live exam solutions',
     ];
 
     protected function casts(): array

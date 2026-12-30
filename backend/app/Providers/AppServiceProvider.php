@@ -88,5 +88,17 @@ class AppServiceProvider extends ServiceProvider
                 Limit::perMinute(30)->by('code-ip:'.$request->ip()),
             ];
         });
+
+        // Live exam submit at the deadline: thousands of students may share one mobile network IP, so the limit is
+        // per student (account, live token or visitor) with only a very loose cap per IP.
+        RateLimiter::for('live-exam', function (Request $request): array {
+            $who = $request->user('sanctum')?->id
+                ?? ($request->input('token') ?: $request->header('X-Live-Token') ?: $request->input('email') ?: $request->header('X-Visitor-Id'));
+
+            return [
+                Limit::perMinute(20)->by('live-who:'.($who ?: $request->ip())),
+                Limit::perMinute(3000)->by('live-ip:'.$request->ip()),
+            ];
+        });
     }
 }

@@ -7,6 +7,7 @@ import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { liveExamsApi } from "@/lib/api"
 import { useSeo } from "@/lib/seo"
+import { useLiveRegister } from "@/components/LiveExamRegisterButton"
 
 function formatDhaka(iso) {
   if (!iso) return ""
@@ -24,6 +25,7 @@ function formatDhaka(iso) {
 
 export default function LiveExams() {
   const { L, num } = useApp()
+  const reg = useLiveRegister()
   const { data, loading } = useApi(() => liveExamsApi.list(), [], { key: "public-live-exams" })
   const exams = data?.live_exams ?? []
 
@@ -59,7 +61,7 @@ export default function LiveExams() {
           <EmptyState
             icon={<FontAwesomeIcon icon={faTrophy} />}
             title={L("No live exams scheduled right now", "এখনো কোনো লাইভ পরীক্ষা নির্ধারিত হয়নি")}
-            subtitle={L("Check back soon for the next Saturday 9:00 PM live exam.", "পরবর্তী শনিবার রাত ৯টার লাইভ পরীক্ষার জন্য শিগগিরই ফিরে আসুন।")}
+            subtitle={L("The weekly live model test runs every Friday at 8:00 PM. Check back soon.", "সাপ্তাহিক লাইভ মডেল টেস্ট হয় প্রতি শুক্রবার রাত ৮টায়। শিগগিরই ফিরে আসুন।")}
           />
         </div>
       )}
@@ -110,6 +112,12 @@ export default function LiveExams() {
               </div>
 
               <div className="mt-5 flex flex-wrap gap-2">
+                {!isLive && !isCompleted && !exam.my_registration && !reg.isRegistered(exam.slug) ? (
+                  <Button type="button" className="flex-1" onClick={() => reg.open(exam)}>
+                    {L("Register Free", "ফ্রি রেজিস্ট্রেশন")}
+                    <FontAwesomeIcon icon={faArrowRight} />
+                  </Button>
+                ) : (
                 <Button asChild className="flex-1">
                   <Link to={`/live-exam/${exam.slug}`}>
                     {isLive
@@ -120,6 +128,7 @@ export default function LiveExams() {
                     <FontAwesomeIcon icon={faArrowRight} />
                   </Link>
                 </Button>
+                )}
                 {isCompleted && (
                   <Button asChild variant="outline">
                     <Link to={`/app/live-exams/${exam.slug}/rank`}>
@@ -132,6 +141,7 @@ export default function LiveExams() {
           )
         })}
       </div>
+      {reg.dialog}
     </div>
   )
 }

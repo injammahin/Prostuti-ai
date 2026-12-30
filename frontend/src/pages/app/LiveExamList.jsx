@@ -17,6 +17,7 @@ import { EmptyState, HeroCard, PageHeader } from "@/components/shared"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
+import { useLiveRegister } from "@/components/LiveExamRegisterButton"
 
 const TZ = "Asia/Dhaka"
 
@@ -70,7 +71,7 @@ function Stat({ icon, value, label }) {
   )
 }
 
-function ExamCard({ exam, now }) {
+function ExamCard({ exam, now, reg }) {
   const { L, num } = useApp()
   const start = new Date(exam.starts_at)
   const end = exam.ends_at ? new Date(exam.ends_at) : null
@@ -158,9 +159,15 @@ function ExamCard({ exam, now }) {
           <FontAwesomeIcon icon={faUsers} className="text-[0.65rem]" />
           {L(`${exam.registrations_count} registered`, `${num(exam.registrations_count)} জন রেজিস্টার্ড`)}
         </span>
+        {exam.phase !== "completed" && exam.phase !== "live" && !sub && !registered && !reg?.isRegistered(exam.slug) ? (
+          <button type="button" onClick={() => reg.open(exam)} className={cn("inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors", cta.style)}>
+            <FontAwesomeIcon icon={cta.icon} className="text-xs" /> {cta.label}
+          </button>
+        ) : (
         <Link to={cta.to} className={cn("inline-flex h-10 items-center gap-2 rounded-full px-4 text-sm font-semibold transition-colors", cta.style)}>
           <FontAwesomeIcon icon={cta.icon} className="text-xs" /> {cta.label}
         </Link>
+        )}
       </div>
     </article>
   )
@@ -169,6 +176,7 @@ function ExamCard({ exam, now }) {
 /** "Live exams & rank": the weekly live exams, grouped by what the student can do now. */
 export default function LiveExamList({ exams = [], loading }) {
   const { L, num } = useApp()
+  const reg = useLiveRegister()
   const now = useNow()
 
   const groups = useMemo(
@@ -238,12 +246,19 @@ export default function LiveExamList({ exams = [], loading }) {
                   </div>
                 </div>
               )}
+              {!isLive && !next.my_registration && !reg.isRegistered(next.slug) ? (
+                <Button type="button" onClick={() => reg.open(next)} className="rounded-full bg-white font-semibold text-primary hover:bg-white/90">
+                  <FontAwesomeIcon icon={faArrowRight} className="mr-1.5 text-xs" />
+                  {L("Register free", "ফ্রি রেজিস্টার")}
+                </Button>
+              ) : (
               <Button asChild className="rounded-full bg-white font-semibold text-primary hover:bg-white/90">
                 <Link to={`/live-exam/${next.slug}`}>
                   <FontAwesomeIcon icon={isLive ? faBolt : faArrowRight} className="mr-1.5 text-xs" />
                   {isLive ? L("Join now", "এখনই দিন") : next.my_registration ? L("Open exam page", "পরীক্ষার পেজ") : L("Register free", "ফ্রি রেজিস্টার")}
                 </Link>
               </Button>
+              )}
             </div>
           </div>
         </HeroCard>
@@ -276,12 +291,13 @@ export default function LiveExamList({ exams = [], loading }) {
               </h2>
               <div className="grid gap-4 md:grid-cols-2">
                 {group.items.map((exam) => (
-                  <ExamCard key={exam.id} exam={exam} now={now} />
+                  <ExamCard key={exam.id} exam={exam} now={now} reg={reg} />
                 ))}
               </div>
             </section>
           )
       )}
+      {reg.dialog}
     </div>
   )
 }

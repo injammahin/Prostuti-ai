@@ -2,8 +2,7 @@ import { useEffect, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faBell, faCheck, faCircleCheck, faTrophy, faArrowRight } from "@fortawesome/free-solid-svg-icons"
-import { toast } from "sonner"
-import { LiveExamRegisterDialog } from "@/components/LiveExamRegister"
+import { useLiveRegister } from "@/components/LiveExamRegisterButton"
 import { liveExamsApi } from "@/lib/api"
 import { useSpotlight } from "@/lib/live-spotlight"
 import { useApp } from "@/lib/app-context"
@@ -36,7 +35,7 @@ function interested(slug) {
  * Renders nothing until the server says there is a test, and nothing when the request fails.
  */
 export default function LiveExamPromo({ source = "dashboard", variant = "card", className }) {
-  const { L, num, user } = useApp()
+  const { L, num } = useApp()
   const spot = useSpotlight()
   const now = useNow()
   const next = spot?.next ?? null
@@ -49,71 +48,14 @@ export default function LiveExamPromo({ source = "dashboard", variant = "card", 
   const [count, setCount] = useState(null)
   const [busy, setBusy] = useState(false)
   const done = clicked || (next?.slug ? interested(next.slug) : false)
-  // Registering opens the form right here (filled in for a logged-in student), not on the exam page.
-  const [regOpen, setRegOpen] = useState(false)
-  const [form, setForm] = useState({ name: "", email: "", phone: "" })
-  const [regBusy, setRegBusy] = useState(false)
-  const [regDone, setRegDone] = useState(null)
-  const [registeredNow, setRegisteredNow] = useState(false)
+  const reg = useLiveRegister()
 
   if (!spot || (!next && !liveNow) || (next && !liveNow && now >= endsAt)) return null
 
   const slug = liveNow ? liveSlug : next.slug
   const href = slug ? `/live-exam/${slug}` : "/live-exams"
   const shownCount = count ?? next?.interested_count ?? 0
-  const tokenKey = `bd3schools:live-token:${slug}`
-  const registered = registeredNow || (() => {
-    try {
-      return Boolean(localStorage.getItem(tokenKey))
-    } catch {
-      return false
-    }
-  })()
-  const startsText = next?.starts_at
-    ? new Date(next.starts_at).toLocaleString(L("en-GB", "bn-BD"), { timeZone: "Asia/Dhaka", weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit" })
-    : ""
-
-  const openRegister = () => {
-    setForm({ name: user?.name ?? "", email: user?.email ?? "", phone: "" })
-    setRegDone(null)
-    setRegOpen(true)
-  }
-
-  const onRegister = async (e) => {
-    e?.preventDefault?.()
-    if (!form.name.trim() || !form.email.trim()) {
-      toast.error(L("Please enter your name and email.", "আপনার নাম ও ইমেইল দিন।"))
-      return
-    }
-    setRegBusy(true)
-    try {
-      const res = await liveExamsApi.register(slug, { name: form.name.trim(), email: form.email.trim(), phone: form.phone.trim() || undefined })
-      const tok = res.registration?.token || ""
-      if (tok) {
-        try {
-          localStorage.setItem(tokenKey, tok)
-        } catch {}
-      }
-      setRegisteredNow(true)
-      setRegDone({ email: res.registration?.email || form.email.trim(), already: Boolean(res.already_registered) })
-    } catch (err) {
-      toast.error(err?.message || L("Registration failed.", "রেজিস্ট্রেশন ব্যর্থ হয়েছে।"))
-    } finally {
-      setRegBusy(false)
-    }
-  }
-
-  const onShare = async () => {
-    const url = `${window.location.origin}${href}`
-    try {
-      if (navigator.share) {
-        await navigator.share({ title: next?.title, url })
-      } else {
-        await navigator.clipboard.writeText(url)
-        toast.success(L("Link copied", "লিংক কপি হয়েছে"))
-      }
-    } catch {}
-  }
+  const registered = reg.isRegistered(slug)
 
   const onInterest = async () => {
     if (busy || done) return
@@ -204,7 +146,7 @@ export default function LiveExamPromo({ source = "dashboard", variant = "card", 
                 <FontAwesomeIcon icon={faCircleCheck} className="text-xs" /> {L("Registered · Exam page", "রেজিস্টার্ড · পরীক্ষার পাতা")}
               </Link>
             ) : (
-              <button type="button" onClick={openRegister} className="bn inline-flex h-10 items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-indigo-700 hover:bg-white/90">
+              <button type="button" onClick={() => reg.open(next)} className="bn inline-flex h-10 items-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-indigo-700 hover:bg-white/90">
                 {L("Register", "রেজিস্টার করুন")} <FontAwesomeIcon icon={faArrowRight} className="text-xs" />
               </button>
             )}
@@ -227,18 +169,7 @@ export default function LiveExamPromo({ source = "dashboard", variant = "card", 
         )}
       </div>
     </div>
-      <LiveExamRegisterDialog
-        open={regOpen}
-        onOpenChange={setRegOpen}
-        examTitle={next?.title ?? ""}
-        startsText={startsText}
-        form={form}
-        setForm={setForm}
-        busy={regBusy}
-        onSubmit={onRegister}
-        done={regDone}
-        onShare={onShare}
-      />
+      {reg.dialog}
     </>
   )
 }

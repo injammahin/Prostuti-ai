@@ -1,4 +1,4 @@
-import { useEffect } from "react"
+import { useEffect, useRef } from "react"
 import { Link, Navigate, useParams } from "react-router"
 import AdSlot from "@/components/AdSlot"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
@@ -18,6 +18,8 @@ import PrepSignIn from "@/components/PrepSignIn"
 import BlogNextSteps from "@/components/BlogNextSteps"
 import LiveExamPromo from "@/components/LiveExamPromo"
 import { trackPro } from "@/lib/pro-track"
+import { useLiveRegister } from "@/components/LiveExamRegisterButton"
+import { useSpotlight } from "@/lib/live-spotlight"
 
 function fileSize(bytes) {
   if (!bytes) return ""
@@ -33,6 +35,25 @@ export default function BlogPost() {
 
 function Article({ slug }) {
   const { L, num, fmtDate } = useApp()
+
+  // "Register" links in the article open the registration form here instead of leaving the post.
+  const reg = useLiveRegister()
+  const spot = useSpotlight()
+  const liveRef = useRef({ reg, spot })
+  useEffect(() => {
+    liveRef.current = { reg, spot }
+  })
+  useEffect(() => {
+    const onClick = (event) => {
+      const link = event.target.closest?.(".article a[href^='/live-exam']")
+      const { reg: register, spot: spotlight } = liveRef.current
+      if (!link || !spotlight?.next || spotlight.live_now || !/রেজিস্টার|register/i.test(link.textContent || "")) return
+      event.preventDefault()
+      register.open(spotlight.next)
+    }
+    document.addEventListener("click", onClick)
+    return () => document.removeEventListener("click", onClick)
+  }, [])
 
   // Clicks on the Pro box links inside the article, for the admin's Pro activity log.
   useEffect(() => {
@@ -272,6 +293,7 @@ function Article({ slug }) {
           </div>
         </section>
       )}
+      {reg.dialog}
     </div>
   )
 }

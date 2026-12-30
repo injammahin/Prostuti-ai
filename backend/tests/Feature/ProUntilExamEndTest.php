@@ -56,6 +56,17 @@ class ProUntilExamEndTest extends TestCase
         $this->assertNull($other->refresh()->pro_until);
     }
 
+    public function test_the_second_migration_upgrades_even_without_the_end_date_in_config(): void
+    {
+        config(['services.bkash.until' => null]);
+        $paid = User::factory()->create(['pro_until' => now()->addDays(20)]);
+        ProPayment::factory()->create(['user_id' => $paid->id, 'status' => 'approved']);
+
+        (require database_path('migrations/2026_12_31_010000_give_paid_students_pro_until_52nd_bcs_end.php'))->up();
+
+        $this->assertSame('2027-12-31', $paid->refresh()->pro_until->timezone('Asia/Dhaka')->toDateString());
+    }
+
     public function test_the_unfinished_email_names_the_whole_exam(): void
     {
         $html = (new ProUnfinishedMail(User::factory()->create()))->render();

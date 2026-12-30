@@ -26,6 +26,7 @@ class ProController extends Controller
             'price' => BkashPayments::price(),
             'days' => BkashPayments::days(),
             'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
+            'launch' => BkashPayments::launch(),
             'number' => config('services.bkash.number'),
             ...self::help(),
         ]);
@@ -47,6 +48,7 @@ class ProController extends Controller
             'price' => BkashPayments::price(),
             'days' => BkashPayments::days(),
             'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
+            'launch' => BkashPayments::launch(),
             'number' => config('services.bkash.number'),
             ...self::help(),
             'is_pro' => $user->isPro(),

@@ -37,7 +37,7 @@ class ProUnfinishedMail extends Mailable
             view: 'emails.pro-unfinished',
             with: [
                 'user' => $this->user,
-                'price' => (int) config('services.bkash.price'),
+                'price' => BkashPayments::price(),
                 'period' => BkashPayments::periodBn(),
                 'number' => (string) config('services.bkash.number'),
                 'proUrl' => "{$appUrl}/app/pro",

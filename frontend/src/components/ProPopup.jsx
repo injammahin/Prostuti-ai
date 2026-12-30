@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faArrowRight, faCheck, faCrown, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { isBusy } from "@/components/Feedback"
+import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { trackPro } from "@/lib/pro-track"
 import { proPeriod, useProPrice } from "@/lib/pro-price"
@@ -101,6 +102,7 @@ export default function ProPopup() {
             <p className="text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
               ৳{num(price)} <span className="text-sm font-semibold text-muted-foreground">· {L(periodEn, periodBn)}</span>
             </p>
+            <LaunchNote plan={plan} />
             <p className="text-xs text-muted-foreground">{L("No monthly fee, no auto-renew · first topic of every subject free", "মাসিক চার্জ নেই, অটো-রিনিউ নেই · প্রতিটি বিষয়ের প্রথম টপিক ফ্রি")}</p>
           </div>
           <div className="flex gap-3">

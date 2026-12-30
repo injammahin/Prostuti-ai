@@ -3,6 +3,7 @@
 namespace App\Mail;
 
 use App\Models\User;
+use App\Services\BkashPayments;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Address;
@@ -36,7 +37,7 @@ class ProExpiredMail extends Mailable
             with: [
                 'user' => $this->user,
                 'until' => $this->user->pro_until?->copy()->timezone('Asia/Dhaka')->format('d M Y, g:i A'),
-                'price' => (int) config('services.bkash.price'),
+                'price' => BkashPayments::price(),
                 'renewUrl' => "{$appUrl}/app/pro",
             ],
         );

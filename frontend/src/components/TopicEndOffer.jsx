@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faArrowRight, faCircleCheck, faCrown, faLock } from "@fortawesome/free-solid-svg-icons"
 import ExamCountdown from "@/components/ExamCountdown"
 import ProTrust from "@/components/ProTrust"
+import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { TARGET_SUBJECTS, TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
 import { proPeriod, useProPrice } from "@/lib/pro-price"
@@ -54,6 +55,7 @@ export default function TopicEndOffer({ subject, topic }) {
           <p className="text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
             ৳{num(plan.price)} <span className="bn text-sm font-semibold text-muted-foreground">{L(periodEn, periodBn)}</span>
           </p>
+          <LaunchNote plan={plan} />
           <ProTrust className="mt-1" />
         </div>
         <Link

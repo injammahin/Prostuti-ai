@@ -18,9 +18,64 @@ use Illuminate\Support\Facades\Mail;
  */
 class BkashPayments
 {
+    /** The price now: the launch price until the launch ends, then the regular price. */
     public static function price(): int
     {
-        return (int) config('services.bkash.price', 99);
+        return self::priceAt(now());
+    }
+
+    /** The price at a moment, so a student who paid before the launch ended keeps the launch price. */
+    public static function priceAt(\DateTimeInterface $moment): int
+    {
+        $launchEnds = self::launchEnds();
+
+        return $launchEnds === null || $moment <= $launchEnds
+            ? (int) config('services.bkash.price', 99)
+            : self::regularPrice();
+    }
+
+    public static function regularPrice(): int
+    {
+        return max((int) config('services.bkash.price', 99), (int) config('services.bkash.regular_price', 149));
+    }
+
+    /** The last moment of the launch price (end of that day in Bangladesh), or null when there is no launch offer. */
+    public static function launchEnds(): ?Carbon
+    {
+        $date = config('services.bkash.launch_until');
+
+        return $date ? Carbon::parse((string) $date, 'Asia/Dhaka')->endOfDay()->setTimezone(config('app.timezone')) : null;
+    }
+
+    /** The launch offer while it runs: its last day (Y-m-d, Bangladesh) and the price after it; null when over. */
+    public static function launch(): ?array
+    {
+        $ends = self::launchEnds();
+        if ($ends === null || $ends->isPast() || self::regularPrice() <= self::price()) {
+            return null;
+        }
+
+        return ['until' => $ends->copy()->timezone('Asia/Dhaka')->toDateString(), 'regular_price' => self::regularPrice()];
+    }
+
+    /**
+     * A blog Pro box written with "৳৯৯" shows today's price: during the launch "৳৯৯ (৩১ জানুয়ারি পর্যন্ত; এরপর ৳১৪৯)"
+     * once in its price line, afterwards the regular price everywhere in the box.
+     */
+    public static function priceInProBox(string $box): string
+    {
+        $written = '৳'.Bangla::digits(99);
+        $price = '৳'.Bangla::digits(self::price());
+        $box = str_replace($written, $price, $box);
+        $launch = self::launch();
+        if ($launch === null) {
+            return $box;
+        }
+        $ends = Carbon::parse($launch['until']);
+        $months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+        $note = ' (লঞ্চ অফার '.Bangla::digits($ends->day).' '.$months[$ends->month - 1].' পর্যন্ত; এরপর ৳'.Bangla::digits($launch['regular_price']).')';
+
+        return (string) preg_replace('/(একবারই '.preg_quote($price, '/').')/u', '$1'.$note, $box, 1);
     }
 
     /** The last moment of Pro for one payment (the end of the 52nd BCS), or null when Pro is sold by days. */
@@ -162,7 +217,7 @@ class BkashPayments
             $sms->forceFill(['pro_payment_id' => $payment->id])->save();
             $payment->amount = $sms->amount;
 
-            if ((float) $sms->amount < self::price()) {
+            if ((float) $sms->amount < self::priceAt($payment->created_at ?? now())) {
                 $payment->note = 'Less money than the price: Tk '.$sms->amount;
                 $payment->save();
 

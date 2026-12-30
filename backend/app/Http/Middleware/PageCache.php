@@ -20,7 +20,7 @@ class PageCache
     {
         $response = $next($request);
 
-        if (PageShell::$changed) {
+        if (PageShell::$changed || PageShell::purgeWasAsked()) {
             $response->headers->set('X-LiteSpeed-Purge', 'tag='.self::TAG);
         }
 

@@ -24,7 +24,10 @@ return [
      */
     'bkash' => [
         'number' => env('BKASH_NUMBER', '01978675507'),
+        // PRO_PRICE is the launch price until the end of PRO_LAUNCH_UNTIL; from the next day Pro costs PRO_REGULAR_PRICE.
         'price' => (int) env('PRO_PRICE', 99),
+        'regular_price' => (int) env('PRO_REGULAR_PRICE', 149),
+        'launch_until' => env('PRO_LAUNCH_UNTIL', '2027-01-31'),
         'days' => (int) env('PRO_DAYS', 30),
         // One payment gives Pro until this day (the end of the 52nd BCS). Empty or past: each payment adds PRO_DAYS.
         'until' => env('PRO_UNTIL', '2027-12-31'),

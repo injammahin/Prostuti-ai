@@ -97,6 +97,24 @@ class PageShell
         self::$changed = true;
     }
 
+    private const PURGE_KEY = 'page-shell-purge-asked';
+
+    /**
+     * For changes made outside a web request (a scheduled command): every cached page is rebuilt, and the next web
+     * request tells the web server to clear its page cache.
+     */
+    public static function refreshFromConsole(): void
+    {
+        self::refresh();
+        Cache::forever(self::PURGE_KEY, true);
+    }
+
+    /** True once after refreshFromConsole(), for the request that clears the web server's cache. */
+    public static function purgeWasAsked(): bool
+    {
+        return (bool) Cache::pull(self::PURGE_KEY, false);
+    }
+
     /** Set when content changed during this request: the web server's page cache is cleared too (see PageCache). */
     public static bool $changed = false;
 

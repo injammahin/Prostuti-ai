@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faArrowRight, faCheck, faCrown, faXmark } from "@fortawesome/free-solid-svg-icons"
+import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { trackPro } from "@/lib/pro-track"
 import { cn } from "@/lib/utils"
@@ -107,6 +108,7 @@ export function ProCard({ place, className }) {
         <p className="bn">
           <span className="text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">{L(`৳${price}`, `৳${num(price)}`)}</span>
           <span className="text-sm text-muted-foreground">{L(` · ${periodEn} · first topic of every subject free`, ` · ${periodBn} · প্রতিটি বিষয়ের প্রথম টপিক ফ্রি`)}</span>
+          <LaunchNote plan={plan} />
         </p>
         <Link
           to="/app/pro"

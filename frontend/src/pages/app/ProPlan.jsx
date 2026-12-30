@@ -21,6 +21,7 @@ import {
 import { PageHeader } from "@/components/shared"
 import { Button } from "@/components/ui/button"
 import { authApi, proApi } from "@/lib/api"
+import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -206,6 +207,7 @@ export default function ProPlan() {
               <p className="mt-0.5 text-3xl font-extrabold md:text-4xl">
                 ৳{num(price)} <span className="block text-base font-semibold text-white/85 sm:inline">{L(periodEn, periodBn)}</span>
               </p>
+              <LaunchNote plan={info} onDark className="mt-1" />
               {isPro && info?.pro_until && (
                 <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-sm font-bold">
                   <FontAwesomeIcon icon={faCircleCheck} />{" "}

@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCheck, faCrown, faRightToBracket } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
+import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
 import { trackPro } from "@/lib/pro-track"
@@ -13,7 +14,8 @@ import ProTrust from "@/components/ProTrust"
 /** Shown in place of a premium 52nd BCS Target page for students without Pro. */
 export default function ProLocked() {
   const { L, num, isGuest, requireAccount } = useApp()
-  const { price } = useProPrice()
+  const plan = useProPrice()
+  const { price } = plan
   const { pathname } = useLocation()
   useEffect(() => trackPro("locked_view", { place: pathname }, { once: true }), [pathname])
   const perks = [
@@ -50,6 +52,7 @@ export default function ProLocked() {
         <p className="mt-4 text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
           {L(`Only ৳${price}, once, for the whole 52nd BCS`, `একবারই ৳${num(price)}, পুরো ৫২তম বিসিএস`)}
         </p>
+        <LaunchNote plan={plan} />
         <ProTrust className="mt-1" />
         <Button asChild className="mt-4 h-12 w-full rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-6 text-base font-bold text-white shadow-lg shadow-indigo-500/30 hover:from-indigo-600 hover:to-violet-600 sm:w-auto">
           <Link to="/app/pro" onClick={() => trackPro("locked_click", { place: pathname })}>

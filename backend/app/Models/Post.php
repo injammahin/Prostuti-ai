@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Observers\IndexNowObserver;
+use App\Services\BkashPayments;
 use App\Services\ExamPages;
 use Database\Factories\PostFactory;
 use Filament\Forms\Components\RichEditor\RichContentRenderer;
@@ -157,7 +158,7 @@ class Post extends Model
         // its inside cleaned like the rest, and put back in its frame.
         $body = (string) preg_replace_callback('#<div class="pro-box">(.*?)<div class="pro-cta">(.*?)</div>\s*</div>#s', function (array $match) use (&$boxes): string {
             $links = preg_replace('#^<p>|</p>$#', '', trim(self::clean('<p>'.$match[2].'</p>')));
-            $boxes[] = '<div class="pro-box">'.self::clean($match[1]).'<div class="pro-cta">'.$links.'</div></div>';
+            $boxes[] = BkashPayments::priceInProBox('<div class="pro-box">'.self::clean($match[1]).'<div class="pro-cta">'.$links.'</div></div>');
 
             return '<p>%%PRO-BOX-'.(count($boxes) - 1).'%%</p>';
         }, (string) $this->body);

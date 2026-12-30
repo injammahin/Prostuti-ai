@@ -178,7 +178,7 @@ function Topics({ subject, done, toggle }) {
             <FontAwesomeIcon icon={faCrown} />
           </span>
           <span className="min-w-0 flex-1">
-            <span className="block font-bold text-indigo-800 dark:text-indigo-200">{L(`Pro: every topic + subject exams — ৳${price}/month`, `Pro: সব টপিক + বিষয়ভিত্তিক পরীক্ষা — ৳${num(price)}/মাস`)}</span>
+            <span className="block font-bold text-indigo-800 dark:text-indigo-200">{L(`Pro: every topic + subject exams — ৳${price} once, until the 52nd BCS ends`, `Pro: সব টপিক + বিষয়ভিত্তিক পরীক্ষা — একবারই ৳${num(price)}, পরীক্ষা শেষ পর্যন্ত`)}</span>
             <span className="block text-xs text-muted-foreground">{L(`The first topic of every subject is free for everyone.`, `প্রতিটি বিষয়ের প্রথম টপিক সবার জন্য ফ্রি।`)}</span>
           </span>
           <FontAwesomeIcon icon={faArrowRight} className="text-indigo-700 dark:text-indigo-300" />

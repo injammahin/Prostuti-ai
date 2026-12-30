@@ -25,6 +25,7 @@ class ProController extends Controller
         return response()->json([
             'price' => BkashPayments::price(),
             'days' => BkashPayments::days(),
+            'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
             'number' => config('services.bkash.number'),
             ...self::help(),
         ]);
@@ -45,6 +46,7 @@ class ProController extends Controller
         return response()->json([
             'price' => BkashPayments::price(),
             'days' => BkashPayments::days(),
+            'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString(),
             'number' => config('services.bkash.number'),
             ...self::help(),
             'is_pro' => $user->isPro(),

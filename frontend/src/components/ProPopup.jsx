@@ -6,7 +6,7 @@ import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } fr
 import { isBusy } from "@/components/Feedback"
 import { useApp } from "@/lib/app-context"
 import { trackPro } from "@/lib/pro-track"
-import { useProPrice } from "@/lib/pro-price"
+import { proPeriod, useProPrice } from "@/lib/pro-price"
 
 const SHOWN_AT = "bd3schools:pro-popup-at"
 const SHOW_AFTER_MS = 2500
@@ -31,7 +31,9 @@ export const proPopupDue = () => shownThisLoad || Date.now() - lastShown() > AGA
 /** What Pro opens for the 52nd special BCS: for visitors and students without Pro, first visit, then once a day. */
 export default function ProPopup() {
   const { L, num, isPro } = useApp()
-  const { price, days } = useProPrice()
+  const plan = useProPrice()
+  const { price } = plan
+  const [periodEn, periodBn] = proPeriod(plan, num)
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
   const allowed = !isPro && !isBusy(pathname) && !QUIET.some((rule) => rule.test(pathname))
@@ -97,9 +99,9 @@ export default function ProPopup() {
           </ul>
           <div className="rounded-2xl bg-indigo-50 px-4 py-3 text-center dark:bg-indigo-500/10">
             <p className="text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
-              ৳{num(price)} <span className="text-sm font-semibold text-muted-foreground">/ {L(`${days} days`, `${num(days)} দিন`)}</span>
+              ৳{num(price)} <span className="text-sm font-semibold text-muted-foreground">· {L(periodEn, periodBn)}</span>
             </p>
-            <p className="text-xs text-muted-foreground">{L("Less than ৳2 a day · first 3 topics of every subject are free", `দিনে ২ টাকারও কম · প্রতিটি বিষয়ের প্রথম ${num(3)}টি টপিক ফ্রি`)}</p>
+            <p className="text-xs text-muted-foreground">{L("No monthly fee, no auto-renew · first topic of every subject free", "মাসিক চার্জ নেই, অটো-রিনিউ নেই · প্রতিটি বিষয়ের প্রথম টপিক ফ্রি")}</p>
           </div>
           <div className="flex gap-3">
             <button type="button" onClick={close} className="flex-1 rounded-full border px-4 py-3 text-sm font-semibold text-muted-foreground hover:bg-muted">

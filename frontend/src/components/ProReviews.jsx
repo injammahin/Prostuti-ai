@@ -26,8 +26,8 @@ const FACTS = [
  */
 export default function ProReviews() {
   const { L, num, isPro } = useApp()
-  const { price, days } = useProPrice()
-  const facts = [...FACTS, [`৳${price}`, `for ${days} days, no auto-renew`, `${num(days)} দিনে, অটো-রিনিউ নেই`]]
+  const { price } = useProPrice()
+  const facts = [...FACTS, [`৳${num(price)}`, "once, until the 52nd BCS ends, no auto-renew", "একবারই, ৫২তম বিসিএস শেষ পর্যন্ত, অটো-রিনিউ নেই"]]
   const { data } = useApi(() => reviewsApi.list("pro"), [], { key: "reviews-pro" })
   const reviews = data?.reviews ?? []
   const users = data?.pro_users ?? 0

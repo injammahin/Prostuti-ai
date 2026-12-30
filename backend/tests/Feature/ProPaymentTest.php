@@ -23,7 +23,7 @@ class ProPaymentTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        config(['services.bkash.sms_token' => 'secret-token', 'services.bkash.price' => 49, 'services.bkash.days' => 30]);
+        config(['services.bkash.sms_token' => 'secret-token', 'services.bkash.price' => 49, 'services.bkash.days' => 30, 'services.bkash.until' => null]);
     }
 
     private function forward(string $text, string $token = 'secret-token'): TestResponse

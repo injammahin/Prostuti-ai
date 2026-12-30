@@ -75,6 +75,15 @@ class User extends Authenticatable implements FilamentUser
         $this->forceFill(['pro_until' => $from->copy()->addDays($days)])->save();
     }
 
+    /** Pro until the given moment; a later end the student already has is kept. */
+    public function grantProUntil(\DateTimeInterface $until): void
+    {
+        if ($this->pro_until !== null && $this->pro_until->greaterThanOrEqualTo($until)) {
+            return;
+        }
+        $this->forceFill(['pro_until' => $until])->save();
+    }
+
     public function isHiddenFromAnalytics(): bool
     {
         $email = strtolower(trim((string) $this->email));

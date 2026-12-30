@@ -45,7 +45,7 @@ export default function ProLocked() {
           ))}
         </ul>
         <p className="mt-6 text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
-          {L(`Only ৳${price} / month`, `মাত্র ৳${num(price)} / মাস`)}
+          {L(`Only ৳${price}, once, for the whole 52nd BCS`, `একবারই ৳${num(price)}, পুরো ৫২তম বিসিএস`)}
         </p>
         <Button asChild className="mt-4 h-12 w-full rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-6 text-base font-bold text-white shadow-lg shadow-indigo-500/30 hover:from-indigo-600 hover:to-violet-600 sm:w-auto">
           <Link to="/app/pro" onClick={() => trackPro("locked_click", { place: pathname })}>

@@ -10,6 +10,7 @@ import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 import { trackPro } from "@/lib/pro-track"
+import { PRO_DEFAULT, proPeriod } from "@/lib/pro-price"
 import ProReviews from "@/components/ProReviews"
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons"
 
@@ -73,8 +74,11 @@ export default function ProPlan() {
   const latest = info?.payments?.[0]
   const justApproved = latest?.status === "approved" && latest.approved_at && Date.now() - new Date(latest.approved_at).getTime() < 86400000
   const showStatus = !formOpen && latest && (latest.status === "pending" || justApproved)
-  const price = info?.price ?? 49
-  const days = info?.days ?? 30
+  const price = info?.price ?? PRO_DEFAULT.price
+  const until = info ? info.until : PRO_DEFAULT.until
+  const [periodEn, periodBn] = proPeriod({ until, days: info?.days }, num)
+  // Pro already runs to the end date: nothing more to pay.
+  const coveredToEnd = isPro && until && info?.pro_until && new Date(info.pro_until) >= new Date(until)
 
   const send = async (trx, from) => {
     setSending(true)
@@ -158,7 +162,7 @@ export default function ProPlan() {
           <div className="min-w-0">
             <p className="text-sm font-semibold text-white/85">{L("Premium preparation", "প্রিমিয়াম প্রস্তুতি")}</p>
             <p className="mt-0.5 text-3xl font-extrabold md:text-4xl">
-              ৳{num(price)} <span className="text-base font-semibold text-white/85">/ {L(`${days} days`, `${num(days)} দিন`)}</span>
+              ৳{num(price)} <span className="block text-base font-semibold text-white/85 sm:inline">{L(periodEn, periodBn)}</span>
             </p>
             {isPro && info?.pro_until && (
               <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-sm font-bold">
@@ -177,13 +181,24 @@ export default function ProPlan() {
       </div>
 
       {showStatus ? (
-        <PaymentStatus payment={latest} onAgain={() => setFormOpen(true)} />
+        <PaymentStatus payment={latest} onAgain={() => setFormOpen(true)} canAddMore={!until} />
+      ) : coveredToEnd ? (
+        <div className="card p-6 text-center">
+          <span className="mx-auto grid size-14 place-items-center rounded-full bg-emerald-600 text-2xl text-white shadow-lg">
+            <FontAwesomeIcon icon={faCircleCheck} />
+          </span>
+          <p className="bn mt-3 text-lg font-bold">{L("Your Pro runs until the 52nd BCS ends", "আপনার Pro ৫২তম বিসিএস শেষ পর্যন্ত চালু")}</p>
+          <p className="bn mt-1 text-sm text-muted-foreground">{L("Nothing more to pay. Keep preparing.", "আর কোনো পেমেন্ট লাগবে না। প্রস্তুতি চালিয়ে যান।")}</p>
+          <Link to="/app/bcs-target" className="mt-4 inline-flex h-12 items-center justify-center gap-2 rounded-2xl bg-emerald-600 px-6 font-bold text-white hover:bg-emerald-700">
+            <FontAwesomeIcon icon={faCrown} /> {L("Open the 52nd BCS Target", "৫২তম বিসিএস টার্গেট খুলুন")}
+          </Link>
+        </div>
       ) : info && !info.number ? (
         <div className="card p-6 text-center text-sm text-muted-foreground">{L("bKash payment is starting soon.", "bKash পেমেন্ট শিগগিরই চালু হচ্ছে।")}</div>
       ) : (
         <div className="card space-y-5 overflow-hidden p-0">
           <div className="bg-[#e2136e]/8 px-4 pt-4 pb-3 md:px-6">
-            <h2 className="text-lg font-bold text-[#c2105e] dark:text-pink-300">{isPro ? L("Add another month", "আরও এক মাস যোগ করুন") : L("Pay with bKash in 3 steps", "৩ ধাপে bKash-এ পেমেন্ট করুন")}</h2>
+            <h2 className="text-lg font-bold text-[#c2105e] dark:text-pink-300">{isPro && !until ? L("Add another month", "আরও এক মাস যোগ করুন") : L("Pay with bKash in 3 steps", "৩ ধাপে bKash-এ পেমেন্ট করুন")}</h2>
             <div className="mt-3 grid grid-cols-3 gap-2 text-center">
               {[
                 [faPaperPlane, L("Send Money", "সেন্ড মানি")],
@@ -317,7 +332,7 @@ export default function ProPlan() {
 }
 
 /** After sending: "thank you, we are checking" (it looks again by itself), or "Pro is on". Can open the form again. */
-function PaymentStatus({ payment, onAgain }) {
+function PaymentStatus({ payment, onAgain, canAddMore }) {
   const { L } = useApp()
   const approved = payment.status === "approved"
   return (
@@ -351,7 +366,7 @@ function PaymentStatus({ payment, onAgain }) {
             {L("Typed a wrong TrxID? Send again", "ভুল TrxID দিয়েছেন? আবার জমা দিন")}
           </button>
         )}
-        {approved && (
+        {approved && canAddMore && (
           <button type="button" onClick={onAgain} className="bn h-12 rounded-2xl border-2 px-5 text-sm font-semibold hover:bg-muted">
             {L("Add another month", "আরও এক মাস যোগ করুন")}
           </button>

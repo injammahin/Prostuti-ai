@@ -1,12 +1,12 @@
 @extends('emails.layout')
 
 @section('title', 'আপনার Pro এখনো বাকি')
-@section('preheader', "মাত্র ৳{$price}-এ {$days} দিনের Pro, সাধারণত ৫ মিনিটের মধ্যে চালু হয়।")
+@section('preheader', "মাত্র ৳{$price}-এ {$period} Pro, সাধারণত ৫ মিনিটের মধ্যে চালু হয়।")
 
 @section('content')
     <h1 style="margin:0 0 8px;font-size:21px;font-weight:800;">আপনার Pro এখনো বাকি</h1>
     <p style="margin:0 0 16px;font-size:15px;line-height:1.7;color:#475569;">
-        প্রিয় {{ \Illuminate\Support\Str::before($user->name, ' ') ?: $user->name }}, আপনি bd3schools Pro পেজ দেখেছিলেন, কিন্তু পেমেন্ট শেষ হয়নি। মাত্র <strong style="color:#0f172a;">৳{{ $price }}</strong>-এ {{ $days }} দিনের Pro চালু করতে ৩টি ধাপ:
+        প্রিয় {{ \Illuminate\Support\Str::before($user->name, ' ') ?: $user->name }}, আপনি bd3schools Pro পেজ দেখেছিলেন, কিন্তু পেমেন্ট শেষ হয়নি। মাত্র <strong style="color:#0f172a;">৳{{ $price }}</strong>-এ {{ $period }} Pro চালু করতে ৩টি ধাপ:
     </p>
     <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px 18px;margin-bottom:20px;font-size:14px;line-height:1.9;color:#334155;">
         ১. bKash অ্যাপে <strong>Send Money</strong> করুন: <strong>{{ $number }}</strong> নম্বরে ৳{{ $price }}<br>

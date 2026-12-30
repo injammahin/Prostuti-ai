@@ -6,6 +6,7 @@ use App\Mail\ProReceiptMail;
 use App\Models\BkashSms;
 use App\Models\ProPayment;
 use App\Models\User;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
@@ -19,12 +20,42 @@ class BkashPayments
 {
     public static function price(): int
     {
-        return (int) config('services.bkash.price', 49);
+        return (int) config('services.bkash.price', 99);
     }
 
+    /** The last moment of Pro for one payment (the end of the 52nd BCS), or null when Pro is sold by days. */
+    public static function until(): ?Carbon
+    {
+        $date = config('services.bkash.until');
+        if (! $date) {
+            return null;
+        }
+        $until = Carbon::parse((string) $date, 'Asia/Dhaka')->endOfDay()->setTimezone(config('app.timezone'));
+
+        return $until->isFuture() ? $until : null;
+    }
+
+    /** What one payment gives, in Bangla: "৫২তম বিসিএস শেষ পর্যন্ত (৩১ ডিসেম্বর ২০২৭)" or "৩০ দিনের". */
+    public static function periodBn(): string
+    {
+        $until = self::until();
+        if ($until === null) {
+            return Bangla::digits(self::days()).' দিনের';
+        }
+        $until->timezone('Asia/Dhaka');
+        $months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+
+        return '৫২তম বিসিএস শেষ পর্যন্ত ('.Bangla::digits($until->day).' '.$months[$until->month - 1].' '.Bangla::digits($until->year).')';
+    }
+
+    /** Days one payment gives: until the end date when there is one, otherwise PRO_DAYS. */
     public static function days(): int
     {
-        return (int) config('services.bkash.days', 30);
+        $until = self::until();
+
+        return $until !== null
+            ? (int) ceil(now()->diffInSeconds($until) / 86400)
+            : (int) config('services.bkash.days', 30);
     }
 
     /** TrxIDs are letters and digits; students type them with spaces or in small letters. */
@@ -148,7 +179,7 @@ class BkashPayments
         });
     }
 
-    /** Marks the claim approved and adds its days of Pro to the student. */
+    /** Marks the claim approved: Pro until the end date (or its days added when there is none). */
     public function approve(ProPayment $payment, ?string $note = null): void
     {
         DB::transaction(function () use ($payment, $note): void {
@@ -156,8 +187,16 @@ class BkashPayments
             if ($payment->status === 'approved') {
                 return;
             }
+            $until = self::until();
+            if ($until !== null) {
+                // The days this payment really adds, so a revoke takes back exactly these.
+                $before = $payment->user->pro_until !== null && $payment->user->pro_until->isFuture() ? $payment->user->pro_until : now();
+                $payment->days = max(0, (int) round($before->diffInSeconds($until, false) / 86400));
+                $payment->user->grantProUntil($until);
+            } else {
+                $payment->user->extendPro($payment->days);
+            }
             $payment->forceFill(['status' => 'approved', 'approved_at' => now(), 'note' => $note ?? $payment->note])->save();
-            $payment->user->extendPro($payment->days);
             // A new Pro period: its reminder and "ended" emails may go out again.
             $payment->user->forceFill(['pro_reminder_sent_for' => null, 'pro_expiry_sent_for' => null])->save();
 

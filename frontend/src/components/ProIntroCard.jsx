@@ -22,7 +22,7 @@ const PRO = [
 ]
 
 /**
- * A friendly, closable note on the home page: almost everything is free, and what Pro adds for ৳49.
+ * A friendly, closable note on the home page: almost everything is free, and what Pro adds.
  * Hidden for Pro students and once closed.
  */
 export default function ProIntroCard() {
@@ -69,7 +69,7 @@ export default function ProIntroCard() {
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#e2136e] via-[#d4115f] to-[#9e0c4a] p-4 text-white">
           <span aria-hidden className="pointer-events-none absolute -top-10 -right-10 size-32 rounded-full bg-white/15 blur-2xl" />
           <p className="mb-2.5 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#c2105e]">
-            <FontAwesomeIcon icon={faCrown} /> {L(`Pro · ৳${price} / month`, `Pro · ৳${num(price)} / মাস`)}
+            <FontAwesomeIcon icon={faCrown} /> {L(`Pro · ৳${price} for the whole 52nd BCS`, `Pro · পুরো ৫২তম বিসিএস ৳${num(price)}`)}
           </p>
           <ul className="space-y-2">
             {PRO.map(([en, bn]) => (

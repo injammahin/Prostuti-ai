@@ -21,7 +21,7 @@ class SiteSettingsController extends Controller
             'feature_popup' => Setting::featurePopup(),
             'daily_goal' => (int) $settings['daily_goal'],
             'review_prompt' => $settings['review_prompt_enabled'] ? (int) $settings['review_prompt_round'] : null,
-            'pro' => ['price' => BkashPayments::price(), 'days' => BkashPayments::days()],
+            'pro' => ['price' => BkashPayments::price(), 'days' => BkashPayments::days(), 'until' => BkashPayments::until()?->timezone('Asia/Dhaka')->toDateString()],
             'push_key' => config('services.webpush.private_key') ? config('services.webpush.public_key') : null,
         ]);
     }

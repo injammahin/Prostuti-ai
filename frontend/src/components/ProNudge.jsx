@@ -5,7 +5,7 @@ import { faArrowRight, faCheck, faCrown, faXmark } from "@fortawesome/free-solid
 import { useApp } from "@/lib/app-context"
 import { trackPro } from "@/lib/pro-track"
 import { cn } from "@/lib/utils"
-import { useProPrice } from "@/lib/pro-price"
+import { proPeriod, useProPrice } from "@/lib/pro-price"
 
 const BANNER_KEY = "bd3schools:pro-banner-closed"
 const BANNER_DAYS = 3
@@ -54,7 +54,7 @@ export function ProBanner({ place, className }) {
       </span>
       <p className="bn min-w-0 flex-1 leading-snug">
         <span className="font-bold text-indigo-700 dark:text-indigo-300">{L("52nd Special BCS: ", "৫২তম বিশেষ বিসিএস: ")}</span>
-        {L(`10 Pro model tests and full notes for ৳${price}`, `১০টি Pro মডেল টেস্ট ও পূর্ণ নোট মাত্র ৳${num(price)}-এ`)}
+        {L(`10 Pro model tests and full notes for the whole 52nd BCS: ৳${price}`, `পুরো ৫২তম বিসিএসের Pro মডেল টেস্ট ও পূর্ণ নোট একবারই ৳${num(price)}-এ`)}
       </p>
       <Link
         to="/app/pro"
@@ -73,7 +73,9 @@ export function ProBanner({ place, className }) {
 /** An inline card for page bodies: what Pro gives, its price and a button to /app/pro. Hidden for Pro students. */
 export function ProCard({ place, className }) {
   const { L, num, isPro } = useApp()
-  const { price, days } = useProPrice()
+  const plan = useProPrice()
+  const { price } = plan
+  const [periodEn, periodBn] = proPeriod(plan, num)
 
   useEffect(() => {
     if (!isPro) trackPro("nudge_view", { place }, { once: true })
@@ -104,7 +106,7 @@ export function ProCard({ place, className }) {
       <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="bn">
           <span className="text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">{L(`৳${price}`, `৳${num(price)}`)}</span>
-          <span className="text-sm text-muted-foreground">{L(` / ${days} days · first topic of every subject free`, ` / ${num(days)} দিন · প্রতিটি বিষয়ের প্রথম টপিক ফ্রি`)}</span>
+          <span className="text-sm text-muted-foreground">{L(` · ${periodEn} · first topic of every subject free`, ` · ${periodBn} · প্রতিটি বিষয়ের প্রথম টপিক ফ্রি`)}</span>
         </p>
         <Link
           to="/app/pro"

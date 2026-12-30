@@ -3,6 +3,7 @@
 namespace App\Mail;
 
 use App\Models\User;
+use App\Services\BkashPayments;
 use Illuminate\Bus\Queueable;
 use Illuminate\Mail\Mailable;
 use Illuminate\Mail\Mailables\Address;
@@ -37,7 +38,7 @@ class ProUnfinishedMail extends Mailable
             with: [
                 'user' => $this->user,
                 'price' => (int) config('services.bkash.price'),
-                'days' => (int) config('services.bkash.days'),
+                'period' => BkashPayments::periodBn(),
                 'number' => (string) config('services.bkash.number'),
                 'proUrl' => "{$appUrl}/app/pro",
                 'whatsappUrl' => $whatsapp !== '' ? "https://wa.me/{$whatsapp}" : null,

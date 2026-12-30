@@ -24,8 +24,10 @@ return [
      */
     'bkash' => [
         'number' => env('BKASH_NUMBER', '01978675507'),
-        'price' => (int) env('PRO_PRICE', 49),
+        'price' => (int) env('PRO_PRICE', 99),
         'days' => (int) env('PRO_DAYS', 30),
+        // One payment gives Pro until this day (the end of the 52nd BCS). Empty or past: each payment adds PRO_DAYS.
+        'until' => env('PRO_UNTIL', '2027-12-31'),
         'sms_token' => env('BKASH_SMS_TOKEN'),
         // A short video of paying for Pro (an .mp4 address or a YouTube link), shown on the Pro page when set.
         'video' => env('PRO_VIDEO_URL'),

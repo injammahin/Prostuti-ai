@@ -7,6 +7,7 @@ use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
+use Illuminate\Support\Str;
 
 class PageViewsTable
 {
@@ -25,6 +26,8 @@ class PageViewsTable
                 TextColumn::make('path')
                     ->label('Page')
                     ->searchable()
+                    ->formatStateUsing(fn (?string $state): string => Str::limit(rawurldecode((string) $state), 55))
+                    ->tooltip(fn (?string $state): ?string => $state ? rawurldecode($state) : null)
                     ->fontFamily('mono')
                     ->size('sm'),
                 TextColumn::make('user.name')

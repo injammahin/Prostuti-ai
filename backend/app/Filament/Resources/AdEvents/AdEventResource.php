@@ -14,6 +14,7 @@ use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Str;
 use UnitEnum;
 
 class AdEventResource extends Resource
@@ -63,6 +64,8 @@ class AdEventResource extends Resource
                 TextColumn::make('path')
                     ->label('On page')
                     ->searchable()
+                    ->formatStateUsing(fn (?string $state): string => Str::limit(rawurldecode((string) $state), 55))
+                    ->tooltip(fn (?string $state): ?string => $state ? rawurldecode($state) : null)
                     ->fontFamily('mono')
                     ->size('sm'),
                 TextColumn::make('user.name')

@@ -14,6 +14,7 @@ use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Str;
 use UnitEnum;
 
 /**
@@ -76,7 +77,7 @@ class ProEventResource extends Resource
                         default => 'gray',
                     }),
                 TextColumn::make('place')->label('Where')->placeholder('—')->toggleable(),
-                TextColumn::make('path')->label('Page')->limit(40)->tooltip(fn (ProEvent $record): ?string => $record->path)->placeholder('—'),
+                TextColumn::make('path')->label('Page')->formatStateUsing(fn (?string $state): string => Str::limit(rawurldecode((string) $state), 40))->tooltip(fn (ProEvent $record): ?string => $record->path ? rawurldecode($record->path) : null)->placeholder('—'),
                 TextColumn::make('meta')
                     ->label('Details')
                     ->state(fn (ProEvent $record): string => collect($record->meta ?? [])->except('place')->map(fn ($value, $key): string => "{$key}: {$value}")->implode(' · '))

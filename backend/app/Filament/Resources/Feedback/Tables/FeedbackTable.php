@@ -21,6 +21,7 @@ use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\Str;
 
 class FeedbackTable
 {
@@ -57,13 +58,14 @@ class FeedbackTable
                 TextColumn::make('message')
                     ->label('What they said')
                     ->placeholder('—')
-                    ->limit(110)
-                    ->wrap()
+                    ->limit(60)
+                    ->tooltip(fn (Feedback $record): ?string => $record->message)
                     ->searchable(),
                 TextColumn::make('path')
                     ->label('Page / exam')
                     ->state(fn (Feedback $record): ?string => $record->context ?: $record->path)
-                    ->description(fn (Feedback $record): ?string => $record->context ? $record->path : null)
+                    ->description(fn (Feedback $record): ?string => $record->context && $record->path ? Str::limit(rawurldecode($record->path), 55) : null)
+                    ->formatStateUsing(fn (?string $state): string => Str::limit(rawurldecode((string) $state), 55))
                     ->size('sm')
                     ->placeholder('—')
                     ->searchable(['path', 'context']),

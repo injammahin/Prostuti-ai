@@ -407,17 +407,17 @@ function trxIdFrom(text) {
   return (inMessage ? inMessage[1] : value.replace(/[^A-Za-z0-9]/g, "")).toUpperCase().slice(0, 20)
 }
 
-/** The admin's own bKash "My QR" (public/bkash-qr.png): scanning it in the bKash app opens Send Money to that number. Hidden until the file is there. */
+/** The admin's own bKash "My QR" (public/bkash-qr-99.png): scanning it in the bKash app opens Send Money to that number. Hidden until the file is there. */
 function BkashQr() {
   const { L } = useApp()
   const [shown, setShown] = useState(true)
   if (!shown) return null
   return (
     <div className="mt-3 flex flex-col items-center gap-3 rounded-2xl border bg-background p-3 sm:flex-row sm:items-center">
-      <img src="/bkash-qr.png" alt={L("bKash QR code", "bKash QR কোড")} width="190" height="233" onError={() => setShown(false)} className="w-48 shrink-0 rounded-xl bg-white object-contain" />
+      <img src="/bkash-qr-99.png" alt={L("bKash QR code", "bKash QR কোড")} width="190" height="233" onError={() => setShown(false)} className="w-48 shrink-0 rounded-xl bg-white object-contain" />
       <div className="bn space-y-2 text-center text-sm text-muted-foreground sm:text-left">
         <p>{L("Or scan this QR in the bKash app. On a phone, save it and choose it from the gallery in bKash's scanner.", "অথবা bKash অ্যাপে এই QR স্ক্যান করুন। মোবাইলে থাকলে QR সেভ করে bKash-এর স্ক্যানারে গ্যালারি থেকে বেছে নিন।")}</p>
-        <a href="/bkash-qr.png" download="bd3schools-bkash-qr.png" onClick={() => trackPro("pro_qr_download")} className="inline-flex h-10 items-center gap-2 rounded-full border-2 border-[#e2136e]/40 px-4 font-semibold text-[#c2105e] hover:bg-[#e2136e]/8 dark:text-pink-300">
+        <a href="/bkash-qr-99.png" download="bd3schools-bkash-qr.png" onClick={() => trackPro("pro_qr_download")} className="inline-flex h-10 items-center gap-2 rounded-full border-2 border-[#e2136e]/40 px-4 font-semibold text-[#c2105e] hover:bg-[#e2136e]/8 dark:text-pink-300">
           <FontAwesomeIcon icon={faDownload} /> {L("Save QR", "QR ডাউনলোড")}
         </a>
       </div>

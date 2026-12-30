@@ -30,6 +30,7 @@ class UsersTable
         return $table
             ->modifyQueryUsing(fn (Builder $query): Builder => $query->withMax(['tokens' => fn (Builder $tokens): Builder => $tokens->where('name', 'web')], 'last_used_at'))
             ->defaultSort('created_at', 'desc')
+            ->paginated([10, 25, 50, 100, 'all'])
             ->columns([
                 TextColumn::make('name')
                     ->searchable()

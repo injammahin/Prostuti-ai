@@ -211,7 +211,7 @@ export default function ProPlan() {
               {isPro && info?.pro_until && (
                 <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-sm font-bold">
                   <FontAwesomeIcon icon={faCircleCheck} />{" "}
-                  {L(
+                  {coveredToEnd ? L("Pro is on until the 52nd BCS ends", "Pro সক্রিয়: ৫২তম বিসিএস শেষ পর্যন্ত") : L(
                     `Pro is on until ${fmtDate(info.pro_until, { day: "numeric", month: "long", year: "numeric" })}`,
                     `Pro সক্রিয়: ${fmtDate(info.pro_until, { day: "numeric", month: "long", year: "numeric" })} পর্যন্ত`,
                   )}

@@ -67,8 +67,8 @@
                                 </tr>
                                 <tr>
                                     <td style="padding:14px 24px;border-bottom:1px solid #dddddd;font-size:14px;line-height:1.6;color:#111111;">
-                                        <strong>bd3schools Pro — @if ($until) 52nd BCS full course, valid until {{ $until }} @else {{ $payment->days }} days @endif</strong><br>
-                                        <span style="font-size:12px;color:#555555;">৫২তম বিশেষ বিসিএস টার্গেট, পূর্ণ প্রিমিয়াম@if ($until) · {{ $from }} – {{ $until }}@endif</span>
+                                        <strong>bd3schools Pro — @if ($toCourseEnd) 52nd BCS full course, until the 52nd BCS ends @elseif ($until) 52nd BCS full course, valid until {{ $until }} @else {{ $payment->days }} days @endif</strong><br>
+                                        <span style="font-size:12px;color:#555555;">৫২তম বিশেষ বিসিএস টার্গেট, পূর্ণ প্রিমিয়াম@if ($toCourseEnd) · ৫২তম বিসিএস শেষ পর্যন্ত@elseif ($until) · {{ $from }} – {{ $until }}@endif</span>
                                     </td>
                                     <td align="right" valign="top" style="padding:14px 24px;border-bottom:1px solid #dddddd;font-size:14px;color:#111111;">৳{{ $amount }}</td>
                                 </tr>
@@ -86,7 +86,7 @@
                             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:2px solid #111111;">
                                 <tr>
                                     <td style="padding:16px 24px;font-size:12px;line-height:1.6;color:#555555;">
-                                        Pro is active until <strong style="color:#111111;">{{ $until }}</strong>.<br>
+                                        @if ($toCourseEnd) Pro is active until the 52nd BCS ends.@else Pro is active until <strong style="color:#111111;">{{ $until }}</strong>.@endif<br>
                                         Questions? Write to <strong style="color:#111111;">{{ config('mail.support') }}</strong> or reply to this email.
                                     </td>
                                     <td align="right" style="padding:16px 24px;">

@@ -90,17 +90,15 @@ class BkashPayments
         return $until->isFuture() ? $until : null;
     }
 
-    /** What one payment gives, in Bangla: "৫২তম বিসিএস শেষ পর্যন্ত (৩১ ডিসেম্বর ২০২৭)" or "৩০ দিনের". */
+    /** What one payment gives, in Bangla: "৫২তম বিসিএস শেষ পর্যন্ত" (no date is promised) or "৩০ দিনের". */
     public static function periodBn(): string
     {
         $until = self::until();
         if ($until === null) {
             return Bangla::digits(self::days()).' দিনের';
         }
-        $until->timezone('Asia/Dhaka');
-        $months = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
 
-        return '৫২তম বিসিএস শেষ পর্যন্ত ('.Bangla::digits($until->day).' '.$months[$until->month - 1].' '.Bangla::digits($until->year).')';
+        return '৫২তম বিসিএস শেষ পর্যন্ত';
     }
 
     /** Days one payment gives: until the end date when there is one, otherwise PRO_DAYS. */

@@ -22,6 +22,7 @@ use App\Http\Controllers\Api\V1\ProController;
 use App\Http\Controllers\Api\V1\PushController;
 use App\Http\Controllers\Api\V1\QuestionBankController;
 use App\Http\Controllers\Api\V1\QuestionSearchController;
+use App\Http\Controllers\Api\V1\RepeatedQuestionController;
 use App\Http\Controllers\Api\V1\ReportController;
 use App\Http\Controllers\Api\V1\ReviewController;
 use App\Http\Controllers\Api\V1\ShareLinkController;
@@ -80,6 +81,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::get('past-papers/{number}', [PastPaperController::class, 'show'])->where('number', '[a-zA-Z0-9-]+')->name('past-papers.show');
     Route::get('bcs-target/{subject}/exam', [BcsTargetExamController::class, 'show'])->middleware('throttle:30,1,bcs-target-exam')->name('bcs-target.exam');
     Route::get('bcs-target/{subject}/{topic}', [BcsTargetController::class, 'show'])->name('bcs-target.show');
+    Route::get('repeated-questions', [RepeatedQuestionController::class, 'index'])->name('repeated-questions');
     Route::get('question-bank', [QuestionBankController::class, 'index'])->name('question-bank');
     Route::get('questions/search', [QuestionSearchController::class, 'index'])->name('questions.search');
     Route::get('topic-frequency', [TopicFrequencyController::class, 'index'])->name('topic-frequency');

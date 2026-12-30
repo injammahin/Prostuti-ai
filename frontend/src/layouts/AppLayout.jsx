@@ -33,6 +33,8 @@ import {
   faBolt,
   faEarthAsia,
   faCrown,
+  faCalendarCheck,
+  faRepeat,
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
@@ -74,6 +76,8 @@ const groups = [
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
       { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true, badge: ["New", "নতুন"] },
+      { to: "/app/bcs-target/plan", key: "studyPlan", icon: faCalendarCheck, badge: ["New", "নতুন"] },
+      { to: "/app/repeated-questions", key: "repeated", icon: faRepeat, badge: ["Pro", "Pro"] },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
@@ -117,7 +121,9 @@ const titles = {
   "/app/live-exams": "liveExams",
   "/app/test": "tests",
   "/app/bcs-papers": "papers",
+  "/app/bcs-target/plan": "studyPlan",
   "/app/bcs-target": "bcsTarget",
+  "/app/repeated-questions": "repeated",
   "/app/topic-map": "topicMap",
   "/app/notices": "notices",
   "/app/current-affairs": "currentAffairs",

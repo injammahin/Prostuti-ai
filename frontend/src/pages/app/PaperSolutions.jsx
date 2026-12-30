@@ -10,10 +10,13 @@ import {
   faMagnifyingGlass,
   faArrowLeft,
   faListUl,
+  faChartLine,
+  faXmark,
 } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import { QuestionItem, sourceLabel, useQuestionTools } from "@/components/QuestionItem"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
+import WeakTopicReport, { WEAK_REPORT_ID } from "@/components/WeakTopicReport"
 import { PrintPdfButton, PrintBranding, PrintFooter } from "@/components/PrintBranding"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
@@ -21,6 +24,9 @@ import { pastPapersApi } from "@/lib/api"
 import { COMPLETE_SHARE, examLink } from "@/lib/papers"
 import { cn } from "@/lib/utils"
 import { useSearchLog } from "@/lib/use-search-log"
+import { WEAK_MIN_ANSWERS, hasTargetTopics } from "@/lib/weak-topics"
+
+const SELF_TEST_TIP_KEY = "bd3-self-test-tip-closed"
 
 /**
  * A previous paper laid out like the printed question sheet: two columns,
@@ -41,6 +47,28 @@ export default function PaperSolutions() {
   const [openExplanations, setOpenExplanations] = useState({})
   const [filterBarVisible, setFilterBarVisible] = useState(true)
   const [isSearchFocused, setIsSearchFocused] = useState(false)
+  const [selfTestTip, setSelfTestTip] = useState(() => {
+    try {
+      return localStorage.getItem(SELF_TEST_TIP_KEY) !== "1"
+    } catch {
+      return true
+    }
+  })
+  const closeSelfTestTip = () => {
+    setSelfTestTip(false)
+    try {
+      localStorage.setItem(SELF_TEST_TIP_KEY, "1")
+    } catch {}
+  }
+
+  // A new paper starts with a clean self-test (the page stays mounted when moving between papers).
+  const [paperKey, setPaperKey] = useState(number)
+  if (paperKey !== number) {
+    setPaperKey(number)
+    setUserChoices({})
+    setRevealed({})
+    setOpenExplanations({})
+  }
 
   useEffect(() => {
     let lastScrollY = window.scrollY
@@ -129,6 +157,8 @@ export default function PaperSolutions() {
 
   const attempted = Object.keys(userChoices).length
   const correct = questions.filter((q) => userChoices[q.id] === q.answer_index).length
+  const hasTargets = useMemo(() => hasTargetTopics(questions), [questions])
+  const weakReady = attempted >= WEAK_MIN_ANSWERS && hasTargets
 
   return (
     <div className="space-y-4 pb-12 md:space-y-5">
@@ -238,6 +268,14 @@ export default function PaperSolutions() {
                     · {L(`Your score: ${num(correct)}/${num(attempted)}`, `আপনার স্কোর: ${num(correct)}/${num(attempted)}`)}
                   </span>
                 )}
+                {weakReady && (
+                  <button
+                    onClick={() => document.getElementById(WEAK_REPORT_ID)?.scrollIntoView({ behavior: "smooth", block: "start" })}
+                    className="bn ml-2 inline-flex h-8 items-center gap-1 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-3 text-[0.7rem] font-bold text-white shadow-sm shadow-indigo-500/30"
+                  >
+                    <FontAwesomeIcon icon={faChartLine} /> {L("See your weak topics", "আপনার দুর্বল টপিক দেখুন")}
+                  </button>
+                )}
               </span>
               <button onClick={() => setAllExplanations((v) => !v)} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
                 <FontAwesomeIcon icon={faListUl} />
@@ -245,6 +283,35 @@ export default function PaperSolutions() {
               </button>
             </div>
           </div>
+
+          {showAnswers && selfTestTip && hasTargets && (
+            <div className="no-print flex items-center gap-2.5 rounded-2xl border border-indigo-500/25 bg-gradient-to-r from-indigo-500/8 to-violet-500/8 py-2 pr-1.5 pl-3">
+              <span className="grid size-8 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-500 text-xs text-white">
+                <FontAwesomeIcon icon={faChartLine} />
+              </span>
+              <p className="bn min-w-0 flex-1 text-xs leading-snug">
+                <span className="font-bold text-indigo-700 dark:text-indigo-300">{L("Test yourself: ", "নিজেকে যাচাই করুন: ")}</span>
+                <span className="text-muted-foreground">
+                  {L(`hide the answers and solve. After ${WEAK_MIN_ANSWERS}, see your weak topics.`, `উত্তর লুকিয়ে প্রশ্নগুলো করুন, ${num(WEAK_MIN_ANSWERS)}টির পর দেখুন আপনার দুর্বল টপিক`)}
+                </span>
+              </p>
+              <button
+                type="button"
+                onClick={() => setShowAnswers(false)}
+                className="bn h-9 shrink-0 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-3.5 text-xs font-bold text-white shadow-sm shadow-indigo-500/30 hover:from-indigo-600 hover:to-violet-600"
+              >
+                {L("Start", "শুরু করুন")}
+              </button>
+              <button
+                type="button"
+                onClick={closeSelfTestTip}
+                aria-label={L("Close", "বন্ধ করুন")}
+                className="grid size-9 shrink-0 place-items-center rounded-full text-muted-foreground hover:bg-muted hover:text-foreground"
+              >
+                <FontAwesomeIcon icon={faXmark} />
+              </button>
+            </div>
+          )}
 
           {isGuest && (
             <GuestSaveBanner
@@ -337,6 +404,8 @@ export default function PaperSolutions() {
               <PrintFooter />
             </div>
           </article>
+
+          <WeakTopicReport questions={questions} choices={userChoices} paperNumber={paper.number} />
         </>
       )}
 

@@ -9,6 +9,8 @@ use App\Services\PastPapers;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\File;
 
 /**
  * Previous exam preliminary papers, newest first.
@@ -79,6 +81,7 @@ class PastPaperController extends Controller
             $meta = self::papersForExam($exam)->firstWhere('number', $num);
             abort_if($meta === null, 404);
 
+            $targets = self::targetTopics();
             $questions = Question::query()
                 ->live()
                 ->with('subject')
@@ -90,12 +93,13 @@ class PastPaperController extends Controller
 
             return response()->json([
                 'paper' => $meta,
-                'questions' => $questions->map(function (Question $question, int $index): array {
+                'questions' => $questions->map(function (Question $question, int $index) use ($targets): array {
                     return [
                         ...(new QuestionResource($question))->revealAnswer()->resolve(),
                         'number' => $index + 1,
                         'from' => null,
                         'also_in' => [],
+                        'target' => $targets[$question->ref] ?? null,
                     ];
                 }),
                 'extra_questions' => [],
@@ -115,11 +119,12 @@ class PastPaperController extends Controller
 
         $fillers = Question::query()->live()->with('subject')->whereIn('id', PastPapers::fillers($num))->orderBy('id')->get();
         $repeats = PastPapers::repeats();
+        $targets = self::targetTopics();
 
         return response()->json([
             'paper' => self::paper($num, $questions->count(), $fillers->count()),
-            'questions' => $questions->map(fn (Question $question): array => self::question($question, $num, $repeats)),
-            'extra_questions' => $fillers->map(fn (Question $question): array => self::question($question, $num, $repeats)),
+            'questions' => $questions->map(fn (Question $question): array => self::question($question, $num, $repeats, $targets)),
+            'extra_questions' => $fillers->map(fn (Question $question): array => self::question($question, $num, $repeats, $targets)),
         ]);
     }
 
@@ -231,9 +236,10 @@ class PastPaperController extends Controller
 
     /**
      * @param  Collection<string, list<int>>  $repeats
+     * @param  array<string, array{0: string, 1: string}>  $targets
      * @return array<string, mixed>
      */
-    private static function question(Question $question, int $number, Collection $repeats): array
+    private static function question(Question $question, int $number, Collection $repeats, array $targets): array
     {
         $ownPaper = (int) $question->source;
         $papers = $repeats[PastPapers::textKey($question->body)] ?? [];
@@ -246,6 +252,32 @@ class PastPaperController extends Controller
                 ->reject(fn (int $paper): bool => $paper === $ownPaper)
                 ->map(fn (int $paper): array => PastPapers::label($paper))
                 ->values(),
+            'target' => $targets[$question->ref] ?? null,
         ];
+    }
+
+    /**
+     * Question ref => [subject, topic] of the first BCS Target topic that holds it, for the weak-topic report.
+     * Cached until bcs-target.json changes.
+     *
+     * @return array<string, array{0: string, 1: string}>
+     */
+    private static function targetTopics(): array
+    {
+        $path = resource_path('data/bcs-target.json');
+
+        return Cache::rememberForever('bcs-target-ref-topics:'.File::lastModified($path), function () use ($path): array {
+            $map = [];
+            foreach (File::json($path) as $key => $groups) {
+                $topic = explode('/', (string) $key, 2);
+                foreach ($groups as $refs) {
+                    foreach ($refs as $ref) {
+                        $map[$ref] ??= $topic;
+                    }
+                }
+            }
+
+            return $map;
+        });
     }
 }

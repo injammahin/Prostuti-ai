@@ -48,6 +48,12 @@ class ProEvent extends Model
         'nudge_click' => 'Clicked a Pro banner',
         'nudge_close' => 'Closed a Pro banner',
         'ai_pro_click' => 'Clicked a Pro AI button',
+        'plan_view' => 'Opened the daily study plan',
+        'plan_locked_click' => 'Clicked Pro on a locked study plan day',
+        'weak_report_view' => 'Saw the weak-topic report',
+        'weak_report_click' => 'Clicked in the weak-topic report',
+        'repeated_view' => 'Saw the locked repeated-questions list',
+        'repeated_click' => 'Clicked "Get Pro" in the repeated-questions list',
     ];
 
     protected function casts(): array

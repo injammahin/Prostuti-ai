@@ -13,6 +13,8 @@ import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
 import { useProPrice } from "@/lib/pro-price"
 import ExamCountdown from "@/components/ExamCountdown"
+import StudyPlanCard from "@/components/StudyPlanCard"
+import { WeakTopicHubCard } from "@/components/WeakTopicReport"
 
 const GRID = "grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 xl:grid-cols-4"
 const CARD =
@@ -83,6 +85,8 @@ function Subjects({ done }) {
         </div>
       </HeroCard>
       <ExamCountdown />
+      <StudyPlanCard />
+      <WeakTopicHubCard />
       {/* The ministry asked for a one-time special BCS (Administration and Police) in December 2026. */}
       <Link to="/blog/52nd-special-bcs-police-admin-update" className="card block border-primary/30 bg-primary/5 p-4 text-sm hover:bg-primary/10">
         <p className="font-bold">{L("52nd Special BCS: 700 Administration and Police posts", "৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে ৭০০ পদ")}</p>

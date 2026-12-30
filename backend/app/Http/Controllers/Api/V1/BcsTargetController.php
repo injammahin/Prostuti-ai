@@ -59,6 +59,41 @@ class BcsTargetController extends Controller
                     'papers' => $same->map(fn (Question $question): int => (int) $question->source)->unique()->sort()->values(),
                 ])
                 ->values(),
+            'practice' => self::practice($subject, $topic),
         ]);
+    }
+
+    /**
+     * New practice questions written for a topic (resources/data/target-practice/<subject>-<topic>.json), with answers.
+     * They are not from any BCS paper, so they carry no paper and the page shows them apart from the previous questions.
+     *
+     * @return list<array<string, mixed>>
+     */
+    private static function practice(string $subject, string $topic): array
+    {
+        $file = resource_path("data/target-practice/{$subject}-{$topic}.json");
+        if (! File::exists($file)) {
+            return [];
+        }
+
+        return collect(File::json($file))
+            ->values()
+            ->map(fn (array $question, int $index): array => [
+                'id' => "practice-{$subject}-{$topic}-".($index + 1),
+                'practice' => true,
+                'topic' => $topic,
+                'difficulty' => $question['difficulty'] ?? null,
+                'source' => null,
+                'lang' => 'bn',
+                'body' => $question['body'],
+                'options' => $question['options'],
+                'answer_index' => (int) $question['answer_index'],
+                'explanation' => $question['explanation'] ?? null,
+                'groups' => [$question['group']],
+                'paper' => null,
+                'also_in' => [],
+                'papers' => [],
+            ])
+            ->all();
     }
 }

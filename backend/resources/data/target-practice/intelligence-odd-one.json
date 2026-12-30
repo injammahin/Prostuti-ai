@@ -1,0 +1,522 @@
+[
+  {
+    "group": "odd",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "আপেল",
+      "পেয়ারা",
+      "কলা",
+      "গাজর"
+    ],
+    "answer_index": 3,
+    "explanation": "পেয়ারা, আপেল, কলা ফল; গাজর সবজি (মূল)।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "চট্টগ্রাম",
+      "কলকাতা",
+      "খুলনা",
+      "রাজশাহী"
+    ],
+    "answer_index": 1,
+    "explanation": "চট্টগ্রাম, রাজশাহী, খুলনা বাংলাদেশের বিভাগ; কলকাতা ভারতের শহর।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Mango",
+      "Rose",
+      "Lily",
+      "Jasmine"
+    ],
+    "answer_index": 0,
+    "explanation": "Rose, Lily, Jasmine ফুল; Mango ফল।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Owl",
+      "Pigeon",
+      "Rat",
+      "Hen"
+    ],
+    "answer_index": 2,
+    "explanation": "Hen, Pigeon, Owl পাখি; Rat (ইঁদুর) স্তন্যপায়ী।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Cricket",
+      "Chess",
+      "Football",
+      "Hockey"
+    ],
+    "answer_index": 1,
+    "explanation": "Hockey, Cricket, Football মাঠের দলগত খেলা; Chess (দাবা) ঘরে বসে দুজনের খেলা।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "অ্যালুমিনিয়াম",
+      "ইস্পাত",
+      "পিতল",
+      "কাঁসা"
+    ],
+    "answer_index": 0,
+    "explanation": "কাঁসা, পিতল, ইস্পাত সংকর ধাতু; অ্যালুমিনিয়াম মৌলিক ধাতু।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Horse",
+      "Goat",
+      "Deer",
+      "Wolf"
+    ],
+    "answer_index": 3,
+    "explanation": "Goat, Deer, Horse তৃণভোজী; Wolf (নেকড়ে) মাংসাশী।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Kilolitre",
+      "Gram",
+      "Litre",
+      "Millilitre"
+    ],
+    "answer_index": 1,
+    "explanation": "Litre, Millilitre, Kilolitre আয়তনের একক; Gram ভরের একক।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Sun"
+    ],
+    "answer_index": 3,
+    "explanation": "Mars, Venus, Earth গ্রহ; Sun নক্ষত্র।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Pharmacist",
+      "Lawyer",
+      "Nurse",
+      "Doctor"
+    ],
+    "answer_index": 1,
+    "explanation": "Doctor, Nurse, Pharmacist চিকিৎসাসেবার পেশা; Lawyer আইন পেশা।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "দিঘি",
+      "মরুভূমি",
+      "হ্রদ",
+      "পুকুর"
+    ],
+    "answer_index": 1,
+    "explanation": "হ্রদ, পুকুর, দিঘি জলাশয়; মরুভূমি শুকনো ভূমি।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Triangle",
+      "Sphere",
+      "Pentagon",
+      "Hexagon"
+    ],
+    "answer_index": 1,
+    "explanation": "Triangle, Pentagon, Hexagon সমতলের বহুভুজ; Sphere (গোলক) ত্রিমাত্রিক ও বাহুহীন।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Pelican",
+      "Penguin",
+      "Ostrich",
+      "Emu"
+    ],
+    "answer_index": 0,
+    "explanation": "Penguin, Ostrich, Emu উড়তে পারে না; Pelican উড়তে পারে।"
+  },
+  {
+    "group": "odd",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "ঢোল",
+      "খোল",
+      "সরোদ",
+      "তবলা"
+    ],
+    "answer_index": 2,
+    "explanation": "তবলা, ঢোল, খোল চামড়ায় আঘাত করে বাজানো তালবাদ্য; সরোদ তারের যন্ত্র।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "17",
+      "21",
+      "11",
+      "13"
+    ],
+    "answer_index": 1,
+    "explanation": "11, 13, 17 মৌলিক সংখ্যা; 21 = 3 × 7, মৌলিক নয়।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "9",
+      "80",
+      "64",
+      "49"
+    ],
+    "answer_index": 1,
+    "explanation": "9 = 3², 49 = 7², 64 = 8² পূর্ণবর্গ; 80 পূর্ণবর্গ নয়।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "8",
+      "64",
+      "81",
+      "27"
+    ],
+    "answer_index": 2,
+    "explanation": "8 = 2³, 27 = 3³, 64 = 4³ ঘনসংখ্যা; 81 ঘনসংখ্যা নয় (3⁴)।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "32",
+      "18",
+      "24",
+      "12"
+    ],
+    "answer_index": 0,
+    "explanation": "12, 18, 24 হলো 6-এর গুণিতক; 32 নয়।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "121",
+      "225",
+      "169",
+      "290"
+    ],
+    "answer_index": 3,
+    "explanation": "121 = 11², 169 = 13², 225 = 15²; 290 পূর্ণবর্গ নয়।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "10",
+      "64",
+      "26",
+      "50"
+    ],
+    "answer_index": 1,
+    "explanation": "10 = 3² + 1, 26 = 5² + 1, 50 = 7² + 1; 64 = 8², বর্গ + 1 নয় (63 বর্গ নয়)।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "451",
+      "613",
+      "724",
+      "235"
+    ],
+    "answer_index": 2,
+    "explanation": "2+3+5, 4+5+1, 6+1+3 প্রত্যেকটির যোগফল 10; 7+2+4 = 13।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "3",
+      "9",
+      "27",
+      "72"
+    ],
+    "answer_index": 3,
+    "explanation": "3, 9, 27 হলো 3-এর ঘাত (3¹, 3², 3³); 72 নয়।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "253",
+      "374",
+      "485",
+      "132"
+    ],
+    "answer_index": 2,
+    "explanation": "132, 253, 374-এ মাঝের অঙ্ক = দুই পাশের অঙ্কের যোগফল (1+2 = 3, 2+3 = 5, 3+4 = 7), তাই 11-এর গুণিতক। 485-এ 4+5 = 9 ≠ 8।"
+  },
+  {
+    "group": "odd-number",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "47",
+      "41",
+      "51",
+      "43"
+    ],
+    "answer_index": 2,
+    "explanation": "41, 43, 47 মৌলিক; 51 = 3 × 17 (অঙ্কের যোগফল 6, তাই 3 দিয়ে বিভাজ্য)।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "O",
+      "E",
+      "M",
+      "A"
+    ],
+    "answer_index": 2,
+    "explanation": "A, E, O স্বরবর্ণ; M ব্যঞ্জনবর্ণ।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "easy",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "MNO",
+      "HJL",
+      "PRT",
+      "BDF"
+    ],
+    "answer_index": 0,
+    "explanation": "BDF, HJL, PRT-এ এক অক্ষর বাদ দিয়ে (+২, +২); MNO পরপর তিনটি অক্ষর।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "KO",
+      "GT",
+      "BY",
+      "CX"
+    ],
+    "answer_index": 0,
+    "explanation": "B-Y, C-X, G-T উল্টো অক্ষরের জোড়া (যোগফল 27)। K-এর উল্টো P, তাই KO (11 + 15 = 26) আলাদা।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "PQR",
+      "FGI",
+      "BCE",
+      "JKM"
+    ],
+    "answer_index": 0,
+    "explanation": "BCE, FGI, JKM-এ +১, +২; PQR-এ +১, +১।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "JKL",
+      "FGH",
+      "BCD",
+      "PQS"
+    ],
+    "answer_index": 3,
+    "explanation": "BCD, FGH, JKL পরপর তিনটি অক্ষর; PQS-এ R বাদ পড়েছে।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "SVX",
+      "LOR",
+      "CFI",
+      "JMP"
+    ],
+    "answer_index": 0,
+    "explanation": "C3 F6 I9, J10 M13 P16, L12 O15 R18: +৩, +৩। S19 V22 X24-এ শেষ ফাঁক +২ (হওয়া উচিত Y)।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Y",
+      "D",
+      "P",
+      "N"
+    ],
+    "answer_index": 3,
+    "explanation": "D = 4, P = 16, Y = 25 পূর্ণবর্গ অবস্থান; N = 14 নয়।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "hard",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "MKI",
+      "GEB",
+      "SQO",
+      "YWU"
+    ],
+    "answer_index": 1,
+    "explanation": "Y25 W23 U21, S19 Q17 O15, M13 K11 I9: −২, −২। G7 E5 B2-এ শেষে −৩ (হওয়া উচিত C)।"
+  },
+  {
+    "group": "odd-letter",
+    "difficulty": "medium",
+    "body": "নিচের কোনটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "PS",
+      "TV",
+      "FH",
+      "KM"
+    ],
+    "answer_index": 0,
+    "explanation": "K-M, F-H, T-V-এর মাঝে একটি করে অক্ষর (+২); P-S-এর মাঝে দুটি (+৩)।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "easy",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Cow : Calf",
+      "Sheep : Lamb",
+      "Horse : Foal",
+      "Bird : Nest"
+    ],
+    "answer_index": 3,
+    "explanation": "Foal, Lamb, Calf প্রাণীর শাবক; Nest পাখির বাসা।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "easy",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "কাবুল : আফগানিস্তান",
+      "থিম্পু : ভুটান",
+      "কাঠমান্ডু : নেপাল",
+      "মুম্বাই : ভারত"
+    ],
+    "answer_index": 3,
+    "explanation": "কাবুল, থিম্পু, কাঠমান্ডু রাজধানী; ভারতের রাজধানী নয়াদিল্লি, মুম্বাই নয়।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "medium",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "9 : 81",
+      "3 : 9",
+      "6 : 30",
+      "8 : 64"
+    ],
+    "answer_index": 2,
+    "explanation": "3² = 9, 8² = 64, 9² = 81; 6² = 36, 30 নয়।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "medium",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "6 : 216",
+      "2 : 8",
+      "4 : 60",
+      "3 : 27"
+    ],
+    "answer_index": 2,
+    "explanation": "2³ = 8, 3³ = 27, 6³ = 216; 4³ = 64, 60 নয়।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "medium",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "Scissors : Cut",
+      "Needle : Sew",
+      "Pen : Write",
+      "Spoon : Kitchen"
+    ],
+    "answer_index": 3,
+    "explanation": "কাঁচি কাটে, সুই সেলাই করে, কলম লেখে: যন্ত্র ও কাজ। Spoon : Kitchen হলো যন্ত্র ও রাখার জায়গা।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "hard",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "3 : 10",
+      "5 : 26",
+      "4 : 15",
+      "7 : 50"
+    ],
+    "answer_index": 2,
+    "explanation": "7² + 1 = 50, 5² + 1 = 26, 3² + 1 = 10; 4² + 1 = 17, 15 নয়।"
+  },
+  {
+    "group": "odd-pair",
+    "difficulty": "hard",
+    "body": "নিচের কোন জোড়াটি অন্যগুলো থেকে আলাদা?",
+    "options": [
+      "52 : 7",
+      "36 : 18",
+      "23 : 6",
+      "45 : 20"
+    ],
+    "answer_index": 0,
+    "explanation": "অঙ্কের গুণফল: 2 × 3 = 6, 4 × 5 = 20, 3 × 6 = 18; 5 × 2 = 10, 7 নয় (7 হলো যোগফল)।"
+  }
+]

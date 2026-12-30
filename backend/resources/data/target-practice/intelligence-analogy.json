@@ -1,0 +1,522 @@
+[
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "Pilot : Aeroplane :: Captain : ?",
+    "options": [
+      "Train",
+      "Car",
+      "Ship",
+      "Bus"
+    ],
+    "answer_index": 2,
+    "explanation": "চালক ও যান: বিমান চালান পাইলট, জাহাজ চালান ক্যাপ্টেন।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "চোখ : দেখা :: কান : ?",
+    "options": [
+      "বলা",
+      "ঘ্রাণ",
+      "স্বাদ",
+      "শোনা"
+    ],
+    "answer_index": 3,
+    "explanation": "অঙ্গ ও তার কাজ: চোখ দিয়ে দেখি, কান দিয়ে শুনি।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "Bee : Hive :: Spider : ?",
+    "options": [
+      "Nest",
+      "Stable",
+      "Den",
+      "Web"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রাণী ও বাসস্থান: মৌমাছির ঘর মৌচাক (Hive), মাকড়সার ঘর জাল (Web)।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "Hot : Cold :: Rich : ?",
+    "options": [
+      "Poor",
+      "Wealthy",
+      "Money",
+      "Bank"
+    ],
+    "answer_index": 0,
+    "explanation": "বিপরীত শব্দ: Hot-এর বিপরীত Cold, Rich-এর বিপরীত Poor।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "সাপ : গর্ত :: মৌমাছি : ?",
+    "options": [
+      "খাঁচা",
+      "আস্তাবল",
+      "মৌচাক",
+      "গোয়াল"
+    ],
+    "answer_index": 2,
+    "explanation": "প্রাণী ও বাসস্থান: সাপ থাকে গর্তে, মৌমাছি থাকে মৌচাকে।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Thermometer : Temperature :: Hygrometer : ?",
+    "options": [
+      "Pressure",
+      "Humidity",
+      "Altitude",
+      "Speed"
+    ],
+    "answer_index": 1,
+    "explanation": "যন্ত্র ও যা মাপে: থার্মোমিটার তাপমাত্রা, হাইগ্রোমিটার বাতাসের আর্দ্রতা (Humidity) মাপে।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Kilogram : Mass :: Ohm : ?",
+    "options": [
+      "Current",
+      "Voltage",
+      "Resistance",
+      "Power"
+    ],
+    "answer_index": 2,
+    "explanation": "একক ও রাশি: কিলোগ্রাম ভরের একক, ওহম রোধের (Resistance) একক।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "লেখক : উপন্যাস :: সুরকার : ?",
+    "options": [
+      "কবিতা",
+      "ছবি",
+      "সুর",
+      "ভাস্কর্য"
+    ],
+    "answer_index": 2,
+    "explanation": "স্রষ্টা ও সৃষ্টি: লেখক উপন্যাস লেখেন, সুরকার সুর সৃষ্টি করেন।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Carpenter : Saw :: Tailor : ?",
+    "options": [
+      "Needle",
+      "Hammer",
+      "Chisel",
+      "Brush"
+    ],
+    "answer_index": 0,
+    "explanation": "পেশাজীবী ও হাতিয়ার: কাঠমিস্ত্রির করাত, দর্জির সুচ।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Book : Library :: Painting : ?",
+    "options": [
+      "Theatre",
+      "Stadium",
+      "Gallery",
+      "Garage"
+    ],
+    "answer_index": 2,
+    "explanation": "বস্তু ও যেখানে সাজিয়ে রাখা হয়: বই গ্রন্থাগারে, ছবি চিত্রশালায় (Gallery)।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "Pen : Write :: Knife : ?",
+    "options": [
+      "Sharp",
+      "Cut",
+      "Steel",
+      "Kitchen"
+    ],
+    "answer_index": 1,
+    "explanation": "বস্তু ও তার কাজ: কলম দিয়ে লেখা, ছুরি দিয়ে কাটা।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Bangladesh : Taka :: Japan : ?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Ringgit",
+      "Yen"
+    ],
+    "answer_index": 3,
+    "explanation": "দেশ ও মুদ্রা: বাংলাদেশের টাকা, জাপানের ইয়েন। Won কোরিয়ার, Yuan চীনের, Ringgit মালয়েশিয়ার।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "easy",
+    "body": "Dog : Puppy :: Cat : ?",
+    "options": [
+      "Cub",
+      "Kitten",
+      "Calf",
+      "Foal"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রাণী ও শাবক: কুকুরের ছানা Puppy, বিড়ালের ছানা Kitten। Cub বাঘ-সিংহের, Calf গরুর, Foal ঘোড়ার।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Drought : Water :: Famine : ?",
+    "options": [
+      "Food",
+      "Rain",
+      "Flood",
+      "Disease"
+    ],
+    "answer_index": 0,
+    "explanation": "অভাব ও যার অভাব: খরা মানে পানির অভাব, দুর্ভিক্ষ মানে খাদ্যের অভাব।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "ঔষধ : রোগ :: শিক্ষা : ?",
+    "options": [
+      "জ্ঞান",
+      "অজ্ঞতা",
+      "বিদ্যালয়",
+      "শিক্ষক"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রতিকার ও যা দূর করে: ঔষধ রোগ দূর করে, শিক্ষা অজ্ঞতা দূর করে। 'জ্ঞান' হলো ফল, দূর হওয়া জিনিস নয়।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "hard",
+    "body": "'Optimist : Hope' জুটির সম্পর্কের মতো সম্পর্ক প্রকাশ করে কোন জুটি?",
+    "options": [
+      "Pessimist : Despair",
+      "Doctor : Patient",
+      "Friend : Enemy",
+      "King : Kingdom"
+    ],
+    "answer_index": 0,
+    "explanation": "ব্যক্তি ও তার মনোভাব: আশাবাদীর মনে আশা, নৈরাশ্যবাদীর মনে হতাশা।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "hard",
+    "body": "ঘোড়ার সাথে যেমন আস্তাবল, গরুর সাথে তেমন —",
+    "options": [
+      "খাঁচা",
+      "মৌচাক",
+      "গর্ত",
+      "গোয়াল"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রাণী ও তাকে রাখার ঘর: ঘোড়া থাকে আস্তাবলে, গরু থাকে গোয়ালে।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Cell : Tissue :: Brick : ?",
+    "options": [
+      "Wall",
+      "Cement",
+      "Mason",
+      "Clay"
+    ],
+    "answer_index": 0,
+    "explanation": "ক্ষুদ্র একক ও তা দিয়ে গড়া সমগ্র: অনেক কোষে কলা, অনেক ইটে দেয়াল। Clay হলো ইটের কাঁচামাল, উল্টো সম্পর্ক।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "medium",
+    "body": "Fire : Ash :: Explosion : ?",
+    "options": [
+      "Bomb",
+      "Sound",
+      "Debris",
+      "Flame"
+    ],
+    "answer_index": 2,
+    "explanation": "ঘটনা ও তার পরে থাকা অবশেষ: আগুনের পর ছাই, বিস্ফোরণের পর ধ্বংসাবশেষ (Debris)।"
+  },
+  {
+    "group": "analogy",
+    "difficulty": "hard",
+    "body": "'Pages : Book' জুটির সম্পর্কের মতো সম্পর্ক প্রকাশ করে কোন জুটি?",
+    "options": [
+      "Author : Book",
+      "Words : Sentence",
+      "Library : Shelf",
+      "Ink : Paper"
+    ],
+    "answer_index": 1,
+    "explanation": "অংশ ও সমগ্র: অনেক পৃষ্ঠা মিলে বই, অনেক শব্দ মিলে বাক্য। Library : Shelf-এ ক্রম উল্টো (সমগ্র : অংশ)।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "easy",
+    "body": "৪ : ১৬ :: ৭ : ?",
+    "options": [
+      "১৪",
+      "৪২",
+      "৫৬",
+      "৪৯"
+    ],
+    "answer_index": 3,
+    "explanation": "বর্গ: ৪² = ১৬, তাই ৭² = ৪৯।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "easy",
+    "body": "৩ : ২৭ :: ৫ : ?",
+    "options": [
+      "২৫",
+      "১২৫",
+      "৭৫",
+      "১৫০"
+    ],
+    "answer_index": 1,
+    "explanation": "ঘন: ৩³ = ২৭, তাই ৫³ = ১২৫।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "৬ : ৩৫ :: ৯ : ?",
+    "options": [
+      "৭২",
+      "৮১",
+      "৮০",
+      "৮২"
+    ],
+    "answer_index": 2,
+    "explanation": "নিয়ম n² − ১: ৩৬ − ১ = ৩৫, তাই ৮১ − ১ = ৮০।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "৮ : ৭২ :: ১১ : ?",
+    "options": [
+      "১৩২",
+      "১১০",
+      "১২১",
+      "১৪৩"
+    ],
+    "answer_index": 0,
+    "explanation": "নিয়ম n × (n + ১): ৮ × ৯ = ৭২, তাই ১১ × ১২ = ১৩২।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "৭ : ৫১ :: ৯ : ?",
+    "options": [
+      "৭৯",
+      "৮৩",
+      "৮১",
+      "৯০"
+    ],
+    "answer_index": 1,
+    "explanation": "নিয়ম n² + ২: ৪৯ + ২ = ৫১, তাই ৮১ + ২ = ৮৩।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "২৩ : ৫ :: ৪৮ : ?",
+    "options": [
+      "১১",
+      "১৪",
+      "১২",
+      "৩২"
+    ],
+    "answer_index": 2,
+    "explanation": "অঙ্কের যোগফল: ২ + ৩ = ৫, তাই ৪ + ৮ = ১২।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "hard",
+    "body": "৫ : ১৩০ :: ৬ : ?",
+    "options": [
+      "২১০",
+      "২১৬",
+      "২৩০",
+      "২২২"
+    ],
+    "answer_index": 3,
+    "explanation": "নিয়ম n³ + n: ১২৫ + ৫ = ১৩০, তাই ২১৬ + ৬ = ২২২।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "২৫ : ৩৬ :: ৬৪ : ?",
+    "options": [
+      "৪৯",
+      "৮১",
+      "৭২",
+      "১০০"
+    ],
+    "answer_index": 1,
+    "explanation": "পরপর দুই বর্গ: ৫² : ৬², তাই ৮² : ৯² = ৮১।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "hard",
+    "body": "৬৪ : ৪ :: ৫১২ : ?",
+    "options": [
+      "১৬",
+      "৮",
+      "৬৪",
+      "১২৮"
+    ],
+    "answer_index": 1,
+    "explanation": "ঘনমূল: ∛৬৪ = ৪, তাই ∛৫১২ = ৮।"
+  },
+  {
+    "group": "number-analogy",
+    "difficulty": "medium",
+    "body": "নিচের কোন জুটিটি অন্যগুলোর থেকে আলাদা?",
+    "options": [
+      "৩ : ৯",
+      "৫ : ২৫",
+      "৭ : ৪৯",
+      "৮ : ৬২"
+    ],
+    "answer_index": 3,
+    "explanation": "বাকি সব জুটিতে ২য় সংখ্যা = ১ম সংখ্যার বর্গ; ৮² = ৬৪, ৬২ নয়।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "easy",
+    "body": "AB : CD :: EF : ?",
+    "options": [
+      "GH",
+      "FG",
+      "HI",
+      "GI"
+    ],
+    "answer_index": 0,
+    "explanation": "পরপর দুই বর্ণের পরের জোড়া: AB-এর পর CD, তাই EF-এর পর GH।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "easy",
+    "body": "A : Z :: C : ?",
+    "options": [
+      "W",
+      "Y",
+      "X",
+      "V"
+    ],
+    "answer_index": 2,
+    "explanation": "উল্টো বর্ণ (২৭ − অবস্থান): C = ৩, ২৭ − ৩ = ২৪ = X।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "medium",
+    "body": "ACE : BDF :: GIK : ?",
+    "options": [
+      "HIJ",
+      "GJL",
+      "HJL",
+      "IKM"
+    ],
+    "answer_index": 2,
+    "explanation": "প্রতিটি বর্ণ +১: G→H, I→J, K→L।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "medium",
+    "body": "CAT : DBU :: DOG : ?",
+    "options": [
+      "EOH",
+      "DPH",
+      "FPI",
+      "EPH"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিটি বর্ণ +১: D→E, O→P, G→H।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "medium",
+    "body": "BOY : YOB :: GIRL : ?",
+    "options": [
+      "LRIG",
+      "LIRG",
+      "GRIL",
+      "RLIG"
+    ],
+    "answer_index": 0,
+    "explanation": "বর্ণগুলো উল্টো ক্রমে লেখা: GIRL → LRIG।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "medium",
+    "body": "ABC : ZYX :: PQR : ?",
+    "options": [
+      "KJI",
+      "JIH",
+      "LKJ",
+      "KJH"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিটি বর্ণের উল্টো বর্ণ (২৭ − অবস্থান): P(১৬)→K(১১), Q(১৭)→J(১০), R(১৮)→I(৯)।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "hard",
+    "body": "CE : HJ :: MO : ?",
+    "options": [
+      "QS",
+      "SU",
+      "RS",
+      "RT"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিটি বর্ণ +৫: C→H, E→J; তাই M→R, O→T।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "hard",
+    "body": "FAN = ২১ হলে TOP = ?",
+    "options": [
+      "৪৮",
+      "৫১",
+      "৫০",
+      "৫২"
+    ],
+    "answer_index": 1,
+    "explanation": "বর্ণের অবস্থানের যোগফল: F৬ + A১ + N১৪ = ২১; T২০ + O১৫ + P১৬ = ৫১।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "hard",
+    "body": "ACEG : DFHJ :: QSUW : ?",
+    "options": [
+      "RTVX",
+      "SUWY",
+      "UWYA",
+      "TVXZ"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিটি বর্ণ +৩: Q→T, S→V, U→X, W→Z।"
+  },
+  {
+    "group": "letter-analogy",
+    "difficulty": "medium",
+    "body": "কোনো সংকেতে KING-কে JHMF লেখা হলে QUEEN-কে কী লেখা হবে?",
+    "options": [
+      "PTDDM",
+      "RVFFO",
+      "PTDEM",
+      "OTDDM"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিটি বর্ণ এক ঘর পিছনে (−১): Q→P, U→T, E→D, E→D, N→M।"
+  }
+]

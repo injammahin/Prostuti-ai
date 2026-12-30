@@ -5,7 +5,7 @@ import { faArrowRight, faCircleCheck, faCrown, faLock } from "@fortawesome/free-
 import ExamCountdown from "@/components/ExamCountdown"
 import ProTrust from "@/components/ProTrust"
 import { useApp } from "@/lib/app-context"
-import { TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
+import { TARGET_SUBJECTS, TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
 import { proPeriod, useProPrice } from "@/lib/pro-price"
 import { trackPro } from "@/lib/pro-track"
 
@@ -44,8 +44,8 @@ export default function TopicEndOffer({ subject, topic }) {
       </ul>
       <p className="bn mt-3 text-sm text-muted-foreground">
         {L(
-          `All ${TARGET_TOPIC_COUNT} topics of the 5 subjects, subject exams with timer and negative marking, and 10 Pro model tests.`,
-          `৫ বিষয়ের সব ${num(TARGET_TOPIC_COUNT)}টি টপিক, টাইমার ও নেগেটিভ মার্কিংসহ বিষয়ভিত্তিক পরীক্ষা, আর ১০টি Pro মডেল টেস্ট।`,
+          `All ${TARGET_TOPIC_COUNT} topics of the ${TARGET_SUBJECTS.length} subjects (with the intelligence test), subject exams with timer and negative marking, and 10 Pro model tests.`,
+          `বুদ্ধিমত্তা পরীক্ষাসহ ${num(TARGET_SUBJECTS.length)} বিষয়ের সব ${num(TARGET_TOPIC_COUNT)}টি টপিক, টাইমার ও নেগেটিভ মার্কিংসহ বিষয়ভিত্তিক পরীক্ষা, আর ১০টি Pro মডেল টেস্ট।`,
         )}
       </p>
       <ExamCountdown className="mt-4" />

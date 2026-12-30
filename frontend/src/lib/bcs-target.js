@@ -14,6 +14,24 @@ import {
  */
 export const TARGET_SUBJECTS = [
   {
+    // New in the 52nd Special BCS. Its own practice questions come from the API with the topic; there is no subject exam yet.
+    slug: "intelligence", name: "Intelligence Test (52nd Special)", nameBn: "বুদ্ধিমত্তা পরীক্ষা (৫২তম বিশেষ)", marks: 50, isNew: true, noSubjectExam: true,
+    syllabus: ["50 marks, pass mark 25 · format not published yet: built on past BCS mental-ability questions", "৫০ নম্বর, পাস ২৫ · পিএসসি ধরন এখনো জানায়নি: বিগত বিসিএসের মানসিক দক্ষতার প্রশ্ন ও প্রচলিত ধরন অনুযায়ী"],
+    tip: ["Rules are short; speed comes only from practice. Do 20 questions a day and draw diagrams for relations, directions and seating.", "নিয়ম ছোট, গতি আসে শুধু অনুশীলনে। প্রতিদিন ২০টি প্রশ্ন করুন; সম্পর্ক, দিক ও আসনের প্রশ্নে কাগজে এঁকে নিন।"],
+    topics: [
+      ["series", "Number and letter series", "সংখ্যা ও বর্ণ সিরিজ", faListOl],
+      ["analogy", "Analogy", "সাদৃশ্য (Analogy)", faLink],
+      ["odd-one", "Odd one out (classification)", "বেমানান খুঁজুন", faShapes],
+      ["coding", "Coding and decoding", "কোডিং-ডিকোডিং", faHashtag],
+      ["blood-relation", "Blood relations", "রক্তের সম্পর্ক", faUserGroup],
+      ["direction", "Direction and distance", "দিক নির্ণয় ও দূরত্ব", faCompass],
+      ["ranking", "Ranking, order and seating", "সারি, ক্রম ও আসন বিন্যাস", faTrophy],
+      ["calendar-clock", "Calendar and clock", "বার, তারিখ ও ঘড়ি", faStopwatch],
+      ["logic", "Syllogism, statement and conclusion", "সিলোজিজম, বিবৃতি ও সিদ্ধান্ত", faSitemap],
+      ["puzzles", "Number puzzles and everyday reasoning", "গাণিতিক বুদ্ধি ও বিবিধ ধাঁধা", faPuzzlePiece],
+    ],
+  },
+  {
     slug: "bangla", name: "Bangla Language & Literature", nameBn: "বাংলা ভাষা ও সাহিত্য", marks: 30,
     syllabus: ["Grammar 15 · Ancient and medieval 5 · Modern 10", "ব্যাকরণ ১৫ · প্রাচীন-মধ্যযুগ ৫ · আধুনিক ১০"],
     tip: ["Spelling, phonetics and technical terms come more often now. Rabindranath and Nazrul are asked the most.", "বানান, ধ্বনি ও পারিভাষিক শব্দ এখন বেশি আসে। সবচেয়ে বেশি এসেছেন রবীন্দ্রনাথ ও নজরুল।"],

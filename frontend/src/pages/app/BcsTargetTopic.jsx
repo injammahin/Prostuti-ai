@@ -54,7 +54,7 @@ function sectionStats(list) {
 /** One topic of the 52nd BCS Target: decorated notes, with the previous questions of every part. */
 export default function BcsTargetTopic() {
   const { L, num, isPro } = useApp()
-  const { subject, topic, locked, path, notes, questions, error, reload } = useTargetTopic()
+  const { subject, topic, locked, path, notes, questions: past, practice, error, reload } = useTargetTopic()
   const [params, setParams] = useSearchParams()
   const [done, setDone] = useState(readTargetDone)
   const [open, setOpen] = useState({})
@@ -76,7 +76,11 @@ export default function BcsTargetTopic() {
   const accent = targetAccent(subject.slug)
   const importance = importanceOf(path)
   const isDone = Boolean(done[path])
-  const showQuestions = params.get("view") === "questions"
+  const view = params.get("view")
+  const showPractice = view === "practice" && practice.length > 0
+  const showQuestions = view === "questions" || showPractice
+  // The question tab shows the previous BCS questions, or the new practice questions of this topic.
+  const questions = showPractice ? practice : past
   const questionsOf = (id) => (questions ?? []).filter((q) => q.groups.includes(id))
   const toggleDone = () => {
     const next = { ...done }
@@ -110,7 +114,8 @@ export default function BcsTargetTopic() {
                 </span>
               )}
               {topic.marks && <span className={cn("rounded-full px-2.5 py-1", accent.tile)}>{L(`~${topic.marks} marks`, `গড়ে ${num(topic.marks)} নম্বর`)}</span>}
-              {questions && <span className="rounded-full bg-emerald-500/12 px-2.5 py-1 text-emerald-700 dark:text-emerald-300">{L(`${questions.length} previous questions`, `${num(questions.length)}টি বিগত প্রশ্ন`)}</span>}
+              {past && <span className="rounded-full bg-emerald-500/12 px-2.5 py-1 text-emerald-700 dark:text-emerald-300">{L(`${past.length} previous questions`, `${num(past.length)}টি বিগত প্রশ্ন`)}</span>}
+              {practice.length > 0 && <span className="rounded-full bg-purple-500/12 px-2.5 py-1 text-purple-700 dark:text-purple-300">{L(`${practice.length} practice questions`, `${num(practice.length)}টি অনুশীলনী প্রশ্ন`)}</span>}
             </div>
             {importance.expected !== undefined && (
               <p className="mt-2 text-sm font-semibold text-indigo-700 dark:text-indigo-300">
@@ -133,22 +138,29 @@ export default function BcsTargetTopic() {
         </div>
       </div>
 
-      <div className="no-print grid grid-cols-2 gap-1 rounded-full border bg-card p-1 text-sm font-semibold sm:inline-grid" role="tablist">
+      <div className={cn("no-print grid gap-1 rounded-full border bg-card p-1 text-sm font-semibold sm:inline-grid", practice.length ? "grid-cols-3 sm:grid-cols-3" : "grid-cols-2")} role="tablist">
         {[
-          [false, faBookOpen, L("Notes", "নোট")],
-          [true, faPenToSquare, `${L("Questions", "বিগত প্রশ্ন")}${questions ? ` (${num(questions.length)})` : ""}`],
-        ].map(([value, icon, label]) => (
+          [null, faBookOpen, L("Notes", "নোট")],
+          ["questions", faPenToSquare, `${L("Questions", "বিগত প্রশ্ন")}${past ? ` (${num(past.length)})` : ""}`],
+          ...(practice.length ? [["practice", faListCheck, `${L("Practice", "অনুশীলনী")} (${num(practice.length)})`]] : []),
+        ].map(([value, icon, label]) => {
+          const selected = value === null ? !showQuestions : value === "practice" ? showPractice : showQuestions && !showPractice
+          return (
           <button
             key={String(value)}
             type="button"
             role="tab"
-            aria-selected={showQuestions === value}
-            onClick={() => setParams(value ? { view: "questions" } : {}, { replace: true })}
-            className={cn("inline-flex h-9 items-center justify-center gap-2 rounded-full px-4 transition-colors", showQuestions === value ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground")}
+            aria-selected={selected}
+            onClick={() => {
+              setPart("all")
+              setParams(value ? { view: value } : {}, { replace: true })
+            }}
+            className={cn("inline-flex h-9 items-center justify-center gap-2 rounded-full px-3 transition-colors sm:px-4", selected ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground")}
           >
             <FontAwesomeIcon icon={icon} className="text-xs" /> {label}
           </button>
-        ))}
+          )
+        })}
       </div>
 
       {error && (
@@ -339,7 +351,7 @@ function Questions({ list, quiz, showAnswers }) {
             q={q}
             L={L}
             num={num}
-            paperTag={sourceLabel(q.paper, L, num)}
+            paperTag={q.paper ? sourceLabel(q.paper, L, num) : L("Practice", "অনুশীলনী")}
             showAnswer={showAnswers || choice !== undefined || Boolean(quiz.revealed[q.id])}
             selfTest={!showAnswers}
             choice={choice}
@@ -348,6 +360,7 @@ function Questions({ list, quiz, showAnswers }) {
             explanationOpen={Boolean(quiz.explained[q.id])}
             onToggleExplanation={() => quiz.setExplained((e) => ({ ...e, [q.id]: !e[q.id] }))}
             {...quiz.toolsFor(q)}
+            {...(q.practice ? { onBookmark: undefined } : {})}
           />
         )
       })}

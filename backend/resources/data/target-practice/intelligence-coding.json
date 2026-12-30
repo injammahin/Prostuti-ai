@@ -1,0 +1,522 @@
+[
+  {
+    "group": "coding",
+    "difficulty": "easy",
+    "body": "কোনো সংকেতে COLD-কে লেখা হয় DPME। একই সংকেতে WARM-কে কী লেখা হবে?",
+    "options": [
+      "VZQL",
+      "XCSN",
+      "XBTN",
+      "XBSN"
+    ],
+    "answer_index": 3,
+    "explanation": "C→D, O→P, L→M, D→E: প্রতিটি অক্ষর ১ ঘর সামনে। W→X, A→B, R→S, M→N = XBSN।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "easy",
+    "body": "BOOK-কে যদি ANNJ লেখা হয়, তাহলে LAMP-কে কী লেখা হবে?",
+    "options": [
+      "MBNQ",
+      "KZMO",
+      "KALO",
+      "KZLO"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিটি অক্ষর ১ ঘর পেছনে (B→A, O→N, K→J)। L→K, A→Z (ঘুরে), M→L, P→O = KZLO।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "easy",
+    "body": "FISH-কে সংকেতে URHS লেখা হলে BOAT-কে কী লেখা হবে?",
+    "options": [
+      "YMZG",
+      "YLZG",
+      "YLZH",
+      "XLZG"
+    ],
+    "answer_index": 1,
+    "explanation": "F(6)→U(21), I(9)→R(18): প্রতিটি অক্ষরের উল্টো অক্ষর (মূল + কোড = 27)। B→Y, O→L, A→Z, T→G = YLZG।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "easy",
+    "body": "STUDENT-কে লেখা হয় TNEDUTS। একই নিয়মে TEACHER-কে কী লেখা হবে?",
+    "options": [
+      "REHACET",
+      "REHCAET",
+      "TEHCAER",
+      "RHECAET"
+    ],
+    "answer_index": 1,
+    "explanation": "অক্ষর বদলায়নি, শব্দটি শেষ থেকে উল্টো করে লেখা। TEACHER উল্টো = REHCAET।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "MANGO-কে সংকেতে OCPIQ লেখা হয়। তাহলে APPLE-এর সংকেত কী?",
+    "options": [
+      "CRRNG",
+      "CRSNG",
+      "BQQMF",
+      "CRRMG"
+    ],
+    "answer_index": 0,
+    "explanation": "M→O, A→C: প্রতিটি অক্ষর ২ ঘর সামনে। A→C, P→R, P→R, L→N, E→G = CRRNG।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "GREEN-কে লেখা হয় HQFDO। তাহলে BLACK-কে কী লেখা হবে?",
+    "options": [
+      "CKBDL",
+      "AKZBJ",
+      "CMBDL",
+      "CKBBL"
+    ],
+    "answer_index": 3,
+    "explanation": "G+1=H, R−1=Q, E+1=F, E−1=D, N+1=O: পালাক্রমে +১ ও −১। B+1=C, L−1=K, A+1=B, C−1=B, K+1=L = CKBBL।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "BAND-কে সংকেতে CCQH লেখা হলে SEAT-কে কী লেখা হবে?",
+    "options": [
+      "TGDW",
+      "UGDX",
+      "TFBU",
+      "TGDX"
+    ],
+    "answer_index": 3,
+    "explanation": "B+1=C, A+2=C, N+3=Q, D+4=H: ক্রমে +১, +২, +৩, +৪। S+1=T, E+2=G, A+3=D, T+4=X = TGDX।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "CAT-কে সংকেতে UBD লেখা হয়। তাহলে DOG-কে কী লেখা হবে?",
+    "options": [
+      "GPE",
+      "HOE",
+      "EPH",
+      "HPE"
+    ],
+    "answer_index": 3,
+    "explanation": "CAT উল্টো = TAC, তারপর প্রতিটি +১ = UBD। DOG উল্টো = GOD, +১ = HPE।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "MOTHER-কে লেখা হয় HERMOT। একই নিয়মে FATHER-কে কী লেখা হবে?",
+    "options": [
+      "FATREH",
+      "HERFAT",
+      "HERTAF",
+      "REHTAF"
+    ],
+    "answer_index": 1,
+    "explanation": "MOT | HER: দুই অর্ধেক জায়গা বদল করেছে। FAT | HER → HERFAT।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "hard",
+    "body": "কোনো সংকেতে HOUSE-কে লেখা হয় JQWUG। ওই সংকেতে VTCKP কোন শব্দকে বোঝায়?",
+    "options": [
+      "TRAIL",
+      "TRAMP",
+      "TRAIN",
+      "BRAIN"
+    ],
+    "answer_index": 2,
+    "explanation": "H→J, O→Q: সংকেতে প্রতিটি অক্ষর ২ ঘর সামনে। তাই ফিরে পেতে ২ ঘর পেছনে: V→T, T→R, C→A, K→I, P→N = TRAIN।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "medium",
+    "body": "GOLD-কে সংকেতে TLOW লেখা হলে SILVER-কে কী লেখা হবে?",
+    "options": [
+      "HRPEVI",
+      "IRNEVH",
+      "HROEVI",
+      "HROFVI"
+    ],
+    "answer_index": 2,
+    "explanation": "G(7)→T(20), O→L: উল্টো অক্ষর (যোগফল ২৭)। S→H, I→R, L→O, V→E, E→V, R→I = HROEVI।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "easy",
+    "body": "RAIN-কে লেখা হয় UDLQ। তাহলে CLOUD-কে কী লেখা হবে?",
+    "options": [
+      "FPRXG",
+      "FORWG",
+      "EOQXF",
+      "FORXG"
+    ],
+    "answer_index": 3,
+    "explanation": "R→U, A→D: প্রতিটি অক্ষর ৩ ঘর সামনে। C→F, L→O, O→R, U→X, D→G = FORXG।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "hard",
+    "body": "STONE-কে সংকেতে TVPPF লেখা হয়। তাহলে RIVER-এর সংকেত কী?",
+    "options": [
+      "TKWGT",
+      "SKXGS",
+      "SJWFS",
+      "SKWGS"
+    ],
+    "answer_index": 3,
+    "explanation": "S+1=T, T+2=V, O+1=P, N+2=P, E+1=F: বিজোড় স্থানে +১, জোড় স্থানে +২। R+1=S, I+2=K, V+1=W, E+2=G, R+1=S = SKWGS।"
+  },
+  {
+    "group": "coding",
+    "difficulty": "hard",
+    "body": "ZEBRA-কে লেখা হয় BGDTC। একই নিয়মে YAK-কে কী লেখা হবে?",
+    "options": [
+      "BCM",
+      "ZCM",
+      "ACM",
+      "ACL"
+    ],
+    "answer_index": 2,
+    "explanation": "Z+2 = B (Z-এর পরে A, তারপর B), E+2=G: প্রতিটি +২, ঘুরে এসে গোনা। Y→A, A→C, K→M = ACM।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "easy",
+    "body": "BAT-এর মান যদি 23 হয়, তাহলে CAR-এর মান কত?",
+    "options": [
+      "24",
+      "23",
+      "21",
+      "22"
+    ],
+    "answer_index": 3,
+    "explanation": "অক্ষরের অবস্থানের যোগফল: B2 + A1 + T20 = 23। CAR = C3 + A1 + R18 = 22।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "easy",
+    "body": "BEAD-কে লেখা হয় 2514। তাহলে FACE-কে কী লেখা হবে?",
+    "options": [
+      "6153",
+      "6135",
+      "6315",
+      "5136"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রতিটি অক্ষরের অবস্থান পাশাপাশি: B2 E5 A1 D4। F6 A1 C3 E5 = 6135।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "medium",
+    "body": "E = 10, H = 16, K = 22 হলে ROAD-এর মান কত?",
+    "options": [
+      "76",
+      "78",
+      "38",
+      "74"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিটি অক্ষর = অবস্থানের দ্বিগুণ (E5×2 = 10)। R36 + O30 + A2 + D8 = 76।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "medium",
+    "body": "A = 26, B = 25, C = 24 … Z = 1 হলে DOG-এর মান কত?",
+    "options": [
+      "26",
+      "55",
+      "53",
+      "57"
+    ],
+    "answer_index": 1,
+    "explanation": "উল্টো অবস্থান = 27 − মূল অবস্থান। D = 23, O = 12, G = 20; যোগফল 55।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "medium",
+    "body": "ACE-এর মান 15 এবং BAD-এর মান 8 হলে BED-এর মান কত?",
+    "options": [
+      "20",
+      "11",
+      "40",
+      "45"
+    ],
+    "answer_index": 2,
+    "explanation": "অবস্থানের গুণফল: A1 × C3 × E5 = 15, B2 × A1 × D4 = 8। BED = 2 × 5 × 4 = 40।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "medium",
+    "body": "3120 যদি CAT বোঝায়, তাহলে 4157 কোন শব্দ বোঝায়?",
+    "options": [
+      "DOG",
+      "DEG",
+      "COG",
+      "DAG"
+    ],
+    "answer_index": 0,
+    "explanation": "C3 A1 T20 = 3-1-20। 4157 = 4-15-7 = D, O, G = DOG। (DAG = 417, DEG = 457, COG = 3157)"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "easy",
+    "body": "BAG = 10 হলে MAN = ?",
+    "options": [
+      "28",
+      "30",
+      "29",
+      "27"
+    ],
+    "answer_index": 0,
+    "explanation": "B2 + A1 + G7 = 10। M13 + A1 + N14 = 28।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "medium",
+    "body": "TAME-কে 4735 এবং MEAT-কে 3574 লেখা হলে TEAM-কে কী লেখা হবে?",
+    "options": [
+      "4537",
+      "5473",
+      "4573",
+      "4753"
+    ],
+    "answer_index": 2,
+    "explanation": "TAME থেকে T = 4, A = 7, M = 3, E = 5 (MEAT = 3574 মিলে যায়)। TEAM = 4-5-7-3 = 4573।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "hard",
+    "body": "AB = 6 এবং ACE = 27 হলে BIG = ?",
+    "options": [
+      "63",
+      "36",
+      "18",
+      "54"
+    ],
+    "answer_index": 3,
+    "explanation": "অবস্থানের যোগফল × অক্ষর সংখ্যা: AB = (1+2) × 2 = 6, ACE = (1+3+5) × 3 = 27। BIG = (2+9+7) × 3 = 54।"
+  },
+  {
+    "group": "coding-number",
+    "difficulty": "hard",
+    "body": "PARIS-কে 31759 এবং PASTE-কে 31928 লেখা হলে SPARE-কে কী লেখা হবে?",
+    "options": [
+      "39178",
+      "93187",
+      "93178",
+      "93718"
+    ],
+    "answer_index": 2,
+    "explanation": "দুই কোড থেকে P = 3, A = 1, R = 7, I = 5, S = 9, T = 2, E = 8। SPARE = 9-3-1-7-8 = 93178।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "easy",
+    "body": "আকাশকে সমুদ্র, সমুদ্রকে পানি, পানিকে বাতাস এবং বাতাসকে মেঘ বলা হলে মাছ কোথায় বাস করে?",
+    "options": [
+      "পানি",
+      "মেঘ",
+      "বাতাস",
+      "সমুদ্র"
+    ],
+    "answer_index": 2,
+    "explanation": "মাছ আসলে পানিতে থাকে। পানিকে বলা হচ্ছে বাতাস, তাই উত্তর বাতাস।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "easy",
+    "body": "লালকে সবুজ, সবুজকে নীল, নীলকে হলুদ এবং হলুদকে সাদা বলা হলে ঘাসের রং কী?",
+    "options": [
+      "হলুদ",
+      "নীল",
+      "লাল",
+      "সবুজ"
+    ],
+    "answer_index": 1,
+    "explanation": "ঘাসের আসল রং সবুজ। সবুজকে বলা হচ্ছে নীল, তাই উত্তর নীল।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "medium",
+    "body": "যদি + মানে ×, − মানে ÷, × মানে − এবং ÷ মানে + হয়, তাহলে 8 + 4 − 2 × 6 ÷ 3 = ?",
+    "options": [
+      "19",
+      "7",
+      "13",
+      "11"
+    ],
+    "answer_index": 2,
+    "explanation": "চিহ্ন বদলে: 8 × 4 ÷ 2 − 6 + 3। আগে গুণ-ভাগ: 32 ÷ 2 = 16; তারপর 16 − 6 + 3 = 13।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "medium",
+    "body": "যদি $ মানে +, # মানে − এবং @ মানে × হয়, তাহলে 6 @ 4 $ 10 # 8 = ?",
+    "options": [
+      "12",
+      "42",
+      "26",
+      "22"
+    ],
+    "answer_index": 2,
+    "explanation": "চিহ্ন বদলে: 6 × 4 + 10 − 8 = 24 + 10 − 8 = 26।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "medium",
+    "body": "কোনো ভাষায় 'pit na sa' মানে 'you are good', 'na ka ri' মানে 'good and bad' এবং 'sa ri lo' মানে 'they are bad'। ওই ভাষায় 'you' শব্দের কোড কী?",
+    "options": [
+      "na",
+      "ri",
+      "sa",
+      "pit"
+    ],
+    "answer_index": 3,
+    "explanation": "১ম ও ২য় বাক্যে মিল good = na; ১ম ও ৩য়তে are = sa; ২য় ও ৩য়তে bad = ri। ১ম বাক্যে বাকি থাকে you = pit।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "medium",
+    "body": "সংকেতে 'মি তা রো' মানে 'সে ভালো ছাত্র', 'রো কু লা' মানে 'ছাত্র খুব পরিশ্রমী' এবং 'লা তা জে' মানে 'ভালো ও পরিশ্রমী'। 'খুব' শব্দের সংকেত কোনটি?",
+    "options": [
+      "লা",
+      "কু",
+      "জে",
+      "রো"
+    ],
+    "answer_index": 1,
+    "explanation": "১ম ও ২য় বাক্যে মিল 'ছাত্র' = রো; ২য় ও ৩য়তে 'পরিশ্রমী' = লা। ২য় বাক্যে বাকি থাকে 'খুব' = কু।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "hard",
+    "body": "ROSE-কে সংকেতে @#$% লেখা হলে ORES-কে কী লেখা হবে?",
+    "options": [
+      "#%@$",
+      "#@%$",
+      "#@$%",
+      "@#%$"
+    ],
+    "answer_index": 1,
+    "explanation": "R = @, O = #, S = $, E = %। ORES = O R E S = # @ % $।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "medium",
+    "body": "A @ B মানে A > B, A # B মানে A < B এবং A $ B মানে A = B। X @ Y এবং Y $ Z হলে কোনটি নিশ্চিত সত্য?",
+    "options": [
+      "X # Z",
+      "X $ Z",
+      "X @ Z",
+      "Z @ X"
+    ],
+    "answer_index": 2,
+    "explanation": "X @ Y মানে X > Y; Y $ Z মানে Y = Z। তাই X > Z, অর্থাৎ X @ Z।"
+  },
+  {
+    "group": "coding-substitution",
+    "difficulty": "hard",
+    "body": "যদি 5 + 3 = 28, 9 + 1 = 810 এবং 8 + 6 = 214 হয়, তাহলে 7 + 3 = ?",
+    "options": [
+      "104",
+      "410",
+      "421",
+      "310"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রথমে বিয়োগফল, পাশে যোগফল: 5 − 3 = 2, 5 + 3 = 8 → 28। তাই 7 − 3 = 4, 7 + 3 = 10 → 410।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "easy",
+    "body": "বাংলা ব্যঞ্জনবর্ণে ক = ১, খ = ২, গ = ৩ … হলে জ + ট = ?",
+    "options": [
+      "১৯",
+      "১৮",
+      "২০",
+      "১৭"
+    ],
+    "answer_index": 0,
+    "explanation": "জ অষ্টম (৮), ট একাদশ (১১) বর্ণ। ৮ + ১১ = ১৯।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "medium",
+    "body": "সংকেতে 'বন'-কে 'ভপ' লেখা হলে 'জল'-কে কী লেখা হবে?",
+    "options": [
+      "ঝশ",
+      "ঞশ",
+      "জশ",
+      "ঝল"
+    ],
+    "answer_index": 0,
+    "explanation": "ব→ভ, ন→প: প্রতিটি ব্যঞ্জন বর্ণমালায় এক ঘর সামনে। জ→ঝ, ল→শ (ল-এর পরে শ) = ঝশ।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "medium",
+    "body": "ব্যঞ্জনবর্ণের ক্রম অনুযায়ী 'কর' শব্দের মান ২৮ হলে 'দল' শব্দের মান কত?",
+    "options": [
+      "৩৮",
+      "৪৬",
+      "৪৮",
+      "৪৪"
+    ],
+    "answer_index": 1,
+    "explanation": "ক ১ + র ২৭ = ২৮। দ ১৮, ল ২৮ (য ২৬, র ২৭, ল ২৮); যোগফল ৪৬।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "medium",
+    "body": "সংকেতে 'আকাশ'-কে 'শকাআ' লেখা হয়। একই নিয়মে 'বাতাস'-কে কী লেখা হবে?",
+    "options": [
+      "সতাবা",
+      "সাতবা",
+      "বাসতা",
+      "তাসবা"
+    ],
+    "answer_index": 0,
+    "explanation": "আ | কা | শ উল্টো করে শ | কা | আ: বর্ণগুলো কার-চিহ্নসহ উল্টো ক্রমে। বা | তা | স → স | তা | বা = সতাবা।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "easy",
+    "body": "স্বরবর্ণে অ = ১, আ = ২, ই = ৩ … হলে ঈ × উ = ?",
+    "options": [
+      "২০",
+      "১৫",
+      "১২",
+      "৩০"
+    ],
+    "answer_index": 0,
+    "explanation": "ঈ চতুর্থ (৪), উ পঞ্চম (৫) স্বরবর্ণ। ৪ × ৫ = ২০।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "medium",
+    "body": "সংকেতে 'কমল'-কে ১-২৫-২৮ লেখা হলে ১৬-২১-২০ কোন শব্দ বোঝায়?",
+    "options": [
+      "তপন",
+      "তফন",
+      "থপন",
+      "তমন"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিটি সংখ্যা ব্যঞ্জনের ক্রম (ক ১, ম ২৫, ল ২৮)। ১৬ = ত, ২১ = প, ২০ = ন → তপন।"
+  },
+  {
+    "group": "coding-bangla",
+    "difficulty": "hard",
+    "body": "সংকেতে 'গরম'-কে 'ঘলয' লেখা হয়। ওই সংকেতে কোন শব্দকে 'পলয' লেখা হবে?",
+    "options": [
+      "নরম",
+      "পরম",
+      "মরম",
+      "নরক"
+    ],
+    "answer_index": 0,
+    "explanation": "গ→ঘ, র→ল, ম→য: প্রতিটি ব্যঞ্জন এক ঘর সামনে। তাই এক ঘর পেছনে যান: প→ন, ল→র, য→ম = নরম।"
+  }
+]

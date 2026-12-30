@@ -38,6 +38,7 @@ export function useTargetTopic() {
     path,
     notes: notes.data,
     questions: questions.data?.questions,
+    practice: questions.data?.practice ?? [],
     error: notes.error || questions.error,
     reload: () => {
       notes.reload()

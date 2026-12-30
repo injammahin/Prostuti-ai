@@ -22,6 +22,7 @@ const FILE_FOR_SUBJECT = {
   ict: "computer-ict",
   science: "general-science",
   mental: "mental-ability",
+  intelligence: "mental-ability",
   geography: "geography-environment",
   ethics: "ethics-governance",
 }
@@ -39,6 +40,7 @@ const ACCENTS = {
   ict: { tile: "bg-indigo-50 text-indigo-600", text: "text-indigo-600", bar: "bg-indigo-500", glow: "bg-indigo-200/50" },
   science: { tile: "bg-teal-50 text-teal-600", text: "text-teal-600", bar: "bg-teal-500", glow: "bg-teal-200/50" },
   mental: { tile: "bg-amber-50 text-amber-600", text: "text-amber-600", bar: "bg-amber-500", glow: "bg-amber-200/50" },
+  intelligence: { tile: "bg-purple-50 text-purple-600", text: "text-purple-600", bar: "bg-purple-500", glow: "bg-purple-200/50" },
   banking: { tile: "bg-cyan-50 text-cyan-700", text: "text-cyan-700", bar: "bg-cyan-600", glow: "bg-cyan-200/50" },
   geography: { tile: "bg-lime-50 text-lime-700", text: "text-lime-700", bar: "bg-lime-600", glow: "bg-lime-200/50" },
   ethics: { tile: "bg-fuchsia-50 text-fuchsia-600", text: "text-fuchsia-600", bar: "bg-fuchsia-500", glow: "bg-fuchsia-200/50" },

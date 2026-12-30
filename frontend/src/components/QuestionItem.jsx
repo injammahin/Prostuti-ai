@@ -157,9 +157,11 @@ export function QuestionItem({
               <IconAction onClick={onAskAi} title={L("Ask AI", "AI-কে জিজ্ঞেস করুন")}>
                 <FontAwesomeIcon icon={faWandMagicSparkles} />
               </IconAction>
-              <IconAction onClick={onBookmark} title={L("Bookmark", "সংরক্ষণ")} className={bookmarked && "text-amber-500"}>
-                <FontAwesomeIcon icon={bookmarked ? faBookmark : faBookmarkOutline} />
-              </IconAction>
+              {onBookmark && (
+                <IconAction onClick={onBookmark} title={L("Bookmark", "সংরক্ষণ")} className={bookmarked && "text-amber-500"}>
+                  <FontAwesomeIcon icon={bookmarked ? faBookmark : faBookmarkOutline} />
+                </IconAction>
+              )}
               <IconAction onClick={onCopy} title={L("Copy", "কপি")}>
                 <FontAwesomeIcon icon={copied ? faCheck : faCopy} className={copied ? "text-emerald-500" : ""} />
               </IconAction>

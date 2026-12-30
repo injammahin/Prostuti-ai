@@ -75,7 +75,7 @@ const groups = [
       { to: "/app/model-test", key: "tests", icon: faStopwatch, badge: ["20 tests", "২০টি"] },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
-      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true },
+      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true, badge: ["New", "নতুন"] },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },

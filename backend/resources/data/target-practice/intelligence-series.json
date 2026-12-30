@@ -1,0 +1,522 @@
+[
+  {
+    "group": "number-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ৪, ৯, ১৬, ২৫, ৩৬, ?",
+    "options": [
+      "৪৫",
+      "৪৯",
+      "৪৭",
+      "৬৪"
+    ],
+    "answer_index": 1,
+    "explanation": "২², ৩², ৪², ৫², ৬²; পরেরটি ৭² = ৪৯।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ২, ৬, ১৮, ৫৪, ?",
+    "options": [
+      "১০৮",
+      "১৪৮",
+      "২১৬",
+      "১৬২"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিটি পদ আগের পদের ৩ গুণ: ৫৪ × ৩ = ১৬২।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "easy",
+    "body": "৭, ১২, ১৭, ২২, ? ধারার শূন্যস্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "২৭",
+      "২৬",
+      "২৮",
+      "৩২"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিবার +৫: ২২ + ৫ = ২৭।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ১০০, ৯১, ৮২, ৭৩, ?",
+    "options": [
+      "৬২",
+      "৬৩",
+      "৬৫",
+      "৬৪"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিবার −৯: ৭৩ − ৯ = ৬৪।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ২, ৩, ৫, ৯, ১৭, ?",
+    "options": [
+      "৩১",
+      "৩৪",
+      "৩৫",
+      "৩৩"
+    ],
+    "answer_index": 3,
+    "explanation": "নিয়ম ×২ − ১: ৩ = ২×২−১, ৫, ৯, ১৭; ১৭ × ২ − ১ = ৩৩।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ১, ৪, ১০, ২২, ৪৬, ?",
+    "options": [
+      "৯০",
+      "৯২",
+      "৯৪",
+      "৯৬"
+    ],
+    "answer_index": 2,
+    "explanation": "নিয়ম ×২ + ২: ১→৪→১০→২২→৪৬; ৪৬ × ২ + ২ = ৯৪।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ৬, ১১, ২১, ৩৬, ৫৬, ?",
+    "options": [
+      "৭৬",
+      "৮৬",
+      "৮১",
+      "৯১"
+    ],
+    "answer_index": 2,
+    "explanation": "পার্থক্য +৫, +১০, +১৫, +২০; পরে +২৫: ৫৬ + ২৫ = ৮১।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ৩, ৪, ৮, ১৭, ৩৩, ?",
+    "options": [
+      "৪৯",
+      "৫৮",
+      "৫৬",
+      "৬২"
+    ],
+    "answer_index": 1,
+    "explanation": "পার্থক্য ১, ৪, ৯, ১৬ (বর্গসংখ্যা); পরে ২৫: ৩৩ + ২৫ = ৫৮।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "hard",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ২, ১২, ৩৬, ৮০, ১৫০, ?",
+    "options": [
+      "২৫২",
+      "২১৬",
+      "২৪০",
+      "২৯৪"
+    ],
+    "answer_index": 0,
+    "explanation": "পদগুলো n² × (n + ১): ১×২, ৪×৩, ৯×৪, ১৬×৫, ২৫×৬; পরেরটি ৩৬ × ৭ = ২৫২।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "২, ৫, ৪, ১০, ৬, ১৫, ৮, ? ধারার শূন্যস্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "১০",
+      "১৮",
+      "২৫",
+      "২০"
+    ],
+    "answer_index": 3,
+    "explanation": "দুটি আলাদা ধারা: বিজোড় স্থানে ২, ৪, ৬, ৮; জোড় স্থানে ৫-এর গুণিতক ৫, ১০, ১৫, পরে ২০।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ২, ২, ৪, ১২, ৪৮, ?",
+    "options": [
+      "৯৬",
+      "১৯২",
+      "২৮৮",
+      "২৪০"
+    ],
+    "answer_index": 3,
+    "explanation": "গুণক বাড়ছে: ×১, ×২, ×৩, ×৪; পরে ×৫: ৪৮ × ৫ = ২৪০।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "hard",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ৫, ৬, ১৪, ৪৫, ১৮৪, ?",
+    "options": [
+      "৯২৫",
+      "৭৩৬",
+      "৯২০",
+      "৯৩০"
+    ],
+    "answer_index": 0,
+    "explanation": "নিয়ম ×n + n: ৫×১+১ = ৬, ৬×২+২ = ১৪, ১৪×৩+৩ = ৪৫, ৪৫×৪+৪ = ১৮৪; ১৮৪×৫+৫ = ৯২৫।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "hard",
+    "body": "নিচের ধারায় কোন সংখ্যাটি ভুল? ৩, ৫, ৯, ১৭, ৩৩, ৬৫, ১৩০",
+    "options": [
+      "১৩০",
+      "৯",
+      "৩৩",
+      "৬৫"
+    ],
+    "answer_index": 0,
+    "explanation": "নিয়ম ×২ − ১: ৩, ৫, ৯, ১৭, ৩৩, ৬৫, এরপর ১২৯ হওয়ার কথা; তাই ১৩০ ভুল।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "কোন সংখ্যাটি ধারার অন্তর্ভুক্ত নয়? ১, ৮, ২৭, ৬৪, ১২৪, ২১৬",
+    "options": [
+      "৮",
+      "২৭",
+      "১২৪",
+      "২১৬"
+    ],
+    "answer_index": 2,
+    "explanation": "ধারাটি ঘনসংখ্যার: ১³, ২³, ৩³, ৪³, ৫³ = ১২৫, ৬³; তাই ১২৪ ভুল।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "hard",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ০, ৬, ২৪, ৬০, ১২০, ?",
+    "options": [
+      "১৮০",
+      "২১৬",
+      "২১০",
+      "২৪০"
+    ],
+    "answer_index": 2,
+    "explanation": "পদগুলো n³ − n: ১−১, ৮−২, ২৭−৩, ৬৪−৪, ১২৫−৫; পরেরটি ২১৬ − ৬ = ২১০।"
+  },
+  {
+    "group": "number-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী সংখ্যা কত? ৪, ৬, ১২, ১৪, ২৮, ৩০, ?",
+    "options": [
+      "৩২",
+      "৫৬",
+      "৬০",
+      "৬২"
+    ],
+    "answer_index": 2,
+    "explanation": "পালা করে +২ ও ×২: ৪+২ = ৬, ৬×২ = ১২, +২ = ১৪, ×২ = ২৮, +২ = ৩০; এবার ×২ = ৬০।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী বর্ণ কোনটি? A, C, E, G, ?",
+    "options": [
+      "H",
+      "J",
+      "I",
+      "K"
+    ],
+    "answer_index": 2,
+    "explanation": "প্রতিবার একটি বর্ণ বাদ (+২): G(৭) + ২ = I(৯)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "easy",
+    "body": "Find the next letter: Z, X, V, T, ?",
+    "options": [
+      "S",
+      "Q",
+      "P",
+      "R"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিবার −২: T(২০) − ২ = R(১৮)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী বর্ণ কোনটি? B, E, H, K, ?",
+    "options": [
+      "M",
+      "O",
+      "L",
+      "N"
+    ],
+    "answer_index": 3,
+    "explanation": "প্রতিবার +৩: K(১১) + ৩ = N(১৪)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "medium",
+    "body": "Find the missing letter in the sequence: A, B, D, G, K, ?",
+    "options": [
+      "P",
+      "O",
+      "Q",
+      "R"
+    ],
+    "answer_index": 0,
+    "explanation": "পার্থক্য +১, +২, +৩, +৪; পরে +৫: K(১১) + ৫ = P(১৬)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী পদ কোনটি? AZ, BY, CX, DW, ?",
+    "options": [
+      "EU",
+      "EV",
+      "FV",
+      "DV"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রথম বর্ণ A, B, C, D, E; দ্বিতীয় বর্ণ উল্টো দিক থেকে Z, Y, X, W, V।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "easy",
+    "body": "ধারাটির পরবর্তী পদ কোনটি? AB, DE, GH, JK, ?",
+    "options": [
+      "MN",
+      "LM",
+      "NO",
+      "MO"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতিটি জোড়ার পর একটি বর্ণ বাদ (C, F, I, L); তাই L-এর পর MN।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী বর্ণ কোনটি? Z, W, S, N, ?",
+    "options": [
+      "I",
+      "G",
+      "J",
+      "H"
+    ],
+    "answer_index": 3,
+    "explanation": "পিছনে −৩, −৪, −৫; পরে −৬: N(১৪) − ৬ = H(৮)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী পদ কোনটি? ACE, BDF, CEG, ?",
+    "options": [
+      "DEF",
+      "EGI",
+      "DFH",
+      "CFH"
+    ],
+    "answer_index": 2,
+    "explanation": "প্রতিটি বর্ণ এক ঘর এগোয়: C→D, E→F, G→H।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "hard",
+    "body": "ধারাটির পরবর্তী পদ কোনটি? BD, EH, HL, KP, ?",
+    "options": [
+      "MT",
+      "NT",
+      "NS",
+      "OT"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রথম বর্ণ +৩ (B, E, H, K, N); দ্বিতীয় বর্ণ +৪ (D, H, L, P, T)।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "medium",
+    "body": "ধারাটির পরবর্তী বর্ণ কোনটি? ক, গ, ঙ, ছ, ?",
+    "options": [
+      "জ",
+      "ঝ",
+      "ঞ",
+      "ট"
+    ],
+    "answer_index": 1,
+    "explanation": "ব্যঞ্জনবর্ণের ক্রমে একটি করে বাদ: ক (খ) গ (ঘ) ঙ (চ) ছ (জ) ঝ।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "hard",
+    "body": "ধারাটির পরবর্তী বর্ণ কোনটি? A, D, I, P, ?",
+    "options": [
+      "X",
+      "Z",
+      "Y",
+      "W"
+    ],
+    "answer_index": 2,
+    "explanation": "বর্ণের অবস্থান ১, ৪, ৯, ১৬: বর্গসংখ্যা; পরেরটি ২৫ = Y।"
+  },
+  {
+    "group": "letter-series",
+    "difficulty": "hard",
+    "body": "ধারাটির ? চিহ্নিত পদ কোনটি? CMM, EOO, GQQ, ?, KUU",
+    "options": [
+      "IRS",
+      "ISS",
+      "HSS",
+      "JSS"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রথম বর্ণ +২ (C, E, G, I, K); শেষের জোড়া বর্ণও +২ (MM, OO, QQ, SS, UU)।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "easy",
+    "body": "প্রশ্নবোধক স্থানে কোন সংখ্যাটি বসবে? √৪, ৩, √১৬, ৫, √৩৬, ?",
+    "options": [
+      "৬",
+      "৭",
+      "৮",
+      "৯"
+    ],
+    "answer_index": 1,
+    "explanation": "√৪ = ২, ৩, √১৬ = ৪, ৫, √৩৬ = ৬; তাই পরেরটি ৭।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "easy",
+    "body": "ছকের সারিগুলো হলো: (৩, ৪, ৭), (৫, ২, ৭), (৬, ?, ১৫)। প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "৯",
+      "৮",
+      "১০",
+      "১১"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতি সারিতে ১ম + ২য় = ৩য়: ৬ + ৯ = ১৫।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "ছকের সারিগুলো হলো: (২, ৩, ১২), (৪, ৫, ৪০), (৩, ৬, ?)। প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "১৮",
+      "৩৬",
+      "২৪",
+      "৩০"
+    ],
+    "answer_index": 1,
+    "explanation": "৩য় = ১ম × ২য় × ২: ২×৩×২ = ১২, ৪×৫×২ = ৪০; ৩×৬×২ = ৩৬।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "একটি বৃত্তে ৮ ও ৩ থাকলে কেন্দ্রে ৫৫, ৬ ও ৪ থাকলে কেন্দ্রে ২০। ৭ ও ২ থাকলে কেন্দ্রে কত?",
+    "options": [
+      "৪৫",
+      "১৪",
+      "৪৭",
+      "৫৩"
+    ],
+    "answer_index": 0,
+    "explanation": "কেন্দ্র = a² − b²: ৬৪ − ৯ = ৫৫, ৩৬ − ১৬ = ২০; ৪৯ − ৪ = ৪৫।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "ত্রিভুজের কোণে ২, ৩, ৪ থাকলে মাঝে ২৯; কোণে ১, ৫, ২ থাকলে মাঝে ৩০। কোণে ৩, ১, ৪ থাকলে মাঝে কত?",
+    "options": [
+      "২৪",
+      "২৮",
+      "৬৪",
+      "২৬"
+    ],
+    "answer_index": 3,
+    "explanation": "মাঝের সংখ্যা = কোণের সংখ্যাগুলোর বর্গের যোগফল: ৯ + ১ + ১৬ = ২৬।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "৪ (১৮) ৫, ৬ (৩২) ১০, ৭ (?) ৩ — বন্ধনীর ভেতরে কোন সংখ্যা বসবে?",
+    "options": [
+      "১০",
+      "২১",
+      "২০",
+      "৪২"
+    ],
+    "answer_index": 2,
+    "explanation": "বন্ধনী = (দুই পাশের যোগফল) × ২: (৭ + ৩) × ২ = ২০।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "easy",
+    "body": "৯ (২৭) ৩, ১৫ (৭৫) ৫, ১২ (?) ৪ — বন্ধনীর ভেতরে কোন সংখ্যা বসবে?",
+    "options": [
+      "১৬",
+      "৩৬",
+      "৪৮",
+      "৬৪"
+    ],
+    "answer_index": 2,
+    "explanation": "বন্ধনী = দুই পাশের গুণফল: ৯×৩ = ২৭, ১৫×৫ = ৭৫; ১২×৪ = ৪৮।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "একটি ৩ × ৩ ছকের সারিগুলো: (৫, ৪, ৩), (৬, ২, ৪), (৩০, ৮, ?)। প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "১২",
+      "১",
+      "৭",
+      "১৫"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতি স্তম্ভে ৩য় সারি = ১ম × ২য়: ৫×৬ = ৩০, ৪×২ = ৮; ৩×৪ = ১২।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "২ → ৯, ৩ → ২৮, ৪ → ৬৫ হলে ৫ → ?",
+    "options": [
+      "১২৪",
+      "১২৫",
+      "১৩০",
+      "১২৬"
+    ],
+    "answer_index": 3,
+    "explanation": "নিয়ম n³ + ১: ৮+১, ২৭+১, ৬৪+১; ১২৫ + ১ = ১২৬।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "medium",
+    "body": "২৩ → ৬, ৪৫ → ২০ হলে ৬৭ → ?",
+    "options": [
+      "১৩",
+      "৪২",
+      "৩৬",
+      "৪৮"
+    ],
+    "answer_index": 1,
+    "explanation": "দুই অঙ্কের গুণফল: ২×৩ = ৬, ৪×৫ = ২০; ৬×৭ = ৪২।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "hard",
+    "body": "ছকের সারিগুলো: (১৬, ৯, ২৫), (৩৬, ৬৪, ১০০), (২৫, ?, ১৬৯)। প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "১২১",
+      "১৪৪",
+      "১৬৯",
+      "১৯৬"
+    ],
+    "answer_index": 1,
+    "explanation": "প্রতি সারিতে ১ম + ২য় = ৩য় (সবই বর্গসংখ্যা): ২৫ + ১৪৪ = ১৬৯।"
+  },
+  {
+    "group": "missing",
+    "difficulty": "easy",
+    "body": "ছকের সারিগুলো: (৪, ৮, ১২), (১, ২, ৩), (৭, ১৪, ?)। প্রশ্নবোধক স্থানে কোন সংখ্যা বসবে?",
+    "options": [
+      "২১",
+      "১৫",
+      "২০",
+      "২৮"
+    ],
+    "answer_index": 0,
+    "explanation": "প্রতি সারি ১ম সংখ্যার ১, ২, ৩ গুণ: ৭×৩ = ২১।"
+  }
+]

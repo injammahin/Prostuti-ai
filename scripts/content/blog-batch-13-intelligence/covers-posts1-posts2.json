@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "52nd-special-bcs-intelligence-test-preparation",
+  "category": "news",
+  "cover": {
+   "label": "IQ TEST 50",
+   "line1": "বুদ্ধিমত্তা",
+   "line2": "পরীক্ষা ৫০",
+   "tagline": "প্রশ্নের ধরন ও পাস কৌশল"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-number-series-tricks",
+  "category": "guide",
+  "cover": {
+   "label": "NUMBER SERIES",
+   "line1": "সংখ্যা-বর্ণ",
+   "line2": "সিরিজ",
+   "tagline": "১২টি প্রশ্ন ও সমাধান"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-coding-decoding-tricks",
+  "category": "ntrca",
+  "cover": {
+   "label": "CODING",
+   "line1": "কোডিং",
+   "line2": "ডিকোডিং",
+   "tagline": "১০টি প্রশ্ন ও সমাধান"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-blood-relation-direction",
+  "category": "bcs",
+  "cover": {
+   "label": "RELATION",
+   "line1": "সম্পর্ক ও",
+   "line2": "দিক নির্ণয়",
+   "tagline": "১০টি প্রশ্ন ও সমাধান"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-syllogism-logic-questions",
+  "category": "tips",
+  "cover": {
+   "label": "SYLLOGISM",
+   "line1": "সিলোজিজম",
+   "line2": "যুক্তির খেলা",
+   "tagline": "ভেন চিত্রে ১০টি সমাধান"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-calendar-clock-questions",
+  "category": "primary",
+  "cover": {
+   "label": "CLOCK CALENDAR",
+   "line1": "বার ও ঘড়ি",
+   "line2": "সূত্রে সহজ",
+   "tagline": "কোণ, বিজোড় দিন, আয়না"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-practice-questions-with-answers",
+  "category": "admission",
+  "cover": {
+   "label": "PRACTICE SET",
+   "line1": "২৫টি প্রশ্ন",
+   "line2": "সমাধানসহ",
+   "tagline": "৯ ধরনের মিশ্র অনুশীলন"
+  }
+ },
+ {
+  "slug": "bcs-intelligence-test-30-day-plan",
+  "category": "bank",
+  "cover": {
+   "label": "30 DAY PLAN",
+   "line1": "৩০ দিনের",
+   "line2": "পরিকল্পনা",
+   "tagline": "দিনভিত্তিক রুটিন, ৩৫+ লক্ষ্য"
+  }
+ }
+]

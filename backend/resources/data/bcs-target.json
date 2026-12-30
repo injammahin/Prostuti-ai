@@ -623,5 +623,40 @@
   "math/stats-trig": {
     "stats": ["bcs10_q73", "bcs11_q80", "bcs18_q87", "bcs18_q90", "bcs20_q47", "bcs23_q50", "bcs27_q5", "bcs33_q20", "bcs33_q34", "bcs35_q182", "bcs42_q60", "bcs50_q61"],
     "trig": ["bcs30_q58", "bcs42_q77", "bcs45_q80"]
+  },
+  "intelligence/series": {
+    "number-series": ["bcs38_q78", "bcs44_q123", "bcs44_q129", "bcs45_q127", "bcs48_q90", "bcs50_q91", "bcs35_q186", "bcs36_q92", "bcs36_q97", "bcs42_q76", "bcs45_q116", "bcs45_q122", "bcs49_q94"],
+    "letter-series": [],
+    "missing": ["bcs35_q199", "bcs46_q56", "bcs43_q123", "bcs44_q125"]
+  },
+  "intelligence/analogy": {
+    "analogy": ["bcs47_q176", "bcs48_q94", "bcs46_q54", "bcs41_q127", "bcs43_q120", "bcs39_q44", "bcs44_q118", "bcs42_q57"]
+  },
+  "intelligence/odd-one": {
+    "odd": ["bcs46_q50", "bcs48_q96", "bcs43_q118", "bcs36_q90", "bcs43_q124", "bcs38_q79"]
+  },
+  "intelligence/coding": {
+    "coding": ["bcs43_q122", "bcs44_q119", "bcs44_q128", "bcs46_q49", "bcs47_q177", "bcs48_q99", "bcs37_q176", "bcs40_q190", "bcs40_q194", "bcs45_q125"]
+  },
+  "intelligence/blood-relation": {
+    "relation": ["bcs41_q118", "bcs43_q126", "bcs44_q117", "bcs46_q48", "bcs46_q51", "bcs48_q89", "bcs34_q12", "bcs34_q13"]
+  },
+  "intelligence/direction": {
+    "direction": ["bcs28_q56", "bcs37_q185", "bcs38_q82", "bcs39_q51", "bcs40_q200", "bcs41_q130", "bcs43_q116", "bcs44_q130", "bcs46_q46", "bcs47_q181", "bcs48_q88", "bcs50_q90"]
+  },
+  "intelligence/ranking": {
+    "ranking": ["bcs50_q95", "bcs47_q182"]
+  },
+  "intelligence/calendar-clock": {
+    "calendar": ["bcs17_q29", "bcs28_q55", "bcs34_q8", "bcs37_q190", "bcs38_q76", "bcs38_q77", "bcs41_q119", "bcs44_q122", "bcs48_q95", "bcs49_q93", "bcs50_q85", "bcs50_q86"],
+    "clock": ["bcs41_q121", "bcs48_q98", "bcs50_q92", "bcs14_q26", "bcs11_q84", "bcs34_q18"]
+  },
+  "intelligence/logic": {
+    "statement": ["bcs44_q126", "bcs45_q118", "bcs45_q129", "bcs34_q11", "bcs50_q83", "bcs50_q84", "bcs43_q125"]
+  },
+  "intelligence/puzzles": {
+    "operation": ["bcs36_q89", "bcs39_q47", "bcs39_q54", "bcs35_q193"],
+    "quick": ["bcs37_q187", "bcs37_q188", "bcs50_q94", "bcs36_q73", "bcs36_q74", "bcs41_q123", "bcs41_q124", "bcs45_q119", "bcs45_q128", "bcs43_q119", "bcs43_q121", "bcs28_q60"],
+    "everyday": ["bcs28_q51", "bcs28_q52", "bcs28_q53", "bcs28_q57", "bcs28_q58", "bcs28_q59", "bcs45_q117", "bcs45_q120", "bcs49_q95", "bcs35_q187", "bcs42_q87"]
   }
 }

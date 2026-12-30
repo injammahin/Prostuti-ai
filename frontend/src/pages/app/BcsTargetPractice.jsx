@@ -17,8 +17,11 @@ const SIZES = [5, 10, 20, 30, 50, 100]
 /** Practice for one topic of the 52nd BCS Target: pick how many questions, answer them one by one, see the score. */
 export default function BcsTargetPractice() {
   const { L, num } = useApp()
-  const { subject, topic, locked, path, notes, questions, error, reload } = useTargetTopic()
+  const { subject, topic, locked, path, notes, questions: past, practice, error, reload } = useTargetTopic()
   const [part, setPart] = useState("all")
+  const [from, setFrom] = useState("all")
+  // Previous BCS questions, the topic's new practice questions, or both.
+  const questions = past && (from === "past" ? past : from === "practice" ? practice : [...past, ...practice])
   const [size, setSize] = useState(10)
   const [examMode, setExamMode] = useState(false)
   const examKey = `bd3schools:target-practice-exam-${path}`
@@ -80,10 +83,22 @@ export default function BcsTargetPractice() {
               <FontAwesomeIcon icon={topic.icon} />
             </span>
             <div>
-              <p className="font-bold">{L(`${pool.length} previous BCS questions`, `বিগত বিসিএসের ${num(pool.length)}টি প্রশ্ন`)}</p>
+              <p className="font-bold">
+                {practice.length
+                  ? L(`${pool.length} questions (previous BCS + practice)`, `${num(pool.length)}টি প্রশ্ন (বিগত বিসিএস + অনুশীলনী)`)
+                  : L(`${pool.length} previous BCS questions`, `বিগত বিসিএসের ${num(pool.length)}টি প্রশ্ন`)}
+              </p>
               <p className="text-sm text-muted-foreground">{L(`${unseenCount(path, pool)} not practised yet`, `${num(unseenCount(path, pool))}টি এখনো প্র্যাকটিস করা বাকি`)}</p>
             </div>
           </div>
+
+          {practice.length > 0 && (
+            <Choice title={L("Which questions?", "কোন প্রশ্ন?")}>
+              <Pill active={from === "all"} onClick={() => setFrom("all")} label={L("All", "সব")} />
+              <Pill active={from === "past"} onClick={() => setFrom("past")} label={L(`Previous BCS (${past.length})`, `বিগত বিসিএস (${num(past.length)})`)} />
+              <Pill active={from === "practice"} onClick={() => setFrom("practice")} label={L(`Practice (${practice.length})`, `অনুশীলনী (${num(practice.length)})`)} />
+            </Choice>
+          )}
 
           <Choice title={L("How many questions?", "কয়টি প্রশ্ন?")}>
             {sizes.map((n) => (

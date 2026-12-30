@@ -108,7 +108,10 @@ function Subjects({ done }) {
                   <SubjectTile slug={s.slug} className={cn(accent.tile, "transition-transform duration-300 group-hover:scale-105")} />
                   <span className={cn("rounded-full px-2.5 py-1 text-xs font-bold", accent.tile)}>{L(`${s.marks} marks`, `${num(s.marks)} নম্বর`)}</span>
                 </div>
-                <h3 className="mt-3 text-[0.92rem] leading-snug font-bold md:text-base">{L(s.name, s.nameBn)}</h3>
+                <h3 className="mt-3 text-[0.92rem] leading-snug font-bold md:text-base">
+                  {s.isNew && <span className="mr-1.5 inline-block rounded-full bg-rose-500 px-2 py-0.5 align-middle text-[0.65rem] font-bold text-white">{L("NEW", "নতুন")}</span>}
+                  {L(s.name, s.nameBn)}
+                </h3>
                 <div className="mt-auto pt-4">
                   <div className="mb-1.5 flex items-center justify-between gap-2 text-xs text-muted-foreground">
                     <span>{L(`${count}/${s.topics.length} topics`, `${num(count)}/${num(s.topics.length)} টপিক`)}</span>
@@ -145,6 +148,7 @@ function Topics({ subject, done, toggle }) {
               <p className="text-sm text-muted-foreground">{L(...subject.syllabus)}</p>
             </div>
           </div>
+          {!subject.noSubjectExam && (
           <div className="grid gap-2 sm:flex sm:flex-col lg:flex-row">
             <Button asChild className="h-11 rounded-full px-5 font-semibold">
               <Link to={`/app/practice/session?mode=drill&subject=${subject.slug}&exam=bcs-general`}>
@@ -157,6 +161,7 @@ function Topics({ subject, done, toggle }) {
               </Link>
             </Button>
           </div>
+          )}
         </div>
         <div className="mt-4">
           <p className="mb-1.5 text-xs font-semibold text-muted-foreground">

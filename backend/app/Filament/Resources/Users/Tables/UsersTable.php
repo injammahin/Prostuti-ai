@@ -120,7 +120,7 @@ class UsersTable
                 UserResource::loginAsAction(),
                 ActionGroup::make([
                     Action::make('givePro')
-                        ->label('Give Pro')
+                        ->label(fn (User $record): string => $record->pro_until?->isFuture() ? 'Extend Pro' : 'Give Pro')
                         ->icon(Heroicon::OutlinedStar)
                         ->color('success')
                         ->schema([TextInput::make('days')->label('Days of Pro')->numeric()->minValue(1)->maxValue(3650)->default(30)->required()])
@@ -136,7 +136,11 @@ class UsersTable
                         ->requiresConfirmation()
                         ->modalDescription('Pro stops now. Their payments stay in the list.')
                         ->action(fn (User $record) => $record->forceFill(['pro_until' => null])->save()),
-                ])->label('Pro')->icon(Heroicon::OutlinedStar)->button()->size('sm'),
+                ])
+                    ->label(fn (User $record): string => $record->pro_until?->isFuture() ? 'Pro ✓' : 'Pro')
+                    ->icon(fn (User $record): Heroicon => $record->pro_until?->isFuture() ? Heroicon::Star : Heroicon::OutlinedStar)
+                    ->color(fn (User $record): string => $record->pro_until?->isFuture() ? 'warning' : 'primary')
+                    ->button()->size('sm'),
                 ViewAction::make(),
                 EditAction::make(),
             ])

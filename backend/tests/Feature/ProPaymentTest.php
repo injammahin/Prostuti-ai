@@ -53,6 +53,7 @@ class ProPaymentTest extends TestCase
 
         $this->assertTrue($user->refresh()->isPro());
         $this->assertTrue($user->pro_until->between(now()->addDays(29), now()->addDays(31)));
+        $this->assertSame('49.00', ProPayment::query()->sole()->amount);
     }
 
     public function test_sms_after_the_claim_turns_pro_on(): void

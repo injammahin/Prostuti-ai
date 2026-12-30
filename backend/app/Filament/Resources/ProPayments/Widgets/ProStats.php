@@ -16,7 +16,7 @@ class ProStats extends StatsOverviewWidget
 
     protected function getColumns(): int
     {
-        return 4;
+        return 5;
     }
 
     /**
@@ -26,6 +26,7 @@ class ProStats extends StatsOverviewWidget
     {
         $month = now()->startOfMonth();
         $approved = ProPayment::query()->where('status', 'approved')->where('approved_at', '>=', $month);
+        $allApproved = ProPayment::query()->where('status', 'approved');
         $waiting = ProPayment::query()->where('status', 'pending')->count();
         $visitors = PageView::query()->where('path', '/app/pro')->where('created_at', '>=', now()->subDays(30))->distinct()->count('visitor_id');
         $buyers = ProPayment::query()->where('created_at', '>=', now()->subDays(30))->distinct()->count('user_id');
@@ -41,6 +42,10 @@ class ProStats extends StatsOverviewWidget
                 ->color($waiting > 0 ? 'warning' : 'gray'),
             Stat::make('Earned this month', 'Tk '.number_format((float) (clone $approved)->sum('amount')))
                 ->description(number_format((clone $approved)->count()).' payments approved')
+                ->icon(Heroicon::OutlinedBanknotes)
+                ->color('success'),
+            Stat::make('Earned in total', 'Tk '.number_format((float) (clone $allApproved)->sum('amount')))
+                ->description(number_format((clone $allApproved)->count()).' payments since the start')
                 ->icon(Heroicon::OutlinedBanknotes)
                 ->color('success'),
             Stat::make('Opened the Pro page', number_format($visitors))

@@ -175,6 +175,7 @@ class BkashPayments
                 return;
             }
 
+            $payment->save(); // keeps the amount: approve() reads the payment again
             $this->approve($payment, 'Matched with the bKash SMS');
         });
     }

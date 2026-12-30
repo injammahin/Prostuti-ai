@@ -161,19 +161,22 @@ class LiveExamSets
             $items = [];
             foreach ($section['questions'] as $item) {
                 $question = filled($item['ref'] ?? null) ? $bank->get($item['ref']) : null;
-                if ($question && $this->isUsable($question)) {
-                    $items[] = $this->fromQuestion($question);
-                } elseif (filled($item['body'] ?? null) && count((array) ($item['options'] ?? [])) === 4
+                // The set file's own text wins: it carries checked spelling fixes, balanced option order and short explanations.
+                if (filled($item['body'] ?? null) && count((array) ($item['options'] ?? [])) === 4
                     && is_numeric($item['answer'] ?? null) && (int) $item['answer'] >= 0 && (int) $item['answer'] <= 3) {
                     $items[] = [
                         'ref' => $item['ref'] ?? null,
+                        'bank_ref' => $question?->ref,
                         'body' => (string) $item['body'],
                         'options' => array_values(array_map('strval', $item['options'])),
                         'answer' => (int) $item['answer'],
-                        'explanation' => $item['explanation'] ?? null,
-                        'topic' => $item['topic'] ?? null,
+                        'explanation' => $item['explanation'] ?? $question?->ownExplanation(),
+                        'topic' => $item['topic'] ?? $question?->topic,
                         'lang' => $item['lang'] ?? ($sectionSlug === 'english' ? 'en' : 'bn'),
+                        'source' => $question?->source,
                     ];
+                } elseif ($question && $this->isUsable($question)) {
+                    $items[] = $this->fromQuestion($question);
                 } else {
                     Log::warning("Live exam set for {$slug}: question skipped", ['item' => $item]);
                 }

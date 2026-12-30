@@ -1,0 +1,2137 @@
+{
+ "title": "সাপ্তাহিক লাইভ মডেল টেস্ট · ৫২তম বিশেষ বিসিএস",
+ "date": "2027-01-01",
+ "sections": [
+  {
+   "slug": "bangla",
+   "nameBn": "বাংলা ভাষা ও সাহিত্য",
+   "questions": [
+    {
+     "ref": "bcs50_q10",
+     "topic": "bangla/modern-writers",
+     "body": "কোনটি কাজী নজরুল ইসলামের প্রবন্ধ গ্রন্থ?",
+     "options": [
+      "মৃত্যুক্ষুধা",
+      "সিন্ধু হিন্দোল",
+      "যুগবাণী",
+      "অগ্নিবীণা"
+     ],
+     "answer": 2,
+     "explanation": "'যুগবাণী' (১৯২২) নজরুলের প্রথম প্রবন্ধগ্রন্থ; মৃত্যুক্ষুধা উপন্যাস, অগ্নিবীণা ও সিন্ধু-হিন্দোল কাব্য।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs49_q8",
+     "topic": "bangla/modern-writers",
+     "body": "কাজী নজরুল ইসলামের কোন উপন্যাসের কেন্দ্রীয় চরিত্র জাহাঙ্গীর-",
+     "options": [
+      "বাঁধন-হারা",
+      "মৃত্যুক্ষুধা",
+      "কুহেলিকা",
+      "শিউলিমালা"
+     ],
+     "answer": 2,
+     "explanation": "নজরুলের 'কুহেলিকা' উপন্যাসের কেন্দ্রীয় চরিত্র বিপ্লবী জাহাঙ্গীর।",
+     "source": "49th BCS"
+    },
+    {
+     "ref": "bcs48_q14",
+     "topic": "bangla/modern-writers",
+     "body": "জীবনানন্দ দাশের প্রথম প্রকাশিত কাব্যগ্রন্থ কোনটি?",
+     "options": [
+      "ধূসর পাণ্ডুলিপি",
+      "বনলতা সেন",
+      "ঝরা পালক",
+      "রূপসী বাংলা"
+     ],
+     "answer": 2,
+     "explanation": "জীবনানন্দ দাশের প্রথম কাব্যগ্রন্থ 'ঝরা পালক' (১৯২৭)।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs47_q35",
+     "topic": "bangla/modern-writers",
+     "body": "'তুমি অধম তাই বলিয়া আমি উত্তম না হইব কেন?' কোন উপন্যাসে আছে?",
+     "options": [
+      "বঙ্কিমচন্দ্রের 'কপালকুণ্ডলা'",
+      "রবীন্দ্রনাথের 'গোরা'",
+      "শরৎচন্দ্রের 'চরিত্রহীন'",
+      "বিভূতিভূষণের 'আরণ্যক'"
+     ],
+     "answer": 0,
+     "explanation": "উক্তিটি বঙ্কিমচন্দ্রের 'কপালকুণ্ডলা' উপন্যাসের।",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs47_q8",
+     "topic": "bangla/modern-writers",
+     "body": "জসীমউদ্‌দীনের 'কবর' কবিতাটি কোন কাব্যগ্রন্থের অন্তর্গত?",
+     "options": [
+      "বালুচর",
+      "রাখালী",
+      "ধানক্ষেত",
+      "মা যে জননী কান্দে"
+     ],
+     "answer": 1,
+     "explanation": "'কবর' কবিতাটি জসীমউদ্‌দীনের 'রাখালী' (১৯২৭) কাব্যগ্রন্থের অন্তর্ভুক্ত।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bangla/modern-writers",
+     "body": "রবীন্দ্রনাথ ঠাকুর কত সালে সাহিত্যে নোবেল পুরস্কার লাভ করেন?",
+     "options": [
+      "১৯১৩",
+      "১৯১১",
+      "১৯১৫",
+      "১৯২১"
+     ],
+     "answer": 0,
+     "explanation": "'গীতাঞ্জলি'র ইংরেজি অনুবাদ 'Song Offerings'-এর জন্য রবীন্দ্রনাথ ১৯১৩ সালে নোবেল পান।",
+     "source": "new"
+    },
+    {
+     "topic": "bangla/modern-writers",
+     "body": "মাইকেল মধুসূদন দত্তের 'মেঘনাদবধ কাব্য' কোন ছন্দে রচিত?",
+     "options": [
+      "স্বরবৃত্ত ছন্দ",
+      "মাত্রাবৃত্ত ছন্দ",
+      "গদ্যছন্দ",
+      "অমিত্রাক্ষর ছন্দ"
+     ],
+     "answer": 3,
+     "explanation": "বাংলা সাহিত্যে অমিত্রাক্ষর ছন্দের প্রবর্তক মধুসূদন; 'মেঘনাদবধ কাব্য' (১৮৬১) এই ছন্দে লেখা।",
+     "source": "new"
+    },
+    {
+     "topic": "bangla/modern-writers",
+     "body": "'লালসালু' উপন্যাসের রচয়িতা কে?",
+     "options": [
+      "শওকত ওসমান",
+      "আবু ইসহাক",
+      "জহির রায়হান",
+      "সৈয়দ ওয়ালীউল্লাহ"
+     ],
+     "answer": 3,
+     "explanation": "'লালসালু' (১৯৪৮) সৈয়দ ওয়ালীউল্লাহর প্রথম উপন্যাস; কেন্দ্রীয় চরিত্র মজিদ।",
+     "source": "new"
+    },
+    {
+     "topic": "bangla/modern-writers",
+     "body": "'পথের পাঁচালী' উপন্যাসের রচয়িতা কে?",
+     "options": [
+      "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+      "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+      "মানিক বন্দ্যোপাধ্যায়",
+      "শরৎচন্দ্র চট্টোপাধ্যায়"
+     ],
+     "answer": 0,
+     "explanation": "'পথের পাঁচালী' (১৯২৯) বিভূতিভূষণ বন্দ্যোপাধ্যায়ের প্রথম উপন্যাস; প্রধান চরিত্র অপু ও দুর্গা।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q11",
+     "topic": "bangla/medieval",
+     "body": "'কাআ তরুবর পঞ্চ বি ডাল' — পদটির রচয়িতা কে?",
+     "options": [
+      "লুইপা",
+      "ভুসুকুপা",
+      "শবরপা",
+      "কাহ্নপা"
+     ],
+     "answer": 0,
+     "explanation": "চর্যাপদের প্রথম পদ 'কাআ তরুবর পঞ্চ বি ডাল' লুইপার রচনা।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs48_q8",
+     "topic": "bangla/medieval",
+     "body": "'শ্রীকৃষ্ণকীর্তন' কাব্যের প্রধান চরিত্র কয়টি?",
+     "options": [
+      "২টি",
+      "৩টি",
+      "৪টি",
+      "৫টি"
+     ],
+     "answer": 1,
+     "explanation": "'শ্রীকৃষ্ণকীর্তন'-এর প্রধান চরিত্র তিনটি: কৃষ্ণ, রাধা ও বড়াই।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs47_q27",
+     "topic": "bangla/medieval",
+     "body": "কোন কাব্যে আলাওল ব্যক্তিগত জীবনের কথা লিখেছেন?",
+     "options": [
+      "পদ্মাবতী",
+      "হপ্তপয়কর",
+      "সিকান্দরনামা",
+      "তোহফা"
+     ],
+     "answer": 0,
+     "explanation": "আলাওল 'পদ্মাবতী' কাব্যের ভূমিকায় নিজের জীবনের কথা লিখেছেন।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bangla/medieval",
+     "body": "'মনসামঙ্গল' কাব্যের আদি কবি কে?",
+     "options": [
+      "বিজয়গুপ্ত",
+      "কানা হরিদত্ত",
+      "নারায়ণদেব",
+      "কেতকাদাস ক্ষেমানন্দ"
+     ],
+     "answer": 1,
+     "explanation": "মনসামঙ্গলের আদি কবি কানা হরিদত্ত; বিজয়গুপ্ত ও নারায়ণদেব পরবর্তী কবি।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q30",
+     "topic": "bangla/spelling",
+     "body": "কোন্ বানানটি শুদ্ধ?",
+     "options": [
+      "নিশিথিনি",
+      "কথোপকথন",
+      "পিপিলিকা",
+      "সমিচিন"
+     ],
+     "answer": 1,
+     "explanation": "শুদ্ধ বানান 'কথোপকথন'; অন্যগুলোর শুদ্ধ রূপ নিশীথিনী, পিপীলিকা, সমীচীন।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs50_q7",
+     "topic": "bangla/spelling",
+     "body": "কোন্ বাক্যটি প্রয়োগগত দিক থেকে শুদ্ধ?",
+     "options": [
+      "মাছ আকাশে উড়ে।",
+      "তাঁর খুব আনন্দ পেল।",
+      "আবশ্যক ব্যয়ে কার্পণ্য অনুচিত।",
+      "সকল ছাত্রগণ পাঠে মনোযোগী।"
+     ],
+     "answer": 2,
+     "explanation": "'আবশ্যক ব্যয়ে কার্পণ্য অনুচিত' শুদ্ধ; 'সকল ছাত্রগণ'-এ বহুবচনের দ্বিত্ব দোষ।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs50_q16",
+     "topic": "bangla/phonetics",
+     "body": "একটি স্বরধ্বনির প্রভাবে শব্দে অপর স্বরের পরিবর্তন ঘটলে তাকে বলে-",
+     "options": [
+      "অভিশ্রুতি",
+      "অপিনিহিতি",
+      "সমীভবন",
+      "স্বরসংগতি"
+     ],
+     "answer": 3,
+     "explanation": "একটি স্বরের প্রভাবে অন্য স্বরের পরিবর্তনকে স্বরসংগতি বলে, যেমন দেশি > দিশি।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bangla/phonetics",
+     "body": "বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?",
+     "options": [
+      "৫টি",
+      "৭টি",
+      "৬টি",
+      "১১টি"
+     ],
+     "answer": 1,
+     "explanation": "মৌলিক স্বরধ্বনি ৭টি: অ, আ, ই, উ, এ, ও, অ্যা।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q18",
+     "topic": "bangla/synonyms",
+     "body": "'অনিল' শব্দের সমার্থক শব্দ কোনটি?",
+     "options": [
+      "আগুন",
+      "বাতাস",
+      "পানি",
+      "মাটি"
+     ],
+     "answer": 1,
+     "explanation": "'অনিল' অর্থ বাতাস; সমার্থক পবন, সমীরণ, মারুত।",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "bangla/synonyms",
+     "body": "কোনটি 'পৃথিবী' শব্দের সমার্থক?",
+     "options": [
+      "অম্বর",
+      "অর্ণব",
+      "অনল",
+      "বসুন্ধরা"
+     ],
+     "answer": 3,
+     "explanation": "বসুন্ধরা অর্থ পৃথিবী; অম্বর আকাশ, অর্ণব সমুদ্র, অনল আগুন।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs47_q5",
+     "topic": "bangla/magazines-war",
+     "body": "'আলালের ঘরের দুলাল' প্রথমে কোন পত্রিকায় ধারাবাহিকভাবে প্রকাশিত হয়?",
+     "options": [
+      "বিবিধার্থ সংগ্রহ",
+      "সংবাদ প্রভাকর",
+      "মাসিক পত্রিকা",
+      "বঙ্গদর্শন"
+     ],
+     "answer": 2,
+     "explanation": "প্যারীচাঁদ মিত্রের 'আলালের ঘরের দুলাল' প্রথমে 'মাসিক পত্রিকা'য় ধারাবাহিকভাবে প্রকাশিত হয়।",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs44_q8",
+     "topic": "bangla/word-origin",
+     "body": "'হরতাল' কোন ভাষা থেকে আগত শব্দ?",
+     "options": [
+      "পর্তুগিজ",
+      "হিন্দি",
+      "গুজরাটি",
+      "ফরাসি"
+     ],
+     "answer": 2,
+     "explanation": "'হরতাল' গুজরাটি ভাষা থেকে আগত শব্দ।",
+     "source": "44th BCS"
+    },
+    {
+     "ref": "bcs50_q25",
+     "topic": "bangla/parts-of-speech",
+     "body": "কোন্ বাক্যে সমধাতুজ কর্ম রয়েছে?",
+     "options": [
+      "সে বই পড়ছে।",
+      "সে গভীর চিন্তায় মগ্ন।",
+      "আজ এমন ঘুম ঘুমিয়েছি!",
+      "সে খেলা করছে।"
+     ],
+     "answer": 2,
+     "explanation": "ক্রিয়া ও কর্ম একই ধাতু থেকে এলে তা সমধাতুজ কর্ম: 'ঘুম ঘুমিয়েছি'।",
+     "source": "50th BCS"
+    },
+    {
+     "topic": "bangla/samas",
+     "body": "'সপ্তাহ' শব্দটি কোন সমাসের উদাহরণ?",
+     "options": [
+      "দ্বিগু",
+      "দ্বন্দ্ব",
+      "কর্মধারয়",
+      "বহুব্রীহি"
+     ],
+     "answer": 0,
+     "explanation": "সপ্ত অহের সমাহার = সপ্তাহ; সংখ্যাবাচক পূর্বপদ থাকায় দ্বিগু সমাস।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs47_q16",
+     "topic": "bangla/lines-characters",
+     "body": "'এমন পিরীতি কভু নাহি দেখি শুনি।/ পরানে পরান বান্ধা আপনা আপনি।।' কার রচনা?",
+     "options": [
+      "বিদ্যাপতি",
+      "চণ্ডীদাস",
+      "জ্ঞানদাস",
+      "গোবিন্দদাস"
+     ],
+     "answer": 1,
+     "explanation": "পঙ্‌ক্তি দুটি বৈষ্ণব পদকর্তা চণ্ডীদাসের।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bangla/prefix-case",
+     "body": "'যা বলা হয়নি' — এক কথায় কী হবে?",
+     "options": [
+      "অনুক্ত",
+      "অব্যক্ত",
+      "অকথ্য",
+      "অবাচ্য"
+     ],
+     "answer": 0,
+     "explanation": "যা বলা হয়নি = অনুক্ত; যা বলা যায় না = অকথ্য।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q2",
+     "topic": "bangla/sentence",
+     "body": "'তিনি কথা বললেন না।'—বাক্যটির অস্তিবাচক রূপ কোনটি?",
+     "options": [
+      "তিনি নীরব থাকতে চেষ্টা করলেন।",
+      "তিনি নীরবে বসে রইলেন।",
+      "তিনি কথা না বলে থাকলেন।",
+      "তিনি চুপ করে থাকলেন।"
+     ],
+     "answer": 3,
+     "explanation": "নেতিবাচক 'কথা বললেন না'-এর অস্তিবাচক রূপ 'চুপ করে থাকলেন'।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs47_q10",
+     "topic": "bangla/terms-translation",
+     "body": "'Glossary' শব্দের বাংলা পরিভাষা-",
+     "options": [
+      "জ্ঞাপনপত্র",
+      "সর্বসাকল্যে",
+      "শব্দার্থপঞ্জি",
+      "গুদামজাত"
+     ],
+     "answer": 2,
+     "explanation": "'Glossary' শব্দের বাংলা পরিভাষা শব্দার্থপঞ্জি (শব্দার্থ তালিকা)।",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs50_q23",
+     "topic": "bangla/metre-voice",
+     "body": "কোন্ কবি 'মজলুম আদিব' ছদ্মনামে কবিতা লিখতেন?",
+     "options": [
+      "আল মাহমুদ",
+      "হেলাল হাফিজ",
+      "নির্মলেন্দু গুণ",
+      "শামসুর রাহমান"
+     ],
+     "answer": 3,
+     "explanation": "শামসুর রাহমান মুক্তিযুদ্ধের সময় 'মজলুম আদিব' ছদ্মনামে লিখতেন।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs50_q28",
+     "topic": "bangla/antonyms",
+     "body": "'প্রাচ্য' শব্দের বিপরীত শব্দ কোনটি?",
+     "options": [
+      "প্রতীচ্য",
+      "প্রাচ্যহীন",
+      "অপ্রাচ্য",
+      "নবীন"
+     ],
+     "answer": 0,
+     "explanation": "'প্রাচ্য' (পূর্বদেশীয়) শব্দের বিপরীত 'প্রতীচ্য' (পশ্চিমদেশীয়)।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs46_q173",
+     "topic": "bangla/suffix",
+     "body": "কোনটি প্রত্যয়সাধিত শব্দ?",
+     "options": [
+      "ভাইবোন",
+      "রাজপথ",
+      "বকলম",
+      "ঐকিক"
+     ],
+     "answer": 3,
+     "explanation": "এক + ইক = ঐকিক; তদ্ধিত প্রত্যয়যোগে গঠিত।",
+     "source": "46th BCS",
+     "textFixed": true
+    }
+   ]
+  },
+  {
+   "slug": "english",
+   "nameBn": "English Language & Literature",
+   "questions": [
+    {
+     "ref": "bcs50_q38",
+     "topic": "english/writers-works",
+     "body": "In William Shakespeare's play As You Like It, the Seven Ages of Man speech was delivered by-",
+     "options": [
+      "Oliver",
+      "Orlando",
+      "Jaques",
+      "Rosalind"
+     ],
+     "answer": 2,
+     "explanation": "The 'Seven Ages of Man' speech ('All the world's a stage') is spoken by Jaques in As You Like It.",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs50_q56",
+     "topic": "english/writers-works",
+     "body": "'Poetry is the spontaneous overflow of powerful feelings: it takes its origin from emotion recollected in tranquillity' is a statement ascribed to -",
+     "options": [
+      "S. T. Coleridge",
+      "William Wordsworth",
+      "T. S. Eliot",
+      "I. A. Richards"
+     ],
+     "answer": 1,
+     "explanation": "Wordsworth defined poetry this way in the Preface to Lyrical Ballads (1800).",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q64",
+     "topic": "english/writers-works",
+     "body": "'Cowards die many times before their deaths: The valiant never taste of death but once'. In which play of Shakespeare do you find this quote?",
+     "options": [
+      "Julius Caesar",
+      "Romeo and Juliet",
+      "The Tempest",
+      "Twelfth Night"
+     ],
+     "answer": 0,
+     "explanation": "Julius Caesar says these words to Calpurnia in Shakespeare's Julius Caesar (Act II).",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs47_q66",
+     "topic": "english/writers-works",
+     "body": "The tragedy 'Samson Agonistes' was penned by ______.",
+     "options": [
+      "Christopher Marlowe",
+      "Henrik Ibsen",
+      "John Milton",
+      "Arthur Miller"
+     ],
+     "answer": 2,
+     "explanation": "Samson Agonistes (1671) is a closet tragedy by John Milton.",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q61",
+     "topic": "english/writers-works",
+     "body": "'Our sweetest songs are those that tell of saddest thought.' -This oft-quoted line occurs in Shelley's notable poem _____ .",
+     "options": [
+      "To a Skylark",
+      "Ode to the West Wind",
+      "Adonais",
+      "The Cloud"
+     ],
+     "answer": 0,
+     "explanation": "The line comes from P. B. Shelley's 'To a Skylark'.",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs47_q57",
+     "topic": "english/writers-works",
+     "body": "The one-act play 'Riders to the Sea' was written by ______.",
+     "options": [
+      "G. B. Shaw",
+      "Oscar Wilde",
+      "J. M. Synge",
+      "John Galsworthy"
+     ],
+     "answer": 2,
+     "explanation": "Riders to the Sea (1904) is a one-act tragedy by the Irish playwright J. M. Synge.",
+     "source": "47th BCS"
+    },
+    {
+     "topic": "english/writers-works",
+     "body": "Who is the author of the novel 'Robinson Crusoe'?",
+     "options": [
+      "Jonathan Swift",
+      "Henry Fielding",
+      "Samuel Richardson",
+      "Daniel Defoe"
+     ],
+     "answer": 3,
+     "explanation": "Robinson Crusoe (1719) by Daniel Defoe is often called the first English novel.",
+     "source": "new"
+    },
+    {
+     "topic": "english/writers-works",
+     "body": "'A thing of beauty is a joy for ever' is the opening line of -",
+     "options": [
+      "Ode to a Nightingale",
+      "Hyperion",
+      "Lamia",
+      "Endymion"
+     ],
+     "answer": 3,
+     "explanation": "It is the first line of John Keats's long poem Endymion (1818).",
+     "source": "new"
+    },
+    {
+     "topic": "english/writers-works",
+     "body": "Who wrote the play 'Arms and the Man'?",
+     "options": [
+      "Oscar Wilde",
+      "John Osborne",
+      "Christopher Marlowe",
+      "G. B. Shaw"
+     ],
+     "answer": 3,
+     "explanation": "Arms and the Man (1894) is a comedy by George Bernard Shaw.",
+     "source": "new"
+    },
+    {
+     "topic": "english/writers-works",
+     "body": "'The Old Man and the Sea' was written by -",
+     "options": [
+      "John Steinbeck",
+      "Ernest Hemingway",
+      "Mark Twain",
+      "William Faulkner"
+     ],
+     "answer": 1,
+     "explanation": "Hemingway's novella about the fisherman Santiago (1952) won the Pulitzer Prize.",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q42",
+     "topic": "english/parts-clause",
+     "body": "Which one is a coordinating conjunction?",
+     "options": [
+      "since",
+      "lest",
+      "as",
+      "so"
+     ],
+     "answer": 3,
+     "explanation": "'So' is a coordinating conjunction (FANBOYS); since, lest and as are subordinating.",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs50_q32",
+     "topic": "english/parts-clause",
+     "body": "'It is no good falling in love at first sight'. Here the word \"falling\" is a/an -",
+     "options": [
+      "participle",
+      "infinitive",
+      "gerund",
+      "verbal noun"
+     ],
+     "answer": 2,
+     "explanation": "'Falling' is a verb + ing used as a noun here, so it is a gerund.",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs49_q32",
+     "topic": "english/parts-clause",
+     "body": "'We know that the earth is a planet.' Here 'that the earth is a planet' is a/an -",
+     "options": [
+      "noun clause",
+      "adverbial clause",
+      "adjective clause",
+      "principal clause"
+     ],
+     "answer": 0,
+     "explanation": "'That the earth is a planet' is the object of 'know', so it is a noun clause.",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q38",
+     "topic": "english/parts-clause",
+     "body": "Select the sentence in which 'fast' is an adverb:",
+     "options": [
+      "Don't drive so fast!",
+      "Technology is expanding at a fast pace.",
+      "Muslims fast during Ramadan.",
+      "Ushashi went on a 24-hour fast to detox."
+     ],
+     "answer": 0,
+     "explanation": "In 'Don't drive so fast!' the word 'fast' modifies the verb 'drive', so it is an adverb.",
+     "source": "47th BCS"
+    },
+    {
+     "topic": "english/parts-clause",
+     "body": "'He is too weak to walk.' Here 'to walk' is a/an -",
+     "options": [
+      "infinitive",
+      "gerund",
+      "participle",
+      "verbal noun"
+     ],
+     "answer": 0,
+     "explanation": "'To' + base form of a verb (to walk) is an infinitive.",
+     "source": "new"
+    },
+    {
+     "topic": "english/parts-clause",
+     "body": "Which of the following is an abstract noun?",
+     "options": [
+      "child",
+      "childhood",
+      "childish",
+      "children"
+     ],
+     "answer": 1,
+     "explanation": "'Childhood' names a state, so it is an abstract noun; 'childish' is an adjective.",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q46",
+     "topic": "english/vocabulary",
+     "body": "A synonym of the word 'crepuscular' is-",
+     "options": [
+      "nocturnal",
+      "diurnal",
+      "cathemeral",
+      "twilit"
+     ],
+     "answer": 3,
+     "explanation": "'Crepuscular' means relating to twilight, so its synonym is 'twilit'.",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs48_q27",
+     "topic": "english/vocabulary",
+     "body": "What is the antonym of the word 'Benign'?",
+     "options": [
+      "Friendly",
+      "Gentle",
+      "Malignant",
+      "Peaceful"
+     ],
+     "answer": 2,
+     "explanation": "'Benign' means harmless or kind; its antonym is 'malignant'.",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q34",
+     "topic": "english/vocabulary",
+     "body": "What is the meaning of 'At the eleventh hour'?",
+     "options": [
+      "At 11:00 PM",
+      "At the very last moment",
+      "Early in the morning",
+      "In high danger"
+     ],
+     "answer": 1,
+     "explanation": "'At the eleventh hour' means at the very last moment.",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs49_q26",
+     "topic": "english/vocabulary",
+     "body": "A person who leaves his/her own country to settle permanently in another is called a/an-",
+     "options": [
+      "immigrant",
+      "expatriate",
+      "emigrant",
+      "migrant"
+     ],
+     "answer": 2,
+     "explanation": "One who leaves one's own country to settle in another is an emigrant; one who comes in is an immigrant.",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "english/vocabulary",
+     "body": "Choose the synonym of 'ubiquitous'.",
+     "options": [
+      "rare",
+      "ancient",
+      "hidden",
+      "omnipresent"
+     ],
+     "answer": 3,
+     "explanation": "'Ubiquitous' means present everywhere, i.e. omnipresent.",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q33",
+     "topic": "english/blanks",
+     "body": "Neither the teacher nor the students _____ present in the auditorium.",
+     "options": [
+      "was",
+      "were",
+      "is",
+      "are being"
+     ],
+     "answer": 1,
+     "explanation": "With 'neither ... nor', the verb agrees with the nearer subject 'students', so 'were'.",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "english/blanks",
+     "body": "When we reached the station, the train ______.",
+     "options": [
+      "left",
+      "has left",
+      "leaves",
+      "had left"
+     ],
+     "answer": 3,
+     "explanation": "Of two past actions, the earlier one takes the past perfect: had left.",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q23",
+     "topic": "english/preposition",
+     "body": "Fill in the blank: 'He was accused _____ theft.'",
+     "options": [
+      "for",
+      "of",
+      "with",
+      "about"
+     ],
+     "answer": 1,
+     "explanation": "The correct phrase is 'accused of' a crime.",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs47_q51",
+     "topic": "english/correction",
+     "body": "Which sentence is correct?",
+     "options": [
+      "One of my sisters are a nurse.",
+      "One of my sister is a nurse.",
+      "One of my sisters is a nurse.",
+      "One of my sister's are a nurse."
+     ],
+     "answer": 2,
+     "explanation": "'One of' takes a plural noun and a singular verb: One of my sisters is a nurse.",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs50_q59",
+     "topic": "english/number-gender",
+     "body": "What gender is the word 'monarch'?",
+     "options": [
+      "masculine",
+      "feminine",
+      "neuter",
+      "common"
+     ],
+     "answer": 3,
+     "explanation": "'Monarch' can mean a king or a queen, so it is of common gender.",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs48_q25",
+     "topic": "english/voice",
+     "body": "Change the voice: 'Who taught you French?'",
+     "options": [
+      "By whom were you taught French?",
+      "By whom was French taught to you?",
+      "Who was French taught by you?",
+      "Whom was taught French by you?"
+     ],
+     "answer": 0,
+     "explanation": "'Who' becomes 'By whom' and the past tense takes 'were ... taught': By whom were you taught French?",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q29",
+     "topic": "english/spelling",
+     "body": "Select the correctly spelt word:",
+     "options": [
+      "Bureaucracy",
+      "Beurocracy",
+      "Bureaucrasy",
+      "Burocracy"
+     ],
+     "answer": 0,
+     "explanation": "The correct spelling is 'Bureaucracy'.",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs46_q164",
+     "topic": "english/ages",
+     "body": "Which period is known as \"The Golden Age of English Literature\"?",
+     "options": [
+      "The Victorian Age",
+      "The Elizabethan Age",
+      "The Eighteenth Century",
+      "The Restoration Period"
+     ],
+     "answer": 1,
+     "explanation": "The Elizabethan Age (1558–1603) of Shakespeare, Marlowe and Spenser is called the golden age.",
+     "source": "46th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "english/narration",
+     "body": "He said, \"I am busy now.\" The indirect form is -",
+     "options": [
+      "He said that he was busy then.",
+      "He said that he is busy now.",
+      "He said that I was busy then.",
+      "He said that he had been busy now."
+     ],
+     "answer": 0,
+     "explanation": "Present becomes past, 'I' becomes 'he' and 'now' becomes 'then'.",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "slug": "bd-affairs",
+   "nameBn": "বাংলাদেশ বিষয়াবলি",
+   "questions": [
+    {
+     "ref": "bcs50_q131",
+     "topic": "bd-affairs/economy",
+     "body": "কোন্ সংস্থা বাংলাদেশের GDP হিসাব করে?",
+     "options": [
+      "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "বাংলাদেশ ব্যাংক",
+      "অর্থ বিভাগ",
+      "বাংলাদেশ পরিকল্পনা কমিশন"
+     ],
+     "answer": 0,
+     "explanation": "বাংলাদেশের জিডিপি হিসাব করে বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস)।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs50_q143",
+     "topic": "bd-affairs/economy",
+     "body": "বাংলাদেশে রপ্তানি আয়ের প্রধান উৎস কোনটি?",
+     "options": [
+      "তৈরি পোশাক রপ্তানি",
+      "জনশক্তি রপ্তানি",
+      "শান্তিরক্ষী প্রেরণ",
+      "চামড়াজাত পণ্য রপ্তানি"
+     ],
+     "answer": 0,
+     "explanation": "রপ্তানি আয়ের ৮০ শতাংশের বেশি আসে তৈরি পোশাক থেকে।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs48_q56",
+     "topic": "bd-affairs/economy",
+     "body": "বাংলাদেশের সরকারের রাজস্ব আয়ের প্রধান উৎস কোনটি?",
+     "options": [
+      "আয়কর",
+      "মূল্য সংযোজন কর (মূসক বা ভ্যাট)",
+      "শুল্ক",
+      "ভূমি রাজস্ব"
+     ],
+     "answer": 1,
+     "explanation": "সরকারের রাজস্ব আয়ের সবচেয়ে বড় উৎস মূল্য সংযোজন কর (মূসক/ভ্যাট)।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q45",
+     "topic": "bd-affairs/economy",
+     "body": "বাংলাদেশের প্রথম পঞ্চবার্ষিক পরিকল্পনার মেয়াদকাল কোনটি?",
+     "options": [
+      "১৯৭২ - ১৯৭৭",
+      "১৯৭৩ - ১৯৭৮",
+      "১৯৭৪ - ১৯৭৯",
+      "১৯৭৫ - ১৯৮০"
+     ],
+     "answer": 1,
+     "explanation": "প্রথম পঞ্চবার্ষিক পরিকল্পনার মেয়াদ ছিল ১৯৭৩–১৯৭৮।",
+     "source": "48th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bd-affairs/economy",
+     "body": "বাংলাদেশের অর্থবছর কোন সময়কাল জুড়ে বিস্তৃত?",
+     "options": [
+      "১ জুলাই থেকে ৩০ জুন",
+      "১ জানুয়ারি থেকে ৩১ ডিসেম্বর",
+      "১ এপ্রিল থেকে ৩১ মার্চ",
+      "১ বৈশাখ থেকে ৩০ চৈত্র"
+     ],
+     "answer": 0,
+     "explanation": "বাংলাদেশের অর্থবছর ১ জুলাই শুরু হয়ে পরের বছরের ৩০ জুন শেষ হয়।",
+     "source": "new"
+    },
+    {
+     "topic": "bd-affairs/economy",
+     "body": "বাংলাদেশের মুদ্রানীতি ঘোষণা করে কোন প্রতিষ্ঠান?",
+     "options": [
+      "বাংলাদেশ ব্যাংক",
+      "অর্থ মন্ত্রণালয়",
+      "জাতীয় রাজস্ব বোর্ড",
+      "পরিকল্পনা কমিশন"
+     ],
+     "answer": 0,
+     "explanation": "কেন্দ্রীয় ব্যাংক হিসেবে বাংলাদেশ ব্যাংক মুদ্রানীতি প্রণয়ন ও ঘোষণা করে।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q129",
+     "topic": "bd-affairs/constitution",
+     "body": "বাংলাদেশের সংবিধান কার্যকর হয়-",
+     "options": [
+      "১৬ ডিসেম্বর, ১৯৭১",
+      "১৬ ডিসেম্বর, ১৯৭২",
+      "২৬ মার্চ, ১৯৭২",
+      "২৬ মার্চ, ১৯৭৩"
+     ],
+     "answer": 1,
+     "explanation": "সংবিধান গৃহীত হয় ৪ নভেম্বর ১৯৭২, কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs48_q41",
+     "topic": "bd-affairs/constitution",
+     "body": "বাংলাদেশের সংবিধানের মৌলিক অধিকার বিষয়ক বিধানাবলি কোন ভাগে বর্ণিত আছে?",
+     "options": [
+      "প্রথম ভাগ",
+      "দ্বিতীয় ভাগ",
+      "তৃতীয় ভাগ",
+      "চতুর্থ ভাগ"
+     ],
+     "answer": 2,
+     "explanation": "মৌলিক অধিকার সংবিধানের তৃতীয় ভাগে (অনুচ্ছেদ ২৬–৪৭ক) বর্ণিত।",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "bd-affairs/constitution",
+     "body": "সংবিধানের কোন অনুচ্ছেদে বলা হয়েছে 'প্রজাতন্ত্রের সকল ক্ষমতার মালিক জনগণ'?",
+     "options": [
+      "অনুচ্ছেদ ৬",
+      "অনুচ্ছেদ ৮",
+      "অনুচ্ছেদ ১১",
+      "অনুচ্ছেদ ৭"
+     ],
+     "answer": 3,
+     "explanation": "সংবিধানের ৭(১) অনুচ্ছেদে জনগণকে প্রজাতন্ত্রের সকল ক্ষমতার মালিক বলা হয়েছে।",
+     "source": "new"
+    },
+    {
+     "topic": "bd-affairs/constitution",
+     "body": "সংবিধানের কোন অনুচ্ছেদে 'আইনের দৃষ্টিতে সমতা'র কথা বলা হয়েছে?",
+     "options": [
+      "অনুচ্ছেদ ২৭",
+      "অনুচ্ছেদ ২৬",
+      "অনুচ্ছেদ ২৮",
+      "অনুচ্ছেদ ৩১"
+     ],
+     "answer": 0,
+     "explanation": "অনুচ্ছেদ ২৭: সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q48",
+     "topic": "bd-affairs/government",
+     "body": "সংবিধান অনুযায়ী জাতীয় সংসদের ইংরেজি নাম কী?",
+     "options": [
+      "Parliament",
+      "National Parliament",
+      "Legislature",
+      "The House of the Nation"
+     ],
+     "answer": 3,
+     "explanation": "সংবিধানের ৬৫ অনুচ্ছেদ অনুযায়ী জাতীয় সংসদের ইংরেজি নাম 'House of the Nation'।",
+     "source": "49th BCS"
+    },
+    {
+     "ref": "bcs49_q51",
+     "topic": "bd-affairs/government",
+     "body": "বাংলাদেশের ওয়ারেন্ট অব প্রিসিডেন্স অনুযায়ী সর্বপ্রথম কার অবস্থান?",
+     "options": [
+      "প্রধানমন্ত্রী",
+      "রাষ্ট্রপতি",
+      "প্রধান উপদেষ্টা",
+      "প্রধান বিচারপতি"
+     ],
+     "answer": 1,
+     "explanation": "ওয়ারেন্ট অব প্রিসিডেন্সে প্রথম স্থানে রাষ্ট্রপতি।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bd-affairs/government",
+     "body": "বাংলাদেশ সুপ্রিম কোর্টের দুটি বিভাগ কোনগুলো?",
+     "options": [
+      "আপিল বিভাগ ও হাইকোর্ট বিভাগ",
+      "দেওয়ানি ও ফৌজদারি বিভাগ",
+      "জেলা জজ আদালত ও হাইকোর্ট বিভাগ",
+      "প্রশাসনিক ট্রাইব্যুনাল ও আপিল বিভাগ"
+     ],
+     "answer": 0,
+     "explanation": "সংবিধানের ৯৪ অনুচ্ছেদ অনুযায়ী সুপ্রিম কোর্ট আপিল বিভাগ ও হাইকোর্ট বিভাগ নিয়ে গঠিত।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q42",
+     "topic": "bd-affairs/war-1971",
+     "body": "১৯৭১ সালের মুক্তিযুদ্ধে নৌ-সেক্টর ছিল কোন সেক্টরের অধীন?",
+     "options": [
+      "৮ নম্বর সেক্টর",
+      "৯ নম্বর সেক্টর",
+      "১০ নম্বর সেক্টর",
+      "১১ নম্বর সেক্টর"
+     ],
+     "answer": 2,
+     "explanation": "নৌ কমান্ডোদের নিয়ে গঠিত ১০ নম্বর সেক্টরের নির্দিষ্ট কোনো এলাকা ছিল না।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q44",
+     "topic": "bd-affairs/war-1971",
+     "body": "মুজিবনগর সরকার আনুষ্ঠানিকভাবে কবে শপথ গ্রহণ করে?",
+     "options": [
+      "১০ এপ্রিল ১৯৭১",
+      "১৭ এপ্রিল ১৯৭১",
+      "২৬ মার্চ ১৯৭১",
+      "২৫ এপ্রিল ১৯৭১"
+     ],
+     "answer": 1,
+     "explanation": "মুজিবনগর সরকার গঠিত হয় ১০ এপ্রিল, শপথ নেয় ১৭ এপ্রিল ১৯৭১ বৈদ্যনাথতলায়।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q53",
+     "topic": "bd-affairs/war-1971",
+     "body": "সাভারে অবস্থিত জাতীয় স্মৃতিসৌধের স্থপতি কে?",
+     "options": [
+      "হামিদুর রহমান",
+      "মাজহারুল ইসলাম",
+      "নিতুন কুণ্ডু",
+      "সৈয়দ মাইনুল হোসেন"
+     ],
+     "answer": 3,
+     "explanation": "সাভারের জাতীয় স্মৃতিসৌধের স্থপতি সৈয়দ মাইনুল হোসেন।",
+     "source": "48th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs50_q157",
+     "topic": "bd-affairs/culture",
+     "body": "বাংলাদেশ কত সাল থেকে গ্রীষ্মকালীন অলিম্পিকে অংশগ্রহণ করে আসছে?",
+     "options": [
+      "১৯৮৫",
+      "১৯৮৪",
+      "১৯৮৬",
+      "১৯৮৩"
+     ],
+     "answer": 1,
+     "explanation": "বাংলাদেশ প্রথম অংশ নেয় ১৯৮৪ সালের লস অ্যাঞ্জেলেস অলিম্পিকে।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q100",
+     "topic": "bd-affairs/culture",
+     "body": "ওয়াসফিয়া নাজরীন বিখ্যাত-",
+     "options": [
+      "অ্যাথলেট হিসেবে",
+      "ক্রিকেটার হিসেবে",
+      "এভারেস্টজয়ী হিসেবে",
+      "নারী উদ্যোক্তা হিসেবে"
+     ],
+     "answer": 2,
+     "explanation": "ওয়াসফিয়া নাজরীন এভারেস্টজয়ী দ্বিতীয় বাংলাদেশি নারী এবং সাত মহাদেশের সর্বোচ্চ শৃঙ্গজয়ী।",
+     "source": "47th BCS"
+    },
+    {
+     "ref": "bcs48_q54",
+     "topic": "bd-affairs/1952-1970",
+     "body": "ইউনেস্কো কত সালে ২১শে ফেব্রুয়ারিকে 'আন্তর্জাতিক মাতৃভাষা দিবস' হিসেবে স্বীকৃতি প্রদান করে?",
+     "options": [
+      "১৯৯৭",
+      "১৯৯৮",
+      "১৯৯৯",
+      "২০০০"
+     ],
+     "answer": 2,
+     "explanation": "ইউনেস্কো ১৭ নভেম্বর ১৯৯৯ সালে ২১ ফেব্রুয়ারিকে আন্তর্জাতিক মাতৃভাষা দিবস ঘোষণা করে।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q48",
+     "topic": "bd-affairs/1952-1970",
+     "body": "১৯৫৪ সালের যুক্তফ্রন্ট নির্বাচনে যুক্তফ্রন্টের নির্বাচনী প্রতীক কী ছিল?",
+     "options": [
+      "লাঙল",
+      "নৌকা",
+      "ধানের শীষ",
+      "পালতোলা নাও"
+     ],
+     "answer": 1,
+     "explanation": "১৯৫৪ সালের নির্বাচনে যুক্তফ্রন্টের প্রতীক ছিল নৌকা।",
+     "source": "48th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs50_q147",
+     "topic": "bd-affairs/foreign-recent",
+     "body": "বাংলাদেশ সরকার এবং পিসিজেএসএস (PCJSS)-এর মধ্যে পার্বত্য চট্টগ্রাম শান্তিচুক্তি কবে স্বাক্ষরিত হয়েছিল?",
+     "options": [
+      "০৪ ডিসেম্বর ১৯৯৫",
+      "০৬ নভেম্বর ১৯৯৮",
+      "০২ ডিসেম্বর ১৯৯৭",
+      "০৭ ডিসেম্বর ১৯৯৮"
+     ],
+     "answer": 2,
+     "explanation": "পার্বত্য চট্টগ্রাম শান্তিচুক্তি স্বাক্ষরিত হয় ২ ডিসেম্বর ১৯৯৭।",
+     "source": "50th BCS"
+    },
+    {
+     "topic": "bd-affairs/foreign-recent",
+     "body": "২০২৪ সালের ৮ আগস্ট শপথ নেওয়া অন্তর্বর্তীকালীন সরকারের প্রধান উপদেষ্টা কে ছিলেন?",
+     "options": [
+      "ড. ফখরুদ্দীন আহমদ",
+      "বিচারপতি মুহাম্মদ হাবিবুর রহমান",
+      "ড. মুহাম্মদ ইউনূস",
+      "বিচারপতি লতিফুর রহমান"
+     ],
+     "answer": 2,
+     "explanation": "জুলাই গণঅভ্যুত্থানের পর ৮ আগস্ট ২০২৪ নোবেলজয়ী ড. মুহাম্মদ ইউনূস প্রধান উপদেষ্টা হিসেবে শপথ নেন।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q53",
+     "topic": "bd-affairs/agriculture",
+     "body": "বাংলাদেশের কোন জেলায় সবচেয়ে বেশি চা-বাগান রয়েছে?",
+     "options": [
+      "সিলেট",
+      "চট্টগ্রাম",
+      "মৌলভীবাজার",
+      "পঞ্চগড়"
+     ],
+     "answer": 2,
+     "explanation": "সবচেয়ে বেশি চা-বাগান মৌলভীবাজার জেলায় (৯০টির বেশি)।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bd-affairs/agriculture",
+     "body": "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট (ব্রি) কোথায় অবস্থিত?",
+     "options": [
+      "ময়মনসিংহ",
+      "দিনাজপুর",
+      "রাজশাহী",
+      "গাজীপুর"
+     ],
+     "answer": 3,
+     "explanation": "ব্রি-র সদর দপ্তর গাজীপুরের জয়দেবপুরে; ময়মনসিংহে আছে বাংলাদেশ কৃষি বিশ্ববিদ্যালয়।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q133",
+     "topic": "bd-affairs/ancient",
+     "body": "প্রাচীন 'হরিকেল' জনপদটি বর্তমান কোন কোন বিভাগ নিয়ে গঠিত ছিল?",
+     "options": [
+      "রাজশাহী ও রংপুর",
+      "চট্টগ্রাম ও সিলেট",
+      "রাজশাহী ও খুলনা",
+      "খুলনা ও ঢাকা"
+     ],
+     "answer": 1,
+     "explanation": "প্রাচীন হরিকেল জনপদ বর্তমান সিলেট ও চট্টগ্রাম অঞ্চল নিয়ে গঠিত ছিল।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs46_q1",
+     "topic": "bd-affairs/ancient",
+     "body": "পাহাড়পুরের 'সোমপুর মহাবিহার' বাংলার কোন শাসন আমলের স্থাপত্য কীর্তির নিদর্শন?",
+     "options": [
+      "মৌর্য",
+      "গুপ্ত",
+      "চন্দ্র",
+      "পাল"
+     ],
+     "answer": 3,
+     "explanation": "সোমপুর মহাবিহার পাল রাজা ধর্মপাল (৮ম শতক) নির্মাণ করেন।",
+     "source": "46th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs49_q57",
+     "topic": "bd-affairs/population",
+     "body": "Demographic Dividend বলতে কী বোঝায়?",
+     "options": [
+      "শিশুমৃত্যুর হার হ্রাস",
+      "জন্মহার শূন্যের কোটায় আনা",
+      "জনসংখ্যার অধিকাংশ বেকার",
+      "কর্মক্ষম বয়সগোষ্ঠীর অনুপাত বৃদ্ধি"
+     ],
+     "answer": 3,
+     "explanation": "জনসংখ্যায় কর্মক্ষম (১৫–৬৪ বছর) মানুষের অনুপাত বেড়ে যাওয়ার সুফলকে ডেমোগ্রাফিক ডিভিডেন্ড বলে।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs48_q50",
+     "topic": "bd-affairs/population",
+     "body": "গারোদের ঐতিহ্যবাহী সামাজিক ব্যবস্থা মূলত কোন ধরনের?",
+     "options": [
+      "মাতৃতান্ত্রিক",
+      "পিতৃতান্ত্রিক",
+      "গণতান্ত্রিক",
+      "একক পরিবার"
+     ],
+     "answer": 0,
+     "explanation": "গারো সমাজ মাতৃসূত্রীয়: সন্তান মায়ের পদবি ও সম্পত্তির উত্তরাধিকার পায়।",
+     "source": "48th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs45_q131",
+     "topic": "bd-affairs/british",
+     "body": "'ভারত ছাড়ো' আন্দোলন শুরু হয় কোন সালে?",
+     "options": [
+      "১৯১৭ সালে",
+      "১৯২৭ সালে",
+      "১৯৩৭ সালে",
+      "১৯৪২ সালে"
+     ],
+     "answer": 3,
+     "explanation": "গান্ধীর নেতৃত্বে 'ভারত ছাড়ো' আন্দোলন শুরু হয় আগস্ট ১৯৪২ সালে।",
+     "source": "45th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "bd-affairs/industry-places",
+     "body": "যমুনা বহুমুখী সেতুর দৈর্ঘ্য কত?",
+     "options": [
+      "৬.১৫ কিলোমিটার",
+      "৫.৫ কিলোমিটার",
+      "৩.৮ কিলোমিটার",
+      "৪.৮ কিলোমিটার"
+     ],
+     "answer": 3,
+     "explanation": "১৯৯৮ সালে চালু হওয়া যমুনা বহুমুখী সেতুর দৈর্ঘ্য ৪.৮ কিলোমিটার।",
+     "source": "new"
+    }
+   ]
+  },
+  {
+   "slug": "intl-affairs",
+   "nameBn": "আন্তর্জাতিক বিষয়াবলি",
+   "questions": [
+    {
+     "ref": "bcs48_q77",
+     "topic": "intl-affairs/un",
+     "body": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য দেশ কয়টি?",
+     "options": [
+      "৫টি",
+      "১০টি",
+      "১৫টি",
+      "৭টি"
+     ],
+     "answer": 0,
+     "explanation": "নিরাপত্তা পরিষদের স্থায়ী সদস্য ৫টি: যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া ও চীন।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q70",
+     "topic": "intl-affairs/un",
+     "body": "জাতিসংঘের প্রথম মহাসচিব কে ছিলেন?",
+     "options": [
+      "উ থান্ট",
+      "দগ হ্যামারশোল্ড",
+      "ট্রিগভে লি",
+      "কুর্ট ওয়াল্ডহেইম"
+     ],
+     "answer": 2,
+     "explanation": "জাতিসংঘের প্রথম মহাসচিব নরওয়ের ট্রিগভে লি (১৯৪৬–১৯৫২)।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q78",
+     "topic": "intl-affairs/un",
+     "body": "আন্তর্জাতিক পরমাণু শক্তি সংস্থা (IAEA)-এর সদর দপ্তর কোথায়?",
+     "options": [
+      "জেনেভা",
+      "ভিয়েনা",
+      "প্যারিস",
+      "রোম"
+     ],
+     "answer": 1,
+     "explanation": "IAEA-এর সদর দপ্তর অস্ট্রিয়ার ভিয়েনায়।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs49_q65",
+     "topic": "intl-affairs/un",
+     "body": "বিশ্বের প্রথম জাতিসংঘ শান্তিরক্ষী বাহিনী কোনটি?",
+     "options": [
+      "UNOSOM",
+      "UNMOGIP",
+      "UNTSO",
+      "UNEF"
+     ],
+     "answer": 2,
+     "explanation": "জাতিসংঘের প্রথম শান্তিরক্ষা মিশন UNTSO, গঠিত ১৯৪৮ সালে মধ্যপ্রাচ্যে।",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "intl-affairs/un",
+     "body": "জাতিসংঘ সনদ কোন শহরে স্বাক্ষরিত হয়?",
+     "options": [
+      "সানফ্রান্সিসকো",
+      "নিউইয়র্ক",
+      "জেনেভা",
+      "লন্ডন"
+     ],
+     "answer": 0,
+     "explanation": "২৬ জুন ১৯৪৫ সানফ্রান্সিসকোতে জাতিসংঘ সনদ স্বাক্ষরিত হয়; কার্যকর হয় ২৪ অক্টোবর ১৯৪৫।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q66",
+     "topic": "intl-affairs/conflicts",
+     "body": "প্রথম বিশ্বযুদ্ধ কোন চুক্তির মাধ্যমে সমাপ্ত হয়?",
+     "options": [
+      "প্যারিস চুক্তি",
+      "ভার্সাই চুক্তি",
+      "জেনেভা চুক্তি",
+      "রোম চুক্তি"
+     ],
+     "answer": 1,
+     "explanation": "১৯১৯ সালের ভার্সাই চুক্তির মাধ্যমে প্রথম বিশ্বযুদ্ধের আনুষ্ঠানিক সমাপ্তি ঘটে।",
+     "source": "49th BCS"
+    },
+    {
+     "ref": "bcs49_q67",
+     "topic": "intl-affairs/conflicts",
+     "body": "মার্কিন যুক্তরাষ্ট্রের কোন প্রেসিডেন্ট জাপানে পারমাণবিক বোমা নিক্ষেপের অনুমোদন করেছিলেন?",
+     "options": [
+      "হ্যারি এস. ট্রুম্যান",
+      "ফ্রাঙ্কলিন ডি. রুজভেল্ট",
+      "রিচার্ড নিক্সন",
+      "জর্জ ডব্লিউ বুশ"
+     ],
+     "answer": 0,
+     "explanation": "প্রেসিডেন্ট হ্যারি এস. ট্রুম্যান ১৯৪৫ সালে হিরোশিমা ও নাগাসাকিতে বোমা নিক্ষেপের অনুমোদন দেন।",
+     "source": "49th BCS"
+    },
+    {
+     "ref": "bcs48_q69",
+     "topic": "intl-affairs/conflicts",
+     "body": "উত্তর ও দক্ষিণ কোরিয়ার মধ্যকার আন্তর্জাতিক সীমারেখাটির নাম কী?",
+     "options": [
+      "১৭তম সমান্তরাল রেখা",
+      "২৪তম সমান্তরাল রেখা",
+      "৩৮তম সমান্তরাল রেখা",
+      "৪৯তম সমান্তরাল রেখা"
+     ],
+     "answer": 2,
+     "explanation": "দুই কোরিয়াকে ভাগ করেছে ৩৮তম সমান্তরাল রেখা (৩৮° উত্তর অক্ষাংশ)।",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "intl-affairs/conflicts",
+     "body": "রাশিয়া ইউক্রেনে পূর্ণমাত্রার সামরিক অভিযান শুরু করে কবে?",
+     "options": [
+      "১৮ মার্চ ২০১৪",
+      "২৪ আগস্ট ২০২১",
+      "১০ জানুয়ারি ২০২৩",
+      "২৪ ফেব্রুয়ারি ২০২২"
+     ],
+     "answer": 3,
+     "explanation": "২৪ ফেব্রুয়ারি ২০২২ রাশিয়া ইউক্রেনে পূর্ণমাত্রার অভিযান শুরু করে; ২০১৪ সালে ক্রিমিয়া দখল করেছিল।",
+     "source": "new"
+    },
+    {
+     "topic": "intl-affairs/conflicts",
+     "body": "'আরব বসন্ত' প্রথম শুরু হয় কোন দেশে?",
+     "options": [
+      "মিশর",
+      "লিবিয়া",
+      "সিরিয়া",
+      "তিউনিসিয়া"
+     ],
+     "answer": 3,
+     "explanation": "২০১০ সালের ডিসেম্বরে তিউনিসিয়ায় মোহাম্মদ বুয়াজিজির আত্মাহুতির পর আরব বসন্ত শুরু হয়।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q63",
+     "topic": "intl-affairs/countries",
+     "body": "গ্রিনল্যান্ড নিচের কোন রাষ্ট্রের অন্তর্ভুক্ত?",
+     "options": [
+      "সুইডেন",
+      "ডেনমার্ক",
+      "নরওয়ে",
+      "ফিনল্যান্ড"
+     ],
+     "answer": 1,
+     "explanation": "গ্রিনল্যান্ড ডেনমার্কের অধীন একটি স্বায়ত্তশাসিত অঞ্চল।",
+     "source": "49th BCS"
+    },
+    {
+     "ref": "bcs50_q163",
+     "topic": "intl-affairs/countries",
+     "body": "মার্কিন যুক্তরাষ্ট্র কত সালে রাশিয়ার কাছ থেকে আলাস্কা ক্রয় করেছিল?",
+     "options": [
+      "১৮৪৬",
+      "১৮৬৭",
+      "১৮৯৮",
+      "১৯০৫"
+     ],
+     "answer": 1,
+     "explanation": "যুক্তরাষ্ট্র ১৮৬৭ সালে ৭২ লাখ ডলারে রাশিয়ার কাছ থেকে আলাস্কা কেনে।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs46_q104",
+     "topic": "intl-affairs/countries",
+     "body": "আলেপ্পো শহরটি কোন দেশে অবস্থিত?",
+     "options": [
+      "ইরান",
+      "ইরাক",
+      "জর্ডান",
+      "সিরিয়া"
+     ],
+     "answer": 3,
+     "explanation": "আলেপ্পো সিরিয়ার একটি প্রাচীন শহর।",
+     "source": "46th BCS"
+    },
+    {
+     "topic": "intl-affairs/countries",
+     "body": "'উদীয়মান সূর্যের দেশ' বলা হয় কোন দেশকে?",
+     "options": [
+      "জাপান",
+      "চীন",
+      "দক্ষিণ কোরিয়া",
+      "থাইল্যান্ড"
+     ],
+     "answer": 0,
+     "explanation": "জাপানকে 'Land of the Rising Sun' বা উদীয়মান সূর্যের দেশ বলা হয়।",
+     "source": "new"
+    },
+    {
+     "topic": "intl-affairs/countries",
+     "body": "অটোয়া কোন দেশের রাজধানী?",
+     "options": [
+      "কানাডা",
+      "অস্ট্রেলিয়া",
+      "নিউজিল্যান্ড",
+      "আয়ারল্যান্ড"
+     ],
+     "answer": 0,
+     "explanation": "কানাডার রাজধানী অটোয়া; অস্ট্রেলিয়ার ক্যানবেরা, নিউজিল্যান্ডের ওয়েলিংটন।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q155",
+     "topic": "intl-affairs/economic-bodies",
+     "body": "আন্তর্জাতিক অর্থব্যবস্থার ভিত্তি স্থাপনকারী ব্রেটন উডস (Bretton Woods) সম্মেলন কোথায় অনুষ্ঠিত হয়েছিল?",
+     "options": [
+      "নেদারল্যান্ডস",
+      "নিউ ইয়র্ক",
+      "নিউ হ্যাম্পশায়ার",
+      "নিউ জার্সি"
+     ],
+     "answer": 2,
+     "explanation": "১৯৪৪ সালের ব্রেটন উডস সম্মেলন হয় যুক্তরাষ্ট্রের নিউ হ্যাম্পশায়ারে; এখান থেকেই IMF ও বিশ্বব্যাংকের জন্ম।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs50_q165",
+     "topic": "intl-affairs/economic-bodies",
+     "body": "'বিশ্ব বাণিজ্য সংস্থা' (WTO) প্রতিষ্ঠিত হয়েছিল ______ চুক্তির মাধ্যমে।",
+     "options": [
+      "ব্রেটন উডস",
+      "লিসবন",
+      "জেনেভা",
+      "মারাকেশ"
+     ],
+     "answer": 3,
+     "explanation": "১৯৯৪ সালের মারাকেশ চুক্তির মাধ্যমে ১ জানুয়ারি ১৯৯৫ সালে WTO যাত্রা শুরু করে।",
+     "source": "50th BCS"
+    },
+    {
+     "ref": "bcs48_q64",
+     "topic": "intl-affairs/economic-bodies",
+     "body": "ব্রিকস (BRICS) প্রতিষ্ঠিত নিউ ডেভেলপমেন্ট ব্যাংক (NDB)-এর সদর দপ্তর কোথায়?",
+     "options": [
+      "মস্কো",
+      "বেইজিং",
+      "সাংহাই",
+      "নতুন দিল্লি"
+     ],
+     "answer": 2,
+     "explanation": "ব্রিকসের নিউ ডেভেলপমেন্ট ব্যাংকের সদর দপ্তর চীনের সাংহাইয়ে।",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "intl-affairs/economic-bodies",
+     "body": "আন্তর্জাতিক মুদ্রা তহবিল (IMF)-এর সদর দপ্তর কোথায়?",
+     "options": [
+      "নিউইয়র্ক",
+      "জেনেভা",
+      "প্যারিস",
+      "ওয়াশিংটন ডি.সি."
+     ],
+     "answer": 3,
+     "explanation": "IMF ও বিশ্বব্যাংক দুটির সদর দপ্তরই যুক্তরাষ্ট্রের ওয়াশিংটন ডি.সি.-তে।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q61",
+     "topic": "intl-affairs/alliances",
+     "body": "ন্যাটো (North Atlantic Treaty Organization) গঠনের চুক্তি কত সালে স্বাক্ষরিত হয়?",
+     "options": [
+      "১৯৩৯",
+      "১৯৪৩",
+      "১৯৪৯",
+      "১৯৬০"
+     ],
+     "answer": 2,
+     "explanation": "ন্যাটো গঠনের উত্তর আটলান্টিক চুক্তি স্বাক্ষরিত হয় ৪ এপ্রিল ১৯৪৯।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs49_q72",
+     "topic": "intl-affairs/alliances",
+     "body": "নিম্নোক্ত কোন দেশটি ইউরোপিয়ান ইউনিয়নের (EU) সদস্য নয়?",
+     "options": [
+      "বুলগেরিয়া",
+      "হাঙ্গেরি",
+      "পোল্যান্ড",
+      "সুইজারল্যান্ড"
+     ],
+     "answer": 3,
+     "explanation": "সুইজারল্যান্ড ইউরোপীয় ইউনিয়নের সদস্য নয়; বুলগেরিয়া, হাঙ্গেরি ও পোল্যান্ড সদস্য।",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "intl-affairs/alliances",
+     "body": "আসিয়ান (ASEAN) প্রতিষ্ঠিত হয় কোন সালে?",
+     "options": [
+      "১৯৬১",
+      "১৯৭৫",
+      "১৯৮৫",
+      "১৯৬৭"
+     ],
+     "answer": 3,
+     "explanation": "১৯৬৭ সালের ৮ আগস্ট ব্যাংকক ঘোষণার মাধ্যমে আসিয়ান প্রতিষ্ঠিত হয়।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q154",
+     "topic": "intl-affairs/theory-history",
+     "body": "কোন ভূরাজনৈতিক তত্ত্ব ইউরেশিয়ার নিয়ন্ত্রণকে বিশ্ব আধিপত্যের চাবিকাঠি মনে করে?",
+     "options": [
+      "হার্টল্যান্ড তত্ত্ব",
+      "ডমিনো তত্ত্ব",
+      "রিমল্যান্ড তত্ত্ব",
+      "কন্টেইনমেন্ট তত্ত্ব"
+     ],
+     "answer": 0,
+     "explanation": "হ্যালফোর্ড ম্যাকিন্ডারের হার্টল্যান্ড তত্ত্ব: ইউরেশিয়ার কেন্দ্র যার নিয়ন্ত্রণে, বিশ্ব তার নিয়ন্ত্রণে।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs49_q80",
+     "topic": "intl-affairs/theory-history",
+     "body": "প্রাচীনকালে কোন দেশে সিভিল সার্ভিসের ধারণা প্রথম উদ্ভূত হয়?",
+     "options": [
+      "মিশর",
+      "গ্রিস",
+      "চীন",
+      "রোম"
+     ],
+     "answer": 2,
+     "explanation": "প্রাচীন চীনে পরীক্ষার মাধ্যমে কর্মকর্তা নিয়োগের মধ্য দিয়ে সিভিল সার্ভিসের ধারণা জন্ম নেয়।",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "intl-affairs/theory-history",
+     "body": "'দ্য প্রিন্স' (The Prince) গ্রন্থের রচয়িতা কে?",
+     "options": [
+      "নিকোলো ম্যাকিয়াভেলি",
+      "টমাস হবস",
+      "জন লক",
+      "জ্যাঁ জ্যাক রুশো"
+     ],
+     "answer": 0,
+     "explanation": "ইতালির নিকোলো ম্যাকিয়াভেলি ১৫১৩ সালে 'দ্য প্রিন্স' রচনা করেন।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q68",
+     "topic": "intl-affairs/climate-treaties",
+     "body": "ODS (Ozone Depleting Substances) এর ব্যবহার কমানোর জন্য কোন চুক্তি স্বাক্ষরিত হয়?",
+     "options": [
+      "কিয়োটো প্রোটোকল",
+      "মন্ট্রিল প্রোটোকল",
+      "প্যারিস চুক্তি",
+      "রামসার কনভেনশন"
+     ],
+     "answer": 1,
+     "explanation": "ওজোনস্তর ক্ষয়কারী পদার্থ কমাতে ১৯৮৭ সালে মন্ট্রিল প্রোটোকল স্বাক্ষরিত হয়।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs48_q62",
+     "topic": "intl-affairs/climate-treaties",
+     "body": "জাতিসংঘের ঐতিহাসিক প্যারিস জলবায়ু চুক্তি কত সালে গৃহীত হয়?",
+     "options": [
+      "২০১২",
+      "২০১৪",
+      "২০১৫",
+      "২০১৬"
+     ],
+     "answer": 2,
+     "explanation": "প্যারিস চুক্তি গৃহীত হয় ডিসেম্বর ২০১৫ সালে COP21-এ।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs48_q66",
+     "topic": "intl-affairs/awards-days",
+     "body": "নোবেল শান্তি পুরস্কার কোন দেশ থেকে প্রদান করা হয়?",
+     "options": [
+      "সুইডেন",
+      "নরওয়ে",
+      "সুইজারল্যান্ড",
+      "যুক্তরাজ্য"
+     ],
+     "answer": 1,
+     "explanation": "অন্য নোবেল পুরস্কার স্টকহোমে দেওয়া হলেও শান্তি পুরস্কার দেওয়া হয় নরওয়ের অসলোতে।",
+     "source": "48th BCS"
+    },
+    {
+     "topic": "intl-affairs/security",
+     "body": "পারমাণবিক অস্ত্র বিস্তার রোধ চুক্তি (NPT) স্বাক্ষরের জন্য উন্মুক্ত করা হয় কোন সালে?",
+     "options": [
+      "১৯৬৮",
+      "১৯৬৩",
+      "১৯৭২",
+      "১৯৯৬"
+     ],
+     "answer": 0,
+     "explanation": "NPT ১৯৬৮ সালে স্বাক্ষরের জন্য উন্মুক্ত হয় এবং ১৯৭০ সালে কার্যকর হয়; CTBT ১৯৯৬ সালের।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs43_q170",
+     "topic": "intl-affairs/leaders",
+     "body": "'The Lady with the Lamp' নামে পরিচিত কে?",
+     "options": [
+      "হেলেন কেলার",
+      "ফ্লোরেন্স নাইটিঙ্গেল",
+      "মাদার তেরেসা",
+      "সরোজিনী নাইডু"
+     ],
+     "answer": 1,
+     "explanation": "ক্রিমিয়ার যুদ্ধে আহত সৈনিকদের সেবার জন্য ফ্লোরেন্স নাইটিঙ্গেল 'The Lady with the Lamp' নামে পরিচিত।",
+     "source": "43rd BCS",
+     "textFixed": true
+    }
+   ]
+  },
+  {
+   "slug": "math",
+   "nameBn": "গাণিতিক যুক্তি",
+   "questions": [
+    {
+     "ref": "bcs48_q81",
+     "topic": "math/algebra",
+     "body": "যদি x + y = 7 এবং xy = 10 হয়, তবে (x - y)² এর মান কত?",
+     "options": [
+      "9",
+      "16",
+      "25",
+      "49"
+     ],
+     "answer": 0,
+     "explanation": "(x − y)² = (x + y)² − 4xy = 49 − 40 = 9।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs50_q68",
+     "topic": "math/algebra",
+     "body": "2x² + 3x + 1 রাশিটির ক্ষুদ্রতম মান কত?",
+     "options": [
+      "−3/4",
+      "−1/8",
+      "1/8",
+      "3/4"
+     ],
+     "answer": 1,
+     "explanation": "2x² + 3x + 1 = 2(x + 3/4)² − 1/8, তাই ক্ষুদ্রতম মান −1/8।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q166",
+     "topic": "math/algebra",
+     "body": "5x³ − 2x² + x + k রাশিটির একটি উৎপাদক (x − 3) হলে k এর মান কত?",
+     "options": [
+      "50",
+      "60",
+      "−120",
+      "−60"
+     ],
+     "answer": 2,
+     "explanation": "x = 3 বসালে 135 − 18 + 3 + k = 0, তাই k = −120।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs46_q35",
+     "topic": "math/algebra",
+     "body": "x² + y² + z² = 2 এবং xy + yz + zx = 1 হলে (x + 2y)² + (y + 2z)² + (z + 2x)² এর মান কত?",
+     "options": [
+      "12",
+      "19",
+      "16",
+      "14"
+     ],
+     "answer": 3,
+     "explanation": "রাশিটি = 5(x² + y² + z²) + 4(xy + yz + zx) = 5×2 + 4×1 = 14।",
+     "source": "46th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/algebra",
+     "body": "x − 1/x = 3 হলে x² + 1/x² এর মান কত?",
+     "options": [
+      "7",
+      "9",
+      "13",
+      "11"
+     ],
+     "answer": 3,
+     "explanation": "x² + 1/x² = (x − 1/x)² + 2 = 9 + 2 = 11।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q79",
+     "topic": "math/permutation",
+     "body": "ABSCISSA শব্দটির বর্ণগুলো একত্রে নিয়ে কত প্রকারে সাজানো যায়?",
+     "options": [
+      "10080",
+      "6720",
+      "3360",
+      "3359"
+     ],
+     "answer": 2,
+     "explanation": "৮টি বর্ণে A দুইবার ও S তিনবার: 8!/(2! × 3!) = 40320/12 = 3360।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs48_q92",
+     "topic": "math/permutation",
+     "body": "একটি নিরপেক্ষ ছক্কা একবার নিক্ষেপ করলে মৌলিক সংখ্যা উঠার সম্ভাবনা কত?",
+     "options": [
+      "1/2",
+      "1/3",
+      "1/6",
+      "2/3"
+     ],
+     "answer": 0,
+     "explanation": "মৌলিক সংখ্যা 2, 3, 5: তিনটি অনুকূল ফল, তাই সম্ভাবনা 3/6 = 1/2।",
+     "source": "48th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/permutation",
+     "body": "একটি সমতলে 10টি বিন্দু আছে, যাদের কোনো 3টি একই সরলরেখায় নেই। বিন্দুগুলো যোগ করে কতটি সরলরেখা আঁকা যায়?",
+     "options": [
+      "20",
+      "90",
+      "100",
+      "45"
+     ],
+     "answer": 3,
+     "explanation": "প্রতি 2টি বিন্দু একটি রেখা দেয়: ¹⁰C₂ = (10 × 9)/2 = 45।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs47_q168",
+     "topic": "math/log",
+     "body": "logₓ 324 = 4 হলে x এর মান কত?",
+     "options": [
+      "3√2",
+      "4√2",
+      "5√2",
+      "√2"
+     ],
+     "answer": 0,
+     "explanation": "x⁴ = 324 = 18², তাই x² = 18 এবং x = 3√2।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs46_q37",
+     "topic": "math/log",
+     "body": "(1/2) × 2ˣ⁻³ + 1 = 5 হলে x এর মান কত?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": 3,
+     "explanation": "(1/2) × 2ˣ⁻³ = 4 ⇒ 2ˣ⁻⁴ = 2² ⇒ x = 6।",
+     "source": "46th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/log",
+     "body": "log₃ 81 + log₂ 8 এর মান কত?",
+     "options": [
+      "7",
+      "5",
+      "6",
+      "12"
+     ],
+     "answer": 0,
+     "explanation": "log₃ 81 = 4 (3⁴ = 81) এবং log₂ 8 = 3 (2³ = 8); যোগফল 7।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q63",
+     "topic": "math/geometry",
+     "body": "একটি ত্রিভুজের তিনটি কোণ x, x/2 ও 3x/2 হলে ক্ষুদ্রতম কোণটি রেডিয়ানে কত?",
+     "options": [
+      "π/6",
+      "π/3",
+      "π/2",
+      "2π/3"
+     ],
+     "answer": 0,
+     "explanation": "x + x/2 + 3x/2 = 3x = 180° ⇒ x = 60°, ক্ষুদ্রতম কোণ 30° = π/6।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs49_q100",
+     "topic": "math/geometry",
+     "body": "PQR ত্রিভুজের ∠Q = 90° এবং ∠P = 2∠R হলে নিচের কোনটি সঠিক?",
+     "options": [
+      "PR = 2QR",
+      "PQ = 2PR",
+      "PR = 2PQ",
+      "QR = 2PQ"
+     ],
+     "answer": 2,
+     "explanation": "∠P = 60°, ∠R = 30°; 30° কোণের বিপরীত বাহু PQ অতিভুজ PR-এর অর্ধেক, তাই PR = 2PQ।",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "math/geometry",
+     "body": "একটি সুষম বহুভুজের প্রতিটি বহিঃস্থ কোণ 45° হলে বহুভুজটির বাহু কয়টি?",
+     "options": [
+      "6",
+      "9",
+      "10",
+      "8"
+     ],
+     "answer": 3,
+     "explanation": "বহিঃস্থ কোণগুলোর যোগফল 360°, তাই বাহুর সংখ্যা 360° ÷ 45° = 8।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q96",
+     "topic": "math/percent",
+     "body": "একটি বই 10% ক্ষতিতে বিক্রি করা হলো। বিক্রয়মূল্য 60 টাকা বেশি হলে 5% লাভ হতো। বইটির ক্রয়মূল্য কত টাকা?",
+     "options": [
+      "200",
+      "300",
+      "400",
+      "500"
+     ],
+     "answer": 2,
+     "explanation": "10% ক্ষতি থেকে 5% লাভ মানে ক্রয়মূল্যের 15% = 60 টাকা, তাই ক্রয়মূল্য 400 টাকা।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q163",
+     "topic": "math/percent",
+     "body": "100 টাকা বার্ষিক 10% হারে 5 বছরের জন্য বিনিয়োগ করলে সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য কত?",
+     "options": [
+      "10.05 টাকা",
+      "11.05 টাকা",
+      "12.05 টাকা",
+      "13.05 টাকা"
+     ],
+     "answer": 1,
+     "explanation": "চক্রবৃদ্ধি মুনাফা 100(1.1⁵ − 1) = 61.05 টাকা, সরল মুনাফা 50 টাকা; পার্থক্য 11.05 টাকা।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/percent",
+     "body": "একটি পণ্য 20% লাভে 480 টাকায় বিক্রি করা হলো। পণ্যটির ক্রয়মূল্য কত?",
+     "options": [
+      "400 টাকা",
+      "384 টাকা",
+      "420 টাকা",
+      "460 টাকা"
+     ],
+     "answer": 0,
+     "explanation": "ক্রয়মূল্য = 480 × 100/120 = 400 টাকা।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q85",
+     "topic": "math/series",
+     "body": "একটি সমান্তর ধারার চতুর্থ ও দ্বাদশ পদের যোগফল 20 হলে ধারাটির প্রথম 15টি পদের যোগফল কত?",
+     "options": [
+      "100",
+      "150",
+      "200",
+      "300"
+     ],
+     "answer": 1,
+     "explanation": "a + 3d + a + 11d = 20 ⇒ 2a + 14d = 20; S₁₅ = (15/2)(2a + 14d) = 150।",
+     "source": "49th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/series",
+     "body": "5 + 8 + 11 + 14 + ... ধারাটির 20তম পদ কত?",
+     "options": [
+      "59",
+      "62",
+      "65",
+      "68"
+     ],
+     "answer": 1,
+     "explanation": "a = 5, d = 3; 20তম পদ = a + 19d = 5 + 57 = 62।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs49_q81",
+     "topic": "math/mensuration",
+     "body": "একটি ঘনকের সম্পূর্ণ পৃষ্ঠের ক্ষেত্রফল 48 বর্গমিটার। ঘনকটির কর্ণের দৈর্ঘ্য কত?",
+     "options": [
+      "2√2 মিটার",
+      "2√3 মিটার",
+      "2 মিটার",
+      "2√6 মিটার"
+     ],
+     "answer": 3,
+     "explanation": "6a² = 48 ⇒ a = 2√2 মিটার; কর্ণ = a√3 = 2√6 মিটার।",
+     "source": "49th BCS"
+    },
+    {
+     "topic": "math/mensuration",
+     "body": "একটি আয়তক্ষেত্রের দৈর্ঘ্য 12 মিটার ও প্রস্থ 5 মিটার হলে এর কর্ণের দৈর্ঘ্য কত?",
+     "options": [
+      "11 মিটার",
+      "15 মিটার",
+      "17 মিটার",
+      "13 মিটার"
+     ],
+     "answer": 3,
+     "explanation": "কর্ণ = √(12² + 5²) = √169 = 13 মিটার।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q69",
+     "topic": "math/sets",
+     "body": "A = {x : x স্বাভাবিক সংখ্যা এবং x ≤ 5} হলে P(A) এর উপাদান সংখ্যা কত?",
+     "options": [
+      "64",
+      "32",
+      "16",
+      "8"
+     ],
+     "answer": 1,
+     "explanation": "A = {1, 2, 3, 4, 5}-এ ৫টি উপাদান, তাই P(A)-এর উপাদান 2⁵ = 32।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs47_q174",
+     "topic": "math/sets",
+     "body": "A = {x ∈ ℕ : 2 < x ≤ 6} এবং B = {x ∈ ℕ : x জোড় সংখ্যা এবং x ≤ 8} হলে A ∩ B কত?",
+     "options": [
+      "{3, 2}",
+      "{4, 6}",
+      "{5, 6}",
+      "{4, 8}"
+     ],
+     "answer": 1,
+     "explanation": "A = {3, 4, 5, 6}, B = {2, 4, 6, 8}, তাই A ∩ B = {4, 6}।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs43_q77",
+     "topic": "math/numbers",
+     "body": "একদল গরু প্রতিবার সমান সংখ্যায় ভাগ হয়ে তিন পথে যায়, সাত ঘাটে পানি পান করে, নয়টি গাছের নিচে ঘুমায় এবং বারো জন গোয়ালা সমান সংখ্যক গরুর দুধ দোয়ায়। গরুর সংখ্যা কমপক্ষে কত?",
+     "options": [
+      "522",
+      "252",
+      "225",
+      "155"
+     ],
+     "answer": 1,
+     "explanation": "গরুর সংখ্যা 3, 7, 9 ও 12-এর ল.সা.গু. = 252।",
+     "source": "43rd BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/numbers",
+     "body": "দুটি সংখ্যার গুণফল 1200 এবং গ.সা.গু. 10 হলে তাদের ল.সা.গু. কত?",
+     "options": [
+      "120",
+      "100",
+      "150",
+      "240"
+     ],
+     "answer": 0,
+     "explanation": "ল.সা.গু. × গ.সা.গু. = সংখ্যা দুটির গুণফল, তাই ল.সা.গু. = 1200 ÷ 10 = 120।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs48_q97",
+     "topic": "math/ratio",
+     "body": "ঘণ্টায় ৬০ কিমি বেগে চলমান একটি ট্রেন ৩০ সেকেন্ডে একটি খুঁটি অতিক্রম করে। ট্রেনটির দৈর্ঘ্য কত?",
+     "options": [
+      "৪০০ মিটার",
+      "৪৫০ মিটার",
+      "৫০০ মিটার",
+      "৬০০ মিটার"
+     ],
+     "answer": 2,
+     "explanation": "60 কিমি/ঘণ্টা = 50/3 মিটার/সেকেন্ড; দৈর্ঘ্য = (50/3) × 30 = 500 মিটার।",
+     "source": "48th BCS"
+    },
+    {
+     "ref": "bcs47_q171",
+     "topic": "math/ratio",
+     "body": "4 জন তাঁতি 4 দিনে 4টি মাদুর তৈরি করতে পারে। একই হারে 8 জন তাঁতি 8 দিনে কতটি মাদুর তৈরি করতে পারবে?",
+     "options": [
+      "8টি",
+      "12টি",
+      "16টি",
+      "20টি"
+     ],
+     "answer": 2,
+     "explanation": "1 জন 4 দিনে 1টি মাদুর বানায়; 8 জন 8 দিনে বানাবে 8 × (8/4) = 16টি।",
+     "source": "47th BCS",
+     "textFixed": true
+    },
+    {
+     "ref": "bcs50_q70",
+     "topic": "math/inequality",
+     "body": "|3x − 1| < 2 অসমতাটির সমাধান সেট কোনটি?",
+     "options": [
+      "(−1/3, 0)",
+      "(−1/3, ∞)",
+      "(−1/3, 1)",
+      "(−∞, 1/3)"
+     ],
+     "answer": 2,
+     "explanation": "−2 < 3x − 1 < 2 ⇒ −1 < 3x < 3 ⇒ −1/3 < x < 1।",
+     "source": "50th BCS",
+     "textFixed": true
+    },
+    {
+     "topic": "math/inequality",
+     "body": "|2x − 3| ≤ 5 অসমতাটির সমাধান কোনটি?",
+     "options": [
+      "−1 ≤ x ≤ 4",
+      "−4 ≤ x ≤ 1",
+      "1 ≤ x ≤ 4",
+      "x ≤ 4"
+     ],
+     "answer": 0,
+     "explanation": "−5 ≤ 2x − 3 ≤ 5 ⇒ −2 ≤ 2x ≤ 8 ⇒ −1 ≤ x ≤ 4।",
+     "source": "new"
+    },
+    {
+     "ref": "bcs50_q61",
+     "topic": "math/stats-trig",
+     "body": "2, 3, 4 ও 7 সংখ্যাগুলোর গড় থেকে গড় বিচ্যুতি কত?",
+     "options": [
+      "0",
+      "2/3",
+      "3/2",
+      "4"
+     ],
+     "answer": 2,
+     "explanation": "গড় 4; বিচ্যুতি 2, 1, 0, 3-এর যোগফল 6; গড় বিচ্যুতি 6/4 = 3/2।",
+     "source": "50th BCS",
+     "textFixed": true
+    }
+   ]
+  }
+ ]
+}

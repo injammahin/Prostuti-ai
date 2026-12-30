@@ -395,7 +395,7 @@ function PaymentVideo({ url }) {
           className="aspect-video w-full"
         />
       ) : (
-        <video src={url} controls playsInline preload="metadata" className="max-h-[70vh] w-full" aria-label={title} />
+        <video src={url} poster={url === "/videos/pro-payment.mp4" ? "/videos/pro-payment.jpg" : undefined} controls playsInline preload="none" className="mx-auto max-h-[70vh] w-full" aria-label={title} />
       )}
     </div>
   )

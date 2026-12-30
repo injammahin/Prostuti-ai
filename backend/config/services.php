@@ -30,7 +30,7 @@ return [
         'until' => env('PRO_UNTIL', '2027-12-31'),
         'sms_token' => env('BKASH_SMS_TOKEN'),
         // A short video of paying for Pro (an .mp4 address or a YouTube link), shown on the Pro page when set.
-        'video' => env('PRO_VIDEO_URL'),
+        'video' => env('PRO_VIDEO_URL', '/videos/pro-payment.mp4'),
     ],
 
     'resend' => [

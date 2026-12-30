@@ -89,7 +89,7 @@ export default function RepeatedQuestions() {
       {data && subject && (
         <>
           <nav aria-label={L("Subjects", "বিষয়")} className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] md:mx-0 md:px-0 [&::-webkit-scrollbar]:hidden">
-            <div className="flex w-max gap-2 pb-1">
+            <div className="flex w-max gap-2 pb-1 md:w-auto md:flex-wrap">
               {data.subjects.map((s) => {
                 const on = s.slug === subject.slug
                 return (

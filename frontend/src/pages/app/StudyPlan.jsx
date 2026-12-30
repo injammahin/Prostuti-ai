@@ -314,7 +314,7 @@ function WeekStrip({ plan, done, todayIndex, locked, onPick }) {
     requestAnimationFrame(() => document.getElementById(`plan-day-${i}`)?.scrollIntoView({ behavior: "smooth", block: "center" }))
   }
   return (
-    <div ref={ref} className="-mx-1 flex snap-x gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none]">
+    <div ref={ref} className="-mx-1 flex snap-x gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none] md:pb-2 md:[scrollbar-width:thin]">
       {plan.days.map((day) => {
         const isLocked = locked(day)
         const full = isDayDone(day, done)

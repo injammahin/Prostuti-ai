@@ -328,7 +328,7 @@ export default function LiveExamResult({ exam, slug, token, offset, result, pape
             <FontAwesomeIcon icon={faBookOpen} className="text-indigo-600" /> {L("Solutions", "সমাধান")}
           </h2>
           {sections.length > 1 && (
-            <div className="mb-3 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none]">
+            <div className="mb-3 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] md:flex-wrap">
               {sections.map((s, i) => (
                 <button key={s.slug} type="button" onClick={() => setSolSec(i)} className={cn("bn flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm font-semibold whitespace-nowrap", i === solSec ? "border-indigo-600 bg-indigo-600 text-white" : "bg-background hover:border-indigo-400/60")}>
                   {L(s.en, s.bn)}

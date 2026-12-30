@@ -304,7 +304,7 @@ export default function LiveExamRunner({ exam, slug, token, sections, endsAt, of
           </Button>
         </div>
         {sections.length > 1 && (
-          <nav ref={tabsRef} className="mx-auto flex max-w-3xl gap-1.5 overflow-x-auto px-3 pb-2.5 [scrollbar-width:none]" aria-label={L("Sections", "বিভাগ")}>
+          <nav ref={tabsRef} className="mx-auto flex max-w-3xl gap-1.5 overflow-x-auto px-3 pb-2.5 [scrollbar-width:none] md:flex-wrap md:justify-center" aria-label={L("Sections", "বিভাগ")}>
             {sections.map((s, i) => {
               const done = s.items.filter((it) => answers[it.key] != null).length
               const on = i === secIdx

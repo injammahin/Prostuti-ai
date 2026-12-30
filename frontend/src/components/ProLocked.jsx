@@ -3,13 +3,15 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCheck, faCrown, faRightToBracket } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
-import { FREE_TOPICS, TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
+import { TARGET_TOPIC_COUNT } from "@/lib/bcs-target"
 import { trackPro } from "@/lib/pro-track"
 import { useEffect } from "react"
+import { useProPrice } from "@/lib/pro-price"
 
 /** Shown in place of a premium 52nd BCS Target page for students without Pro. */
 export default function ProLocked() {
   const { L, num, isGuest, requireAccount } = useApp()
+  const { price } = useProPrice()
   const { pathname } = useLocation()
   useEffect(() => trackPro("locked_view", { place: pathname }, { once: true }), [pathname])
   const perks = [
@@ -32,7 +34,7 @@ export default function ProLocked() {
         </span>
         <p className="mt-4 text-xl font-bold md:text-2xl">{L("This is a Pro topic", "এটি Pro টপিক")}</p>
         <p className="mt-1.5 text-sm text-muted-foreground">
-          {L(`The first ${FREE_TOPICS} topics of every subject are free. Pro opens everything:`, `প্রতিটি বিষয়ের প্রথম ${num(FREE_TOPICS)}টি টপিক ফ্রি। Pro নিলে সব খুলে যাবে:`)}
+          {L(`The first topic of every subject is free. Pro opens everything:`, `প্রতিটি বিষয়ের প্রথম টপিক ফ্রি। Pro নিলে সব খুলে যাবে:`)}
         </p>
         <ul className="mt-5 grid w-full gap-2 text-left text-sm">
           {perks.map((perk) => (
@@ -43,7 +45,7 @@ export default function ProLocked() {
           ))}
         </ul>
         <p className="mt-6 text-2xl font-extrabold text-indigo-700 dark:text-indigo-300">
-          {L("Only ৳49 / month", `মাত্র ৳${num(49)} / মাস`)}
+          {L(`Only ৳${price} / month`, `মাত্র ৳${num(price)} / মাস`)}
         </p>
         <Button asChild className="mt-4 h-12 w-full rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-6 text-base font-bold text-white shadow-lg shadow-indigo-500/30 hover:from-indigo-600 hover:to-violet-600 sm:w-auto">
           <Link to="/app/pro" onClick={() => trackPro("locked_click", { place: pathname })}>

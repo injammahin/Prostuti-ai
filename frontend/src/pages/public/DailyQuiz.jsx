@@ -390,7 +390,7 @@ ${autoStartUrl}
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b pb-4">
             <div className="flex items-center justify-center sm:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">
-                <FontAwesomeIcon icon={faWandMagicSparkles} /> {L("100% Free · No Payment Required", "১০০% ফ্রি • কোনো ফি বা সাবস্ক্রিপশন নেই")}
+                <FontAwesomeIcon icon={faWandMagicSparkles} /> {L("Daily quiz · always free", "ডেইলি কুইজ • সবসময় ফ্রি")}
               </span>
             </div>
             <span className="text-xs text-muted-foreground font-medium">
@@ -475,7 +475,7 @@ ${autoStartUrl}
             )}
           </div>
           <p className="mt-3 text-center text-[11px] text-muted-foreground">
-            {L("No credit card or payment ever · 100% free for all students", "কোনো পেমেন্ট বা সাবস্ক্রিপশন নেই • শিক্ষার্থীদের জন্য চিরকাল ফ্রি")}
+            {L("The daily quiz is free for every student", "ডেইলি কুইজ সব শিক্ষার্থীর জন্য ফ্রি")}
           </p>
         </div>
         <ExamRating context="Daily quiz" />

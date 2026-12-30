@@ -61,6 +61,7 @@ import AnnouncementBar from "@/components/AnnouncementBar"
 import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { cn } from "@/lib/utils"
+import { useProPrice } from "@/lib/pro-price"
 
 const groups = [
   {
@@ -304,7 +305,8 @@ function ExamSwitcher({ className }) {
 }
 
 function UserMenu({ showName, portal }) {
-  const { user, logout, t, isGuest, isPro, L, set } = useApp()
+  const { user, logout, t, isGuest, isPro, L, num, set } = useApp()
+  const { price } = useProPrice()
   const nav = useNavigate()
   // Moving to the other portal is saved on the account, so the next sign-in opens it too. Admission needs the HSC group
   // first, so a student without one answers those questions.
@@ -355,7 +357,7 @@ function UserMenu({ showName, portal }) {
         ) : (
           <>
             <DropdownMenuItem className="rounded-lg py-2 font-semibold text-indigo-700 dark:text-indigo-400" onClick={() => nav("/app/pro")}>
-              <FontAwesomeIcon icon={faCrown} fixedWidth /> {isPro ? L("Pro (renew)", "Pro (মেয়াদ বাড়ান)") : L("Get Pro — ৳49", "Pro নিন — ৳৪৯")}
+              <FontAwesomeIcon icon={faCrown} fixedWidth /> {isPro ? L("Pro (renew)", "Pro (মেয়াদ বাড়ান)") : L(`Get Pro — ৳${price}`, `Pro নিন — ৳${num(price)}`)}
             </DropdownMenuItem>
             <DropdownMenuItem className="rounded-lg py-2" onClick={() => nav(portal.settings)}>
               <FontAwesomeIcon icon={faGear} fixedWidth /> {t("settings")}

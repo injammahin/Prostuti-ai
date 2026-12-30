@@ -17,7 +17,7 @@ use Illuminate\Support\Facades\File;
 class BcsTargetController extends Controller
 {
     /** Topics of each subject open to everyone: the first ones in the file, which keeps the page's order. The rest need Pro. */
-    private const FREE_TOPICS = 3;
+    private const FREE_TOPICS = 1;
 
     /**
      * A question asked in several papers with the same options is given once, with the other papers in `also_in`.

@@ -280,7 +280,7 @@ export default function Login({ mode = "login" }) {
         </div>
         <div>
           <h2 className="text-3xl leading-tight font-extrabold">{L("Every govt exam you're preparing for, in one place.", "আপনার সব সরকারি পরীক্ষার প্রস্তুতি, এক জায়গায়।")}</h2>
-          <p className="mt-3 text-white/70">{L("100% free. Not affiliated with BPSC or any ministry.", "১০০% ফ্রি। বিপিএসসি বা কোনো মন্ত্রণালয়ের সঙ্গে যুক্ত নয়।")}</p>
+          <p className="mt-3 text-white/70">{L("Free account. Not affiliated with BPSC or any ministry.", "অ্যাকাউন্ট ফ্রি। বিপিএসসি বা কোনো মন্ত্রণালয়ের সঙ্গে যুক্ত নয়।")}</p>
         </div>
       </aside>
 

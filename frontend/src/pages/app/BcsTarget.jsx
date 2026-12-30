@@ -6,11 +6,12 @@ import { Bar, HeroCard, PageHeader, Ring } from "@/components/shared"
 import { SubjectTile } from "@/components/SubjectIcon"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
-import { FREE_TOPICS, TARGET_SUBJECTS, TARGET_TOPIC_COUNT, doneIn, needsAccount, readTargetDone, saveTargetDone } from "@/lib/bcs-target"
+import { TARGET_SUBJECTS, TARGET_TOPIC_COUNT, doneIn, needsAccount, readTargetDone, saveTargetDone } from "@/lib/bcs-target"
 import { IMPORTANCE_LABEL, importanceOf } from "@/lib/bcs-target-forecast"
 import { hasNotes, targetAccent } from "@/lib/bcs-target-topic"
 import { cn } from "@/lib/utils"
 import { useSeo } from "@/lib/seo"
+import { useProPrice } from "@/lib/pro-price"
 
 const GRID = "grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4 xl:grid-cols-4"
 const CARD =
@@ -124,6 +125,7 @@ function Subjects({ done }) {
 
 function Topics({ subject, done, toggle }) {
   const { L, num, isPro } = useApp()
+  const { price } = useProPrice()
   const accent = targetAccent(subject.slug)
   const count = doneIn(subject, done)
 
@@ -176,8 +178,8 @@ function Topics({ subject, done, toggle }) {
             <FontAwesomeIcon icon={faCrown} />
           </span>
           <span className="min-w-0 flex-1">
-            <span className="block font-bold text-indigo-800 dark:text-indigo-200">{L("Pro: every topic + subject exams — ৳49/month", `Pro: সব টপিক + বিষয়ভিত্তিক পরীক্ষা — ৳${num(39)}/মাস`)}</span>
-            <span className="block text-xs text-muted-foreground">{L(`The first ${FREE_TOPICS} topics are free for everyone.`, `প্রথম ${num(FREE_TOPICS)}টি টপিক সবার জন্য ফ্রি।`)}</span>
+            <span className="block font-bold text-indigo-800 dark:text-indigo-200">{L(`Pro: every topic + subject exams — ৳${price}/month`, `Pro: সব টপিক + বিষয়ভিত্তিক পরীক্ষা — ৳${num(price)}/মাস`)}</span>
+            <span className="block text-xs text-muted-foreground">{L(`The first topic of every subject is free for everyone.`, `প্রতিটি বিষয়ের প্রথম টপিক সবার জন্য ফ্রি।`)}</span>
           </span>
           <FontAwesomeIcon icon={faArrowRight} className="text-indigo-700 dark:text-indigo-300" />
         </Link>

@@ -19,7 +19,7 @@
             <a href="/bcs" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary">বিগত বিসিএস প্রশ্ন ও সমাধান — ফ্রি</a>
             <div class="mt-8 flex items-center gap-4">
                 <div class="flex -space-x-3">@foreach (['bd-1', 'bd-2', 'bd-3', 'bd-4'] as $avatar)<img src="/avatars/{{ $avatar }}.jpg" alt="bd3schools শিক্ষার্থী {{ $loop->iteration }}" width="40" height="40" class="size-10 rounded-full object-cover ring-[3px] ring-white">@endforeach</div>
-                <div class="text-sm"><p class="font-bold">১০০% ফ্রি · বাংলা ও English</p><p class="text-muted-foreground">বিসিএস · এনটিআরসিএ · প্রাইমারি · ব্যাংক</p></div>
+                <div class="text-sm"><p class="font-bold">ফ্রি প্রশ্নব্যাংক · Pro মাত্র ৳{{ \App\Services\Bangla::digits((string) \App\Services\BkashPayments::price()) }}</p><p class="text-muted-foreground">বিসিএস · এনটিআরসিএ · প্রাইমারি · ব্যাংক</p></div>
             </div>
         </div>
         <div class="relative mx-auto w-full max-w-[26.5rem]"><div class="relative grid aspect-square w-full place-items-center"><img src="/illustrations/study-desk.webp" srcset="/illustrations/study-desk-480.webp 480w, /illustrations/study-desk.webp 900w" sizes="(min-width: 448px) 424px, 92vw" alt="বিসিএস ও সরকারি চাকরির পরীক্ষার প্রস্তুতি নিচ্ছেন একজন শিক্ষার্থী" width="900" height="900" decoding="async" fetchpriority="high" class="relative w-full object-contain mix-blend-multiply [filter:brightness(1.04)_contrast(1.06)]"></div></div>

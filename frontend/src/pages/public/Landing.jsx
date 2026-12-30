@@ -37,6 +37,7 @@ import { useSeo } from "@/lib/seo"
 import { bcsPath } from "@/lib/bcs"
 import { syllabusPath } from "@/lib/exam-pages"
 import { faqs, features, steps } from "@/content/landing"
+import { useProPrice } from "@/lib/pro-price"
 
 // In the same order as the texts in content/landing.js
 const featureIcons = [faStopwatch, faBookOpen, faBullhorn, faBuildingColumns, faRoute, faWandMagicSparkles]
@@ -54,6 +55,7 @@ export default function Landing() {
   const nav = useNavigate()
   const { data: paperList } = useApi(() => pastPapersApi.list(), [], { key: "past-papers" })
   const { L, bn, num, fmtDate } = useApp()
+  const { price } = useProPrice()
   const { data: blog } = useApi(() => blogApi.list(), [], { key: "blog" })
   const latestPosts = (blog?.data ?? []).slice(0, 3)
   const readyPapers =(paperList?.papers ?? []).filter((p) => p.questions >= 100).slice(0, 8) // only full papers make a good first impression
@@ -153,7 +155,7 @@ export default function Landing() {
                 ))}
               </div>
               <div className="text-sm">
-                <p className="font-bold">{L("100% free · বাংলা & English", "১০০% ফ্রি · বাংলা ও English")}</p>
+                <p className="font-bold">{L(`Free question bank · Pro ৳${price}`, `ফ্রি প্রশ্নব্যাংক · Pro মাত্র ৳${num(price)}`)}</p>
                 <p className="text-muted-foreground">{L("BCS · NTRCA · Primary · Bank Jobs", "বিসিএস · এনটিআরসিএ · প্রাইমারি · ব্যাংক")}</p>
               </div>
             </div>

@@ -3,13 +3,14 @@ import { Link } from "react-router"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCheck, faCrown, faGift, faXmark } from "@fortawesome/free-solid-svg-icons"
 import { useApp } from "@/lib/app-context"
+import { useProPrice } from "@/lib/pro-price"
 
 const DISMISSED_KEY = "bd3schools:pro-intro-dismissed"
 
 const FREE = [
   ["Question bank and all previous BCS questions", "প্রশ্ন ব্যাংক ও সব বিগত বিসিএস প্রশ্ন"],
   ["Daily quiz, model tests and live exams", "ডেইলি কুইজ, মডেল টেস্ট ও লাইভ পরীক্ষা"],
-  ["First 3 topics of every 52nd BCS Target subject", "৫২তম বিসিএস টার্গেটের প্রতিটি বিষয়ের প্রথম ৩টি টপিক"],
+  ["The first topic of every 52nd BCS Target subject", "৫২তম বিসিএস টার্গেটের প্রতিটি বিষয়ের প্রথম টপিক"],
   ["Job notices, current affairs and study routine", "চাকরির নোটিশ, সাম্প্রতিক বিষয়াবলি ও পড়ার রুটিন"],
 ]
 
@@ -25,7 +26,8 @@ const PRO = [
  * Hidden for Pro students and once closed.
  */
 export default function ProIntroCard() {
-  const { L, isPro } = useApp()
+  const { L, num, isPro } = useApp()
+  const { price } = useProPrice()
   const [hidden, setHidden] = useState(() => {
     try {
       return localStorage.getItem(DISMISSED_KEY) === "1"
@@ -67,7 +69,7 @@ export default function ProIntroCard() {
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#e2136e] via-[#d4115f] to-[#9e0c4a] p-4 text-white">
           <span aria-hidden className="pointer-events-none absolute -top-10 -right-10 size-32 rounded-full bg-white/15 blur-2xl" />
           <p className="mb-2.5 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#c2105e]">
-            <FontAwesomeIcon icon={faCrown} /> {L("Pro · ৳49 / month", "Pro · ৳৪৯ / মাস")}
+            <FontAwesomeIcon icon={faCrown} /> {L(`Pro · ৳${price} / month`, `Pro · ৳${num(price)} / মাস`)}
           </p>
           <ul className="space-y-2">
             {PRO.map(([en, bn]) => (

@@ -8,6 +8,7 @@ import { useApi } from "@/lib/use-api"
 import { reviewsApi, siteApi } from "@/lib/api"
 import { useApp } from "@/lib/app-context"
 import { cn } from "@/lib/utils"
+import { useProPrice } from "@/lib/pro-price"
 
 /** The Pro-user count is shown only from this many up, so a tiny number never puts anyone off. */
 const MIN_USERS = 20
@@ -17,7 +18,6 @@ const FACTS = [
   ["10", "Pro model tests", "টি Pro মডেল টেস্ট"],
   ["200", "questions in each", "প্রশ্ন প্রতিটিতে"],
   ["40+", "BCS papers analysed", "বিসিএসের প্রশ্ন বিশ্লেষণ"],
-  ["৳49", "for 30 days, no auto-renew", "৩০ দিনে, অটো-রিনিউ নেই"],
 ]
 
 /**
@@ -26,6 +26,8 @@ const FACTS = [
  */
 export default function ProReviews() {
   const { L, num, isPro } = useApp()
+  const { price, days } = useProPrice()
+  const facts = [...FACTS, [`৳${price}`, `for ${days} days, no auto-renew`, `${num(days)} দিনে, অটো-রিনিউ নেই`]]
   const { data } = useApi(() => reviewsApi.list("pro"), [], { key: "reviews-pro" })
   const reviews = data?.reviews ?? []
   const users = data?.pro_users ?? 0
@@ -33,7 +35,7 @@ export default function ProReviews() {
   return (
     <section className="space-y-4">
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        {FACTS.map(([n, en, bn]) => (
+        {facts.map(([n, en, bn]) => (
           <div key={en} className="card p-3 text-center">
             <p className="text-xl font-extrabold text-indigo-600 dark:text-indigo-300">{num(n)}</p>
             <p className="bn text-xs text-muted-foreground">{L(en, bn)}</p>

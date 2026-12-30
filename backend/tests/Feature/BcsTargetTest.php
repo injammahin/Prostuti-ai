@@ -56,10 +56,12 @@ class BcsTargetTest extends TestCase
             ->assertJsonPath('questions.1.id', $other->id);
     }
 
-    public function test_the_first_three_topics_of_a_subject_are_open_to_guests(): void
+    public function test_only_the_first_topic_of_a_subject_is_open_to_guests(): void
     {
-        foreach (['modern-writers', 'medieval', 'spelling'] as $topic) {
-            $this->getJson(route('api.v1.bcs-target.show', ['bangla', $topic]))->assertOk();
+        $this->getJson(route('api.v1.bcs-target.show', ['bangla', 'modern-writers']))->assertOk();
+
+        foreach (['medieval', 'spelling'] as $topic) {
+            $this->getJson(route('api.v1.bcs-target.show', ['bangla', $topic]))->assertPaymentRequired();
         }
     }
 

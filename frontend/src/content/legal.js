@@ -36,7 +36,7 @@ const privacy = [
     ["You can clear or block cookies in your browser settings. Clearing site data signs you out and removes saved bookmarks and preferences on that device.", "ব্রাউজারের সেটিংস থেকে কুকি মুছতে বা বন্ধ করতে পারবেন। সাইট ডেটা মুছলে সাইন আউট হয়ে যাবেন এবং ওই ডিভাইসে সংরক্ষিত বুকমার্ক ও পছন্দ মুছে যাবে।"],
   ]],
   ["Advertising", "বিজ্ঞাপন", [
-    ["bd3schools is 100% free. To keep it free, we show ads served by Google AdSense.", "bd3schools সম্পূর্ণ ফ্রি। ফ্রি রাখতে আমরা Google AdSense-এর বিজ্ঞাপন দেখাই।"],
+    ["Most of bd3schools is free; an optional paid Pro plan adds extra 52nd BCS material. To keep the free part free, we show ads served by Google AdSense.", "bd3schools-এর বেশির ভাগ অংশ ফ্রি; ঐচ্ছিক Pro প্ল্যানে ৫২তম বিসিএসের বাড়তি কনটেন্ট পাওয়া যায়। ফ্রি অংশ ফ্রি রাখতে আমরা Google AdSense-এর বিজ্ঞাপন দেখাই।"],
     ["Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites.", "গুগলসহ তৃতীয় পক্ষের বিক্রেতারা এই ও অন্যান্য ওয়েবসাইটে আপনার আগের ভিজিটের ভিত্তিতে বিজ্ঞাপন দেখাতে কুকি ব্যবহার করে।"],
     ["Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.", "বিজ্ঞাপন কুকির মাধ্যমে গুগল ও তার অংশীদাররা এই সাইট এবং/অথবা ইন্টারনেটের অন্যান্য সাইটে আপনার ভিজিটের ভিত্তিতে বিজ্ঞাপন দেখাতে পারে।"],
     ["You can opt out of personalised advertising at Google Ads Settings: https://adssettings.google.com", "ব্যক্তিগতকৃত বিজ্ঞাপন বন্ধ করতে Google Ads Settings দেখুন: https://adssettings.google.com"],
@@ -211,7 +211,7 @@ export const ABOUT = {
     },
   ],
   highlights: [
-    [["100% free", "১০০% ফ্রি"], ["No fee to practise, ever", "অনুশীলনে কোনো ফি নেই"]],
+    [["Free practice", "ফ্রি অনুশীলন"], ["Question bank and past papers, free", "প্রশ্নব্যাংক ও বিগত প্রশ্ন ফ্রি"]],
     [["10th–50th BCS", "১০ম–৫০তম বিসিএস"], ["Previous questions solved", "বিগত প্রশ্নের সমাধান"]],
     [["Every Sunday", "প্রতি রবিবার"], ["New current affairs", "নতুন সাম্প্রতিক বিষয়াবলি"]],
     [["বাংলা + English", "বাংলা + English"], ["Use it in either language", "যেকোনো ভাষায় ব্যবহার"]],

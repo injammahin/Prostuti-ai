@@ -189,7 +189,7 @@ export const TARGET_SUBJECTS = [
 ].map((s) => ({ ...s, topics: s.topics.map(([id, name, nameBn, icon, marks]) => ({ id, name, nameBn, icon, marks })) }))
 
 /** Topics of each subject open to everyone; the rest need Pro. The API has the same limit. */
-export const FREE_TOPICS = 3
+export const FREE_TOPICS = 1
 
 export const needsAccount = (subject, topicId) => subject.topics.findIndex((t) => t.id === topicId) >= FREE_TOPICS
 

@@ -41,6 +41,7 @@ import { examOfTest, testsForExam } from "@/lib/exam-tests"
 import { examName } from "@/lib/format"
 import { cn } from "@/lib/utils"
 import { trackPro } from "@/lib/pro-track"
+import { useProPrice } from "@/lib/pro-price"
 
 const iconMap = {
   "bcs-general": faLandmark,
@@ -55,6 +56,7 @@ const iconMap = {
 /** The 10 Pro model tests (52nd special BCS), shown above everything else. */
 function ProTests({ tests }) {
   const { L, num, isPro } = useApp()
+  const { price } = useProPrice()
   if (tests.length === 0) return null
 
   return (
@@ -78,7 +80,7 @@ function ProTests({ tests }) {
         {!isPro && (
           <Button asChild className="h-11 shrink-0 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 px-5 font-bold text-white shadow-md shadow-indigo-500/25 hover:from-indigo-600 hover:to-violet-600">
             <Link to="/app/pro" onClick={() => trackPro("model_test_pro_click", { place: "unlock-all" })}>
-              <FontAwesomeIcon icon={faCrown} /> {L("Unlock all — ৳49", `সব খুলুন — ৳${num(49)}`)}
+              <FontAwesomeIcon icon={faCrown} /> {L(`Unlock all — ৳${price}`, `সব খুলুন — ৳${num(price)}`)}
             </Link>
           </Button>
         )}

@@ -10,6 +10,8 @@ use Filament\Widgets\Widget;
 
 class SystemStatus extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 7;
 
     protected string $view = 'filament.widgets.system-status';

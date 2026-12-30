@@ -11,6 +11,8 @@ use Filament\Widgets\TableWidget;
 
 class NewestStudents extends TableWidget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 10;
 
     protected static ?string $heading = 'Newest students';

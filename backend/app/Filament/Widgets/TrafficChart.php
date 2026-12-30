@@ -11,6 +11,8 @@ use Filament\Widgets\ChartWidget;
 
 class TrafficChart extends ChartWidget
 {
+    protected ?string $pollingInterval = null;
+
     use CountsPerDay;
 
     protected static ?int $sort = 3;

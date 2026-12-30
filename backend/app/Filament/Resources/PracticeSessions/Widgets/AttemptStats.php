@@ -9,7 +9,7 @@ use Filament\Widgets\StatsOverviewWidget\Stat;
 
 class AttemptStats extends StatsOverviewWidget
 {
-    protected ?string $pollingInterval = '30s';
+    protected ?string $pollingInterval = null;
 
     /**
      * @return array<Stat>

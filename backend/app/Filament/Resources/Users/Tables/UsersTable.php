@@ -31,6 +31,8 @@ class UsersTable
             ->modifyQueryUsing(fn (Builder $query): Builder => $query->withMax(['tokens' => fn (Builder $tokens): Builder => $tokens->where('name', 'web')], 'last_used_at'))
             ->defaultSort('created_at', 'desc')
             ->paginated([10, 25, 50, 100, 'all'])
+            ->defaultPaginationPageOption(10)
+            ->persistRecordsPerPageInSession(false)
             ->columns([
                 TextColumn::make('name')
                     ->searchable()

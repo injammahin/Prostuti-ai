@@ -11,6 +11,8 @@ use Illuminate\Support\Facades\Cache;
 /** Visitors of each part of the website, beside the same number of days before: which parts grow and which shrink. */
 class SectionTrafficChart extends ChartWidget
 {
+    protected ?string $pollingInterval = null;
+
     /** @var array<string, list<string>> section => what its addresses look like; the first match counts */
     public const SECTIONS = [
         'Study abroad' => ['/study-abroad%'],

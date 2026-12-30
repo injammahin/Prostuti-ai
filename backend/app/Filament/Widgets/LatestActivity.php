@@ -18,7 +18,7 @@ class LatestActivity extends TableWidget
 
     protected static ?string $heading = 'Live activity';
 
-    protected ?string $pollingInterval = '10s';
+    protected ?string $pollingInterval = null;
 
     public function table(Table $table): Table
     {

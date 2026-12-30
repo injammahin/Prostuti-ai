@@ -20,6 +20,8 @@ use Illuminate\Support\Facades\Cache;
 /** What visitors tell the admin to fix: pages they leave, pages they call unhelpful, searches that find nothing. */
 class ImproveNext extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 8;
 
     protected int|string|array $columnSpan = 'full';

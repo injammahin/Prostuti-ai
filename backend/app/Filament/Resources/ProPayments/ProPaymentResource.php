@@ -55,7 +55,7 @@ class ProPaymentResource extends Resource
     {
         return $table
             ->defaultSort('created_at', 'desc')
-            ->poll('30s')
+            ->poll('60s')
             ->modifyQueryUsing(fn (Builder $query) => $query->with(['user', 'sms']))
             ->columns([
                 TextColumn::make('created_at')

@@ -8,6 +8,8 @@ use Illuminate\Support\Facades\DB;
 
 class AttemptsByExamChart extends ChartWidget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 4;
 
     protected ?string $heading = 'Practice sessions by exam';

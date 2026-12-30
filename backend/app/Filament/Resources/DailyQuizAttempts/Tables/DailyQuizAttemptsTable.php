@@ -20,7 +20,6 @@ class DailyQuizAttemptsTable
     {
         return $table
             ->defaultSort('created_at', 'desc')
-            ->poll('15s')
             ->modifyQueryUsing(fn (Builder $query): Builder => $query
                 ->with('user')
                 ->select('daily_quiz_attempts.*')

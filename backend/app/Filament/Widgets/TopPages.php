@@ -9,6 +9,8 @@ use Illuminate\Support\Facades\DB;
 
 class TopPages extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 11;
 
     protected int|string|array $columnSpan = 'full';

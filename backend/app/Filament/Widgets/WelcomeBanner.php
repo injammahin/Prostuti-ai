@@ -12,6 +12,8 @@ use Filament\Widgets\Widget;
 
 class WelcomeBanner extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 0;
 
     protected int|string|array $columnSpan = 'full';

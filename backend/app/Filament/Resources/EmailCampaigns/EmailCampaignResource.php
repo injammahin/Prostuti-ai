@@ -36,7 +36,7 @@ class EmailCampaignResource extends Resource
     {
         return $table
             ->defaultSort('created_at', 'desc')
-            ->poll('10s')
+            ->poll('15s')
             ->columns([
                 TextColumn::make('created_at')->label('Sent')->dateTime('j M Y, g:i a')->sortable(),
                 TextColumn::make('subject')->wrap()->searchable()

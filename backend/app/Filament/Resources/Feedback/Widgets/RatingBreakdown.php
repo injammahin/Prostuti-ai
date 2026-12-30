@@ -8,6 +8,8 @@ use Filament\Widgets\ChartWidget;
 /** How many 1–5 star reviews the site and the exams got. */
 class RatingBreakdown extends ChartWidget
 {
+    protected ?string $pollingInterval = null;
+
     protected ?string $heading = 'Ratings by stars';
 
     protected ?string $maxHeight = '220px';

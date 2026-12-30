@@ -28,7 +28,6 @@ class FeedbackTable
     {
         return $table
             ->defaultSort('created_at', 'desc')
-            ->poll('60s')
             ->modifyQueryUsing(fn (Builder $query) => $query->with('user'))
             ->recordClasses(fn (Feedback $record): ?string => $record->status === 'new' && $record->message ? 'bg-primary-50/60 dark:bg-white/5' : null)
             ->columns([

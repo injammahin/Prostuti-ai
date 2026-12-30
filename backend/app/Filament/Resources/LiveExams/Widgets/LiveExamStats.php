@@ -13,7 +13,7 @@ use Illuminate\Support\Str;
 
 class LiveExamStats extends StatsOverviewWidget
 {
-    protected ?string $pollingInterval = '30s';
+    protected ?string $pollingInterval = null;
 
     /** Two per row on phones instead of four tall stacked cards. */
     protected int|array|null $columns = ['default' => 2, 'lg' => 4];

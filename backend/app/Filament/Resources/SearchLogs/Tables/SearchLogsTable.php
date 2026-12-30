@@ -14,8 +14,8 @@ class SearchLogsTable
     public static function configure(Table $table): Table
     {
         return $table
+            ->deferLoading()
             ->defaultSort('created_at', 'desc')
-            ->poll('30s')
             ->modifyQueryUsing(fn (Builder $query) => $query->with('user'))
             ->columns([
                 TextColumn::make('created_at')

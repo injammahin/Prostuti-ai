@@ -13,6 +13,8 @@ use Illuminate\Support\Facades\DB;
 /** How far visitors of the last 30 days get: the biggest drop is the first thing to improve. */
 class VisitorJourney extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     protected static ?int $sort = 6;
 
     protected string $view = 'filament.widgets.visitor-journey';

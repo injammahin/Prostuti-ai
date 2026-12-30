@@ -12,6 +12,8 @@ use Filament\Widgets\Widget;
 
 class KeyFigures extends Widget
 {
+    protected ?string $pollingInterval = null;
+
     use CountsPerDay;
 
     protected static ?int $sort = 2;

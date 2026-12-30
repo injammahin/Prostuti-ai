@@ -77,7 +77,7 @@ const groups = [
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
       { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true, badge: ["New", "নতুন"] },
       { to: "/app/bcs-target/plan", key: "studyPlan", icon: faCalendarCheck, badge: ["New", "নতুন"] },
-      { to: "/app/repeated-questions", key: "repeated", icon: faRepeat, badge: ["Pro", "Pro"] },
+      { to: "/app/repeated-questions", key: "repeated", icon: faRepeat, badge: ["Pro", "Pro"], proBadge: true },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
@@ -156,8 +156,10 @@ function navLabel(itemKey, t, mainExam, L) {
   return t("n_" + itemKey)
 }
 
-function SideLink({ item, t, collapsed, tooltip = true }) {
-  const { isGuest, L, mainExam } = useApp()
+function SideLink({ item: rawItem, t, collapsed, tooltip = true }) {
+  const { isGuest, isPro, L, mainExam } = useApp()
+  // A "Pro" badge sells the page; a Pro student already has it.
+  const item = rawItem.proBadge && isPro ? { ...rawItem, badge: null } : rawItem
   const label = navLabel(item.label ?? item.key, t, mainExam, L)
   const hint = item.hint ? L(...item.hint) : t("h_" + item.key)
   if (item.comingSoon) {

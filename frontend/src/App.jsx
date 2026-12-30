@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useRef } from "react"
-import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from "react-router"
+import { BrowserRouter, Link, Navigate, Route, Routes, useLocation, useNavigate } from "react-router"
 import { authApi, BACKEND_URL, blogApi, landingSource, modelTestsApi, pastPapersApi, siteApi, tokenStore } from "@/lib/api"
 import { prefetchApi } from "@/lib/use-api"
 import { useNoIndex } from "@/lib/seo"
@@ -147,11 +147,30 @@ function Loader() {
 }
 
 /** Pages that need a real account — guests are sent to login and brought back afterwards. */
+/**
+ * A page that keeps the student's own data (plan, progress, notebook…). A guest stays on the site and sees why a free
+ * account is needed, with the way in; they are not thrown out to the login page.
+ */
 function MembersOnly({ children }) {
-  const { isGuest } = useApp()
+  const { isGuest, L } = useApp()
   const loc = useLocation()
-  if (isGuest) return <Navigate to="/login" replace state={{ from: loc.pathname }} />
-  return children
+  if (!isGuest) return children
+  return (
+    <div className="card mx-auto mt-6 max-w-md p-6 text-center">
+      <p className="bn text-lg font-bold">{L("This part saves your own progress", "এই অংশে আপনার নিজের অগ্রগতি সংরক্ষিত থাকে")}</p>
+      <p className="bn mt-2 text-sm text-muted-foreground">
+        {L("Make a free account in 10 seconds with Google to use it. Everything else stays open as a guest.", "ব্যবহার করতে Google দিয়ে ১০ সেকেন্ডে ফ্রি অ্যাকাউন্ট খুলুন। বাকি সবকিছু গেস্ট হিসেবেই খোলা থাকবে।")}
+      </p>
+      <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:justify-center">
+        <Link to="/login" state={{ from: loc.pathname }} className="inline-flex h-11 items-center justify-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">
+          {L("Free account", "ফ্রি অ্যাকাউন্ট খুলুন")}
+        </Link>
+        <Link to="/app" className="inline-flex h-11 items-center justify-center rounded-full border px-6 font-semibold">
+          {L("Keep exploring", "ঘুরে দেখুন")}
+        </Link>
+      </div>
+    </div>
+  )
 }
 
 /**
@@ -241,6 +260,19 @@ function RequireAuth({ children }) {
   const { user } = useApp()
   const loc = useLocation()
   if (!user) return <Navigate to="/login" replace state={{ from: loc.pathname }} />
+  return children
+}
+
+/**
+ * The portals (/app, /uni): a visitor who opens any link into them (announcement bar, Pro banner, blog link) is
+ * let in as a guest at once instead of being sent to the login page. Pages that need an account ask for one inside.
+ */
+function GuestWelcome({ children }) {
+  const { user, loginGuest } = useApp()
+  useEffect(() => {
+    if (!user) loginGuest()
+  }, [user, loginGuest])
+  if (!user) return <Loader />
   return children
 }
 
@@ -363,7 +395,7 @@ function AppRoutes() {
         <Route path="signup" element={<Login mode="signup" />} />
         <Route path="onboarding" element={<RequireAuth><Onboarding /></RequireAuth>} />
 
-        <Route path="app" element={<RequireAuth><AppLayout /></RequireAuth>}>
+        <Route path="app" element={<GuestWelcome><AppLayout /></GuestWelcome>}>
           <Route index element={<JobHome />} />
           <Route path="question-bank" element={<QuestionBank />} />
           <Route path="flashcards" element={<Flashcards />} />
@@ -407,7 +439,7 @@ function AppRoutes() {
         </Route>
 
         {/* The admission portal for public university admission students: same frame, its own pages. */}
-        <Route path="uni" element={<RequireAuth><UniLayout /></RequireAuth>}>
+        <Route path="uni" element={<GuestWelcome><UniLayout /></GuestWelcome>}>
           <Route index element={<UniHome />} />
           <Route path="subjects" element={<UniSubjects />} />
           <Route path="model-tests" element={<UniModelTests />} />

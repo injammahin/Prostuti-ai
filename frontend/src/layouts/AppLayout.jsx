@@ -74,12 +74,12 @@ const groups = [
       { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
       { to: "/app/flashcards", key: "flashcards", icon: faBolt },
       { to: "/app/practice", key: "practice", icon: faListCheck },
-      { to: "/app/model-test", key: "tests", icon: faStopwatch, badge: ["20 tests", "২০টি"] },
+      { to: "/app/model-test", key: "tests", icon: faStopwatch, pro: true },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },
       { to: "/app/bcs-papers", key: "papers", icon: faFileLines },
-      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true, badge: ["New", "নতুন"] },
-      { to: "/app/bcs-target/plan", key: "studyPlan", icon: faCalendarCheck, badge: ["New", "নতুন"] },
-      { to: "/app/repeated-questions", key: "repeated", icon: faRepeat, badge: ["Pro", "Pro"], proBadge: true },
+      { to: "/app/bcs-target", key: "bcsTarget", icon: faBullseye, highlight: true, pro: true },
+      { to: "/app/bcs-target/plan", key: "studyPlan", icon: faCalendarCheck, pro: true },
+      { to: "/app/repeated-questions", key: "repeated", icon: faRepeat, pro: true },
       { to: "/app/notebook", key: "notebook", icon: faBook, locked: true },
       { to: "/app/notices", key: "notices", icon: faBullhorn },
       { to: "/app/current-affairs", key: "currentAffairs", icon: faEarthAsia },
@@ -158,10 +158,10 @@ function navLabel(itemKey, t, mainExam, L) {
   return t("n_" + itemKey)
 }
 
-function SideLink({ item: rawItem, t, collapsed, tooltip = true }) {
+function SideLink({ item, t, collapsed, tooltip = true }) {
   const { isGuest, isPro, L, mainExam } = useApp()
-  // A "Pro" badge sells the page; a Pro student already has it.
-  const item = rawItem.proBadge && isPro ? { ...rawItem, badge: null } : rawItem
+  // The crown "Pro" pill sells the page; a Pro student already has it, so it is hidden for them.
+  const proPill = item.pro && !isPro
   const label = navLabel(item.label ?? item.key, t, mainExam, L)
   const hint = item.hint ? L(...item.hint) : t("h_" + item.key)
   if (item.comingSoon) {
@@ -257,6 +257,12 @@ function SideLink({ item: rawItem, t, collapsed, tooltip = true }) {
         </span>
       )}
       {item.badge && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-rose-500 transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
+      {proPill && (
+        <span className={cn("inline-flex shrink-0 items-center gap-1 rounded-full bg-neutral-900 px-2 py-0.5 text-[10px] leading-4 font-bold text-white transition-opacity duration-200 dark:bg-black dark:ring-1 dark:ring-white/15", collapsed && "opacity-0")}>
+          <FontAwesomeIcon icon={faCrown} className="text-[0.65rem] text-amber-400" />
+          Pro
+        </span>
+      )}
       {item.soon && <Pill className={cn("text-[0.6rem] transition-opacity duration-200", collapsed && "opacity-0")}>{L("Soon", "শীঘ্রই")}</Pill>}
       {item.soon && <span className={cn("absolute top-2 left-8 size-1.5 rounded-full bg-warning transition-opacity", collapsed ? "opacity-100" : "opacity-0")} />}
     </NavLink>

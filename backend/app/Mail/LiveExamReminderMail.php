@@ -34,8 +34,9 @@ class LiveExamReminderMail extends Mailable
             view: 'emails.live-exam-reminder',
             with: [
                 'appUrl' => $appUrl,
-                'examUrl' => "{$appUrl}/live-exam/{$this->exam->slug}",
-                'startsDhaka' => $this->exam->starts_at->copy()->timezone('Asia/Dhaka')->format('l, d M Y · g:i A') . ' (BD Time)',
+                // The personal link: a visitor who registered without an account joins from any phone with it.
+                'examUrl' => "{$appUrl}/live-exam/{$this->exam->slug}?token={$this->registration->token}",
+                'startsDhaka' => $this->exam->starts_at->copy()->timezone('Asia/Dhaka')->format('l, d M Y · g:i A').' (BD Time)',
             ],
         );
     }

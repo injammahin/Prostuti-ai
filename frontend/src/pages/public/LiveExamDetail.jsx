@@ -52,11 +52,14 @@ export default function LiveExamDetail() {
   const { L, num, user, isGuest } = useApp()
   const storageKey = `bd3schools:live-token:${slug}`
 
+  // The reminder email's link carries the visitor's own token (?token=…): keep it, so any phone can join.
   const [token, setToken] = useState(() => {
+    const fromLink = new URLSearchParams(window.location.search).get("token") || ""
     try {
-      return localStorage.getItem(storageKey) || ""
+      if (fromLink) localStorage.setItem(storageKey, fromLink)
+      return fromLink || localStorage.getItem(storageKey) || ""
     } catch {
-      return ""
+      return fromLink
     }
   })
   const [exam, setExam] = useState(null)
@@ -162,7 +165,7 @@ export default function LiveExamDetail() {
           localStorage.setItem(storageKey, tok)
         } catch {}
       }
-      // The pop-up switches to its success screen (the server has emailed the confirmation).
+      // The pop-up switches to its success screen (the reminder email comes 1 hour before the start).
       setRegDone({ email: res.registration?.email || email.trim(), already: Boolean(res.already_registered) })
       setDialogOpen(true)
       await loadExam()
@@ -535,8 +538,8 @@ export default function LiveExamDetail() {
             <p className="font-bold text-success-ink">{L("Your seat is booked", "আপনার আসন নিশ্চিত")}</p>
             <p className="mt-0.5 text-muted-foreground">
               {L(
-                `Confirmation sent to ${exam.my_registration.email}. We'll email you a reminder 1 hour before it starts.`,
-                `${exam.my_registration.email} ঠিকানায় কনফার্মেশন পাঠানো হয়েছে। শুরুর ১ ঘণ্টা আগে রিমাইন্ডার ইমেইল পাবেন।`
+                `Registered with ${exam.my_registration.email}. We'll email you a reminder with your exam link 1 hour before it starts.`,
+                `${exam.my_registration.email} দিয়ে রেজিস্টার করা হয়েছে। শুরুর ১ ঘণ্টা আগে পরীক্ষার লিংকসহ রিমাইন্ডার ইমেইল পাবেন।`
               )}
             </p>
           </div>
@@ -548,7 +551,7 @@ export default function LiveExamDetail() {
         <h2 className="mb-3 text-[1.05rem] font-bold">{L("How it works", "কীভাবে কাজ করে")}</h2>
         <ol className="grid gap-2.5 sm:grid-cols-3">
           {[
-            [faCircleCheck, L("Register free", "ফ্রি রেজিস্টার করুন"), L("Name and email. A confirmation email arrives at once.", "নাম ও ইমেইল দিন। সাথে সাথে কনফার্মেশন ইমেইল।")],
+            [faCircleCheck, L("Register free", "ফ্রি রেজিস্টার করুন"), L("Just your name and email, in one step.", "শুধু নাম ও ইমেইল, এক ধাপেই।")],
             [faBell, L("Get a reminder", "রিমাইন্ডার পান"), L("We email you 1 hour before the exam starts.", "পরীক্ষার ১ ঘণ্টা আগে ইমেইলে মনে করিয়ে দেওয়া হবে।")],
             [faTrophy, L("Get your national rank", "জাতীয় র‍্যাংক জানুন"), L("Score at once, merit list and solutions after the exam.", "জমা দিলেই স্কোর, পরীক্ষা শেষে মেধাক্রম ও সমাধান।")],
           ].map(([icon, head, text], i) => (

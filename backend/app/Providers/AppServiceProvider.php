@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use App\Http\Responses\AdminLogoutResponse;
+use App\Mail\DailyQuotaTransport;
 use App\Models\AdmissionInstitution;
 use App\Models\AdmissionQuestionSet;
 use App\Models\AdmissionUnit;
@@ -20,6 +21,7 @@ use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Database\Events\MigrationsEnded;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Event;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
@@ -37,9 +39,28 @@ class AppServiceProvider extends ServiceProvider
     /**
      * Bootstrap any application services.
      */
+    /**
+     * The "brevo" mailer: free accounts in turn by their daily limit. An account without a login is left out, so it
+     * works with only the first account set.
+     */
+    private function configureMailAccounts(): void
+    {
+        Mail::extend('daily-quota', function (array $config): DailyQuotaTransport {
+            $transports = [];
+            foreach ($config['mailers'] ?? [] as $name) {
+                if (filled(config("mail.mailers.{$name}.username"))) {
+                    $transports[$name] = Mail::mailer($name)->getSymfonyTransport();
+                }
+            }
+
+            return new DailyQuotaTransport($transports, (int) ($config['daily_limit'] ?? 295));
+        });
+    }
+
     public function boot(): void
     {
         $this->configureAuthRateLimits();
+        $this->configureMailAccounts();
         $this->refreshPublicPages();
 
         // A deploy that runs "php artisan optimize" (or optimize:clear) also empties the page cache.

@@ -2,6 +2,12 @@
 
 return [
 
+    // Live exam emails: only the 1-hour reminder by default, to stay inside the free mail accounts' daily limits.
+    'live_exam' => [
+        'confirmation_email' => (bool) env('LIVE_EXAM_CONFIRMATION_EMAIL', false),
+        'result_email' => (bool) env('LIVE_EXAM_RESULT_EMAIL', false),
+    ],
+
     /*
     |--------------------------------------------------------------------------
     | Third Party Services

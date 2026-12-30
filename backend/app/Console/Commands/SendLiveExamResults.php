@@ -16,6 +16,11 @@ class SendLiveExamResults extends Command
 
     public function handle(): int
     {
+        // Off by default (services.live_exam.result_email): the rank is on the site at 9:30 pm.
+        if (! config('services.live_exam.result_email')) {
+            return self::SUCCESS;
+        }
+
         $exams = LiveExam::query()
             ->published()
             ->whereNull('results_sent_at')

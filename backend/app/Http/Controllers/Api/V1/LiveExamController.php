@@ -135,8 +135,11 @@ class LiveExamController extends Controller
         ]);
 
         try {
-            Mail::to($registration->email)->send(new LiveExamConfirmationMail($exam, $registration));
-            $registration->forceFill(['confirmation_sent_at' => now()])->save();
+            // Off by default (services.live_exam.confirmation_email): only the 1-hour reminder is emailed.
+            if (config('services.live_exam.confirmation_email')) {
+                Mail::to($registration->email)->send(new LiveExamConfirmationMail($exam, $registration));
+                $registration->forceFill(['confirmation_sent_at' => now()])->save();
+            }
         } catch (\Throwable $e) {
             Log::warning('Failed sending live exam confirmation email: '.$e->getMessage(), [
                 'live_exam_id' => $exam->id,
@@ -152,7 +155,7 @@ class LiveExamController extends Controller
                 'token' => $registration->token,
                 'registered_at' => $registration->registered_at?->toIso8601String(),
             ],
-            'message' => 'Registration confirmed! Check your email for the exam details.',
+            'message' => 'Registration confirmed! We will email you a reminder 1 hour before the exam.',
         ], 201);
     }
 

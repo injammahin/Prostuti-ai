@@ -49,6 +49,25 @@ return [
             'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
         ],
 
+        // The second Brevo account: the same server and port as the first unless set.
+        'smtp2' => [
+            'transport' => 'smtp',
+            'scheme' => env('MAIL2_SCHEME', env('MAIL_SCHEME')),
+            'host' => env('MAIL2_HOST', env('MAIL_HOST', 'smtp-relay.brevo.com')),
+            'port' => env('MAIL2_PORT', env('MAIL_PORT', 587)),
+            'username' => env('MAIL2_USERNAME'),
+            'password' => env('MAIL2_PASSWORD'),
+            'timeout' => null,
+            'local_domain' => env('MAIL_EHLO_DOMAIN', parse_url((string) env('APP_URL', 'http://localhost'), PHP_URL_HOST)),
+        ],
+
+        // MAIL_MAILER=brevo: the accounts below in turn, each up to MAIL_DAILY_LIMIT emails a day (see DailyQuotaTransport).
+        'brevo' => [
+            'transport' => 'daily-quota',
+            'mailers' => ['smtp', 'smtp2'],
+            'daily_limit' => (int) env('MAIL_DAILY_LIMIT', 295),
+        ],
+
         'ses' => [
             'transport' => 'ses',
         ],

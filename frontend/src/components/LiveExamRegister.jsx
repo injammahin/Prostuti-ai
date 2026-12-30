@@ -7,7 +7,7 @@ import { Label } from "@/components/ui/label"
 import { useApp } from "@/lib/app-context"
 
 /**
- * The live exam registration pop-up: a short form, then a success screen (the confirmation email is sent by the server).
+ * The live exam registration pop-up: a short form, then a success screen (the reminder email is sent by the server).
  * `done` is { email, already } once registered.
  */
 export function LiveExamRegisterDialog({ open, onOpenChange, examTitle, startsText, form, setForm, busy, onSubmit, done, onShare }) {
@@ -35,12 +35,12 @@ export function LiveExamRegisterDialog({ open, onOpenChange, examTitle, startsTe
               <li className="flex items-start gap-3">
                 <FontAwesomeIcon icon={faEnvelopeCircleCheck} className="mt-0.5 text-success" />
                 <span>
-                  {L("Confirmation email sent to", "কনফার্মেশন ইমেইল পাঠানো হয়েছে")} <b className="break-all">{done.email}</b>
+                  {L("Registered with", "রেজিস্টার করা ইমেইল:")} <b className="break-all">{done.email}</b>
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <FontAwesomeIcon icon={faBell} className="mt-0.5 text-primary" />
-                <span>{L(`Reminder email 1 hour before the exam (${startsText}).`, `পরীক্ষার ১ ঘণ্টা আগে রিমাইন্ডার ইমেইল (${startsText})।`)}</span>
+                <span>{L(`A reminder email with your exam link 1 hour before (${startsText}).`, `পরীক্ষার ১ ঘণ্টা আগে পরীক্ষার লিংকসহ রিমাইন্ডার ইমেইল (${startsText})।`)}</span>
               </li>
               <li className="flex items-start gap-3">
                 <FontAwesomeIcon icon={faTrophy} className="mt-0.5 text-amber-500" />
@@ -63,7 +63,7 @@ export function LiveExamRegisterDialog({ open, onOpenChange, examTitle, startsTe
             <div>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-success/12 px-2.5 py-0.5 text-xs font-bold text-success-ink">{L("Free registration", "ফ্রি রেজিস্ট্রেশন")}</span>
               <DialogTitle className="mt-2 text-lg leading-snug font-bold">{examTitle}</DialogTitle>
-              <DialogDescription className="mt-1 text-sm">{L(`Starts ${startsText}. We'll email you a confirmation now and a reminder before it starts.`, `শুরু ${startsText}। এখনই কনফার্মেশন ও শুরুর আগে রিমাইন্ডার ইমেইল পাবেন।`)}</DialogDescription>
+              <DialogDescription className="mt-1 text-sm">{L(`Starts ${startsText}. We'll email you a reminder with your exam link 1 hour before.`, `শুরু ${startsText}। শুরুর ১ ঘণ্টা আগে পরীক্ষার লিংকসহ রিমাইন্ডার ইমেইল পাবেন।`)}</DialogDescription>
             </div>
 
             <div className="space-y-1.5">

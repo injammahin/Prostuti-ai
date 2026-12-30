@@ -146,8 +146,8 @@ export default function LiveExamRank() {
       {!published && (
         <div className="rounded-2xl border border-indigo-500/30 bg-indigo-500/10 p-5 text-sm">
           {L(
-            "National ranks are published 30 minutes after the exam ends. Please check back shortly or wait for your result email.",
-            "পরীক্ষা শেষের ৩০ মিনিট পর জাতীয় র‍্যাংক প্রকাশিত হয়। অনুগ্রহ করে একটু পর আবার দেখুন অথবা ইমেইলের জন্য অপেক্ষা করুন।"
+            "Ranks appear here as soon as the results are published. Please check back shortly.",
+            "ফলাফল প্রকাশ হলেই এখানে মেধাক্রম দেখা যাবে। অনুগ্রহ করে একটু পর আবার দেখুন।"
           )}
         </div>
       )}

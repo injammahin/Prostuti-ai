@@ -5,6 +5,7 @@ namespace App\Models;
 use App\Observers\IndexNowObserver;
 use App\Observers\NoticePushObserver;
 use App\Services\Bangla;
+use App\Services\PublicPage;
 use Database\Factories\NoticeFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\ObservedBy;
@@ -239,11 +240,26 @@ class Notice extends Model
     {
         if ($this->isCircular()) {
             $total = $this->totalVacancies();
+            $rest = ' নিয়োগ বিজ্ঞপ্তি '.Bangla::digits($this->year()).($total ? ': '.Bangla::digits($total).'টি পদ' : '');
 
-            return ($this->org_bn ?: $this->org).' নিয়োগ বিজ্ঞপ্তি '.Bangla::digits($this->year()).($total ? ': '.Bangla::digits($total).'টি পদ' : '');
+            return $this->shortOrgName(mb_strlen($rest)).$rest;
         }
 
         return $this->title_bn ?: $this->title;
+    }
+
+    /**
+     * The organisation's Bangla name, shortened when the whole title would not fit in a search result: a name in
+     * brackets ("… কার্যক্রম (ইসলামিক ফাউন্ডেশন)") is the one people search, an abbreviation ("(জিএসবি)") is dropped.
+     */
+    private function shortOrgName(int $room): string
+    {
+        $name = (string) ($this->org_bn ?: $this->org);
+        if (mb_strlen($name) + $room <= PublicPage::TITLE_LENGTH || ! preg_match('/^(.+?)\s*\((.+)\)\s*$/u', $name, $parts)) {
+            return $name;
+        }
+
+        return str_contains(trim($parts[2]), ' ') ? trim($parts[2]) : trim($parts[1]);
     }
 
     /** At most this many posts of one circular are described for job search. */

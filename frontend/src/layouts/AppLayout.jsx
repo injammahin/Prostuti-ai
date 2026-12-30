@@ -63,6 +63,8 @@ import StickyAiChat from "@/components/StickyAiChat"
 import { PageLoader } from "@/components/Loaders"
 import { cn } from "@/lib/utils"
 import { useProPrice } from "@/lib/pro-price"
+import LiveExamPopup from "@/components/LiveExamPopup"
+import { useLiveQuietTime } from "@/lib/live-window"
 
 const groups = [
   {
@@ -615,6 +617,7 @@ export function PortalLayout({ portal }) {
 
 function AppFrame({ portal }) {
   const { t, isGuest, set, mainExam, sidebarCollapsed: collapsed, L, fmtDate } = useApp()
+  const liveQuiet = useLiveQuietTime()
   const [drawer, setDrawer] = useState(false)
   const { pathname } = useLocation()
   const { home, groups, tabs, moreItems, titles, Switcher } = portal
@@ -760,10 +763,17 @@ function AppFrame({ portal }) {
       {!immersive && (
         <>
           <FeedbackButton className="bottom-20 md:bottom-4" />
-          <ReviewPopup />
-          <FeaturePopup />
-          <ProPopup />
-          <PushPrompt />
+          {/* Friday 7:30–8:45 pm the live test popup is the only one. */}
+          {liveQuiet ? (
+            <LiveExamPopup />
+          ) : (
+            <>
+              <ReviewPopup />
+              <FeaturePopup />
+              <ProPopup />
+              <PushPrompt />
+            </>
+          )}
         </>
       )}
 

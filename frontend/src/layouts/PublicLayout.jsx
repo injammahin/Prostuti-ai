@@ -17,6 +17,8 @@ import { useLazy } from "@/components/use-lazy"
 import { firstPageDone, firstPageWaiting, pageAddress, serverPage } from "@/lib/server-page"
 import { CONTACT_EMAIL, FACEBOOK_URL } from "@/lib/site"
 import { cn } from "@/lib/utils"
+import LiveExamPopup from "@/components/LiveExamPopup"
+import { useLiveQuietTime } from "@/lib/live-window"
 
 const ProPopup = lazy(() => import("@/components/ProPopup"))
 
@@ -118,6 +120,7 @@ export function FirstPage() {
 
 export default function PublicLayout() {
   const { t, L, num, user, isGuest } = useApp()
+  const liveQuiet = useLiveQuietTime()
   const [open, setOpen] = useState(false)
   const MobileMenu = useLazy(loadMenu, open, () => setOpen(false))
   const [scrolled, setScrolled] = useState(false)
@@ -190,12 +193,19 @@ export default function PublicLayout() {
         <Suspense fallback={null}><GuestNewsletter className="mt-12" /></Suspense>
         <AdSlot key={`${pathname}-end`} />
       </main>
-      <Suspense fallback={null}><GoogleOneTap /></Suspense>
-      <Suspense fallback={null}><ProPopup /></Suspense>
+      {/* Friday 7:30–8:45 pm the live test popup is the only one. */}
+      {liveQuiet ? (
+        <LiveExamPopup />
+      ) : (
+        <>
+          <Suspense fallback={null}><GoogleOneTap /></Suspense>
+          <Suspense fallback={null}><ProPopup /></Suspense>
+          <ReviewPopup />
+          <PushPrompt />
+          <InstallBanner />
+        </>
+      )}
       <FeedbackButton />
-      <ReviewPopup />
-      <PushPrompt />
-      <InstallBanner />
 
       <footer className="mt-16 border-t border-border bg-white text-foreground dark:bg-card">
         <div className="mx-auto max-w-6xl px-4 py-12">

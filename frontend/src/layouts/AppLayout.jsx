@@ -31,7 +31,6 @@ import {
   faTrophy,
   faFire,
   faBolt,
-  faUserTie,
   faEarthAsia,
   faCrown,
 } from "@fortawesome/free-solid-svg-icons"
@@ -70,7 +69,6 @@ const groups = [
       { to: "/app", key: "dashboard", icon: faHouse, end: true },
       { to: "/app/question-bank", key: "questionBank", icon: faBookOpen },
       { to: "/app/flashcards", key: "flashcards", icon: faBolt },
-      { to: "/app/viva", key: "viva", icon: faUserTie, comingSoon: true },
       { to: "/app/practice", key: "practice", icon: faListCheck },
       { to: "/app/model-test", key: "tests", icon: faStopwatch, badge: ["20 tests", "২০টি"] },
       { to: "/app/live-exams", key: "liveExams", icon: faTrophy },

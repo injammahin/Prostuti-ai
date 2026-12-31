@@ -84,6 +84,32 @@ class User extends Authenticatable implements FilamentUser
         $this->forceFill(['pro_until' => $until])->save();
     }
 
+    /** Days of Pro before the one-time "how is Pro?" review request. */
+    public const PRO_REVIEW_AFTER_DAYS = 3;
+
+    /**
+     * The one-time Pro review request is due: Pro paid at least PRO_REVIEW_AFTER_DAYS days ago, never asked before,
+     * and no Pro review written yet. Once asked (whatever the answer), it is never due again.
+     */
+    public function proReviewDue(): bool
+    {
+        if ($this->is_admin || ! $this->isPro() || $this->pro_review_asked_at !== null) {
+            return false;
+        }
+        $since = ProPayment::query()->where('user_id', $this->id)->where('status', 'approved')->min('approved_at');
+
+        return $since !== null
+            && now()->diffInDays($since, absolute: true) >= self::PRO_REVIEW_AFTER_DAYS
+            && ! Feedback::query()->where('user_id', $this->id)->where('kind', 'pro')->exists();
+    }
+
+    /** The site review popup was shown to this account, or they already wrote a review: never shown again. */
+    public function siteReviewDone(): bool
+    {
+        return $this->site_review_asked_at !== null
+            || Feedback::query()->where('user_id', $this->id)->whereIn('kind', ['site', 'pro'])->exists();
+    }
+
     public function isHiddenFromAnalytics(): bool
     {
         $email = strtolower(trim((string) $this->email));
@@ -193,6 +219,9 @@ class User extends Authenticatable implements FilamentUser
             'pro_nudge_sent_at' => 'datetime',
             'pro_expiry_sent_for' => 'datetime',
             'emails_unsubscribed_at' => 'datetime',
+            'site_review_asked_at' => 'datetime',
+            'pro_review_asked_at' => 'datetime',
+            'weekly_report_sent_at' => 'datetime',
             'password' => 'hashed',
             'admission' => 'array',
         ];

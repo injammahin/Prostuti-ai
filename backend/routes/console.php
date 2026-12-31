@@ -35,4 +35,6 @@ Schedule::command('push:daily-quiz')->dailyAt('09:00')->timezone('Asia/Dhaka')->
 // Pro: "3 days left" and "Pro ended" emails, once each per Pro end date.
 Schedule::command('pro:send-reminders')->hourly()->withoutOverlapping();
 Schedule::command('pro:send-nudges')->hourly()->withoutOverlapping();
+// The weekly progress report to Pro students, Saturday morning (the start of the week in Bangladesh).
+Schedule::command('pro:weekly-reports')->weeklyOn(6, '09:00')->timezone('Asia/Dhaka')->withoutOverlapping();
 Schedule::command('pro:launch-ended')->everyFifteenMinutes();

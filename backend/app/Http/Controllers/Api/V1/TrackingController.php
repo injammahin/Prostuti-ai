@@ -115,6 +115,7 @@ class TrackingController extends Controller
             'message' => ['nullable', 'string', 'max:2000', Rule::requiredIf($request->input('kind') === 'feedback' || $request->filled('rating')), Rule::when($request->filled('rating'), ['min:5'])],
             'email' => ['nullable', 'email', 'max:255'],
             'context' => ['nullable', 'string', 'max:160'],
+            'display_name' => ['nullable', 'string', 'max:60'],
             'path' => ['nullable', 'string', 'max:255'],
             'device' => ['nullable', Rule::in(['mobile', 'tablet', 'desktop'])],
             'visitor_id' => ['nullable', 'string', 'max:36'],
@@ -134,6 +135,13 @@ class TrackingController extends Controller
             'email' => $validated['email'] ?? $user?->email,
             'user_id' => $user?->id,
         ]);
+        // A review written is a review asked: the popups never ask this account again.
+        if ($user !== null && in_array($validated['kind'], ['site', 'pro'], true)) {
+            $user->forceFill([
+                'site_review_asked_at' => $user->site_review_asked_at ?? now(),
+                ...($validated['kind'] === 'pro' ? ['pro_review_asked_at' => $user->pro_review_asked_at ?? now()] : []),
+            ])->save();
+        }
 
         return response()->noContent();
     }

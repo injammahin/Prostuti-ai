@@ -199,28 +199,27 @@ class ReferencePages
     private static function library(): PublicPage
     {
         $onHold = config('seo.questions_on_hold');
-        $shell = PageShell::path();
         $papers = collect(PastPapers::numbers())
             ->reject(fn (int $number): bool => in_array($number, $onHold, true))
-            ->map(fn (int $number): array => [...PastPapers::label($number), 'path' => ExamPages::paperPath($number), 'pdf' => "/downloads/bcs-pdfs/{$number}th-bcs-question-solution-pdf.pdf"])
-            ->filter(fn (array $paper): bool => $shell && is_file(dirname($shell).$paper['pdf']))
+            ->map(fn (int $number): array => [...PastPapers::label($number), 'path' => ExamPages::paperPath($number), 'pdf' => BcsPdfs::page($number), 'free' => BcsPdfs::isFree($number)])
+            ->filter(fn (array $paper): bool => $paper['pdf'] !== null)
             ->values();
         $exams = collect(PageShell::content()['exams'] ?? [])->map(fn (array $exam): array => ['name' => $exam['nameBn'] ?? $exam['name'], 'en' => $exam['name'], 'path' => ExamPages::syllabusPath($exam['slug'])]);
         $circulars = Notice::query()->published()->where('type', 'circular')->orderByDesc('published_on')->limit(8)->get(['slug', 'title', 'title_bn', 'published_on']);
 
         return new PublicPage(
             path: '/pdf-library',
-            title: PublicPage::searchTitle('ফ্রি PDF লাইব্রেরি: বিসিএস প্রশ্ন সমাধান, সিলেবাস ও বই PDF'),
-            description: '১০ম থেকে সর্বশেষ বিসিএস প্রশ্ন সমাধান PDF, পরীক্ষার সিলেবাস, এনসিটিবির পাঠ্যবই ও নিয়োগ বিজ্ঞপ্তি এক জায়গায়, ফ্রি ডাউনলোড। Free BCS question PDF, syllabus and books.',
+            title: PublicPage::searchTitle('PDF লাইব্রেরি: বিসিএস প্রশ্ন সমাধান, সিলেবাস ও বই PDF'),
+            description: '১০ম থেকে সর্বশেষ বিসিএস প্রশ্ন সমাধান PDF (Pro), পরীক্ষার সিলেবাস, এনসিটিবির পাঠ্যবই ও নিয়োগ বিজ্ঞপ্তি এক জায়গায়। BCS question solution PDF, syllabus and books.',
             view: 'seo.pdf-library',
             viewData: ['papers' => $papers, 'exams' => $exams, 'circulars' => $circulars],
             lang: 'bn',
             jsonLd: [[
                 '@type' => 'CollectionPage',
-                'name' => 'bd3schools ফ্রি PDF লাইব্রেরি',
+                'name' => 'bd3schools PDF লাইব্রেরি',
                 'url' => PublicPage::absolute('/pdf-library'),
                 'inLanguage' => 'bn',
-                'hasPart' => $papers->take(20)->map(fn (array $paper): array => ['@type' => 'DigitalDocument', 'name' => "{$paper['name_bn']} প্রশ্ন সমাধান PDF", 'url' => PublicPage::absolute($paper['pdf']), 'encodingFormat' => 'application/pdf'])->all(),
+                'hasPart' => $papers->take(20)->map(fn (array $paper): array => ['@type' => 'WebPage', 'name' => "{$paper['name_bn']} প্রশ্ন সমাধান", 'url' => PublicPage::absolute($paper['path'])])->all(),
             ]],
             crumbs: ['Home' => '/', 'PDF লাইব্রেরি' => '/pdf-library'],
         );

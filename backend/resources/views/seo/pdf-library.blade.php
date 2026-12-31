@@ -13,9 +13,9 @@
     @include('seo.partials.crumbs')
 
     <section class="hero rounded-3xl px-6 py-9 md:px-10 md:py-12">
-        <p class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold">১০০% ফ্রি · কোনো সাইন আপ লাগবে না</p>
-        <h1 class="mt-4 text-[1.9rem] leading-tight font-extrabold md:text-[2.7rem]">ফ্রি PDF লাইব্রেরি</h1>
-        <p class="mt-1 text-lg font-semibold text-white/85" lang="en">Free PDF library: question solutions, syllabus &amp; books</p>
+        <p class="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold">সিলেবাস ও বই ফ্রি · বিসিএস প্রশ্ন সমাধান PDF Pro-তে</p>
+        <h1 class="mt-4 text-[1.9rem] leading-tight font-extrabold md:text-[2.7rem]">PDF লাইব্রেরি</h1>
+        <p class="mt-1 text-lg font-semibold text-white/85" lang="en">PDF library: question solutions, syllabus &amp; books</p>
         <p class="mt-4 max-w-2xl leading-relaxed text-white/90">বিসিএসের বিগত প্রশ্ন সমাধান PDF, পরীক্ষার সিলেবাস, এনসিটিবির পাঠ্যবই ও সর্বশেষ নিয়োগ বিজ্ঞপ্তি এক জায়গায়। ডাউনলোড করুন বা অনলাইনে পড়ুন।</p>
         <div class="mt-6 flex flex-wrap gap-2 text-sm font-semibold">
             <a href="#bcs" class="rounded-full bg-white px-4 py-2 text-foreground">📄 বিসিএস প্রশ্ন PDF</a>
@@ -30,7 +30,7 @@
             <h2 class="text-xl font-extrabold md:text-2xl">বিসিএস প্রশ্ন সমাধান PDF</h2>
             <span class="text-sm text-muted-foreground">{{ Bangla::digits($papers->count()) }}টি প্রশ্নপত্র</span>
         </div>
-        <p class="mt-1 text-muted-foreground">প্রতিটি PDF-এ প্রশ্নের সঙ্গে সঠিক উত্তর আছে। অনলাইনে পড়লে ব্যাখ্যাও দেখবেন।</p>
+        <p class="mt-1 text-muted-foreground">প্রতিটি PDF-এ প্রশ্নের সঙ্গে সঠিক উত্তর আছে। PDF ডাউনলোড Pro সদস্যদের জন্য (নমুনা হিসেবে একটি PDF সবার জন্য খোলা)। অনলাইনে পড়া সবার জন্য, সঙ্গে ব্যাখ্যাও।</p>
         <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             @foreach ($papers as $paper)
                 <div class="card flex items-center gap-4 p-4">
@@ -39,7 +39,7 @@
                         <h3 class="font-bold">{{ $paper['name_bn'] }} প্রশ্ন সমাধান</h3>
                         <p class="text-xs text-muted-foreground" lang="en">{{ $paper['name'] }}@if ($paper['year']) · {{ $paper['year'] }}@endif</p>
                         <p class="mt-1.5 flex flex-wrap gap-x-3 text-sm font-semibold">
-                            <a href="{{ $paper['pdf'] }}" download class="text-primary">⬇ ডাউনলোড</a>
+                            <a href="{{ $paper['pdf'] }}" class="text-primary">⬇ ডাউনলোড @if ($paper['free'])<span class="rounded-full bg-emerald-600 px-1.5 py-px text-[10px] font-bold text-white">নমুনা · ফ্রি</span>@else<span class="rounded-full bg-indigo-600 px-1.5 py-px text-[10px] font-bold text-white">👑 Pro</span>@endif</a>
                             <a href="{{ $paper['path'] }}" class="text-muted-foreground hover:text-primary">অনলাইনে পড়ুন</a>
                         </p>
                     </div>

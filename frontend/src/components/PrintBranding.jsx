@@ -1,15 +1,36 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import { faFilePdf } from "@fortawesome/free-solid-svg-icons"
+import { faCrown, faFilePdf } from "@fortawesome/free-solid-svg-icons"
+import { useNavigate } from "react-router"
 import { toast } from "sonner"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
+import { trackPro } from "@/lib/pro-track"
 
 /**
- * Mobile & desktop friendly "Save / Print PDF" button.
- * Temporarily sets document.title so "Save as PDF" uses a clean branded filename.
+ * Mobile & desktop friendly "Save / Print PDF" button, a Pro feature: without Pro it leads to the Pro page
+ * (unless `free`). Temporarily sets document.title so "Save as PDF" uses a clean branded filename.
  */
-export function PrintPdfButton({ fileName, className = "" }) {
-  const { L } = useApp()
+export function PrintPdfButton({ fileName, className = "", free = false }) {
+  const { L, isPro } = useApp()
+  const navigate = useNavigate()
+
+  if (!isPro && !free) {
+    return (
+      <Button
+        type="button"
+        variant="outline"
+        onClick={() => {
+          trackPro("pdf_locked_click", { place: window.location.pathname })
+          navigate("/app/pro")
+        }}
+        className={`h-9 rounded-full border-indigo-300 px-4 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 dark:text-indigo-200 ${className}`}
+      >
+        <FontAwesomeIcon icon={faFilePdf} />
+        <span>{L("Save PDF", "PDF ডাউনলোড")}</span>
+        <span className="inline-flex items-center gap-1 rounded-full bg-neutral-900 px-1.5 py-px text-[10px] font-bold text-white"><FontAwesomeIcon icon={faCrown} className="text-amber-400" />Pro</span>
+      </Button>
+    )
+  }
 
   const handlePrint = () => {
     const prevTitle = document.title
@@ -56,7 +77,7 @@ export function PrintBranding({ title, subtitle }) {
         <div className="flex items-center justify-between gap-4">
           <div>
             <p className="text-base font-extrabold tracking-tight text-primary">
-              bd3schools.com <span className="font-medium text-muted-foreground">· {L("Free Job Prep", "ফ্রি চাকরি প্রস্তুতি")}</span>
+              bd3schools.com <span className="font-medium text-muted-foreground">· {L("Job Prep", "চাকরি প্রস্তুতি")}</span>
             </p>
             {title && <h2 className="bn mt-0.5 text-lg font-bold text-foreground">{title}</h2>}
             {subtitle && <p className="bn text-xs text-muted-foreground">{subtitle}</p>}
@@ -76,8 +97,8 @@ export function PrintFooter() {
   return (
     <div className="print-only mt-6 border-t pt-2 text-center text-[10px] text-muted-foreground">
       {L(
-        "Downloaded free from bd3schools.com — Practice unlimited questions, live exams & AI explanations.",
-        "bd3schools.com থেকে বিনামূল্যে ডাউনলোডকৃত — আনলিমিটেড প্রশ্ন, লাইভ পরীক্ষা ও AI সমাধানের জন্য ভিজিট করুন।"
+        "Downloaded from bd3schools.com — Practice questions, live exams & AI explanations.",
+        "bd3schools.com থেকে ডাউনলোডকৃত — প্রশ্ন অনুশীলন, লাইভ পরীক্ষা ও AI সমাধানের জন্য ভিজিট করুন।"
       )}
     </div>
   )

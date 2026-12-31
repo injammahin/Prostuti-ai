@@ -10,7 +10,7 @@
     <p class="mt-2 text-sm leading-relaxed text-muted-foreground" lang="en">{{ $paper['name'] }} preliminary{{ $paper['special'] ? ' (special)' : '' }} question solution{{ $paper['year'] ? ', held in '.$paper['year'] : '' }}: {{ count($questions) }} of {{ $paper['total'] }} questions with the correct answer. Answers are prepared by bd3schools; BPSC does not publish an answer key with explanations. Free to read online.</p>
     <p class="no-print mt-5 flex flex-wrap gap-3">
         <a href="/app/bcs-papers/{{ $paper['number'] }}" rel="nofollow" class="inline-flex h-11 items-center rounded-full bg-primary px-6 font-semibold text-primary-foreground">অ্যাপে অনুশীলন করুন</a>
-        @if ($pdf)<a href="{{ $pdf }}" download class="inline-flex h-11 items-center rounded-full border px-6 font-semibold">PDF ডাউনলোড করুন</a>@endif
+        @if ($pdf)<a href="{{ $pdf }}" class="inline-flex h-11 items-center gap-1.5 rounded-full border px-6 font-semibold">PDF ডাউনলোড @if ($paper['number'] == config('bcs_papers.free_pdf'))<span class="rounded-full bg-emerald-600 px-1.5 py-px text-[10px] font-bold text-white">ফ্রি</span>@else<span class="rounded-full bg-indigo-600 px-1.5 py-px text-[10px] font-bold text-white">👑 Pro</span>@endif</a>@endif
         <button type="button" data-open-details="সব ব্যাখ্যা বন্ধ করুন" class="inline-flex h-11 items-center rounded-full border px-6 font-semibold">সব ব্যাখ্যা খুলুন</button>
     </p>
     @include('seo.partials.share', ['path' => $paper['path'], 'title' => "{$paper['name_bn']} প্রশ্ন সমাধান"])

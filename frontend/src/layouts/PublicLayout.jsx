@@ -3,7 +3,7 @@ import AnnouncementBar from "@/components/AnnouncementBar"
 import { PageLoader } from "@/components/Loaders"
 import { Link, NavLink, Outlet, useLocation } from "react-router"
 import AdSlot from "@/components/AdSlot"
-import { FeedbackButton, PageHelpful, ReviewPopup } from "@/components/Feedback"
+import { FeedbackButton, PageHelpful, ProReviewPrompt, ReviewPopup } from "@/components/Feedback"
 import { PushPrompt, openPushSettings } from "@/components/PushPrompt"
 import { InstallBanner, InstallButton } from "@/components/InstallApp"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
@@ -201,6 +201,7 @@ export default function PublicLayout() {
           <Suspense fallback={null}><GoogleOneTap /></Suspense>
           <Suspense fallback={null}><ProPopup /></Suspense>
           <ReviewPopup />
+          <ProReviewPrompt />
           <PushPrompt />
           <InstallBanner />
         </>
@@ -278,7 +279,7 @@ export default function PublicLayout() {
                 <li><Link to="/calendar-2027" className="transition-colors hover:text-primary">{L("Calendar 2027", "ক্যালেন্ডার ২০২৭")}</Link></li>
                 <li><Link to="/districts" className="transition-colors hover:text-primary">{L("64 districts", "৬৪ জেলার তথ্য")}</Link></li>
                 <li><Link to="/study-abroad/en" className="transition-colors hover:text-primary">{L("Study abroad", "বিদেশে উচ্চশিক্ষা")}</Link></li>
-                <li><Link to="/pdf-library" className="transition-colors hover:text-primary">{L("Free PDF library", "ফ্রি PDF লাইব্রেরি")}</Link></li>
+                <li><Link to="/pdf-library" className="transition-colors hover:text-primary">{L("PDF library", "PDF লাইব্রেরি")}</Link></li>
               </ul>
             </div>
 

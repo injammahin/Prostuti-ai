@@ -42,4 +42,7 @@ return [
         45 => '2023-05-19', 46 => '2024-04-26', 47 => '2025-09-19', 48 => '2025-07-18',
         49 => '2025-10-10', 50 => '2026-01-30',
     ],
+
+    // The one question-solution PDF free for everyone, so students see what the Pro PDFs are like (FREE_PDF_PAPER in the app too).
+    'free_pdf' => 50,
 ];

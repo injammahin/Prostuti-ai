@@ -38,7 +38,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet"
-import { FeedbackButton, ReviewPopup } from "@/components/Feedback"
+import { FeedbackButton, ProReviewPrompt, ReviewPopup } from "@/components/Feedback"
 import FeaturePopup from "@/components/FeaturePopup"
 import ProPopup from "@/components/ProPopup"
 import { PushPrompt } from "@/components/PushPrompt"
@@ -777,6 +777,7 @@ function AppFrame({ portal }) {
           ) : (
             <>
               <ReviewPopup />
+              <ProReviewPrompt />
               <FeaturePopup />
               <ProPopup />
               <PushPrompt />

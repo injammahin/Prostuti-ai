@@ -5,6 +5,7 @@ use App\Http\Controllers\Api\V1\AiChatController;
 use App\Http\Controllers\Api\V1\AiTutorController;
 use App\Http\Controllers\Api\V1\AiVivaController;
 use App\Http\Controllers\Api\V1\AuthController;
+use App\Http\Controllers\Api\V1\BcsPdfController;
 use App\Http\Controllers\Api\V1\BcsTargetController;
 use App\Http\Controllers\Api\V1\BcsTargetExamController;
 use App\Http\Controllers\Api\V1\CatalogController;
@@ -19,6 +20,7 @@ use App\Http\Controllers\Api\V1\PastPaperController;
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\PracticeSessionController;
 use App\Http\Controllers\Api\V1\ProController;
+use App\Http\Controllers\Api\V1\PromptController;
 use App\Http\Controllers\Api\V1\PushController;
 use App\Http\Controllers\Api\V1\QuestionBankController;
 use App\Http\Controllers\Api\V1\QuestionSearchController;
@@ -113,6 +115,8 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
     Route::post('bkash-sms', [ProController::class, 'sms'])->middleware('throttle:60,1,bkash-sms')->name('bkash-sms');
     Route::post('pro-events', [ProController::class, 'event'])->middleware('throttle:60,1,pro-events')->name('pro-events');
     Route::get('pro/plan', [ProController::class, 'plan'])->name('pro.plan');
+    // Pro is checked inside, since the free sample paper is open to guests too.
+    Route::get('bcs-pdfs/{number}', [BcsPdfController::class, 'show'])->whereNumber('number')->middleware('throttle:30,1,bcs-pdfs')->name('bcs-pdfs.show');
     Route::post('push/click', [PushController::class, 'click'])->middleware('throttle:60,1,push-click')->name('push.click');
 
     Route::prefix('practice/sessions')->name('practice.')->middleware('throttle:120,1,practice')->group(function () {
@@ -127,6 +131,7 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
         Route::patch('me', [AuthController::class, 'updateProfile'])->name('me.update');
         Route::delete('me', [AuthController::class, 'destroy'])->middleware('throttle:5,1,delete-account')->name('me.destroy');
         Route::get('pro', [ProController::class, 'show'])->name('pro.show');
+        Route::post('me/prompts/{prompt}', [PromptController::class, 'seen'])->middleware('throttle:20,1,prompts')->name('me.prompts.seen');
         Route::get('support-chat', [SupportChatController::class, 'show'])->middleware('throttle:90,1,support-chat')->name('support-chat.show');
         Route::post('support-chat', [SupportChatController::class, 'store'])->middleware('throttle:20,1,support-chat-send')->name('support-chat.store');
         Route::post('pro/payments', [ProController::class, 'claim'])->middleware('throttle:10,1,pro-claim')->name('pro.claim');

@@ -80,7 +80,7 @@ class ReferencePagesTest extends TestCase
     public function test_the_calendar_and_pdf_library_render_and_every_reference_page_is_in_the_sitemap(): void
     {
         $this->get('/calendar-2027')->assertOk()->assertSee('২০২৭ সালের ক্যালেন্ডার');
-        $this->get('/pdf-library')->assertOk()->assertSee('ফ্রি PDF লাইব্রেরি');
+        $this->get('/pdf-library')->assertOk()->assertSee('PDF লাইব্রেরি')->assertDontSee('ফ্রি PDF লাইব্রেরি');
 
         $this->get('/sitemap-pages.xml')
             ->assertOk()

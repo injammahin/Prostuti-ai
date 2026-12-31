@@ -56,6 +56,9 @@ class ProEvent extends Model
         'repeated_click' => 'Clicked "Get Pro" in the repeated-questions list',
         'live_solutions_view' => 'Saw the live exam solutions (or their Pro lock)',
         'live_solutions_click' => 'Clicked "Get Pro" on the live exam solutions',
+        'pdf_locked_view' => 'Wanted a BCS question PDF (Pro)',
+        'pdf_locked_click' => 'Clicked "Get Pro" for a BCS question PDF',
+        'pdf_download' => 'Downloaded a BCS question PDF',
     ];
 
     protected function casts(): array

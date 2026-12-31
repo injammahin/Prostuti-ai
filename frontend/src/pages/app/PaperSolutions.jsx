@@ -12,12 +12,15 @@ import {
   faListUl,
   faChartLine,
   faXmark,
+  faFilePdf,
+  faCrown,
 } from "@fortawesome/free-solid-svg-icons"
 import { Button } from "@/components/ui/button"
 import { QuestionItem, sourceLabel, useQuestionTools } from "@/components/QuestionItem"
 import GuestSaveBanner from "@/components/GuestSaveBanner"
 import WeakTopicReport, { WEAK_REPORT_ID } from "@/components/WeakTopicReport"
-import { PrintPdfButton, PrintBranding, PrintFooter } from "@/components/PrintBranding"
+import { PrintBranding, PrintFooter } from "@/components/PrintBranding"
+import { pdfIsFree } from "@/lib/bcs-pdf"
 import { useApp } from "@/lib/app-context"
 import { useApi } from "@/lib/use-api"
 import { pastPapersApi } from "@/lib/api"
@@ -34,7 +37,7 @@ const SELF_TEST_TIP_KEY = "bd3-self-test-tip-closed"
  */
 export default function PaperSolutions() {
   const { number } = useParams()
-  const { L, num, fmtDate, isGuest, mainExam } = useApp()
+  const { L, num, fmtDate, isGuest, isPro, mainExam } = useApp()
   const { data, error, loading, reload } = useApi(() => pastPapersApi.show(number, mainExam), [number, mainExam], { key: `past-paper-${mainExam}-${number}` })
 
   const [showAnswers, setShowAnswers] = useState(true)
@@ -173,7 +176,17 @@ export default function PaperSolutions() {
         </Link>
         {paper && questions.length > 0 && (
           <div className="flex flex-wrap gap-2">
-            <PrintPdfButton fileName={paper.name || `Paper ${paper.number}`} />
+            {/* The ready-made PDF of the paper: Pro, except the free sample paper. */}
+            <Button asChild variant="outline" className="h-9 rounded-full border-primary/30 px-4 text-xs font-semibold text-primary hover:bg-primary/8">
+              <Link to={`/app/bcs-pdf/${paper.number}`}>
+                <FontAwesomeIcon icon={faFilePdf} /> {L("Download PDF", "PDF ডাউনলোড")}
+                {pdfIsFree(paper.number) ? (
+                  <span className="rounded-full bg-emerald-600 px-1.5 py-px text-[10px] font-bold text-white">{L("Free", "ফ্রি")}</span>
+                ) : (
+                  !isPro && <span className="inline-flex items-center gap-1 rounded-full bg-neutral-900 px-1.5 py-px text-[10px] font-bold text-white"><FontAwesomeIcon icon={faCrown} className="text-amber-400" />Pro</span>
+                )}
+              </Link>
+            </Button>
             <Button variant="outline" className="h-9 rounded-full px-4 text-xs font-semibold" onClick={() => setShowAnswers((v) => !v)}>
               <FontAwesomeIcon icon={showAnswers ? faEyeSlash : faEye} />
               {showAnswers ? L("Hide answers (self-test)", "উত্তর লুকান (নিজে যাচাই)") : L("Show all answers", "সব উত্তর দেখান")}

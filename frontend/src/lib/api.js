@@ -102,6 +102,24 @@ const setPending = (delta) => {
   pending.listeners.forEach((l) => l(pending.count))
 }
 
+/** Downloads a file from the API with the student's login (for Pro-only files) and saves it under `name`. */
+export async function downloadFile(path, name) {
+  const token = tokenStore.get()
+  const res = await fetch(`${API_URL}${path}`, { headers: { Accept: "application/pdf", "X-Visitor-Id": visitorId(), ...(token ? { Authorization: `Bearer ${token}` } : {}) } }).catch(() => {
+    throw new ApiError("Can't reach the server. Check your internet connection and try again.", 0)
+  })
+  if (!res.ok) {
+    const data = await res.json().catch(() => ({}))
+    throw new ApiError(data.message || "Something went wrong. Please try again.", res.status)
+  }
+  const url = URL.createObjectURL(await res.blob())
+  const link = Object.assign(document.createElement("a"), { href: url, download: name })
+  document.body.appendChild(link)
+  link.click()
+  link.remove()
+  setTimeout(() => URL.revokeObjectURL(url), 60000)
+}
+
 export async function api(path, { method = "GET", body, silent = false } = {}) {
   if (!silent) setPending(1)
   try {
@@ -331,6 +349,8 @@ export const siteApi = {
   // Browsers driven by automation software (bots, scrapers, test tools) are not visitors.
   trackAd: (kind, campaign, path) => navigator.webdriver ? Promise.resolve() : api("/ad-event", { method: "POST", silent: true, body: { kind, campaign, visitor_id: visitorId(), path } }).catch(() => {}),
   trackPageView: (path, referrer) => navigator.webdriver ? Promise.resolve() : api("/track", { method: "POST", silent: true, body: { visitor_id: visitorId(), path, referrer: referrer || undefined } }).catch(() => {}),
+  /** A one-time popup ("site-review", "pro-review") was shown: saved on the account so no device shows it again. */
+  promptSeen: (prompt) => (tokenStore.get() ? api(`/me/prompts/${prompt}`, { method: "POST", silent: true }).catch(() => {}) : Promise.resolve()),
   sendFeedback: (body) => {
     const width = window.innerWidth
     const device = width < 640 ? "mobile" : width < 1024 ? "tablet" : "desktop"

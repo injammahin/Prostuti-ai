@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { useLocation } from "react-router"
 import { siteApi } from "@/lib/api"
+import { useApp } from "@/lib/app-context"
 import { loadSettings } from "@/lib/site-settings"
 import { cn } from "@/lib/utils"
 
@@ -310,6 +311,9 @@ const POPUP_AFTER_MS = 10 * 60 * 1000
 export function ReviewPopup({ english = false }) {
   const t = (en, bn) => (english ? en : bn)
   const { pathname } = useLocation()
+  const { user, isPro } = useApp()
+  // An account asked once (on any device) is never asked again; Pro students get their own one-time Pro review request.
+  const skip = Boolean(user?.site_review_done) || isPro
   const [round, setRound] = useState(null)
   const [open, setOpen] = useState(false)
   const [rating, setRating] = useState(0)
@@ -328,15 +332,20 @@ export function ReviewPopup({ english = false }) {
 
   // Count the time the visitor actually spends on the site (visible tab), across pages, within this visit.
   useEffect(() => {
-    if (!round || open) return
+    if (!round || open || skip) return
     const tick = setInterval(() => {
       if (document.visibilityState !== "visible") return
       const spent = Number(sessionStorage.getItem("bd3schools:time-on-site") || 0) + 5000
       sessionStorage.setItem("bd3schools:time-on-site", String(spent))
-      if (spent >= POPUP_AFTER_MS && !busy.current) setOpen(true)
+      if (spent >= POPUP_AFTER_MS && !busy.current) {
+        // Counted as asked the moment it opens, however it is closed, here and on the account.
+        store.set("review-done", 1)
+        siteApi.promptSeen("site-review")
+        setOpen(true)
+      }
     }, 5000)
     return () => clearInterval(tick)
-  }, [round, open])
+  }, [round, open, skip])
 
   if (!open) return null
 
@@ -379,6 +388,90 @@ export function ReviewPopup({ english = false }) {
           <div className="flex gap-3">
             <button type="button" onClick={finish} className="flex-1 rounded-full border border-slate-300 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400">{t("Not now", "পরে")}</button>
             <button type="submit" disabled={!rating || text.trim().length < 5 || state === "sending"} className="flex-[2] rounded-full bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-700 disabled:opacity-40">{t("Send review", "রিভিউ পাঠান")}</button>
+          </div>
+        </form>
+      )}
+    </Modal>
+  )
+}
+
+/** Time on the site before the one-time Pro review request opens. */
+const PRO_REVIEW_AFTER_MS = 40000
+
+/**
+ * Asks a Pro student once, after 3 days of Pro (the server decides), how Pro is. It is marked as asked on the account
+ * the moment it opens, so closing it, "later" or sending a review all end it for good, on every device.
+ */
+export function ProReviewPrompt() {
+  const { pathname } = useLocation()
+  const { user, set } = useApp()
+  const due = Boolean(user?.pro_review_due)
+  const [open, setOpen] = useState(false)
+  const [rating, setRating] = useState(0)
+  const [text, setText] = useState("")
+  const [anonymous, setAnonymous] = useState(false)
+  const [trap, setTrap] = useState("")
+  const [state, send] = useSend()
+  const busy = useRef(isBusy(pathname))
+  busy.current = isBusy(pathname)
+
+  useEffect(() => {
+    if (!due || open || store.get(`pro-review-asked-${user?.id}`)) return
+    const timer = setInterval(() => {
+      if (document.visibilityState !== "visible" || busy.current) return
+      const spent = Number(sessionStorage.getItem("bd3schools:pro-review-time") || 0) + 5000
+      sessionStorage.setItem("bd3schools:pro-review-time", String(spent))
+      if (spent < PRO_REVIEW_AFTER_MS) return
+      store.set(`pro-review-asked-${user?.id}`, 1)
+      siteApi.promptSeen("pro-review")
+      setOpen(true)
+    }, 5000)
+    return () => clearInterval(timer)
+  }, [due, open, user?.id])
+
+  if (!open) return null
+
+  const finish = () => {
+    setOpen(false)
+    if (user) set({ user: { ...user, pro_review_due: false } })
+  }
+  const firstName = (user?.name || "").split(" ")[0]
+
+  return (
+    <Modal onClose={finish} label="Pro রিভিউ">
+      {state === "done" ? (
+        <div className="py-6 text-center">
+          <p className="text-4xl">💜</p>
+          <p className="mt-3 text-lg font-extrabold text-slate-900">অনেক ধন্যবাদ!</p>
+          <p className="mt-1 text-sm text-slate-600">আপনার মতামত অন্য শিক্ষার্থীদের সিদ্ধান্ত নিতে সাহায্য করবে।</p>
+          <button type="button" onClick={finish} className="mt-5 rounded-full bg-slate-900 px-6 py-2.5 text-sm font-bold text-white">ঠিক আছে</button>
+        </div>
+      ) : (
+        <form
+          onSubmit={(e) => {
+            e.preventDefault()
+            if (!rating || text.trim().length < 5) return
+            send({ kind: "pro", rating, message: text.trim(), context: "pro-review-prompt", display_name: anonymous ? "Pro সদস্য" : undefined, website: trap })
+          }}
+          className="relative space-y-4 text-center"
+        >
+          <div className="mx-auto grid size-14 place-items-center rounded-2xl bg-indigo-50 text-3xl">👑</div>
+          <div>
+            <p className="text-xl font-extrabold text-slate-900">{firstName ? `${firstName}, Pro কেমন লাগছে?` : "Pro কেমন লাগছে?"}</p>
+            <p className="mt-1 text-sm text-slate-500">এই প্রশ্ন শুধু একবারই করা হবে। ভালো-মন্দ যা মনে হয় সৎভাবে লিখুন।</p>
+          </div>
+          <Stars value={rating} onChange={setRating} size="text-4xl" />
+          <p className="h-5 text-sm font-semibold text-amber-700">{STAR_WORDS[rating]}</p>
+          <textarea rows={3} maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} className={textarea} placeholder="Pro-তে কী কাজে লাগছে, কী আরও ভালো হওয়া দরকার?" aria-label="রিভিউ" required minLength={5} />
+          <label className="flex items-start gap-2 text-left text-xs text-slate-600">
+            <input type="checkbox" checked={anonymous} onChange={(e) => setAnonymous(e.target.checked)} className="mt-0.5" />
+            <span>Pro পেজে রিভিউ দেখানো হলে আমার নামের বদলে শুধু "Pro সদস্য" লিখুন</span>
+          </label>
+          <Honeypot value={trap} onChange={setTrap} />
+          {state === "error" && <p className="text-xs text-rose-600">পাঠানো যায়নি। আবার চেষ্টা করুন।</p>}
+          <div className="flex gap-3">
+            <button type="button" onClick={finish} className="flex-1 rounded-full border border-slate-300 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400">এখন না</button>
+            <button type="submit" disabled={!rating || text.trim().length < 5 || state === "sending"} className="flex-[2] rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 py-3 text-sm font-bold text-white disabled:opacity-40">রিভিউ পাঠান</button>
           </div>
         </form>
       )}

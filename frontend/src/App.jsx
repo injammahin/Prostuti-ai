@@ -120,6 +120,7 @@ const BcsTarget = a(() => import("@/pages/app/BcsTarget"))
 const BcsTargetTopic = a(() => import("@/pages/app/BcsTargetTopic"))
 const StudyPlan = a(() => import("@/pages/app/StudyPlan"))
 const RepeatedQuestions = a(() => import("@/pages/app/RepeatedQuestions"))
+const BcsPdf = a(() => import("@/pages/app/BcsPdf"))
 const BcsTargetPractice = a(() => import("@/pages/app/BcsTargetPractice"))
 const BcsTargetExam = a(() => import("@/pages/app/BcsTargetExam"))
 const PaperSolutions = a(() => import("@/pages/app/PaperSolutions"))
@@ -417,6 +418,7 @@ function AppRoutes() {
           <Route path="bcs-target" element={<BcsTarget />} />
           <Route path="bcs-target/plan" element={<StudyPlan />} />
           <Route path="repeated-questions" element={<RepeatedQuestions />} />
+          <Route path="bcs-pdf/:number" element={<BcsPdf />} />
           <Route path="bcs-target/:subject" element={<BcsTarget />} />
           <Route path="bcs-target/:subject/exam" element={<MembersOnly><BcsTargetExam /></MembersOnly>} />
           <Route path="bcs-target/:subject/:topic" element={<BcsTargetTopic />} />

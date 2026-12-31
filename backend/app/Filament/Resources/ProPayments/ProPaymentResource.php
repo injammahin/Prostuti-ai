@@ -69,6 +69,11 @@ class ProPaymentResource extends Resource
                     ->searchable(),
                 TextColumn::make('trx_id')->label('TrxID')->fontFamily('mono')->copyable()->searchable(),
                 TextColumn::make('sender')->label('Their number')->placeholder('—'),
+                TextColumn::make('amount')
+                    ->label('Amount')
+                    ->formatStateUsing(fn ($state): string => 'Tk '.number_format((float) $state))
+                    ->placeholder('Not set')
+                    ->tooltip('Counted in the earnings above. Set it with "Edit" when there is no bKash SMS.'),
                 TextColumn::make('sms.amount')
                     ->label('bKash SMS')
                     ->formatStateUsing(fn ($state, ProPayment $record): string => 'Tk '.$state.($record->sms?->sender ? ' from '.$record->sms->sender : ''))
@@ -96,11 +101,44 @@ class ProPaymentResource extends Resource
                     ->icon(Heroicon::OutlinedCheckCircle)
                     ->color('success')
                     ->visible(fn (ProPayment $record): bool => $record->status !== 'approved')
-                    ->requiresConfirmation()
-                    ->modalDescription(fn (ProPayment $record): string => "Give {$record->user?->name} {$record->days} days of Pro? Check the TrxID in your bKash app first.")
-                    ->action(function (ProPayment $record): void {
+                    ->modalDescription(fn (ProPayment $record): string => "Give {$record->user?->name} {$record->days} days of Pro? Check the payment in your bKash app first.")
+                    ->schema([
+                        TextInput::make('amount')->label('Money received (Tk)')->numeric()->minValue(0)->maxValue(100000)->required()
+                            ->default(fn (ProPayment $record) => $record->amount ?? $record->sms?->amount ?? BkashPayments::price())
+                            ->helperText('Counted in the earnings.'),
+                    ])
+                    ->action(function (ProPayment $record, array $data): void {
+                        $record->forceFill(['amount' => $data['amount']])->save();
                         app(BkashPayments::class)->approve($record, 'Approved by the admin');
                         Notification::make()->title('Pro is on')->success()->send();
+                    }),
+                Action::make('edit')
+                    ->label('Edit')
+                    ->icon(Heroicon::OutlinedPencilSquare)
+                    ->color('gray')
+                    ->modalHeading('Correct this payment')
+                    ->modalDescription('For a student who typed something else (such as their phone number) instead of the TrxID: write what you checked in bKash. Pro is not changed.')
+                    ->fillForm(fn (ProPayment $record): array => [
+                        'trx_id' => $record->trx_id,
+                        'amount' => $record->amount ?? $record->sms?->amount,
+                        'sender' => $record->sender,
+                        'note' => $record->note,
+                    ])
+                    ->schema([
+                        TextInput::make('trx_id')->label('TrxID (any text, no format check)')->required()->maxLength(20)
+                            ->unique(ProPayment::class, 'trx_id', ignoreRecord: true),
+                        TextInput::make('amount')->label('Money received (Tk)')->numeric()->minValue(0)->maxValue(100000),
+                        TextInput::make('sender')->label('Their bKash number')->maxLength(20),
+                        TextInput::make('note')->label('Note')->maxLength(200),
+                    ])
+                    ->action(function (ProPayment $record, array $data): void {
+                        $record->forceFill([
+                            'trx_id' => trim($data['trx_id']),
+                            'amount' => filled($data['amount'] ?? null) ? $data['amount'] : null,
+                            'sender' => filled($data['sender'] ?? null) ? trim($data['sender']) : null,
+                            'note' => filled($data['note'] ?? null) ? trim($data['note']) : null,
+                        ])->save();
+                        Notification::make()->title('Payment updated')->success()->send();
                     }),
                 Action::make('revoke')
                     ->label('Revoke')

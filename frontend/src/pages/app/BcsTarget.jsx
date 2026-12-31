@@ -6,7 +6,7 @@ import { Bar, HeroCard, PageHeader, Ring } from "@/components/shared"
 import { SubjectTile } from "@/components/SubjectIcon"
 import { Button } from "@/components/ui/button"
 import { useApp } from "@/lib/app-context"
-import { TARGET_SUBJECTS, TARGET_TOPIC_COUNT, doneIn, needsAccount, readTargetDone, saveTargetDone } from "@/lib/bcs-target"
+import { TARGET_SUBJECTS, TARGET_TOPIC_COUNT, doneIn, isNewTopic, needsAccount, newTopics, readTargetDone, saveTargetDone } from "@/lib/bcs-target"
 import { IMPORTANCE_LABEL, importanceOf } from "@/lib/bcs-target-forecast"
 import { hasNotes, targetAccent } from "@/lib/bcs-target-topic"
 import { cn } from "@/lib/utils"
@@ -89,6 +89,7 @@ function Subjects({ done }) {
       <LiveExamPromo source="bcs-target" variant="compact" />
       <StudyPlanCard />
       <WeakTopicHubCard />
+      <NewTopicsCard />
       {/* The ministry asked for a one-time special BCS (Administration and Police) in December 2026. */}
       <Link to="/blog/52nd-special-bcs-police-admin-update" className="card block border-primary/30 bg-primary/5 p-4 text-sm hover:bg-primary/10">
         <p className="font-bold">{L("52nd Special BCS: 700 Administration and Police posts", "৫২তম বিশেষ বিসিএস: প্রশাসন ও পুলিশে ৭০০ পদ")}</p>
@@ -131,6 +132,43 @@ function Subjects({ done }) {
         </div>
       </section>
     </div>
+  )
+}
+
+/** "Pro-তে নতুন": topics added in the last two weeks, so students see the course growing. Hidden when nothing is new. */
+function NewTopicsCard() {
+  const { L, num, isPro } = useApp()
+  const [items] = useState(() => newTopics())
+  if (!items.length) return null
+  const shown = items.slice(0, 6)
+  return (
+    <section className="card relative isolate overflow-hidden p-4 md:p-5">
+      <span aria-hidden className="pointer-events-none absolute -top-14 -right-10 -z-10 size-44 rounded-full bg-rose-200/50 blur-3xl dark:bg-rose-500/10" />
+      <div className="flex items-center justify-between gap-2">
+        <h2 className="text-[1.02rem] font-bold">
+          <span className="mr-1.5 inline-block rounded-full bg-rose-500 px-2 py-0.5 align-middle text-[0.65rem] font-bold text-white">{L("NEW", "নতুন")}</span>
+          {L("Just added to Pro", "Pro-তে নতুন যোগ হয়েছে")}
+        </h2>
+        <span className="text-xs font-semibold text-muted-foreground">{L(`${items.length} topics`, `${num(items.length)}টি টপিক`)}</span>
+      </div>
+      <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {shown.map(({ subject, topic, key }) => {
+          const locked = !isPro && needsAccount(subject, topic.id)
+          return (
+            <Link key={key} to={locked ? "/app/pro" : `/app/bcs-target/${key}`} className="flex items-center gap-3 rounded-xl border bg-card/70 p-2.5 transition-colors hover:border-primary/40 hover:bg-primary/5">
+              <span className={cn("grid size-9 shrink-0 place-items-center rounded-lg text-sm", targetAccent(subject.slug).tile)}>
+                <FontAwesomeIcon icon={topic.icon} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-sm font-semibold">{L(topic.name, topic.nameBn)}</span>
+                <span className="block truncate text-xs text-muted-foreground">{L(subject.name, subject.nameBn)}</span>
+              </span>
+              {locked ? <FontAwesomeIcon icon={faCrown} className="text-indigo-500" /> : <FontAwesomeIcon icon={faArrowRight} className="text-xs text-muted-foreground" />}
+            </Link>
+          )
+        })}
+      </div>
+    </section>
   )
 }
 
@@ -229,7 +267,10 @@ function Topics({ subject, done, toggle }) {
                   </button>
                 )}
               </div>
-              <h3 className="mt-3 text-[0.88rem] leading-snug font-semibold [overflow-wrap:anywhere] md:text-[0.95rem]">{L(topic.name, topic.nameBn)}</h3>
+              <h3 className="mt-3 text-[0.88rem] leading-snug font-semibold [overflow-wrap:anywhere] md:text-[0.95rem]">
+                {isNewTopic(key) && <span className="mr-1.5 inline-block rounded-full bg-rose-500 px-2 py-0.5 align-middle text-[0.62rem] font-bold text-white">{L("NEW", "নতুন")}</span>}
+                {L(topic.name, topic.nameBn)}
+              </h3>
               {topic.marks && <p className={cn("mt-1 text-xs font-bold", accent.text)}>{L(`~${topic.marks} marks`, `গড়ে ${num(topic.marks)} নম্বর`)}</p>}
               <div className="mt-2 flex flex-wrap items-center gap-1.5">
                 <span className={cn("rounded-full px-2 py-0.5 text-[0.68rem] font-bold whitespace-nowrap", STAR_TONE[stars])}>

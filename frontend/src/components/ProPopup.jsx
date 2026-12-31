@@ -7,6 +7,7 @@ import { isBusy } from "@/components/Feedback"
 import LaunchNote from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { trackPro } from "@/lib/pro-track"
+import { proOfferFits } from "@/lib/pro-audience"
 import { proPeriod, useProPrice } from "@/lib/pro-price"
 
 const SHOWN_AT = "bd3schools:pro-popup-at"
@@ -37,7 +38,7 @@ export default function ProPopup() {
   const [periodEn, periodBn] = proPeriod(plan, num)
   const { pathname } = useLocation()
   const [open, setOpen] = useState(false)
-  const allowed = !isPro && !isBusy(pathname) && !QUIET.some((rule) => rule.test(pathname))
+  const allowed = !isPro && proOfferFits(pathname) && !isBusy(pathname) && !QUIET.some((rule) => rule.test(pathname))
 
   useEffect(() => {
     if (!allowed || shownThisLoad || Date.now() - lastShown() <= AGAIN_AFTER_MS) return

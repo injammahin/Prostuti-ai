@@ -247,7 +247,7 @@ class ExamPages
         $pdf = self::pdf($number);
         $title = PublicPage::searchTitle("{$paper['name_bn']} প্রশ্ন ও উত্তর সমাধান".($pdf ? ' PDF' : '')." | {$paper['name']} Question Solution");
         $description = "{$paper['name_bn']} প্রিলিমিনারি পরীক্ষার {$count}টি প্রশ্নের সঠিক উত্তর ".($with === 'ব্যাখ্যাসহ' ? 'ও ব্যাখ্যাসহ সমাধান' : 'ও বিষয়ভিত্তিক তালিকা').($pdf ? ', PDF সহ' : '').'।'
-            ." Free {$paper['name']} question solution".($paper['year'] ? " ({$paper['year']})" : '').' with answers'.($pdf ? ' and PDF.' : '.');
+            ." Free {$paper['name']} question solution".($paper['year'] ? " ({$paper['year']})" : '').' with answers'.($pdf ? ', PDF for Pro.' : '.');
         $numbers = PastPapers::numbers();
 
         return new PublicPage(
@@ -430,14 +430,11 @@ class ExamPages
     }
 
     /**
-     * The printable file of a paper, when the website build has one.
+     * The Pro download page of a paper's PDF, when there is one.
      */
     private static function pdf(int $number): ?string
     {
-        $shell = PageShell::path();
-        $file = "/downloads/bcs-pdfs/{$number}th-bcs-question-solution-pdf.pdf";
-
-        return $shell && is_file(dirname($shell).$file) ? $file : null;
+        return BcsPdfs::page($number);
     }
 
     private static function subjectTitle(Subject $subject): string

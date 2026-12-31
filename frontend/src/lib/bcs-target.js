@@ -213,6 +213,29 @@ export const needsAccount = (subject, topicId) => subject.topics.findIndex((t) =
 
 export const TARGET_TOPIC_COUNT = TARGET_SUBJECTS.reduce((n, s) => n + s.topics.length, 0)
 
+/**
+ * Topics added after the first release (17 December 2026), with the day each went live (Bangladesh date).
+ * Add every new topic here: it then carries a "নতুন" badge for NEW_FOR_DAYS days and is listed under "Pro-তে নতুন".
+ */
+const ADDED_ON = {
+  ...Object.fromEntries(["series", "analogy", "odd-one", "coding", "blood-relation", "direction", "ranking", "calendar-clock", "logic", "puzzles"].map((id) => [`intelligence/${id}`, "2026-12-30"])),
+}
+const NEW_FOR_DAYS = 14
+
+const addedAt = (key) => (ADDED_ON[key] ? Date.parse(`${ADDED_ON[key]}T00:00:00+06:00`) : NaN)
+
+/** True for a topic added in the last NEW_FOR_DAYS days. */
+export const isNewTopic = (key, now = Date.now()) => {
+  const at = addedAt(key)
+  return !Number.isNaN(at) && now >= at && now - at < NEW_FOR_DAYS * 86400000
+}
+
+/** The topics still new, newest first: [{ subject, topic, key, added }]. */
+export const newTopics = (now = Date.now()) =>
+  TARGET_SUBJECTS.flatMap((subject) => subject.topics.map((topic) => ({ subject, topic, key: `${subject.slug}/${topic.id}`, added: ADDED_ON[`${subject.slug}/${topic.id}`] })))
+    .filter((t) => isNewTopic(t.key, now))
+    .sort((a, b) => (a.added < b.added ? 1 : -1))
+
 const DONE_KEY = "bd3schools:target-52"
 
 /** Topics the student has finished, as { "bangla/samas": 1 }. Kept in this browser. */

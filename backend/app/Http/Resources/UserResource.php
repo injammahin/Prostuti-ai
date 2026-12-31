@@ -31,6 +31,9 @@ class UserResource extends JsonResource
             'is_pro' => $this->isPro(),
             'pro_until' => $this->pro_until,
             'has_google' => $this->google_id !== null,
+            // Review requests already made to this account are never repeated, on any device.
+            'site_review_done' => $this->siteReviewDone(),
+            'pro_review_due' => $this->proReviewDue(),
             'created_at' => $this->created_at,
         ];
     }

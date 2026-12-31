@@ -47,6 +47,7 @@ class ProEvent extends Model
         'nudge_view' => 'Saw a Pro banner',
         'nudge_click' => 'Clicked a Pro banner',
         'nudge_close' => 'Closed a Pro banner',
+        'nudge_free_click' => 'Clicked "read free first" on a Pro card',
         'ai_pro_click' => 'Clicked a Pro AI button',
         'plan_view' => 'Opened the daily study plan',
         'plan_locked_click' => 'Clicked Pro on a locked study plan day',

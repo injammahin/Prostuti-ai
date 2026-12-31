@@ -20,6 +20,15 @@ function useLaunchLeft(launch, tick = 60000) {
   return end - now
 }
 
+/** The running launch offer as numbers for custom layouts: regular price, saving and the last day; null when none runs. */
+export function useLaunchOffer(plan) {
+  const launch = plan?.launch
+  const left = useLaunchLeft(launch)
+  if (!launch?.until || !launch?.regular_price || left === null) return null
+  const [, m, d] = launch.until.split("-").map(Number)
+  return { regular: launch.regular_price, saving: launch.regular_price - (plan?.price ?? 0), day: d, monthBn: MONTHS[m - 1], monthEn: MONTHS_EN[m - 1] }
+}
+
 /**
  * The launch offer line under a Pro price: the regular price struck through, the saving, the real last day and how many
  * days are left. Shown only while the server says the launch price is on, so it disappears on its own when the price goes up.

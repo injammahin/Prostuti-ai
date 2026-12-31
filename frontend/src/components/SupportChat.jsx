@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react"
+import { createPortal } from "react-dom"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faCheck, faCheckDouble, faChevronDown, faHeadset, faPaperPlane } from "@fortawesome/free-solid-svg-icons"
 import { toast } from "sonner"
@@ -132,7 +133,8 @@ export default function SupportChat({ className = "" }) {
           <span className="absolute -top-1 -right-1 grid h-5 min-w-5 place-items-center rounded-full bg-rose-600 px-1 text-[11px] font-extrabold text-white ring-2 ring-background">{chat.unread}</span>
         )}
       </button>
-      {open && <ChatWindow chat={chat} onClose={() => setOpen(false)} />}
+      {/* The header blurs its background, which would trap a fixed window inside it: the window lives on <body>. */}
+      {open && createPortal(<ChatWindow chat={chat} onClose={() => setOpen(false)} />, document.body)}
     </>
   )
 }
@@ -150,6 +152,16 @@ function ChatWindow({ chat, onClose }) {
     const el = scroller.current
     if (el) el.scrollTop = el.scrollHeight
   }, [chat.messages.length, status])
+
+  // Full screen on phones: the page behind must not scroll.
+  useEffect(() => {
+    if (!window.matchMedia("(max-width: 639px)").matches) return undefined
+    const before = document.body.style.overflow
+    document.body.style.overflow = "hidden"
+    return () => {
+      document.body.style.overflow = before
+    }
+  }, [])
 
   useEffect(() => {
     const onKey = (e) => e.key === "Escape" && onClose()
@@ -175,7 +187,7 @@ function ChatWindow({ chat, onClose }) {
     <div
       role="dialog"
       aria-label={L("Live support", "লাইভ সাপোর্ট")}
-      className="fixed inset-0 z-[60] flex flex-col bg-background sm:inset-auto sm:right-5 sm:bottom-5 sm:h-[600px] sm:max-h-[calc(100vh-2.5rem)] sm:w-[390px] sm:overflow-hidden sm:rounded-3xl sm:border sm:shadow-2xl sm:shadow-indigo-900/20"
+      className="fixed inset-0 z-[70] flex h-[100dvh] flex-col bg-background sm:inset-auto sm:top-24 sm:right-6 sm:h-[min(640px,calc(100dvh-7.5rem))] sm:w-[400px] sm:overflow-hidden sm:rounded-3xl sm:border sm:shadow-2xl sm:shadow-indigo-900/25 sm:ring-1 sm:ring-black/5"
     >
       <div className="pt-safe bg-gradient-to-br from-indigo-600 to-violet-600 text-white">
         <div className="flex items-center gap-3 px-4 py-3">

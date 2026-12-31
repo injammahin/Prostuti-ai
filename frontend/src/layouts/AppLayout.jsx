@@ -43,6 +43,7 @@ import FeaturePopup from "@/components/FeaturePopup"
 import ProPopup from "@/components/ProPopup"
 import { PushPrompt } from "@/components/PushPrompt"
 import { InstallButton } from "@/components/InstallApp"
+import SupportChat from "@/components/SupportChat"
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -724,6 +725,7 @@ function AppFrame({ portal }) {
                   </Link>
                 </>
               )}
+              <SupportChat />
               <LangToggle className="hidden md:block" />
               <InstallButton className="hidden md:flex" />
               {portal.alerts && (

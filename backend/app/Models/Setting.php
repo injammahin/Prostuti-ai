@@ -46,6 +46,8 @@ class Setting extends Model
         'pro_users_min' => 10,
         // Students preparing with bd3schools: "৪০০+ শিক্ষার্থী আমাদের সাথে প্রস্তুতি নিচ্ছেন". 0 hides it.
         'students_count' => 0,
+        // Live chat with the admin for Pro students: off while the admin is away.
+        'support_chat_online' => true,
         ...self::SPECIAL_BCS_POPUP,
     ];
 
@@ -132,6 +134,17 @@ class Setting extends Model
      */
     public static function put(array $values): void
     {
+        self::putQuietly($values);
+        PageShell::refresh(); // the announcement is part of every public page
+    }
+
+    /**
+     * Saves settings that no public page shows, so the page cache stays as it is.
+     *
+     * @param  array<string, mixed>  $values
+     */
+    public static function putQuietly(array $values): void
+    {
         foreach ($values as $key => $value) {
             if (array_key_exists($key, self::DEFAULTS)) {
                 static::query()->updateOrCreate(['key' => $key], ['value' => $value]);
@@ -139,7 +152,6 @@ class Setting extends Model
         }
 
         Cache::forget(self::CACHE_KEY);
-        PageShell::refresh(); // the announcement is part of every public page
     }
 
     /**

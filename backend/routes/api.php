@@ -29,6 +29,7 @@ use App\Http\Controllers\Api\V1\ShareLinkController;
 use App\Http\Controllers\Api\V1\SiteSettingsController;
 use App\Http\Controllers\Api\V1\StatsController;
 use App\Http\Controllers\Api\V1\SubscriberController;
+use App\Http\Controllers\Api\V1\SupportChatController;
 use App\Http\Controllers\Api\V1\TopicFrequencyController;
 use App\Http\Controllers\Api\V1\TrackingController;
 use Illuminate\Support\Facades\Route;
@@ -126,6 +127,8 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
         Route::patch('me', [AuthController::class, 'updateProfile'])->name('me.update');
         Route::delete('me', [AuthController::class, 'destroy'])->middleware('throttle:5,1,delete-account')->name('me.destroy');
         Route::get('pro', [ProController::class, 'show'])->name('pro.show');
+        Route::get('support-chat', [SupportChatController::class, 'show'])->middleware('throttle:90,1,support-chat')->name('support-chat.show');
+        Route::post('support-chat', [SupportChatController::class, 'store'])->middleware('throttle:20,1,support-chat-send')->name('support-chat.store');
         Route::post('pro/payments', [ProController::class, 'claim'])->middleware('throttle:10,1,pro-claim')->name('pro.claim');
         Route::get('me/stats', [StatsController::class, 'show'])->name('me.stats');
         Route::get('me/mistakes', [MistakeController::class, 'index'])->name('me.mistakes');

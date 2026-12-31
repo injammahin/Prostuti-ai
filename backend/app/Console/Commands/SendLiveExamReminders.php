@@ -23,7 +23,7 @@ class SendLiveExamReminders extends Command
 
         $exams = LiveExam::query()
             ->published()
-            ->whereNull('reminder_sent_at')
+            // Exams already reminded stay in: a registration whose email failed is tried again on the next run (every 5 minutes) until the start.
             ->whereBetween('starts_at', [$windowStart, $windowEnd])
             ->with('registrations')
             ->get();
@@ -47,6 +47,13 @@ class SendLiveExamReminders extends Command
                 }
             }
 
+            if ($exam->reminder_sent_at !== null) {
+                if ($sent > 0) {
+                    $this->info("Sent {$sent} late reminder(s) for {$exam->title}");
+                }
+
+                continue;
+            }
             $exam->forceFill(['reminder_sent_at' => now()])->save();
 
             $push = PushMessage::query()->create([

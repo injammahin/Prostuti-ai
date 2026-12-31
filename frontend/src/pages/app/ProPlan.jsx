@@ -3,15 +3,15 @@ import { Link } from "react-router"
 import { toast } from "sonner"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import {
-  faBangladeshiTakaSign,
   faCheck,
   faCircleCheck,
-  faClock,
   faCopy,
   faCrown,
   faDownload,
   faPaste,
   faHourglassHalf,
+  faArrowRight,
+  faLock,
   faMobileScreen,
   faPaperPlane,
   faReceipt,
@@ -21,7 +21,7 @@ import {
 import { PageHeader } from "@/components/shared"
 import { Button } from "@/components/ui/button"
 import { authApi, proApi } from "@/lib/api"
-import LaunchNote, { LaunchCountdown } from "@/components/LaunchNote"
+import { LaunchCountdown, useLaunchOffer } from "@/components/LaunchNote"
 import { useApp } from "@/lib/app-context"
 import { useSeo } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -33,13 +33,16 @@ import ProTrust from "@/components/ProTrust"
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons"
 
 const FEATURES = [
-  ["All 103 topics of the 52nd BCS Target, full notes", "৫২তম বিসিএস টার্গেটের সব ১০৩টি টপিকের পূর্ণ নোট"],
-  ["Important parts marked, with why they matter", "গুরুত্বপূর্ণ অংশ চিহ্নিত, কেন গুরুত্বপূর্ণ তার কারণসহ"],
-  ["Questions that came again and again in previous BCS", "বিগত বিসিএসে বারবার আসা প্রশ্ন আলাদা করে"],
-  ["Full subject exams with timer and negative marking", "টাইমার ও নেগেটিভ মার্কিংসহ পূর্ণ বিষয়ভিত্তিক পরীক্ষা"],
-  ["Detailed explanation, why other options are wrong, easy memory tricks", "বিস্তারিত ব্যাখ্যা, অন্য অপশন কেন ভুল ও মনে রাখার সহজ কৌশল"],
-  ["Download notes and practice as PDF", "নোট ও প্র্যাকটিস PDF আকারে ডাউনলোড"],
+  [["Full notes", "all 103 topics"], ["সম্পূর্ণ নোট", "১০৩টি টপিকের সবগুলো"]],
+  [["What to read first", "important parts marked, with the reason"], ["কী আগে পড়বেন", "গুরুত্বপূর্ণ অংশ দাগানো, কারণসহ"]],
+  [["Repeated questions", "sorted out from past BCS papers"], ["বারবার আসা প্রশ্ন", "আগের বিসিএস থেকে আলাদা করে সাজানো"]],
+  [["Practice like the real exam", "with timer and negative marking"], ["আসল পরীক্ষার মতো অনুশীলন", "টাইমার ও নেগেটিভ মার্কিংসহ"]],
+  [["Simple explanations", "why other options are wrong, with memory tricks"], ["সহজ ব্যাখ্যা", "অন্য অপশন কেন ভুল, মনে রাখার কৌশলসহ"]],
+  [["PDF download", "notes and practice, read without internet"], ["PDF ডাউনলোড", "নোট ও প্র্যাকটিস, ইন্টারনেট ছাড়াই পড়ুন"]],
 ]
+
+/** The 52nd BCS circular on the BPSC site, beside the exam dates. */
+const OFFICIAL_NOTICE = "https://bpsc.gov.bd/pages/psc-exams?filters=%7B%22exam_type%22%3A%20%22691995ee933eb65569ddc1ba%22%7D"
 
 /** A TrxID a visitor entered before logging in, sent as soon as they are back. */
 const PENDING_KEY = "bd3schools:pro-pending-trx"
@@ -101,6 +104,7 @@ export default function ProPlan() {
   const price = info?.price ?? PRO_DEFAULT.price
   const until = info ? info.until : PRO_DEFAULT.until
   const [periodEn, periodBn] = proPeriod({ until, days: info?.days }, num)
+  const offer = useLaunchOffer(info ?? PRO_DEFAULT)
   // Pro already runs to the end date: nothing more to pay.
   const coveredToEnd = isPro && until && info?.pro_until && new Date(info.pro_until) >= new Date(until)
 
@@ -189,7 +193,7 @@ export default function ProPlan() {
         <PageHeader
           back="/app/bcs-target"
           title={L("bd3schools Pro", "bd3schools Pro")}
-          subtitle={L("52nd Special BCS Target, full premium", "৫২তম বিশেষ বিসিএস টার্গেট, পূর্ণ প্রিমিয়াম")}
+          subtitle={L("Full preparation for the 52nd Special BCS prelims", "৫২তম বিশেষ বিসিএস প্রিলির পূর্ণ প্রস্তুতি")}
           className="mb-4 md:mb-5"
         />
 
@@ -198,16 +202,27 @@ export default function ProPlan() {
           <svg aria-hidden viewBox="0 0 400 60" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-14 w-full text-white/10">
             <path fill="currentColor" d="M0 40 C 80 10, 160 60, 240 30 S 360 20, 400 35 L400 60 L0 60 Z" />
           </svg>
+          <span aria-hidden className="pointer-events-none absolute -bottom-24 -left-16 -z-10 size-56 rounded-full bg-[#ff7ab6]/25 blur-3xl" />
+          <span aria-hidden className="pointer-events-none absolute inset-0 -z-10 opacity-[0.12] [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:18px_18px]" />
           <div className="flex items-start gap-4">
             <span className="grid size-14 shrink-0 place-items-center rounded-full bg-white text-2xl text-[#e2136e] shadow-lg">
               <FontAwesomeIcon icon={faCrown} />
             </span>
             <div className="min-w-0">
-              <p className="text-sm font-semibold text-white/85">{L("Premium preparation", "প্রিমিয়াম প্রস্তুতি")}</p>
-              <p className="mt-0.5 text-3xl font-extrabold md:text-4xl">
-                ৳{num(price)} <span className="block text-base font-semibold text-white/85 sm:inline">{L(periodEn, periodBn)}</span>
+              <p className="inline-flex rounded-full bg-white/15 px-3 py-1 text-xs font-bold tracking-wide ring-1 ring-white/25">{L("One payment, full preparation", "একবার পেমেন্ট, পুরো প্রস্তুতি")}</p>
+              <p className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                <span className="text-4xl font-extrabold md:text-5xl">৳{num(price)}</span>
+                {offer && (
+                  <>
+                    <s className="text-xl font-bold text-white/60">৳{num(offer.regular)}</s>
+                    {offer.saving > 0 && <span className="rounded-full bg-white px-2.5 py-0.5 text-xs font-extrabold text-[#c2105e] shadow">{L(`Save ৳${offer.saving}`, `৳${num(offer.saving)} ছাড়`)}</span>}
+                  </>
+                )}
               </p>
-              <LaunchNote plan={info} onDark className="mt-1" />
+              <p className="bn mt-1.5 text-sm leading-relaxed text-white/90">
+                {until ? L("Everything stays open until the 52nd BCS ends. No monthly fee.", "৫২তম বিসিএস শেষ হওয়া পর্যন্ত সব খোলা থাকবে। মাসিক কোনো ফি নেই।") : L(periodEn, periodBn)}
+              </p>
+              {offer && <p className="bn mt-0.5 text-sm font-bold">{L(`Offer until ${offer.day} ${offer.monthEn}, then ৳${offer.regular}.`, `অফার ${num(offer.day)} ${offer.monthBn} পর্যন্ত, এরপর ৳${num(offer.regular)}।`)}</p>}
               {!isPro && <LaunchCountdown plan={info} className="mt-3" />}
               {isPro && info?.pro_until && (
                 <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-sm font-bold">
@@ -220,10 +235,16 @@ export default function ProPlan() {
               )}
             </div>
           </div>
-          <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+          <h2 className="bn mt-6 text-base font-extrabold">{L(`What you get for ৳${price}`, `৳${num(price)}-তে যা যা পাচ্ছেন`)}</h2>
+          <ul className="mt-2.5 grid gap-2 sm:grid-cols-2">
             {FEATURES.map(([en, bn]) => (
-              <li key={en} className="bn flex items-start gap-2 text-sm leading-snug">
-                <FontAwesomeIcon icon={faCheck} className="mt-1 text-xs" /> {L(en, bn)}
+              <li key={en[0]} className="bn flex items-start gap-2.5 rounded-2xl bg-white/12 px-3 py-2.5 text-sm leading-snug ring-1 ring-white/15 backdrop-blur-sm">
+                <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-white text-[10px] text-[#e2136e]">
+                  <FontAwesomeIcon icon={faCheck} />
+                </span>
+                <span className="min-w-0">
+                  <strong className="font-bold">{L(en[0], bn[0])}:</strong> {L(en[1], bn[1])}
+                </span>
               </li>
             ))}
           </ul>
@@ -231,7 +252,7 @@ export default function ProPlan() {
 
         {!coveredToEnd && (
           <div className="space-y-2">
-            <ExamCountdown />
+            <ExamCountdown official={OFFICIAL_NOTICE} />
             <ProTrust className="justify-center" />
           </div>
         )}
@@ -252,22 +273,26 @@ export default function ProPlan() {
         ) : info && !info.number ? (
           <div className="card p-6 text-center text-sm text-muted-foreground">{L("bKash payment is starting soon.", "bKash পেমেন্ট শিগগিরই চালু হচ্ছে।")}</div>
         ) : (
-          <div className="card space-y-5 overflow-hidden p-0">
-            <div className="bg-[#e2136e]/8 px-4 pt-4 pb-3 md:px-6">
-              <h2 className="text-lg font-bold text-[#c2105e] dark:text-pink-300">
-                {isPro && !until ? L("Add another month", "আরও এক মাস যোগ করুন") : L("Pay with bKash in 3 steps", "৩ ধাপে bKash-এ পেমেন্ট করুন")}
+          <div className="card space-y-5 overflow-hidden border-[#e2136e]/25 p-0 shadow-[0_18px_40px_-28px_rgb(226_19_110/0.6)]">
+            <div className="relative isolate overflow-hidden bg-gradient-to-br from-[#e2136e]/12 via-[#e2136e]/5 to-transparent px-4 pt-5 pb-4 md:px-6">
+              <span aria-hidden className="pointer-events-none absolute -top-12 -right-10 -z-10 size-40 rounded-full bg-[#e2136e]/15 blur-2xl" />
+              <h2 className="bn text-lg font-extrabold text-[#c2105e] md:text-xl dark:text-pink-300">
+                {isPro && !until ? L("Add another month", "আরও এক মাস যোগ করুন") : L("Pay with bKash in 3 easy steps", "bKash-এ পেমেন্ট করুন, ৩টি সহজ ধাপে")}
               </h2>
-              <div className="mt-3 grid grid-cols-3 gap-2 text-center">
+              <div className="mt-4 flex items-start justify-between gap-1 text-center">
                 {[
-                  [faPaperPlane, L("Send Money", "সেন্ড মানি")],
-                  [faBangladeshiTakaSign, L(`৳${price}`, `৳${num(price)}`)],
-                  [faReceipt, L("Type TrxID", "TrxID লিখুন")],
+                  [faCopy, L("Copy the number", "নম্বর কপি করুন")],
+                  [faPaperPlane, L(`Send ৳${price}`, `৳${num(price)} পাঠান`)],
+                  [faReceipt, L("Enter TrxID", "TrxID দিন")],
                 ].map(([icon, label], i) => (
-                  <div key={i} className="flex flex-col items-center gap-1.5">
-                    <span className="grid size-12 place-items-center rounded-full bg-white text-lg text-[#e2136e] shadow-[0_6px_16px_-8px_rgb(226_19_110/0.6)] ring-1 ring-[#e2136e]/15 dark:bg-card">
-                      <FontAwesomeIcon icon={icon} />
-                    </span>
-                    <span className="bn text-xs font-semibold">{label}</span>
+                  <div key={i} className="contents">
+                    {i > 0 && <FontAwesomeIcon icon={faArrowRight} aria-hidden className="mt-4 shrink-0 text-sm text-[#e2136e]/50" />}
+                    <div className="flex min-w-0 flex-1 flex-col items-center gap-1.5">
+                      <span className="grid size-12 place-items-center rounded-2xl bg-gradient-to-br from-[#e2136e] to-[#a30d4e] text-lg text-white shadow-[0_10px_20px_-10px_rgb(226_19_110/0.9)]">
+                        <FontAwesomeIcon icon={icon} />
+                      </span>
+                      <span className="bn text-xs font-bold">{label}</span>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -283,7 +308,7 @@ export default function ProPlan() {
               </p>
             )}
             <ol className="space-y-5 px-4 md:px-6">
-              <Step n={1} title={L("Open bKash and choose Send Money to this number", "bKash অ্যাপে Send Money-তে এই নম্বর দিন")}>
+              <Step n={1} title={L("Copy the number", "নম্বরটি কপি করুন")}>
                 {info?.number && (
                   <button
                     type="button"
@@ -294,16 +319,18 @@ export default function ProPlan() {
                       <FontAwesomeIcon icon={faMobileScreen} className="text-base" /> {info.number}
                     </span>
                     <span className="inline-flex items-center gap-1 rounded-full bg-[#e2136e] px-3 py-1 text-xs font-bold text-white">
-                      <FontAwesomeIcon icon={faCopy} /> {L("Copy", "কপি")}
+                      <FontAwesomeIcon icon={faCopy} /> {L("Copy", "কপি করুন")}
                     </span>
                   </button>
                 )}
+                <p className="bn mt-2 text-sm text-muted-foreground">{L("This is bd3schools' bKash number. You can also scan the QR below.", "এটি bd3schools-এর bKash নম্বর। চাইলে নিচের QR স্ক্যান করতে পারেন।")}</p>
                 <BkashQr />
               </Step>
-              <Step n={2} title={L(`Send ৳${price}`, `৳${num(price)} পাঠান`)}>
-                <p className="text-sm text-muted-foreground">{L("bKash may add its own small Send Money charge.", "bKash-এর Send Money চার্জ (যদি থাকে) আলাদা।")}</p>
+              <Step n={2} title={L(`Send Money ৳${price} from the bKash app`, `bKash অ্যাপ থেকে ৳${num(price)} Send Money করুন`)}>
+                <p className="bn text-sm text-muted-foreground">{L("Check the number and the amount before sending.", "পাঠানোর আগে নম্বর ও টাকার পরিমাণ মিলিয়ে নিন।")}</p>
               </Step>
-              <Step n={3} title={L("Type the TrxID from the bKash message", "bKash-এর মেসেজে পাওয়া TrxID লিখুন")}>
+              <Step n={3} title={L("Enter your bKash number and TrxID", "আপনার bKash নম্বর ও TrxID লিখুন")} last>
+                <p className="bn text-sm text-muted-foreground">{L("You'll find the TrxID in the bKash message or in the app's transaction list.", "TrxID পাবেন bKash-এর মেসেজে বা অ্যাপের লেনদেনের তালিকায়।")}</p>
                 <form onSubmit={submit} className="mt-2 grid gap-2.5">
                   <div className="relative">
                     <input
@@ -334,11 +361,11 @@ export default function ProPlan() {
                     maxLength={20}
                     value={sender}
                     onChange={(e) => setSender(e.target.value)}
-                    placeholder={L("Your bKash number (optional)", "যে নম্বর থেকে পাঠিয়েছেন (ঐচ্ছিক)")}
+                    placeholder={L("Your bKash number (the one you sent from)", "আপনার bKash নম্বর (যে নম্বর থেকে পাঠিয়েছেন)")}
                     className="h-13 rounded-2xl border-2 bg-background px-4 text-base outline-none focus:border-[#e2136e] focus:ring-[3px] focus:ring-[#e2136e]/20"
                   />
                   <Button type="submit" disabled={sending} className="h-13 rounded-2xl bg-[#e2136e] text-base font-bold text-white shadow-[0_12px_24px_-12px_rgb(226_19_110/0.8)] hover:bg-[#c8105f]">
-                    <FontAwesomeIcon icon={faCrown} /> {sending ? L("Sending…", "জমা হচ্ছে…") : L("Get Pro", "Pro চালু করুন")}
+                    <FontAwesomeIcon icon={faCrown} /> {sending ? L("Sending…", "জমা হচ্ছে…") : L("Submit payment details", "পেমেন্ট তথ্য জমা দিন")}
                   </Button>
                   {isGuest && (
                     <p className="flex items-center justify-center gap-1.5 text-center text-xs text-muted-foreground">
@@ -349,24 +376,27 @@ export default function ProPlan() {
                 </form>
               </Step>
             </ol>
-            <p className="mx-4 mb-4 flex items-start gap-2 rounded-2xl bg-muted/60 px-3.5 py-3 text-xs leading-relaxed text-muted-foreground md:mx-6 md:mb-6">
-              <FontAwesomeIcon icon={faClock} className="mt-0.5" />
-              {L(
-                "Pro usually turns on within 5 minutes. If it takes longer, we check by hand and turn it on within a few hours. Each TrxID works once.",
-                "সাধারণত ৫ মিনিটের মধ্যে Pro চালু হয়। দেরি হলে আমরা নিজে যাচাই করে কয়েক ঘণ্টার মধ্যে চালু করে দিই। একটি TrxID একবারই ব্যবহার করা যায়।",
+            <div className="bn mx-4 mb-4 space-y-2.5 rounded-2xl border border-emerald-500/25 bg-emerald-500/6 px-4 py-3.5 text-sm md:mx-6 md:mb-6">
+              <p className="flex items-start gap-2.5 font-semibold text-emerald-800 dark:text-emerald-300">
+                <FontAwesomeIcon icon={faLock} className="mt-1 shrink-0" />
+                {L("We never ask for your PIN or OTP.", "আমরা কখনও আপনার PIN বা OTP চাই না।")}
+              </p>
+              {info?.whatsapp && (
+                <a
+                  href={`https://wa.me/${String(info.whatsapp).replace(/\D/g, "")}?text=${encodeURIComponent("bd3schools Pro: টাকা পাঠিয়েছি কিন্তু Pro চালু হয়নি")}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => trackPro("pro_whatsapp_click")}
+                  className="flex items-start gap-2.5 text-foreground hover:underline"
+                >
+                  <FontAwesomeIcon icon={faWhatsapp} className="mt-1 shrink-0 text-[#128c4a] dark:text-[#5fe08f]" />
+                  <span>
+                    {L("Sent money but Pro isn't on? WhatsApp us: ", "টাকা পাঠিয়েছেন কিন্তু Pro চালু হয়নি? WhatsApp করুন: ")}
+                    <strong className="font-mono text-[#128c4a] dark:text-[#5fe08f]">{localNumber(info.whatsapp)}</strong>
+                  </span>
+                </a>
               )}
-            </p>
-            {info?.whatsapp && (
-              <a
-                href={`https://wa.me/${String(info.whatsapp).replace(/\D/g, "")}?text=${encodeURIComponent("bd3schools Pro নিয়ে প্রশ্ন")}`}
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => trackPro("pro_whatsapp_click")}
-                className="mx-4 mb-4 flex items-center justify-center gap-2 rounded-2xl border-2 border-[#25d366] px-4 py-3 text-sm font-bold text-[#128c4a] md:mx-6 md:mb-6 dark:text-[#5fe08f]"
-              >
-                <FontAwesomeIcon icon={faWhatsapp} /> {L("Questions? Ask us on WhatsApp", "প্রশ্ন আছে? WhatsApp করুন")}
-              </a>
-            )}
+            </div>
           </div>
         )}
 
@@ -424,13 +454,13 @@ function PaymentStatus({ payment, onAgain, canAddMore }) {
         <span className={cn("mx-auto grid size-16 place-items-center rounded-full text-2xl text-white shadow-lg", approved ? "bg-emerald-600" : "bg-[#e2136e]")}>
           <FontAwesomeIcon icon={approved ? faCircleCheck : faHourglassHalf} className={approved ? "" : "animate-pulse"} />
         </span>
-        <h2 className="bn mt-4 text-xl font-extrabold">{approved ? L("Pro is on!", "Pro চালু হয়েছে!") : L("Thank you! We got your payment details", "ধন্যবাদ! আপনার পেমেন্টের তথ্য পেয়েছি")}</h2>
+        <h2 className="bn mt-4 text-xl font-extrabold">{approved ? L("Pro is on!", "Pro চালু হয়েছে!") : L("✅ We got your details", "✅ আপনার তথ্য পেয়েছি")}</h2>
         <p className="bn mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
           {approved
             ? L("All premium features of the 52nd BCS Target are open now. An invoice was sent to your email.", "৫২তম বিসিএস টার্গেটের সব প্রিমিয়াম সুবিধা এখন খোলা। ইনভয়েস আপনার ইমেইলে পাঠানো হয়েছে।")
             : L(
-                "We are verifying your payment. It usually takes a few minutes, at most a few hours. You can leave this page; Pro turns on by itself.",
-                "আপনার পেমেন্ট যাচাই করা হচ্ছে। সাধারণত কয়েক মিনিট লাগে, সর্বোচ্চ কয়েক ঘণ্টা। এই পেজ ছেড়ে গেলেও সমস্যা নেই, যাচাই হলে Pro নিজে থেকেই চালু হবে।",
+                "We'll check the payment and turn Pro on within 30 minutes. You can leave this page; Pro turns on by itself.",
+                "পেমেন্ট মিলিয়ে দেখে ৩০ মিনিটের মধ্যে Pro চালু করে দেব। এই পেজ ছেড়ে গেলেও সমস্যা নেই, Pro নিজে থেকেই চালু হবে।",
               )}
         </p>
         <p className="mt-3 inline-flex items-center gap-2 rounded-full border bg-background px-3.5 py-1.5 text-xs">
@@ -544,11 +574,18 @@ function BkashQr() {
   )
 }
 
-function Step({ n, title, children }) {
+/** "8801978675507" as a local number people can read and dial: "01978675507". */
+function localNumber(number) {
+  const digits = String(number).replace(/\D/g, "")
+  return digits.startsWith("880") ? digits.slice(2) : digits
+}
+
+function Step({ n, title, last = false, children }) {
   const { num } = useApp()
   return (
-    <li className="flex gap-3">
-      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-[#e2136e] text-sm font-bold text-white">{num(n)}</span>
+    <li className="relative flex gap-3">
+      {!last && <span aria-hidden className="absolute top-9 bottom-[-1.25rem] left-4 w-0.5 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#e2136e]/40 to-[#e2136e]/5" />}
+      <span className="relative grid size-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-[#e2136e] to-[#a30d4e] text-sm font-bold text-white shadow-[0_6px_14px_-6px_rgb(226_19_110/0.9)] ring-4 ring-[#e2136e]/10">{num(n)}</span>
       <div className="min-w-0 flex-1 pt-1">
         <p className="bn font-semibold">{title}</p>
         {children}
